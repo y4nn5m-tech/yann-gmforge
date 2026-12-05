@@ -37,8 +37,8 @@ sauf le dialogue, le carnet et les questions, qui naissent à la première rép�
    répétition s'ouvre seulement si Yannick le dit, par une partie `# Répétition N` dans le dialogue
    et dans le carnet, pas par de nouveaux fichiers.
 3. **Charger le noyau**, et seulement lui :
-   - l'index, après avoir vérifié que chaque titre qu'il cite existe encore (s'il en manque un, le
-     signaler et le corriger avant de jouer) ;
+   - l'index, après `python3 scripts/verifier-index.py <s>` : un renvoi cassé se signale et se
+     corrige avant de jouer ;
    - dans le carnet : la règle mère, les règles dégagées, le fil ;
    - les points ouverts de la page de suivi ;
    - la fin du dialogue ;
@@ -50,9 +50,12 @@ jouer quoi que ce soit.
 
 ## Jouer un morceau
 
-- **Avant la scène** : lire dans l'index les entrées du lieu, des PNJ présents et du jour, et charger
-  ces sections-là. Vérifier un détail de la source par `grep` dans `sources/<s>/`. Ne jamais charger
-  un fichier de préparation entier « au cas où ».
+- **Avant la scène** : `python3 scripts/verifier-index.py <s> --entree "<lieu>" --entree "<PNJ>"`
+  (un `--entree` par lieu, PNJ présent, jour ; le début du titre de l'index suffit). Le script donne
+  `fichier:début-fin` pour chaque section : lire exactement ces plages, et rien d'autre. Les lignes
+  sont calculées à l'instant, jamais recopiées : elles bougent à chaque écriture. Vérifier un détail
+  de la source par `grep` dans `sources/<s>/`. Ne jamais charger un fichier de préparation entier
+  « au cas où ».
 - **Un morceau à la fois**, en conversation. Rien n'est écrit dans un fichier à ce stade.
 - Dire le régime : **table** (Yannick tient les PJ) ou **maquette** (je tiens le MJ, les PJ et les
   PNJ ; je décide pour les PJ et je signale chaque embranchement).
@@ -80,7 +83,7 @@ en fin de message :
 | **le dialogue** | la scène remplace le marqueur de fin, suivie de `---` et d'un nouveau marqueur qui dit où on s'arrête. Écrire la scène dans le scratchpad, vérifier que l'ancien marqueur apparaît une seule fois, remplacer par un script. Contrôle : aucune ligne `>` ajoutée |
 | **le carnet** | les encarts, sous `### <titre de journée> · <titre de scène>` dans la section des encarts ; le fil mis à jour ; une règle dégagée à sa place |
 | **la préparation** | chaque décision validée, dans le fichier qui la mène. Montrer la phrase exacte avant de l'écrire, sauf si Yannick l'a déjà validée mot pour mot |
-| **l'index** | une section créée ou renommée en préparation y est reportée, puis la vérification des titres est relancée |
+| **l'index** | une section créée ou renommée en préparation y est reportée, puis `python3 scripts/verifier-index.py <s>` doit sortir sans renvoi cassé |
 | **les questions** | les questions posées pendant l'étape |
 | **la page de suivi** | les points ouverts ajoutés ou retirés, les tâches cochées |
 | **la campagne** | un arbitrage touché |

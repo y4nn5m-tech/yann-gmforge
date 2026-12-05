@@ -20,6 +20,7 @@ liste aucune option écartée : **il dit ce qui est joué.**
 
 | | |
 |---|---|
+| `00-index` | **par lieu, par PNJ, par jour, par dossier** : les sections à lire avant une scène |
 | `10-personnages` | les cinq PJ, ce qui change avec le genre, les objets qui servent |
 | `20-descriptions` | **dix-huit lieux en matière à piocher** — une idée par ligne, par palier |
 | `25-lieux-et-presences` | **dix-sept lieux** — qui s'y trouve, dans quelle posture, ce qu'il dit des autres |

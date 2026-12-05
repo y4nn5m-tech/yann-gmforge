@@ -43,6 +43,9 @@ jouer quoi que ce soit.
 - **Un morceau à la fois**, en conversation. Rien n'est écrit dans un fichier à ce stade.
 - Dire le régime : **table** (Yannick tient les PJ) ou **maquette** (je tiens le MJ, les PJ et les
   PNJ ; je décide pour les PJ et je signale chaque embranchement).
+- **On répète aide en main** : le MJ mène depuis l'aide, comme le jour de la séance, et va en
+  préparation seulement quand l'aide ne suffit pas. C'est l'aide qu'on teste autant que la conduite.
+  Tant qu'une partie du scénario n'a pas encore son aide, on mène depuis la préparation et on le dit.
 - Chaque prise de parole est nommée : `**MJ** —`, `**<NOM DU PJ OU DU PNJ>** —`.
 - Recadrer l'heure à chaque bascule.
 - Un jet de dés : relire le résumé des règles avant.
@@ -51,6 +54,7 @@ jouer quoi que ce soit.
   - **De la préparation** — ce qui vient des sections lues, avec le fichier et le titre ;
   - **Inventé** — tout le reste ;
   - **Écarts et points à trancher** — contradictions, embranchements, propositions ;
+  - **Aide** — ce qu'on y a cherché sans le trouver, trouvé trop loin, ou qui n'y sert à rien ;
   - **Oral** — les phrases trop écrites, avec une variante.
 
 Puis attendre **« validé »**. Une correction demandée se rejoue en conversation avant d'être écrite.
@@ -63,7 +67,7 @@ Le relevé de la skill `scenario`, avec ces précisions :
 |---|---|
 | **le dialogue** | la scène remplace le marqueur de fin, suivie de `---` et d'un nouveau marqueur qui dit où on s'arrête. Écrire la scène dans le scratchpad, vérifier que l'ancien marqueur apparaît une seule fois, remplacer par un script. Contrôle : aucune ligne `>` ajoutée |
 | **le carnet** | les encarts, sous `### <titre de journée> · <titre de scène>` dans la section des encarts ; le fil mis à jour ; une règle dégagée à sa place |
-| **les documents de table** | « à reporter » ; la passe se fait au bilan de la journée de jeu |
+| **l'aide** | les remarques de la rubrique « Aide », « à reporter » ; la passe se fait au bilan de la journée de jeu |
 
 Deux branches d'une même scène se consignent l'une après l'autre sous `## Branche A — …` et
 `## Branche B — …`, chacune avec son marqueur.
@@ -71,8 +75,8 @@ Deux branches d'une même scène se consignent l'une après l'autre sous `## Bra
 ## Le bilan d'une journée de jeu
 
 Il se **montre** en conversation avant d'être écrit dans le carnet : fil de la journée, règles
-dégagées, fautes de conduite, liste de ce qui descend en préparation, et les « à reporter » des
-documents de table, qu'on traite dans la même passe.
+dégagées, fautes de conduite, liste de ce qui descend en préparation, et les « à reporter » de
+l'aide. Dans la même passe : la préparation d'abord, puis l'aide tirée d'elle, puis la compilation.
 
 ## Erreurs déjà faites
 

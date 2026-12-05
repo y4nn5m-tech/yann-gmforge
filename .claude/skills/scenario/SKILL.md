@@ -16,14 +16,16 @@ scénario à l'autre. `<s>` est le nom du scénario.
 | Rôle | Où le trouver | Ce qu'il contient, et rien d'autre |
 |---|---|---|
 | **la source** | `sources/<s>/` (ignoré par git) | le scénario du commerce, mot pour mot. Se vérifie par `grep`, ne se reformule pas |
-| **la préparation** | `preparation/<s>/` | **ce qu'on mène à la table, et elle fait foi.** Une décision qui n'y est pas n'existe pas le jour de la partie. Jamais le fichier de même nom dans `travail/` |
+| **la préparation** | `preparation/<s>/` | **ce qu'on mène à la table, et elle fait foi.** Une décision qui n'y est pas n'existe pas le jour de la partie. Jamais le fichier de même nom dans `travail/`. Les scénarios préparés avant ce dossier n'en ont pas : leurs documents dans `src/` font foi |
 | **l'index** | `preparation/<s>/*-index.md` | par lieu, par PNJ, par jour, par dossier : les sections de la préparation à lire, désignées par leur **titre**, jamais par un numéro de ligne |
 | **le dialogue** | `travail/<s>/*-repetitions-dialogue.md` | ce qui se dit à la table pendant une répétition, et rien d'autre |
 | **le carnet** | `travail/<s>/*-repetitions.md` (pas le dialogue) | le pourquoi des répétitions : règle mère, règles dégagées, fil, fautes relevées, encarts de conduite |
 | **les questions** | `travail/<s>/*-questions.md` | chaque question de Yannick : sa formulation, la réponse retenue en deux ou trois lignes, la source |
 | **la page de suivi** | `src/prep-<s>/` | ce qu'il reste à faire, **et les points ouverts** : c'est leur seule place |
 | **la campagne** | `src/campagne-<s>/` | principes, arbitrages, journal |
-| **les documents de table** | `src/aide-<s>*`, `src/note-<s>`, `src/annote-<s>`, `src/feuille-<s>`, `src/pretires-<s>` | ce que le meneur a sous les yeux en jouant |
+| **l'aide** | `src/aide-<s>*` | **le seul document que le meneur a sous les yeux le jour de la séance.** Elle se tire de la préparation, jamais l'inverse ; une campagne n'en a qu'une, mise à jour entre les séances |
+| **les accessoires** | `scripts/`, listés dans la page de suivi | les objets de table : dossiers, cartons, planches, prétirés |
+| **les anciens documents** | `src/note-<s>`, `src/annote-<s>`, `src/feuille-<s>` | des passes antérieures. Quand le scénario a une aide tirée de la préparation, ils ne se mettent plus à jour : on y pioche, puis on les retire |
 | **les règles du jeu** | résumé : la section du jeu dans `modele/MODELE-systemes.md` · livre : `sources/<jeu>/`, retrouvé par l'index | |
 
 Un rôle absent pour ce scénario se dit (« pas de campagne pour ce scénario ») et ne se crée pas,
@@ -74,7 +76,8 @@ aucune.
 | **les questions** | les questions posées pendant l'étape |
 | **la page de suivi** | les points ouverts ajoutés ou retirés, les tâches cochées |
 | **la campagne** | un arbitrage touché, une séance jouée au journal |
-| **les documents de table** | « à reporter » : ils se mettent à jour en une passe, au moment que fixe la skill d'étape, puis on compile pour les contrôles |
+| **l'aide** | « à reporter » : elle se met à jour en une passe, au moment que fixe la skill d'étape, depuis la préparation déjà corrigée, puis on compile pour les contrôles |
+| **les accessoires** | un objet touché : le script corrigé, la ligne de la page de suivi |
 
 Chaque ligne se clôt par **« à jour »** (avec le chemin), **« rien à faire »** ou **« à reporter »**.
 
@@ -91,6 +94,7 @@ Chaque ligne se clôt par **« à jour »** (avec le chemin), **« rien à faire
 | Ce qui s'est passé | Ce qui l'évite |
 |---|---|
 | une décision validée restée dans le carnet, absente de la préparation | la ligne « préparation » du relevé |
+| une note et une aide tirées avant la préparation, que plus rien ne mettait à jour | une seule aide, tirée de la préparation |
 | les points ouverts tenus à deux endroits | la page de suivi est leur seule place |
 | des copies de la préparation dans `travail/`, qui divergeaient | la préparation fait foi, jamais le fichier de même nom ailleurs |
 | une réponse donnée en conversation, jamais retrouvée | le mode question écrit dans le fichier des questions |

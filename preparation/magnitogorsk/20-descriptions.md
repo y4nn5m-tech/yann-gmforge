@@ -72,7 +72,7 @@ descend du plan large au détail à hauteur d'homme.
 - Espace bâché entre deux wagons désaffectés sentant la fumée froide
 - Planches en guise de comptoir couvertes de taches anciennes
 - Verres ébréchés remplis d'alcool à l'odeur douteuse
-- Sacha trapu et bistreux souriant à tout le monde de la même façon
+- Sacha sec et bistreux souriant à tout le monde de la même façon
 - Conversations à voix basse reprenant dès qu'un inconnu s'éloigne
 - Information monnayée glissée entre deux verres sans qu'on l'ait demandée
 - Regard calculateur derrière la bonhomie de façade 1/1

@@ -111,7 +111,19 @@ est pas un.*
 
 ### Voie 2 — par les affectations : le seul point commun
 
-> **Elles travaillent toutes en ce moment dans la même section du complexe : la Section D.**
+> **Elles travaillent toutes en ce moment dans la même section du complexe : le secteur 4.**
+
+> **Pourquoi « secteur 4 » et pas « section D ».** Le dépôt a longtemps appelé cet endroit la
+> *section D* — un nom inventé, absent de la source. Mais **la légende du plan porte déjà
+> `D — zone militarisée`**, et ce plan est entre les mains des joueurs pendant tout l'acte 1 : deux
+> « D » dont l'un est imprimé sous leurs yeux.
+>
+> « Secteur 4 » suit la convention déjà en place dans le scénario — le bloc 27, la brigade 9 — et
+> c'est ainsi que les Soviétiques numérotaient leurs ateliers.
+>
+> **Et sur la carte, cet endroit est en zone F, « site de l'usine »**, entre le tuyau source
+> *(lieu 13)* et le lieu de l'explosion *(lieu 14)*, qui sont voisins — à quatre minutes l'un de
+> l'autre.
 
 **C'est la question à poser, et personne ne l'a posée** : pas « où mangent-elles » mais **« où
 travaillent-elles »**.
@@ -145,7 +157,7 @@ Même mal que les sept. Je le confirme.
 > ni la comptabilité : **le service n'est pas le point commun.** Mais le compte passe de sept à
 > douze, et **un koulak sans nom** y figure — celui que personne n'aurait compté.
 >
-> **Et la Section D contient une chaufferie et un poste de chargement.** Le papier pointe déjà
+> **Et le secteur 4 contient une chaufferie et un poste de chargement.** Le papier pointe déjà
 > dessus sans le dire. Ne jamais le faire remarquer.
 
 #### Les deux chemins vers les victimes
@@ -159,11 +171,11 @@ même chose.
 Au bureau du personnel, premier étage. L'accréditation d'Igor suffit, et l'employé sort les fiches
 une par une.
 
-> *« Lebedev, Konstantin Pavlovitch. Ingénieur en chef, fonderie. **Affecté secteur D** depuis le
-> 2 mars. »* · *« Ignatieva, Nina. Comptable principale. **Bureau de contrôle, secteur D.** »* ·
-> *« Blokhin. Contremaître fonderie. **Secteur D.** »* …
+> *« Lebedev, Konstantin Pavlovitch. Ingénieur en chef, fonderie. **Affecté secteur 4** depuis le
+> 2 mars. »* · *« Ignatieva, Nina. Comptable principale. **Bureau de contrôle, secteur 4.** »* ·
+> *« Blokhin. Contremaître fonderie. **Secteur 4.** »* …
 
-**Il dit « secteur D » sept fois en moins d'une minute et il n'a aucune idée de ce qu'il donne.**
+**Il dit « secteur 4 » sept fois en moins d'une minute et il n'a aucune idée de ce qu'il donne.**
 Il ne relève rien, il ne commente rien : pour lui, c'est une suite de fiches.
 
 > **Pas d'accessoire pour ça, et c'est un cas où il faut résister.** Une liste écrite
@@ -242,7 +254,7 @@ Il propose de vérifier sur ses listes de cartes, ce qui prendra encore un quart
 
 **Le robinet ne se désigne pas : il se montre par un geste, et jamais par une réponse.**
 
-**À chaque fois que quelqu'un du secteur D parle aux joueurs, il boit.** Sans commentaire, sans
+**À chaque fois que quelqu'un du secteur 4 parle aux joueurs, il boit.** Sans commentaire, sans
 temps d'arrêt, au milieu d'autre chose :
 
 - le contremaître s'interrompt en pleine phrase — *« Attendez. »* — va au robinet, boit à la main,
@@ -258,7 +270,7 @@ dire. C'est ce que veut la ligne : *« ils montrent le robinet sans y penser »*
 chiffres et qui a noté la baisse de débit · le convalescent, qui a eu une semaine couché pour y
 penser et qui se souvient d'avoir bu.
 
-En Section D, en interrogeant largement ouvriers et contremaîtres :
+En secteur 4, en interrogeant largement ouvriers et contremaîtres :
 
 1. **Il y a un seul passage commun** à toute la section — le couloir de liaison entre la halle de
    fonderie et l'atelier de moulage.
@@ -271,7 +283,7 @@ n'a à le demander : voir plus bas, *« Comment on arrive au dépôt »*.
 
 ---
 
-## La Section D — où chercher, et dans quel état on trouve les gens
+## Le secteur 4 — où chercher, et dans quel état on trouve les gens
 
 **Un secteur neuf du complexe**, mis en service récemment, où travaillent ensemble ouvriers,
 contremaîtres et ingénieurs. Halle de fonderie · atelier de moulage · réseau hydraulique · poste de
@@ -329,7 +341,7 @@ centaine de pages.**
 **Faire condamner le robinet.**
 
 Ils n'ont pas besoin d'identifier la substance, ni de savoir ce qui est passé dans le tuyau. Il
-suffit qu'ils aient fait le lien Section D → couloir → robinet.
+suffit qu'ils aient fait le lien secteur 4 → couloir → robinet.
 
 | | |
 |---|---|
@@ -342,7 +354,7 @@ suffit qu'ils aient fait le lien Section D → couloir → robinet.
 > et une consigne est une victoire réelle.
 >
 > **Ne jamais la suggérer. Et si elle vient, ne pas la minimiser** — dire, deux jours plus tard,
-> qu'il n'y a pas eu de nouveau cas en Section D.
+> qu'il n'y a pas eu de nouveau cas en secteur 4.
 
 ---
 
@@ -350,7 +362,7 @@ suffit qu'ils aient fait le lien Section D → couloir → robinet.
 
 **C'est la demande la plus naturelle du monde, et elle arrive toujours.**
 
-**Où** : le laboratoire du contrôle qualité, dans le **bureau de contrôle du secteur D** — donc à
+**Où** : le laboratoire du contrôle qualité, dans le **bureau de contrôle du secteur 4** — donc à
 soixante mètres, et gratuit s'ils sont déjà sur place. Ce sont des chimistes de la fonte : ils
 dosent le carbone, le soufre, le phosphore. Ils savent chercher l'arsenic et le plomb, et c'est
 tout.
@@ -405,7 +417,7 @@ démonter une tuyauterie. On a demandé de fermer un robinet, et c'est ainsi qu'
 **Un groupe qui a déjà fait la machine n'a besoin de rien.** Les deux ingénieurs du Bloc 27 disent
 *« quelque chose s'est retrouvé dans le réseau de canalisations et a été emporté par le flux »*, et
 sur le site de l'explosion les résidus se ramassent à la fouille — les tuyaux ont éclaté, il n'y a
-rien à ouvrir. **Arrivés en Section D, ils ne trouvent pas une idée : ils reproduisent une
+rien à ouvrir. **Arrivés en secteur 4, ils ne trouvent pas une idée : ils reproduisent une
 observation.**
 
 Si l'empoisonnement vient en premier, trois appuis — **et aucun ne dit d'ouvrir le tuyau** :
@@ -432,7 +444,7 @@ Si l'empoisonnement vient en premier, trois appuis — **et aucun ne dit d'ouvri
 | **Si le robinet est condamné** | **plus rien de nouveau.** Et c'est mesurable |
 
 > **Ne pas annoncer le compteur.** Le faire sentir : le dispensaire est un lieu où ils passent déjà,
-> et une infirmière qui dit *« encore deux, de la Section D »* suffit.
+> et une infirmière qui dit *« encore deux, du secteur 4 »* suffit.
 
 ---
 
@@ -441,7 +453,7 @@ Si l'empoisonnement vient en premier, trois appuis — **et aucun ne dit d'ouvri
 | Créneau | Où | Ce qu'il donne |
 |---|---|---|
 | **1 — le dispensaire** | **partagé avec trois autres dossiers** | Nesteroff, les symptômes, les autres cas |
-| **2 — la Section D** | un secteur du chantier | le couloir, le robinet, les résidus |
+| **2 — le secteur 4** | un quartier neuf de l'usine | le couloir, le robinet, les résidus |
 | *— les affectations* | **gratuit** : au bureau de section ou au palais, en passant | **la colonne qui manque au rapport** |
 
 **Minimum : 2 créneaux**, dont un déjà payé si le dispensaire est visité pour autre chose.

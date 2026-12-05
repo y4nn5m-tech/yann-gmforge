@@ -217,7 +217,7 @@ bras. Elle a porté plainte deux fois, on a classé deux fois, **elle a arrêté
 
 ### Kirill Zykov — chef d'équipe, sur le quai, jamais assis
 
-Trapu, sur la défensive avant même qu'on parle. Il répond vite et bien.
+Massif, sur la défensive avant même qu'on parle. Il répond vite et bien.
 
 - Sur les écarts : *« Les inventaires sont faits par des gamins qui ne savent pas compter. »*
 - Sur la rotation : il bute. *« Les hommes partent. Ils partent toujours. »* — **incapable de citer
@@ -233,7 +233,7 @@ d'être transparent.
 
 - Il répond à tout par le minimum, sauf sur les premiers wagons — là il s'étend, parce qu'il a
   préparé la version « corvée ».
-- **Il ne connaît pas Orloff par son nom.** Il connaît « le petit homme de la gare ». S'il lâche ça,
+- **Il ne connaît pas Orloff par son nom.** Il connaît « celui du café, à la gare ». S'il lâche ça,
   c'est énorme et il ne s'en rend pas compte.
 - **Il ne sait pas où va la marchandise.** Il sort des caisses et les pose à un endroit convenu.
   C'est tout ce qu'il sait, et c'est sincère.

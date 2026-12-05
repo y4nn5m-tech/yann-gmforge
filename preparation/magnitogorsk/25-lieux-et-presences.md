@@ -264,6 +264,32 @@ c'est un professionnel compétent, et ses diagnostics sont justes.**
 > minimum réglementaire.** C'est le seul PNJ du scénario qui sanctionne directement la mauvaise
 > manière.
 
+### Le dispensaire au petit matin — le deuxième passage
+
+**Répété en séance, et c'est le meilleur créneau du lieu.** Avant sept heures, le couloir est vide :
+on a sorti les brancards, il reste des marques au sol, une pile de linges contre un mur, et
+l'odeur du désinfectant repassé partout. **C'est le seul moment où Nesteroff s'assoit.**
+
+**Ce qu'il rend, et il faut l'espacer en trois temps :**
+
+| | |
+|---|---|
+| **l'autopsie** | *« Tout le tube digestif est noir. De l'œsophage jusqu'au bas. Pas abîmé, pas enflammé : noir, comme une viande qu'on aurait laissée trop longtemps. Le reste du corps est normal. »* Et **rien dedans** — pas de résidu, rien dans l'estomac que de l'eau |
+| **les cinq du registre** | le bout de papier, et la phrase qui compte : *« Ça fait douze, camarade capitaine. Pas sept. »* |
+| **la copie de l'autopsie de Zina** | il l'a cherchée à cinq heures, avant de se laver. *« Elle était où elle devait être, c'est moi qui ne savais plus. »* |
+
+> **La réplique du charbon, et elle ne coûte rien** : *« Le charbon, c'est ce qu'on donne contre un
+> poison. C'est même la seule chose qu'on ait. Je leur ai donné le bon remède sans le savoir, et ça
+> ne les a pas sauvés. »*
+>
+> **À la table, ne pas dire le mot** — *« je lui donne quelque chose pour le ventre et je le
+> renvoie au travail »* suffit et personne n'y perd.
+
+> **Et la dernière phrase sur le rapport du Komsomol se dit en remettant sa blouse**, sans
+> s'arrêter : *« J'ai prévenu la section quand je l'ai écrit. On m'a dit qu'on passerait prendre
+> l'exemplaire. Personne n'est venu. »* Puis il sort dans le couloir où l'on fait déjà entrer les
+> premiers.
+
 ### Praskovia Loutchko — infirmière, la plus ancienne
 
 Elle a tout vu. Elle parle **volontiers et franchement** d'Igor, parce qu'elle n'a plus peur de
@@ -597,6 +623,42 @@ donnent calmement : **ce sont des techniciens, et ils raisonnent comme tels.**
 >
 > **Ne pas les jouer en imbéciles.** Si les PJ leur montrent les résidus, ils regardent, ils
 > réfléchissent, et ils disent qu'ils ne savent pas. **C'est la réponse d'un bon ingénieur.**
+
+### Ce que la description des résidus leur donne — répété en séance
+
+**Les joueurs n'auront probablement rien sur eux** : l'échantillon est au laboratoire, le robinet
+est resté chez l'homme de l'entretien. **Ce n'est pas un obstacle** — devant deux ingénieurs, une
+bonne description vaut presque l'objet, et les faire décrire est meilleur que leur faire poser un
+bocal sur la table.
+
+**Ce que ça débloque, et c'est considérable** : leur explication avait un trou, et c'était les
+grilles. Une matière en suspension le comble.
+
+> **MALYSHEFF** — *« Pour faire un bouchon dans un coude, il faut que quelque chose d'assez gros
+> soit entré dans le réseau, et les grilles l'auraient arrêté. Mais si ça entre en suspension,
+> dispersé dans l'eau, ça passe la grille sans difficulté. Ça circule, et ça se dépose ensuite sur
+> les parois — partout, à la même épaisseur. »*
+>
+> **SOROKIN** — *« Et là où le tuyau fait un coude et où le courant ralentit, ça s'accumule plus
+> vite qu'ailleurs. Jusqu'à fermer le passage. »*
+
+**Puis ils posent la question, et c'est une vraie question** : *« Qu'est-ce que c'est,
+camarade ? »* Ils n'en ont aucune idée et ils ne font pas semblant.
+
+### Ils demandent à sortir — une fois, et sans supplier
+
+**Ce sont des cadres, pas des suppliants.** Ils argumentent, parce que c'est tout ce qu'ils savent
+faire, et parce qu'ils savent que leur sort tient à un rapport.
+
+| | |
+|---|---|
+| **l'argument** | **si la cause est entrée par l'eau, ce n'est pas une faute d'exploitation.** On ne surveille pas ce qu'on ne peut pas voir, et les grilles étaient en place |
+| **la demande** | être conduits sur place sous escorte pour vérifier le réseau. **Refusée en pratique** — mais elle montre ce qu'ils valent |
+| **ce qu'ils risquent** | la négligence ayant entraîné un arrêt de production : quelques années. Ils le savent et ils le disent sans dramatiser |
+
+> **Une seule fois, et on n'y revient pas.** Un ingénieur qui redemande à chaque réplique devient
+> pénible ; un homme qui le dit une fois, posément, et qui se tait ensuite, reste dans la tête des
+> joueurs jusqu'à l'épilogue — **où leur sort sera une ligne à écrire ou à ne pas écrire.**
 
 ## Maxim Kazakoff — le condamné du meurtre au Komsomol
 
@@ -1257,6 +1319,56 @@ a tout remué.
 >
 > Et si on montre la substance aux ouvriers, ils répondent **que l'eau du fleuve n'est pas toujours
 > bien propre**. C'est tout ce qu'ils ont.
+
+### Ce que la halle donne vraiment — répété en séance
+
+**Le métal est déchiré de l'intérieur vers l'extérieur** : pas d'entaille, pas d'amorce, la paroi a
+cédé sur une ligne et s'est retournée comme une boîte de conserve. Un morceau de tôle a été
+retrouvé planté dans le mur du fond à vingt mètres, et la réparation en brique neuve se voit
+encore. Quatre hommes étaient dans la halle et aucun n'a été touché.
+
+**Les grilles se montrent sans qu'on insiste.** L'ouvrier dévisse la plaque et les sort :
+intactes, propres, mailles d'un centimètre. *« Les ingénieurs disaient qu'une branche était passée.
+Par là, camarade, il ne passe pas un doigt. »*
+
+**Les bruits viennent tout seuls**, parce que c'est ce qui a marqué les gens : un sifflement très
+aigu, quelques secondes avant, qui montait et descendait. *« Comme une bête qui crie. Un cochon
+qu'on tue, mais en plus haut. »* On leur a dit que c'était le métal qui travaillait, et ils n'y
+croient pas sans avoir mieux à proposer.
+
+#### Les ouvriers ont vu la substance — et c'est leur réponse qui compte
+
+**Ne pas jouer l'ignorance** : ceux qui ont nettoyé ont eu les mains dedans pendant deux jours.
+
+> *« Il y en avait partout. Sur le sol, sur les carters. Une saleté grise, molle, qui collait. Ça
+> ne partait pas à l'eau froide — il a fallu gratter, et on a fini à la brosse et au pétrole. »*
+>
+> *« Du limon. De la crasse de tuyau. L'eau du fleuve n'est pas toujours bien propre, camarade. »*
+
+**Et ils l'ont jetée** : des seaux, vidés dans la fosse, il y a dix-sept jours. **Il n'y a plus
+d'échantillon au sol.**
+
+#### Le haut de la halle — ce que personne n'a nettoyé
+
+Le sol, les machines et les supports ont été remis en état. **Les poutres, les conduites du
+plafond et les dessus de coffrets, non** — personne n'est monté.
+
+**Pas de jet pour qui a l'idée de monter.** Un test de Torche sert à chercher sans savoir où ; un
+joueur qui dit *« j'inspecte les poutres »* sait où. **Ce qui se gagne par une idée ne se perd pas
+sur un dé.**
+
+| Ce qu'on y trouve | |
+|---|---|
+| des éclaboussures **sur la face supérieure** des poutres, côté tuyau | invisibles d'en bas |
+| **grises, mates, craquelées**, elles s'effritent en poudre quand on gratte | dix-sept jours de séchage |
+| la **forme** des traînées, projetées en étoile depuis le point de rupture | **ce qui est sorti du tuyau était liquide ou gélatineux, pas solide** |
+
+> **Et ce que ça confirme sans qu'on le dise** : la substance sèche et se réduit en poudre avec le
+> temps. C'est exactement ce que le chimiste trouvera au fond de son bocal après deux jours — les
+> deux observations se répondent, à huit jours d'écart.
+>
+> **Il n'y a plus de substance fraîche ici.** La seule qui reste est dans la conduite du secteur 4,
+> en amont de la coupure. **Ne jamais le leur dire** : qu'ils y reviennent d'eux-mêmes, ou pas.
 
 ---
 

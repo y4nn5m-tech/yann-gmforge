@@ -175,6 +175,33 @@ vient de leur dire que ça va durer des jours.
 
 ---
 
+## Le créneau est une monnaie, pas une horloge
+
+**Dérive constatée en répétition** : le meneur annonce l'heure au quart d'heure — *« il est deux
+heures et quart, vous avez consommé une demi-heure »* —, les joueurs se mettent à compter, et ils
+constatent avec raison qu'une visite de trente minutes ne peut pas valoir une demi-journée. **Le
+système s'écroule.**
+
+**Un lieu visité dépense un créneau**, que la scène ait duré vingt minutes à la table ou deux
+heures en fiction. **Le trajet, l'attente sans explication, celui qu'on ne trouve pas, la queue, le
+responsable qui revient d'ailleurs : tout cela est dans le créneau** — et c'est précisément ce
+qu'on n'a pas à jouer.
+
+### Comment dire le temps
+
+| | |
+|---|---|
+| **on dit** | le matin · le début d'après-midi · la fin de journée · la nuit |
+| **on ne dit pas** | *« il est deux heures et quart »*, *« vous avez encore quarante minutes »* |
+| **sauf quand l'heure compte vraiment** | le convoi de six heures · le poste qui finit · le réfectoire qui ferme à deux heures · le dispensaire qui ouvre à sept |
+
+> **Les deux exceptions qui ne coûtent rien**, et elles sont justes : **récolter** un résultat
+> commandé la veille — quelqu'un a travaillé pour eux entre-temps —, et **poser une question à un
+> guichet** quand la réponse tient en trente secondes. Dès qu'ils commencent à interroger des gens
+> sur place, c'est une enquête, et ça coûte.
+
+---
+
 ## L'unité : la demi-journée
 
 **Deux créneaux par jour : le matin, l'après-midi.** La soirée n'est pas un créneau de travail — en

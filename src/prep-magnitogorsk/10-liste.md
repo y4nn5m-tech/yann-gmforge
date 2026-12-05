@@ -61,7 +61,7 @@ sur l'épreuve\
 ☐ Le **carnet de Faddei**, à recopier à la main — `86-carnet-faddei.md`\
 ☑ ~~Le tableau des affectations de la zone ouest et le carnet d'écarts de Gordeeva~~ — la grille
 s'imprime vierge, les noms se portent à la main\
-☒ ~~Le plan de la Section D~~ — **supprimé.** Un seul passage commun avec un robinet dessus donnait
+☒ ~~Le plan du secteur 4~~ — **supprimé.** Un seul passage commun avec un robinet dessus donnait
 la réponse, et la source ne connaît ni le couloir ni la halle. Le robinet se montre du doigt\
 ☑ ~~Les cartes de repas~~ — six cartons, le nom à écrire\
 ☑ ~~L'organigramme du secteur transport~~ — neuf personnes, **ce qui les distingue est où on les trouve**, plus la chaîne du registre en schéma. *Pour le MJ seul*\
@@ -153,4 +153,24 @@ qu'elle s'éloigne\
 ☐ **La rumeur sur Yelena** — la garder comme ce qui se dit dans son dos, ou la retirer\
 ☐ **Les cinq cas légers de l'empoisonnement** — hors du rapport, ou en bas de page ?\
 ☐ **Le délai d'effet de la condamnation du robinet** — proposé : deux jours
+:::
+
+::: {.warn lab="Points ouverts de la répétition 1"}
+☐ **Le bilan de la nuit du convoi au 7 mai** — à montrer avant d'être écrit dans le carnet : le fil,
+les mines (Oleg Belousoff), les règles dégagées depuis le 6 au soir\
+☐ **La branche B — Pavlenko** — jouée en conversation, pas encore validée\
+☐ **Les décisions validées à porter dans la préparation** — le réduit vidé dans la nuit si quelqu'un
+du réseau apprend son emplacement ; le stock réduit à une quinzaine de caisses ; les deux acheteurs
+d'Orloff qui ne mènent nulle part ; *un jet ne distribue pas l'information*\
+☐ **Comment Igor prévient Orloff** — proposé : il y va lui-même le soir, au café de la gare\
+☐ **La cinquième ligne du carnet de Gordeeva** (« Train du 6 mai — câble, 2 bobines ») — l'ajouter
+ou non aux disparitions\
+☐ **La promesse de Gusev· à Nikiforov** — à trancher à l'épilogue\
+☐ **Maxim part le 9**, et les PJ l'ignorent — quand et comment ils l'apprennent\
+☐ **Les paliers d'Orloff** — les lieux disent « jamais un mot contre Zykov et Nikiforov », les sources
+les lui font donner comme suspects au palier 2\
+☐ **Le convoi du 3 mai** — contradiction dans les disparitions\
+☐ **« Arrivées du mois »** dans les lieux, contre cinq semaines au tableau\
+☐ **La poussière** dans les lieux\
+☐ **Le camion des mines** — 8 km ou 5 km
 :::

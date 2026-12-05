@@ -311,9 +311,7 @@ des questions sur les premiers wagons.**
 Les éléments réunis ne constituent pas des preuves suffisantes de l'existence d'un lien entre les
 faits constatés. Les écarts relevés relèvent vraisemblablement d'erreurs de comptage lors des
 inventaires ou de problèmes d'organisation imputables aux équipes concernées, ce qui ne relève pas
-du champ d'action de la police. L'enquête est close à compter de ce jour. L'agent Belousoff est
-réaffecté à la surveillance des mines à compter du 1<sup>er</sup> avril 1932 dans le cadre du
-rééquilibrage annuel des effectifs.
+du champ d'action de la police. L'enquête est close à compter de ce jour.
 
 *O. Belousoff — agent instructeur · Y. Nikitina — superviseure*
 *I. PAVLENKO — chef de section · 28 mars 1932*

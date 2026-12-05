@@ -329,3 +329,129 @@ les détrompe, et elle suffit.
 
 **Ne pas en faire un drame moral**, et ne pas le leur reprocher. Juste : l'incident suivant tombe,
 et Timur est en cellule.
+
+---
+
+# Fouiller les neuf — quatre sources, et ce qu'elles coûtent
+
+**Les joueurs voudront regarder ailleurs que dans les entretiens.** Quatre endroits existent, deux
+sont gratuits, deux se paient. **Aucun ne désigne Larissa** : chacune de ses anomalies est partagée
+par deux autres membres de l'équipe, et **ce qui la distingue est le cumul**, jamais une pièce
+isolée. C'est au joueur de faire la somme.
+
+## Les casiers, au dépôt — gratuit
+
+Une rangée de placards en planches contre la paroi de la cabane, **sans serrures**, le nom à la
+craie réécrit par-dessus l'ancien. Faddei autorise sans discuter.
+
+> **Le contenu n'est pas la scène.** La scène, c'est qu'on fouille huit personnes **devant elles** :
+> Faddei les fait venir, ils s'alignent sans qu'on le leur demande, et personne ne demande pourquoi.
+> Si les joueurs préfèrent fouiller sans témoins, le leur donner — ils auront les mêmes objets et
+> auront perdu ce que la scène portait.
+
+| Qui | Ce qu'il y a | Ce que ça vaut |
+|---|---|---|
+| **Moskalev** | un carnet où il compte **ses propres heures non payées**, trois ans de colonnes, jamais réclamées | il compte tout, tout le temps |
+| **Udovenko** | une paire de gants de travail | rien |
+| **Anna** | un cahier de brouillon au crayon, qu'elle recopie à l'encre sur les registres. **La ligne de Larissa, au 27, est ajoutée en bout de colonne, d'une encre plus pâle** | dit *ajoutée après*, sans dire par qui ni pourquoi. Raccourci vers Anna sans sauter Boris ni Zinaida |
+| **Bakhytov** | une lettre en kazakh, pliée, **jamais envoyée** — il ne sait pas où est sa mère depuis la collectivisation | **Kassym peut la lire.** Ne mène à rien, et donne une scène à Kassym |
+| **Plotnikova** | du sucre en morceaux dans du papier journal | elle le sort elle-même, avant qu'on ouvre. C'est pour les bêtes, et c'est la seule chose qu'elle craigne |
+| **Shcherbakov** | une clé à éclisses, longue comme l'avant-bras | fausse piste qui se referme en une phrase : c'est son outil, il y en a quatre autres dans les caisses depuis février |
+| **Bondarenko** | des chaussures de rechange, une ceinture de cuir large | rien. Il porte douze heures par jour |
+| **Larissa** | du linge d'enfant lavé et plié, deux tailles. Et **trois chutes de planche de la taille d'une main**, sciées net, **un prénom au crayon de charpentier sur chacune** — Piotr, Nadia, Micha | elle a fabriqué les planches des tombes et gardé les chutes. **Ça ne prouve rien** — la moitié du chantier a enterré quelqu'un |
+
+> **Des prénoms, jamais le nom de famille** : trois fois « Kazakov » entrerait en collision avec
+> Maxim Kazakoff. Le nom de famille n'apparaît qu'au carré des tombes, où la bascule doit se faire.
+
+> **Ne jamais appuyer sur les planches.** Pas de pause, pas de « vous remarquez que ». On le dit au
+> même rythme que les chaussures de Bondarenko. Le prénom se retiendra tout seul, ou pas — et il
+> reviendra quand Anna parlera du carré.
+
+## Le classeur du service — gratuit, et c'est elle qui le sort
+
+Dans l'armoire du bureau, neuf chemises de deux feuilles : date d'entrée, affectations, absences,
+sanctions. **C'est Larissa qui tient ce classeur.** Elle se lève sans qu'on le lui demande, défait
+la sangle, **range les neuf chemises par date d'entrée**, les pose sur la table, et retourne à sa
+colonne.
+
+| | |
+|---|---|
+| **Bakhytov** | trois avertissements pour retard de convoi, tous de l'an dernier |
+| **Bondarenko** | une mise à pied de deux jours en janvier, motif *rendement* |
+| **Moskalev** | rien en trois ans |
+| **Shcherbakov** | une mention manuscrite de Faddei : *fiable, lent* |
+| **Larissa** | **trois absences** — trois jours en septembre, deux en février, quatre en mars. Toutes autorisées, toutes signées Faddei, **aucune motivée** |
+
+**C'est le meilleur indice du dossier, et il est entièrement public.** Trois absences autorisées en
+un an ne veulent rien dire dans un service où tout le monde s'absente. Elles ne deviennent visibles
+que si quelqu'un lit vraiment une liste de pointages — et c'est **la suspecte elle-même** qui l'a
+sortie et triée.
+
+> **Si on demande pourquoi ces trois dates, Faddei répond platement**, parce que pour lui c'est un
+> fait de service : *« Son mari en septembre. Sa fille en février. Son fils en mars. »*
+> **Ne jamais le faire dire spontanément.** La question doit venir de la table.
+
+## Les baraquements — un créneau
+
+Deux bâtiments, le quatre et le cinq, neuf personnes, chambres collectives. **Annoncer le prix
+avant** : *« Vous y passerez la demi-journée. Vous y allez ? »* Et demander ce qu'ils cherchent.
+
+Le responsable du baraquement ouvre tout sans poser une question et suit dans l'allée sans rien
+dire. **L'usine tourne en trois équipes** : derrière la moitié des portes, des hommes rentrés à six
+heures dorment tout habillés. On fouille des chambres où quelqu'un dort à deux mètres.
+
+| Qui | Ce qu'on voit |
+|---|---|
+| **Moskalev** | quatorze bouteilles vides alignées sous le lit. Personne ne les a enlevées, personne n'en parlera |
+| **Udovenko** | une pièce pour cinq où vivent cinq : lui, sa femme, trois enfants, un drap tendu sur une corde. La chambre la mieux tenue du bâtiment |
+| **Anna** | dix-neuf ans, elle dort avec sa mère, qui travaille à la blanchisserie et répond par oui et par non |
+| **Bondarenko** | un lit qui n'a pas été défait depuis longtemps. **Il dort au quatre, chez Plotnikova** — le responsable finit par le dire, et les deux le nieront poliment en face |
+| **Bakhytov** | un lit fait au carré par habitude et rien dessus |
+| **Shcherbakov** | de la terre sur le sol, des bottes, un homme qui dort en travers et ne bouge pas quand on entre |
+| **Larissa**, chambre 12 | quatre lits, trois femmes et elle, son coin le plus net de la pièce. **Du linge d'enfant lavé, plié, repassé à plat**, deux tailles. Dans une boîte en fer-blanc : livret de travail, carte de rationnement, **trois certificats de décès**. Son manteau de travail au clou — **l'intérieur de la manche droite est noir de graisse**, du poignet au coude |
+
+**La voisine de lit**, quarantaine, cantine du secteur ouest, répond en pliant son linge sans
+s'arrêter : *« Elle est tranquille. Elle ne parle pas beaucoup. »* Et si on demande si Larissa
+sort : *« Des fois, la nuit. Moi je dors. »* — **sans emphase** : la moitié du bâtiment sort la
+nuit, parce que la moitié du bâtiment travaille la nuit.
+
+> **La graisse dans la manche est un des six tells, et ils se sortent un par un.** Si les mains
+> abîmées ou le silence trop long ont déjà servi ce jour-là, **le manteau reste au clou et personne
+> ne le retourne.**
+
+> **Ce créneau est cher pour ce qu'il rend, et il faut l'assumer.** Neuf chambres, une demi-journée,
+> et au bout : une femme qui a perdu trois personnes, un homme qui boit, un couple qui se cache.
+> **Rien ne désigne.** Le dire franchement après coup vaut mieux que d'y glisser une preuve.
+
+## Le service du personnel, au palais administratif
+
+Deux pièces au premier étage, une file, une femme à lunettes qui lit les papiers, se lève, et
+revient onze minutes plus tard avec **les neuf dossiers** — puis installe les enquêteurs à une table
+dans le couloir, parce qu'il n'y a pas de pièce libre.
+
+**On peut y aller sans aucune piste**, et c'est même le cas normal : on demande les neuf, on les lit
+côte à côte. Le dossier fait quatre à six feuilles : état civil, date d'arrivée, famille, logement,
+décès déclarés, demandes et suites.
+
+| Qui | Ce que le dossier porte |
+|---|---|
+| **Faddei Nikitine** | ingénieur, arrivé en 1929. Marié, sa femme est restée à Sverdlovsk. Une lettre de félicitation pour dépassement de quota, 1930 |
+| **Moskalev** | arrivé en 1929, célibataire. **Une demande de transfert vers un autre combinat — rejetée** |
+| **Udovenko** | arrivé en 1930, marié, trois enfants. **Pièce familiale attribuée** |
+| **Anna Vasyukova** | dix-neuf ans, arrivée en 1931 avec sa mère. Père non mentionné |
+| **Bakhytov** | arrivé en 1930, origine région de Karaganda. **Famille non localisée**, mention administrative : *déplacé* |
+| **Plotnikova** | arrivée en 1929. **Veuve** — son mari est mort en 1930, accident de chantier. Sans enfants |
+| **Shcherbakov** | arrivé en 1931, marié, sa femme est restée au village. **Un enfant mort en bas âge**, déclaré au village |
+| **Bondarenko** | arrivé en 1930, célibataire. **Une demande de logement — rejetée** |
+| **Larissa Kazakova** | arrivée le 11 avril 1931, volontaire, avec **Piotr Kazakov**, manœuvre, et deux enfants. Fiche de Piotr agrafée, tampon : *décédé en service, 14 septembre 1931, chute, chantier du haut fourneau n° 2*, indemnité de quatre-vingts roubles versée. **Deux certificats de décès d'enfants**, février et mars 1932. **Deux demandes de changement de logement, décembre et avril, portant en travers le même mot :** *rejeté* |
+
+> **Rien ne la désigne seule, et c'est construit ainsi.** Deux autres ont perdu quelqu'un —
+> Plotnikova son mari, Shcherbakov un enfant. Deux autres ont une demande rejetée — Moskalev et
+> Bondarenko. **Ce qui n'appartient qu'à elle, c'est la somme** : trois morts **et** deux refus.
+
+**C'est la seule pièce qui explique pourquoi les wagonnets, et pourquoi le palais administratif
+ensuite.** Le deuil seul ne l'explique pas : ce qui l'explique, c'est l'administration qui a écrit
+*rejeté* deux fois en travers d'une demande, pendant qu'elle enterrait sa famille.
+
+**Le coût** : gratuit s'ils sont déjà au palais pour autre chose ; une demi-journée si c'est un
+déplacement dédié — la file, l'attente, et neuf dossiers à lire.

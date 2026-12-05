@@ -24,6 +24,7 @@ qu'il était en miettes dans six fichiers.
 | **Les irruptions au dispensaire** | `25` — dispensaire, par Praskovia |
 | **La phrase sur « le bon grain et l'ivraie »** | `88-empoisonnement.md` |
 | **Vinogradoff et l'enquête satisfaite** | `89-komsomol.md` |
+| **Comment il se comporte au fil des sept jours** | **ci-dessous** — les deux états, et ce qui fait basculer |
 | **Ce que ça pèse à l'épilogue** | `87` · `80-sabotages.md` — les deux monnaies |
 
 ---
@@ -45,6 +46,84 @@ qu'il était en miettes dans six fichiers.
 
 > **Changer de question, pas de personne.** C'est une mécanique d'enquête à part entière, et elle
 > récompense un groupe qui comprend qu'on n'interroge pas une administration de front.
+
+---
+
+## Igor pendant les sept jours — deux états, et ce qui fait basculer
+
+**Il est le contact du groupe du premier au dernier jour**, et le briefing est le seul endroit où
+son comportement est écrit. Ce qui suit vaut pour toutes les entrevues suivantes.
+
+**Son attitude ne dépend ni de son humeur ni de ce qu'ils ont trouvé. Elle dépend de deux choses :
+ce qu'il croit qu'ils sont, et quand on le lui a rappelé pour la dernière fois.**
+
+### Le quiproquo, qui est leur vrai capital
+
+**Il les croit tous membres de la Guépéou, sauf Kassym.** Personne dans sa section ne connaît leur
+situation exacte — ils sont mandatés par la Guépéou sans en faire partie. **Tant qu'il y croit, il
+obtempère**, et c'est la seule raison pour laquelle un chef de section ouvre ses dossiers à des
+inconnus.
+
+> **Ne jamais annoncer à la table que c'est une ressource.** Le faire sentir : il lâche quelque
+> chose chaque fois qu'on prononce *Moscou*, *rapport* ou *téléphone*.
+
+### Les deux états
+
+| | **Tenu** | **Relâché** |
+|---|---|---|
+| **Ce qu'il fait** | il signe, il ouvre, il convoque, et dans la journée | il promet, il fait attendre, il renvoie à demain |
+| **Comment il parle** | il se justifie, il devance les reproches | il explique que ses hommes sont débordés |
+| **Ce qu'il donne** | ce qu'on demande, plus ce qu'il croit devoir donner d'avance | le strict nécessaire, et rien ne vient sans relance |
+| **Devant ses agents** | il baisse la voix et ferme la porte | il laisse la porte ouverte, et il parle plus fort |
+
+**Il part *tenu* du briefing.** Il glisse vers *relâché* **si deux entrevues passent sans que
+personne rappelle la menace** — et le meneur n'a rien à annoncer : il joue simplement un homme un
+peu plus lent, un peu plus occupé, qui n'a pas encore eu le temps.
+
+**On le ramène à *tenu* en une phrase**, et elle n'a pas besoin d'être brutale : une mention du
+rapport, une allusion à un appel, une question sur ce qu'il faudra écrire de sa section. *Test de
+Bagou seulement s'ils vont au-delà et exigent quelque chose qu'il ne veut pas donner.*
+
+### Ce qui érode le quiproquo
+
+**Il ne vérifie jamais frontalement** — vérifier serait avouer qu'il doute, et c'est ce qu'il craint
+le plus. Mais il observe, et certaines choses le rendent songeur :
+
+- **le dire explicitement** — un PJ qui corrige *« nous ne sommes pas de la Guépéou »* règle la
+  question d'un coup, et c'est le plus humiliant des deux côtés ;
+- **compter son argent** devant lui, discuter un prix, demander où l'on peut manger ;
+- **se faire renvoyer d'un bureau** et ne pas insister ;
+- **loger au baraquement commun** et le laisser voir ;
+- **échouer sur un Bagou** devant lui, sur quelqu'un qu'il méprise.
+
+> **Deux de ces gestes, et il est relâché pour de bon.** Il reste poli, il reste le contact, il
+> n'entrave toujours rien — mais le levier *Moscou · rapport · téléphone* cesse de fonctionner, et
+> ce qu'ils obtiennent de lui, ils devront l'obtenir autrement : par Yelena, par ses agents, ou en
+> se passant de lui.
+
+**Ce n'est pas une punition et ça ne ferme aucun dossier.** C'est le prix d'une autorité qui était
+empruntée depuis le début, et que personne ne leur avait garantie.
+
+### L'invitation chez lui — pourquoi elle n'est pas une contradiction
+
+**Un homme vaniteux qui vous méprise veut vous impressionner.** Il n'invite pas parce qu'il
+apprécie : il invite **pour se montrer**, et parce qu'il commence à avoir peur. Arrogant et lâche
+devant sa hiérarchie, c'est le même homme des deux côtés.
+
+**Ce qui change entre le bureau et la maison, c'est le public.** Au poste, ses agents écoutent par
+la porte ouverte et son autorité locale se joue là. Chez lui, à huit kilomètres, il n'a plus
+personne à tenir.
+
+> **Quand** : le soir du jour où ils ont ouvert le dossier des disparitions. Pas avant — il n'a pas
+> encore peur. Pas trois jours après — il aura commencé à agir au lieu de recevoir. **C'est le
+> dernier geste de l'Igor qui parle.**
+
+**Il n'invite que s'il est *tenu*.** Relâché, il n'en voit plus l'utilité, et la porte de Berezki se
+trouve alors par Kelley ou par les étrangers du bureau d'études — voir `25-lieux-et-presences.md`.
+
+> **Le danger de la scène est qu'il devienne sympathique. Il ne doit pas : il doit devenir réel.**
+> C'est ce qui rend l'épilogue coûteux — on ne livre pas de la même façon un dossier et un homme
+> chez qui on a dîné.
 
 ---
 

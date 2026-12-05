@@ -30,7 +30,7 @@ dossier, dit ce qui se groupe, et tranche ce qu'on peut perdre.
 | **Le déserteur** | 1 | 2 | sa chambre + le voisinage *(même lieu)* · le bureau d'études |
 | **Le noyé** | 1 | 2 | le lac · le médico-légal *(dispensaire)* · les suspects *(chez Igor)* |
 | **La machine** | 1 | 2 | le site + les ouvriers *(même lieu)* · le bloc 27 |
-| **L'empoisonnement** | **2** | 2 | le dispensaire · la Section D sur place |
+| **L'empoisonnement** | **2** | 2 | le dispensaire · le secteur 4 sur place |
 | **Les sabotages** | **2** | 2 | chez Faddei · l'équipe — *+ les soirées de veille* |
 | **Le meurtre au Komsomol** | **2** | 3 | le bloc 27 · le quartier du Komsomol · *(dossier et autopsie se groupent)* |
 | **Les disparitions** | **2** | 4 | les entrepôts · Oleg aux mines **(5 km)** — *puis la gare, Yelena et Berezki, tous partagés* |

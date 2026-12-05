@@ -1,7 +1,20 @@
 # Les répétitions — le dialogue seul
 
+> **Avertissement — ce fichier est un journal, pas une note.** Il enregistre ce qui a été dit en
+> répétition, fautes comprises. **Plusieurs faits y sont géographiquement ou factuellement faux** :
+> le dispensaire donné à vingt minutes du baraquement alors qu'il est à trois, la yourte de Kassym
+> à huit kilomètres alors qu'elle est à huit cents mètres, le noyé repêché dans le fleuve alors
+> qu'il l'a été au lac artificiel, et son rapport d'autopsie inversé.
+>
+> **Les notes de `preparation/` font foi.** Ce qui est corrigé l'est là-bas, pas ici : on ne
+> réécrit pas un journal, on le lit en sachant ce qu'il vaut.
+
 **Ce qui se dit à la table, et rien d'autre.** Pas de commentaire de conduite, pas de source, pas
 d'encart : le texte du meneur et les actions des joueurs, dans l'ordre où ils sont venus.
+
+Les encarts de conduite qui s'y étaient glissés à partir du jour 2 sont dans `35-repetitions.md`,
+section « Les encarts de conduite, scène par scène ». **On n'en ajoute pas ici** : un encart s'écrit
+dans 35.
 
 Le même matériau commenté est dans `35-repetitions.md` — c'est là qu'il faut aller pour savoir
 *pourquoi*. Ici, on relit le **flux** : la longueur des prises de parole, le rythme des silences,
@@ -1203,7 +1216,7 @@ propose un lit, pour ce soir, pas cher.
 à bout, et il vous fait passer à deux mètres d'une bâche tendue entre eux. Elle claque au vent, et
 de la fumée sort par les deux bouts.
 
-Un homme petit et trapu, le regard bistre, vous attend là. Il s'écarte juste assez pour vous
+Un homme petit et sec, le regard bistre, vous attend là. Il s'écarte juste assez pour vous
 laisser passer, ce qui vous oblige à ralentir.
 
 *« Bien le bonjour, camarades. Je suis sûr que vous venez de Moscou. C'est très long. Vous avez
@@ -1568,6 +1581,712 @@ Il est midi passé.
 *— la maquette s'arrête ici —*
 
 
+# Le secteur transport — l'après-midi du jour 1
+
+## Chez Faddei Nikitine
+
+**MJ** — Vingt minutes de marche vers le nord-est, le long d'une voie à écartement étroit où des
+wagonnets passent en file, tirés par un locotracteur. Kassym marche sur les traverses, par habitude,
+et il saute de côté sans regarder quand le convoi arrive.
+
+Le secteur transport n'est pas un bâtiment, c'est une zone : un dépôt, un hangar à wagonnets, des
+piles de traverses, une écurie dont on sent l'odeur à cent mètres, et des voies partout qui se
+divisent et se rejoignent. Des hommes déchargent à la chaîne et personne ne vous regarde.
+
+Le bureau de l'ingénieur Nikitine est une cabane de planches montée contre le flanc du dépôt. Une
+pièce, un poêle, des fenêtres si sales qu'on y voit à travers comme dans du papier huilé.
+
+Il est dedans, debout, penché sur une table couverte de papiers, et il parle à deux hommes en même
+temps. L'un ressort en vous croisant, l'autre reste.
+
+**MJ** — Faddei Nikitine a la quarantaine, des mains d'homme qui a travaillé avant d'être ingénieur,
+et un crayon de charpentier derrière l'oreille. Il finit sa phrase à l'autre homme avant de se
+tourner vers vous.
+
+**FADDEI** — *« Oui ? »*
+
+**VORONIN** — *« Capitaine Voronin. Nous arrivons de Moscou. Nous venons au sujet de votre
+déposition. »*
+
+**MJ** — Il ne dit rien pendant trois secondes. Il pose le crayon.
+
+**FADDEI** — *« Ma déposition. »*
+
+**VORONIN** — *« Du 10 avril. »*
+
+**FADDEI** — *(il regarde les quatre, l'un après l'autre, et s'arrête sur les chemises)* *« Vous
+venez de Moscou pour ça. »*
+
+**MJ** — Il dit au second homme de revenir dans une heure. L'homme sort. Faddei referme la porte, ce
+qui ne change rien au bruit du dehors, et tire un banc de sous la table.
+
+**FADDEI** — *« Asseyez-vous. Il n'y a pas quatre places, vous ferez avec. »*
+
+---
+
+**MJ** — Ce qu'il raconte, il le raconte vite, comme un homme qui l'a déjà dit et qui s'attend à ne
+pas être cru.
+
+Quatre incidents en un mois. Le premier, il a pensé à la voie — elle est jeune, mal ballastée, ça
+arrive. Le deuxième, il a fait vérifier la voie et la voie était bonne. Au troisième, il est allé
+voir lui-même avant qu'on dégage.
+
+**FADDEI** — *« Et après le troisième, j'ai gardé les pièces. »*
+
+**MJ** — Il va chercher une caisse sous la table et la pose dessus. Dedans, enveloppés chacun dans un
+chiffon, quatre objets.
+
+Un **moyeu de wagonnet**, lourd, avec une entaille nette sur la portée.
+
+Une **lanière de cuir** d'attelage, tranchée — et la coupe a été regraissée par-dessus.
+
+Une **section de rail** d'une trentaine de centimètres, le trou d'éclisse déformé.
+
+Un **axe** scié au tiers de son diamètre, puis laissé.
+
+**FADDEI** — *« Je ne sais pas ce que ça veut dire. Moi, je constate. »*
+
+---
+
+**MJ** — *(Krasnov· n'a pas besoin de jet : génie mécanique et transports, c'est sa fiche.)*
+
+**KRASNOFF** — *(il prend le moyeu, le tourne contre la lumière de la fenêtre sale)* *« Ça n'est pas
+une rupture. On a enlevé de la matière. »* *(il passe le pouce)* *« À la lime, et pas vite —
+quelqu'un qui avait le temps. »*
+
+Il repose le moyeu et prend la lanière.
+
+**KRASNOFF** — *« Celle-là est coupée, puis graissée sur la coupe. Pour qu'elle ne se voie pas tant
+qu'on ne tire pas dessus. »*
+
+Puis l'axe.
+
+**KRASNOFF** — *« Et celui-ci est scié au tiers. Exactement au tiers — assez pour qu'il tienne au
+chargement et qu'il lâche en charge. »*
+
+**MJ** — Il repose tout dans la caisse et il regarde Voronin·.
+
+**KRASNOFF** — *« Ce n'est pas la même méthode quatre fois. C'est le même objectif quatre fois. »*
+
+**FADDEI** — *(sans joie, en se rasseyant)* *« Voilà. »*
+
+Un temps.
+
+**FADDEI** — *« J'ai écrit ça le 10 avril. Au palais, parce que c'est là qu'on dépose. Et j'ai
+attendu. »*
+
+**MJ** — Kassym est resté dehors, adossé à la cabane sous l'auvent, et il n'entend rien de ce qui se
+dit là.
+
+## Le registre des convois
+
+**MJ** — Il faut le demander : Faddei ne le sort pas de lui-même.
+
+**KRASNOFF** — *« Vous tenez un registre des convois ? »*
+
+**FADDEI** — *« Évidemment que je tiens un registre. »*
+
+**MJ** — Il le prend sur l'étagère au-dessus du poêle : un gros cahier à couverture de toile, écorné,
+avec des bandes de papier glissées en marque-pages. Il le pose et il l'ouvre à l'envers pour vous —
+il a l'habitude de le montrer à des gens qui ne savent pas le lire.
+
+Une page par jour. Chaque ligne : le numéro du convoi, l'heure de départ de la mine, l'heure
+d'arrivée au dépôt, le tonnage, l'équipe. En marge, quand il y a eu quelque chose, une mention au
+crayon.
+
+**MJ** — *(Le registre se lit, il ne se raconte pas. Les joueurs le lisent eux-mêmes.)*
+
+**KRASNOFF** — *« Camarade Nikitine. Vos wagonnets montent vides et redescendent chargés, c'est bien
+ça ? »*
+
+**FADDEI** — *« Vides dans un sens, chargés dans l'autre. Oui. »*
+
+**KRASNOFF** — *« Il y a autant de montées que de descentes sur ce registre. »* *(il tourne une page,
+puis une autre)* *« Et aucun convoi vide n'a jamais rien eu. »*
+
+**MJ** — Faddei se penche sur le cahier. Il le regarde comme s'il ne l'avait jamais vu, ce qui est
+faux : il l'a sous les yeux tous les jours.
+
+**FADDEI** — *« …Non. Aucun. »*
+
+**VORONIN** — *« Qu'est-ce que ça veut dire ? »*
+
+**KRASNOFF** — *« Que ce n'est pas un hasard de matériel. Si c'était l'usure ou la voie, il y en
+aurait des deux côtés. »* *(il referme à moitié le cahier)* *« Un axe scié au tiers tient à vide et
+casse en charge. Ce n'est pas un choix, c'est de la mécanique. »*
+
+**MJ** — Un silence. Dehors, le locotracteur passe et toute la cabane vibre.
+
+**FADDEI** — *(plus bas)* *« Tout le monde ici sait lesquels sont chargés, camarade. C'est écrit
+là-dessus. »*
+
+Et il pose la main à plat sur le registre.
+
+## L'équipe, un par un
+
+**MJ** — Faddei ouvre la porte et sort le bras pour désigner, parce que de là on voit presque tout
+le secteur.
+
+**FADDEI** — *« Neuf, avec moi. Moskalev, le contremaître des convois — c'est lui qui crie, là-bas,
+près du locotracteur. Bakhytov conduit. Udovenko tient le hangar aux wagonnets. Shcherbakov
+s'occupe des voies, il est dehors toute la journée et je ne sais jamais où. Bondarenko charge et
+décharge. »*
+
+Il se retourne et montre le mur du fond, derrière lequel il y a une autre pièce.
+
+**FADDEI** — *« Plotnikova s'occupe des bêtes, à l'écurie. Vasyukova est à l'administration avec
+Kazakova. »*
+
+Il referme la porte.
+
+**FADDEI** — *« Vous voulez les voir tous ? Ça va prendre la fin de l'après-midi. Il est trois heures
+et quelque, et à six heures l'équipe change. Je peux les faire venir ici un par un. Ou vous allez
+les trouver à leur poste. Ce n'est pas pareil. »*
+
+**VORONIN** — *« Faites venir un par un ceux qui sont juste à côté, et ne perdons pas de temps,
+camarade. »*
+
+---
+
+**MJ** — **Grigori Moskalev** entre une minute plus tard. La cinquantaine, large, une voix faite pour
+couvrir le bruit du dépôt — et dans une cabane de trois mètres sur quatre, il parle trop fort.
+
+Il regarde les quatre, puis la caisse ouverte sur la table, puis Faddei dans son coin. Il reste
+debout.
+
+**VORONIN** — *« Camarade Moskalev, que pensez-vous de ces déraillements ? »*
+
+**MOSKALEV** — *« Ce que j'en pense, camarade capitaine ? Je le dis depuis l'automne et je vais vous
+le redire. »*
+
+Il compte sur ses doigts, et il n'a pas besoin de réfléchir : c'est un discours qu'il a déjà tenu.
+
+**MOSKALEV** — *« On demande quatre rotations par équipe. Quatre. Avec du matériel de l'année
+dernière qu'on répare avec ce qu'on trouve. Les hommes font les quatre parce que sinon ils passent
+au tableau, et à la quatrième ils ne regardent plus rien. Ni la vitesse dans la courbe, ni
+l'attelage, ni le chargement. »*
+
+**MOSKALEV** — *« Vous me demandez ce que j'en pense : j'en pense qu'un wagonnet qui sort de la voie
+à six heures du matin, c'est un wagonnet qu'on a attelé la veille au soir par un homme qui avait
+seize heures dans les jambes. »*
+
+**MJ** — Il désigne la caisse du menton, sans la toucher.
+
+**MOSKALEV** — *« On me dit qu'il y a des pièces là-dedans. Je n'en ai pas vu une seule. On a dégagé
+la voie, on a remis en service, et la pièce cassée est partie à la ferraille comme toutes les
+autres. »*
+
+Il baisse un peu la voix.
+
+**MOSKALEV** — *« Celles-là, je ne sais pas d'où elles sortent. »*
+
+**VORONIN** — *« Vous êtes le responsable et vous n'avez pas vu les pièces défectueuses ? »*
+
+**MOSKALEV** — *« Responsable des rotations, camarade capitaine. Pas des ferrailles. Quand un convoi
+sort de la voie, j'ai deux heures pour que la voie soit libre, parce que derrière il y a le suivant,
+et derrière encore la mine qui charge. On dégage, on relève ce qui se relève, on remet en service.
+Ce qui est cassé, les gars le jettent au tas. Je ne vais pas leur demander de trier. »*
+
+*« Et personne ne m'a dit de garder quoi que ce soit. »*
+
+**MJ** — C'est Faddei qui remplit le silence, depuis son coin.
+
+**FADDEI** — *« Personne ne vous l'a dit parce que je ne l'ai dit à personne. »*
+
+Il se lève et vient jusqu'à la caisse.
+
+**FADDEI** — *« Au troisième, je suis allé sur la voie avant l'équipe de dégagement. J'ai pris ce qui
+m'intéressait et je l'ai rapporté ici. Seul. »*
+
+**MOSKALEV** — *« Pourquoi seul ? »*
+
+**MJ** — Faddei ne répond pas tout de suite. Il remet un chiffon en place sur le moyeu.
+
+**FADDEI** — *« Parce que si c'est volontaire, c'est quelqu'un d'ici. »*
+
+**MJ** — Moskalev le regarde. Il ouvre la bouche, la referme, et il tourne la tête vers vous quatre —
+et dans ce mouvement-là, il vient de comprendre pourquoi quatre hommes de Moscou sont assis dans
+cette cabane.
+
+Dehors, le locotracteur siffle deux fois. C'est son convoi.
+
+**VORONIN** — *« Vous auriez d'autres informations, camarade ? Des éléments insignifiants à première
+vue, mais instructifs pour notre affaire ? »*
+
+**MOSKALEV** — *(il réfléchit vraiment, et il met du temps)* *« Depuis février on n'a plus de pièces.
+Alors on démonte sur ce qui est cassé pour remonter ce qui roule. Ça veut dire qu'il y a de
+l'outillage partout — des clés, des limes, des scies à métaux, dans le hangar, sous les bâches, dans
+les caisses au bord de la voie. Avant, tout rentrait le soir. Maintenant, non. »*
+
+*« Je ne sais pas si ça sert. Vous avez demandé. »*
+
+**MJ** — Le locotracteur siffle une troisième fois, plus long.
+
+**MOSKALEV** — *« Je peux y aller ? Si je n'y suis pas, ils partent sans vérifier l'attelage. »*
+
+---
+
+**MJ** — Faddei va chercher le suivant lui-même et revient avec **Stepan Udovenko**. La quarantaine,
+sec, des mains noires de graisse qu'il essuie sur un chiffon en entrant et qui restent noires. Il ne
+dit pas bonjour. Il attend debout, un peu de côté, et il regarde la caisse — plus longtemps que
+Moskalev, et sans se cacher.
+
+Quand il voit le moyeu dépasser de son chiffon, il tend la main vers lui, s'arrête à mi-chemin, et
+retire la main.
+
+**UDOVENKO** — *« C'est celui du deux avril. »*
+
+**VORONIN** — *« Vous le reconnaissez ? »*
+
+**UDOVENKO** — *« Je reconnais le wagonnet. »*
+
+Il prend le moyeu, le retourne, et montre une marque sur la face intérieure — trois coups de
+pointeau en triangle, presque effacés par la graisse.
+
+**UDOVENKO** — *« Dix-sept. C'est mon marquage. Je les numérote à la main depuis qu'on ne sait plus
+lesquels sont réparés. »*
+
+Il repose la pièce dans son chiffon, soigneusement.
+
+**UDOVENKO** — *« Entré chez moi le vingt-six mars. Ressorti le vingt-sept au soir. Déraillé le deux
+avril au matin. »*
+
+Un temps.
+
+**UDOVENKO** — *« Alors ou on l'a limé chez moi. Ou on l'a limé dehors, après le vingt-sept. »*
+
+*« Les nuits où il était dehors, il était sur la voie de garage avec les autres — n'importe qui
+pouvait l'atteindre. Les jours où il était chez moi, il n'y avait que moi et Bondarenko. »*
+
+Il essuie ses mains au chiffon, ce qui ne sert à rien.
+
+**UDOVENKO** — *« Je sais ce que ça fait de moi, camarade capitaine. Je préfère que ce soit moi qui
+le dise. »*
+
+**KRASNOFF** — *« Qui entre dans votre hangar ? »*
+
+**UDOVENKO** — *« Personne la nuit. C'est fermé. »*
+
+**KRASNOFF** — *« Fermé à clé ? »*
+
+**UDOVENKO** — *« Fermé. Il y a une barre. »* *(un temps)* *« Pas de cadenas. On est neuf dans le
+secteur, camarade. N'importe lequel des neuf peut la lever. Moi le premier. »*
+
+---
+
+**MJ** — **Boris Shcherbakov**, entretien des voies, arrive avec sa casquette à la main et il la
+garde à la main pendant tout l'entretien.
+
+**SHCHERBAKOV** — *« La voie est bonne. Je sais qu'on dit que c'est la voie. Elle est bonne. Je la
+marche deux fois par semaine, et le ballast de la courbe a été repris en mars. »*
+
+**VORONIN** — *« Vous travaillez de nuit ? »*
+
+**SHCHERBAKOV** — *« Jamais. Personne ne travaille de nuit ici, sauf la mine et les fourneaux. »*
+
+**GUSEV·** — *« Les incidents ont eu lieu à quelle heure ? »*
+
+**FADDEI** — *(il rouvre le registre)* *« Le deux avril à six heures. Le huit à cinq heures et demie.
+Le dix-neuf à six heures dix. Le vingt-sept, la voie était bloquée avant sept heures. »*
+
+**GUSEV·** — *« Le premier convoi chargé de la journée. »*
+
+**FADDEI** — *« Le premier convoi chargé de la journée, oui. »*
+
+**KRASNOFF** — *« Donc ce qui a été fait au matériel a été fait pendant la nuit. Dans un hangar fermé
+par une barre, sans personne dedans. »*
+
+**MJ** — Et Shcherbakov, qui n'a pas suivi :
+
+**SHCHERBAKOV** — *« Le lendemain de chaque fois, tout le monde était au poste. Moi le premier. On a
+dégagé, on a reposé, on a roulé. »*
+
+## Le carnet de Faddei
+
+**MJ** — Faddei a sorti un carnet de sa veste et il est revenu en arrière de plusieurs pages. Il le
+referme sur son index et le garde en main.
+
+**FADDEI** — *« Je note tout depuis le début. Pas pour la police — pour moi, parce que personne ne me
+répondait. »*
+
+**MJ** — Il le pose sur la table et le fait glisser, ouvert, sans qu'on le lui ait demandé.
+
+*[Accessoire : la page 1 du carnet — le registre d'avril recopié à la main. Date, numéro de convoi,
+trajet, nature, mention. Les joueurs la lisent eux-mêmes.]*
+
+**FADDEI** — *« Quatre fois. Le deux, le huit, le dix-neuf, le vingt-sept. Et entre les quatre, des
+retards ordinaires, des chargements lents, rien. »*
+
+**MJ** — En bas de la page, de son écriture, barré une fois puis réécrit :
+
+> *Trop d'incidents pour que ce soit la malchance.*
+> *Les causes changent à chaque fois. Pas de méthode.*
+> *Pièces du 2, du 8, du 19 et du 27 dans le local. NE PAS JETER.*
+
+**MJ** — Voronin· a le registre du dépôt en main depuis tout à l'heure. Faddei le désigne du menton.
+
+**FADDEI** — *« Le mien, c'est ce que j'ai vu. Celui-là, c'est ce qui est écrit. Ce ne sont pas les
+mêmes choses, camarade capitaine. Moi je note le soir, de mémoire. Le registre, c'est
+l'administration qui le remplit — les heures, les tonnages, et les présences. »*
+
+Un temps.
+
+**FADDEI** — *« Si vous voulez savoir qui était où, c'est là-dedans, pas chez moi. »*
+
+**MJ** — Il est quatre heures et demie. Dehors, l'équipe de six heures commence à arriver par petits
+groupes. Dans la pièce à côté, derrière la cloison de planches, on entend quelqu'un tourner les
+pages de quelque chose.
+
+## Anna Vasyukova, et le pointage
+
+**MJ** — **Anna Vasyukova** entre en s'essuyant les mains sur sa jupe, ce qui ne sert à rien parce
+qu'elles sont sèches. Vingt-cinq ans peut-être, un gilet trop grand, les cheveux attachés. Elle
+s'arrête à deux pas de la porte et elle reste là.
+
+**FADDEI** — *« Vasyukova, à l'administration avec Kazakova. Écritures, bons de livraison,
+pointage. »*
+
+**VORONIN** — *« Depuis quand travaillez-vous ici ? »*
+
+**ANNA** — *« Depuis septembre, camarade. Septembre dernier. Je suis arrivée avec ma sœur, elle est
+aux cuisines du secteur nord. On vient de Zlatooust, c'est à deux jours. Mon père a travaillé aux
+forges là-bas. »*
+
+**MJ** — Elle s'arrête net, comme si elle venait de s'entendre.
+
+**ANNA** — *« Je veux dire : huit mois. »*
+
+**VORONIN** — *« Pouvez-vous me décrire votre travail ? »*
+
+**ANNA** — *« Les bons, surtout. Chaque convoi qui part de la mine a un bon, et chaque convoi qui
+arrive au dépôt a un bon. Je les rapproche. Quand les deux ne disent pas le même poids, je mets une
+note et le camarade Nikitine tranche. »*
+
+Elle prend de l'assurance en parlant de ça : c'est son métier et elle le fait bien.
+
+**ANNA** — *« Je tiens aussi les bons de fournitures. Les demandes de pièces, les reçus quand il en
+arrive. Il n'en arrive pas beaucoup. »*
+
+Un temps.
+
+**ANNA** — *« Et le pointage. »*
+
+**MJ** — Elle le dit plus vite que le reste, et elle enchaîne tout de suite.
+
+**ANNA** — *« Le matin, à six heures, je fais le tour et je note qui est au poste. C'est une feuille
+par jour. À la fin du mois, ça part à l'administration centrale pour les cartes de
+ravitaillement. »*
+
+**MJ** — Le silence lui pèse, alors elle reprend d'elle-même.
+
+**ANNA** — *« Enfin, pas toujours moi. Quand je suis prise, la camarade Kazakova le fait. On se
+partage. »*
+
+**VORONIN** — *« Vous notez donc les présences aux postes ? »*
+
+**ANNA** — *« Oui, camarade. Les présences effectives. Le service, lui, est au tableau, dehors, à
+l'entrée du dépôt. Le camarade Moskalev l'écrit le dimanche pour la semaine. Mais c'est à la craie,
+et à la fin de la semaine il l'efface pour écrire la suivante. »*
+
+Elle fait le geste, du plat de la main.
+
+**ANNA** — *« Donc ce qui reste, c'est ma feuille. Une par jour. Je les agrafe par dizaine et je les
+garde dans le tiroir du bas, avec les bons. »*
+
+Un temps. Elle l'ajoute la première :
+
+**ANNA** — *« Depuis septembre, elles y sont toutes. »*
+
+**MJ** — Dehors, le tableau de service est effectivement là, cloué près de la porte du dépôt : une
+planche peinte en noir, les noms d'une semaine à la craie, et des traces grises de tout ce qui a été
+effacé avant.
+
+**PETRENKO** — *« Vous pouvez nous montrer ces feuilles de présence ? »*
+
+**MJ** — Elle regarde Faddei. Faddei ne bouge pas. Elle sort, et elle revient avec une liasse
+épaisse, agrafée par paquets, qu'elle pose sur la table et qu'elle ne lâche pas tout de suite.
+
+**ANNA** — *« De septembre à hier. Il faut les prendre par le haut, sinon ça se défait. »*
+
+**MJ** — Une feuille par jour. En haut la date, dessous les neuf noms dans le même ordre, et en face
+de chaque nom une marque. Dans la colonne de droite, parfois une mention : *retard 1 h*, *malade*,
+*détaché atelier*.
+
+Le 2 avril : tout le monde présent, deux retards notés avec l'heure.
+Le 8 : un absent, *malade*, et la mention est rayée puis réécrite.
+Le 19 : tout le monde présent, une arrivée à sept heures au lieu de six.
+
+**Le 27 avril** : les neuf noms, les neuf marques, aucune mention dans la colonne de droite.
+
+
+## La feuille du 27 avril
+
+**MJ** — *(Petrenko n'a pas besoin de jet : il a passé quinze ans à regarder des feuilles comme
+celles-là. On lui donne le fait, jamais la conclusion.)*
+
+Sur toutes les autres feuilles, les marques sont irrégulières — encres un peu différentes, traits
+plus ou moins appuyés, ratures, heures ajoutées après coup. Ce sont les traces de quelqu'un qui fait
+le tour et qui note au fur et à mesure.
+
+Les neuf marques du 27 avril sont **de la même encre, du même geste, de la même inclinaison.**
+
+**PETRENKO** — *« Pourquoi celle-ci est différente des autres ? Regardez, camarades : même encre,
+même geste, même inclinaison. »*
+
+**MJ** — En feuilletant la liasse, on retrouve le même aspect aux **6, 13, 20 et 27 avril**. Tous les
+mercredis.
+
+**MJ** — Anna ne répond pas tout de suite. Elle regarde la feuille que Petrenko tient et elle ne
+tend pas la main pour la reprendre.
+
+**ANNA** — *« …Je ne sais pas. »*
+
+**MJ** — Faddei s'approche, prend la feuille sans rien demander, la regarde, et la repose.
+
+**FADDEI** — *« C'est ton écriture, Vasyukova. »*
+
+**ANNA** — *« Oui. »*
+
+**FADDEI** — *« Alors ? »*
+
+**ANNA** — *« Je fais le tour tous les matins, camarade Nikitine. Tous les matins. »*
+
+**MJ** — Ce qui ne répond pas à la question, et elle le sait. Elle regarde la porte. Puis Faddei. Puis
+elle ne regarde plus personne.
+
+**ANNA** — *« Je peux retourner travailler ? »*
+
+## Dehors, derrière la cabane — l'aparté de Gusev·
+
+**MJ** — Voronin la laisse partir. Gusev· sort en même temps qu'elle, referme la porte et lui fait
+signe de s'éloigner un peu.
+
+**GUSEV·** — *« Camarade Vasyukova, j'ai l'impression que vous avez oublié de nous dire quelque
+chose. Il est dans votre intérêt de vous confier à moi maintenant. »*
+
+**MJ** — *(Un test de Bagou, en principe. Mais la condition est déjà remplie : elle veut parler, et
+elle n'attendait qu'une porte fermée. Avantage, ou pas de jet.)*
+
+Elle a croisé les bras et elle ne regarde pas vers la cabane.
+
+**ANNA** — *« Vous allez le dire au camarade Nikitine ? »*
+
+Elle n'attend pas la réponse, parce qu'elle a déjà décidé.
+
+**ANNA** — *« Le mercredi, je n'ai pas fait le tour. Pas le 27. Tous les mercredis. »*
+
+*« Ma sœur est aux cuisines du secteur nord. Le mercredi, il y a le pain qui arrive. Celui qui n'est
+pas pris à six heures et demie reste. Elle me le garde. »*
+
+*« Je pars à six heures moins le quart, je rentre vers sept heures et quart, et je remplis la feuille
+en arrivant. Assise. Je mets tout le monde présent parce que tout le monde est toujours présent. »*
+
+Un temps.
+
+**ANNA** — *« Je n'ai inventé personne, camarade. Ils étaient là. »*
+
+*« Enfin — je suppose. Le mercredi, je ne les vois pas. »*
+
+**MJ** — Elle s'en rend compte en le disant, et elle devient très pâle.
+
+**ANNA** — *« C'est pour le pain. C'est seulement pour le pain. Le camarade Nikitine sait que j'arrive
+tard le mercredi, il n'a jamais rien dit. Mais il ne sait pas pour le pain. »*
+
+---
+
+**MJ** — Le vent lui rabat les cheveux sur le visage, elle ne les retire pas. Comme rien ne vient,
+elle ajoute :
+
+**ANNA** — *« Je peux vous dire autre chose, si vous voulez. Ce matin-là, le 27, je suis rentrée par
+le nord, par le chemin des écuries, parce que c'est plus court quand on vient du secteur nord. »*
+
+*« Et il y avait quelqu'un aux écuries. J'ai entendu, pas vu. La porte était ouverte et la camarade
+Plotnikova parlait à quelqu'un. »*
+
+Un temps.
+
+**ANNA** — *« Elle parle beaucoup aux bêtes, aussi. Je ne sais pas si elle parlait à une personne. »*
+
+**GUSEV·** — *« Elle ? Vous avez peur d'elle ? »*
+
+**ANNA** — *« Non, pas peur. La camarade Kazakova est ici depuis le début, elle sait tout faire. »*
+*(un temps)* *« Si vous voulez savoir d'où sort une ligne du registre — qui l'a dictée, quel jour,
+pourquoi le tonnage ne tombe pas juste — c'est elle qu'il faut demander. Moi je recopie. Elle, elle
+comprend. »*
+
+*« Et elle est juste de l'autre côté de la cloison, camarade. Depuis le début, elle vous entend. »*
+
+**GUSEV·** — *« Pour le pain, soyez tranquille. Par contre, continuez à regarder autour de vous, pour
+nous. »*
+
+**MJ** — Elle met deux secondes à comprendre ce qu'on lui demande. Puis elle hoche la tête, trop
+vite, trois fois.
+
+**ANNA** — *« Oui. Oui, camarade. »*
+
+**MJ** — Elle rentre par la porte de l'administration, pas par la cabane. On l'entend tirer une chaise
+de l'autre côté de la cloison, et personne ne lui dit rien.
+
+
+## Plotnikova, aux écuries
+
+**MJ** — Soixante mètres. L'odeur arrive avant le bâtiment. Dedans, la chaleur des bêtes, la paille
+mouillée, des harnachements accrochés en désordre sur des chevilles de bois, des seaux d'eau gelée en
+surface.
+
+Zinaida Plotnikova est accroupie contre le flanc d'un cheval, un sabot calé entre ses genoux, un
+couteau à parer à la main. Elle ne se lève pas.
+
+**VORONIN** — *« Camarade Plotnikova, étiez-vous ici le matin du 27 ? »*
+
+**PLOTNIKOVA** — *« Mon matin, c'est toujours pareil, camarades. »*
+
+Elle cale le sabot suivant entre ses genoux et elle parle en travaillant, sans lever les yeux.
+
+*« J'arrive, j'allume la lanterne, je sors le fumier des six premiers box. Après je monte le fourrage
+du fond — il est au fond parce que l'humidité vient de la porte. Je remplis l'abreuvoir, et là je
+commence à regarder les pieds, parce qu'avec la boue ils en ont tous. »*
+
+Elle gratte la corne, souffle dessus, regarde.
+
+*« La petite de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit que
+je n'en savais rien. Elle s'est lavé les mains à l'abreuvoir, je lui ai donné un chiffon. **Elle les
+avait noires.** »*
+
+Sans transition :
+
+*« Ensuite Moskalev est venu gueuler qu'il lui fallait deux bêtes tout de suite, et moi je n'en avais
+qu'une de ferrée. On s'est accrochés. Et vers le milieu de la matinée ils sont revenus m'en prendre
+quatre pour aller relever les wagonnets. »*
+
+Elle repose le sabot.
+
+*« Voilà. Et la boiteuse, c'est de ce jour-là. »*
+
+**MJ** — Elle a fini le pied. Elle lâche le sabot, le cheval repose sa patte, et elle lui tape
+l'encolure.
+
+**PLOTNIKOVA** — *« Il m'en reste quatre à regarder avant la nuit, camarades. »*
+
+Elle attrape une longe au crochet, attend une seconde pour voir si quelqu'un parle, puis va chercher
+la bête suivante au fond du bâtiment. Au passage, elle décroche un harnais, le pose sur son épaule,
+et le repend deux crochets plus loin sans y penser.
+
+---
+
+**MJ** — Dehors, la lumière a baissé. Sur le quai de chargement, on rentre les derniers wagonnets en
+les poussant à la main dans le hangar, et Udovenko compte à voix haute en les faisant entrer. Quand
+il aura fini, il mettra la barre.
+
+Faddei est sorti de sa cabane, son carnet sous le bras, et il regarde dans votre direction sans
+venir. Derrière lui, la fenêtre de l'administration est encore éclairée. Kassym est assis sur une
+traverse empilée, à l'écart, les coudes sur les genoux : il attend depuis trois heures et il n'a rien
+demandé à personne.
+
+**Il est cinq heures et demie passées.**
+
+## Larissa Kazakova, à l'administration
+
+**VORONIN** — *« Allons voir les deux de l'administration avant six heures. »*
+
+**MJ** — Le bureau est la pièce derrière la cabane : même construction, une porte sur l'extérieur, une
+cloison de planches avec Faddei de l'autre côté. Deux tables qui se font face, une lampe à pétrole
+entre elles, des casiers jusqu'au plafond, et l'odeur du papier qui a pris l'humidité tout l'hiver.
+
+Anna Vasyukova est à la table de gauche. Elle recopie quelque chose et elle ne lève pas les yeux.
+
+**Larissa Kazakova** est debout — elle rangeait un classeur dans le casier du haut. Quand la porte
+s'ouvre, elle finit son geste, descend du tabouret sur lequel elle était montée, et lisse sa jupe des
+deux mains. Elle regarde l'uniforme de Voronin· une demi-seconde de trop.
+
+**LARISSA** — *« Camarades. »*
+
+Elle essuie le tabouret avec sa manche avant de le pousser vers vous, et comme il n'y en a qu'un pour
+quatre, elle s'arrête au milieu du geste et le repose.
+
+**LARISSA** — *« Pardon. Il n'y a pas de quoi s'asseoir ici. »*
+
+Un temps.
+
+**LARISSA** — *« Je suis Kazakova, au suivi des convois. Je peux vous sortir ce que vous voulez — j'ai
+le registre d'avril et les bons sur la table, et le reste est dans les casiers. »*
+
+**MJ** — Et en effet, sur sa table, le registre d'avril est ouvert et les liasses de bons sont
+empilées à côté, alignées. Elle n'avait rien à faire de tout ça ce soir.
+
+**VORONIN** — *« Camarade Kazakova, où étiez-vous le matin du 27 ? »*
+
+**LARISSA** — *« À mon poste. »*
+
+Elle ne cherche pas, elle ne lève pas les yeux vers le plafond, elle répond.
+
+*« J'arrive à six heures moins dix, j'allume la lampe, et je fais les écarts de la veille avant que le
+dépôt commence à me donner des chiffres. Le 27, c'était la pesée du 26 qui ne tombait pas — il
+manquait onze tonnes entre le bon de la mine et le bon d'arrivée. »*
+
+Elle pose la main sur le registre ouvert, sans le consulter.
+
+*« J'ai trouvé l'erreur vers le milieu de la matinée. Une ligne reportée deux fois. »*
+
+*« Et ensuite la voie a été bloquée, et j'ai passé l'après-midi à décaler les convois du lendemain. »*
+
+**MJ** — *(silence)*
+
+**GUSEV·** — *« Ce jour-là, vous avez fait comme tous les jours ? Vous êtes sûre que vous n'êtes pas
+passée autre part ? »*
+
+**MJ** — Elle ne répond pas tout de suite. Par la fenêtre, derrière vous, on voit le chemin des
+écuries — et vous en venez.
+
+**LARISSA** — *« Si. Je suis passée aux écuries. »*
+
+*« Je cherchais le camarade Moskalev. C'est lui qui a les convois, et l'écart de onze tonnes, je ne
+pouvais pas le résoudre seule — il fallait que je sache si c'était un report de ma main ou un
+chargement mal pesé à la mine. Le matin, il passe aux écuries pour les attelages. »*
+
+*« Il n'y était pas. J'ai demandé à la camarade Plotnikova si le convoi était parti, elle m'a dit
+qu'elle n'en savait rien, et je suis revenue. »*
+
+Un temps.
+
+**LARISSA** — *« Si c'est elle qui vous l'a dit, elle a raison. »*
+
+**MJ** — Elle remet une liasse droite sur sa table, d'un geste de l'index, alors qu'elle était déjà
+droite.
+
+**LARISSA** — *« Je ne l'ai pas noté sur la feuille parce qu'on ne note pas ça. Si je devais écrire
+chaque fois que je traverse la cour pour trouver quelqu'un, je ne ferais que ça. »*
+
+**MJ** — Anna, à gauche, s'est remise à écrire. Trop vite.
+
+---
+
+**MJ, à Gusev· seul, sans jet** — Tu remarques trois choses que les autres ne relèveront pas. Le
+registre d'avril et les bons étaient **déjà sortis** sur sa table quand vous êtes entrés. Elle a donné
+l'écart du 26 **sans ouvrir le registre**. Et avant de répondre sur les écuries, **elle a regardé la
+fenêtre** derrière vous.
+
+*(Puis le meneur s'arrête. Ni « elle ment », ni « elle contrôle », ni « c'est elle ».)*
+
+---
+
+**MJ** — Dehors, un choc sourd : Udovenko vient de mettre la barre du hangar. On l'entend parler à
+quelqu'un, puis les voix s'éloignent vers la sortie du secteur.
+
+Larissa jette un œil à la fenêtre noire, puis revient à vous.
+
+**LARISSA** — *« Camarades, il est six heures. Je peux rester si vous avez besoin de moi. Mais si vous
+me demandez de sortir des pièces des casiers, il me faut de la lumière, et je n'ai qu'une lampe. »*
+
+**MJ** — Anna a refermé son encrier. Elle attend, les mains sur les genoux, et elle ne part pas tant
+que l'autre ne part pas.
+
+Par la porte restée entrouverte, vous voyez Faddei traverser la cour avec sa lanterne. Il rentre chez
+lui. Et Kassym est toujours assis sur sa traverse.
+
+**VORONIN** — *« Allons-y, camarades. C'est bon pour aujourd'hui. »*
+
+
 # Le soir du jour 1
 
 **MJ** — Le réfectoire a fermé à deux heures de l'après-midi : vous n'y mangerez pas ce soir. Une
@@ -1611,3 +2330,2823 @@ Vous êtes dehors, en pleine nuit, à huit kilomètres de la montagne, et tout l
 Qu'est-ce que vous faites ?
 
 *— fin du jour 1 —*
+
+---
+
+# La nuit du 3 — la mine
+
+## Le camion
+
+**MJ** — Vous montez à l'arrière. Quelqu'un vous tend un bras pour vous hisser sans regarder qui vous
+êtes. On est debout, serrés, et il n'y a rien à quoi se tenir sauf les autres. Le camion part avant
+que le dernier homme soit monté : il court, et on le rattrape par le col.
+
+La piste est défoncée et le camion ne ralentit pas. À chaque trou, tout le monde part d'un bloc d'un
+côté puis de l'autre, et se rattrape. Le froid passe à travers le manteau en deux minutes, parce
+qu'on roule contre le vent. Un homme à côté de vous a les mains nues et les tient sous ses aisselles.
+
+Pendant huit kilomètres, le seul bruit est le moteur et la tôle. Devant, dans le noir, la montagne
+grossit — une masse plus noire que le ciel, avec des points lumineux dessus.
+
+## Le pied de la montagne
+
+**MJ** — Le camion s'arrête et tout le monde saute avant l'arrêt complet.
+
+La montagne a été creusée en marches géantes, les unes au-dessus des autres, et des routes en zigzag
+montent de marche en marche. Tout en haut, très loin au-dessus de vous, il y a des trous noirs dans
+la roche : les entrées des tunnels. Deux d'entre elles fument.
+
+Trois endroits, et tout se passe sur ces trois-là. **La route en lacet** monte vers les tunnels,
+droit devant vous, et les gardes sont en ligne en travers, en bas. Derrière vous, **la foule** :
+trois cents personnes serrées qui regardent vers le haut, les voix basses, et qui s'écartent quand un
+brancard passe. À votre droite, à une trentaine de mètres, **l'esplanade** : les camions arrêtés, les
+projecteurs sur leurs mâts, la poussière immobile dans les faisceaux, et une zone au sol où on dépose
+les brancards. Un homme en blouse y travaille.
+
+**Personne ne vous a arrêtés et personne ne s'occupe de vous. Qu'est-ce que vous faites ?**
+
+## Le cordon
+
+**VORONIN** — *« Camarade, je suis le capitaine Voronin, en délégation avec ces trois personnes.
+Qu'est-ce qui s'est passé ? »*
+
+**MJ** — Celui qui est en face de vous a vingt ans et un manteau militaire trop grand pour lui. Il voit
+les manteaux, il voit l'uniforme, il se redresse.
+
+**LE GARDE** — *« Un tunnel est tombé. Là-haut, le quatrième étage. Vers dix heures, dix heures et
+quart. »*
+
+*« Il y avait une équipe dedans, en train de travailler. On dit trente, on dit quarante — personne n'a
+le compte, parce qu'il y a des hommes qui descendent sans être inscrits. »*
+
+*« Ils en ont ressorti onze. Sept qui vivent. »*
+
+Il regarde par-dessus son épaule, vers le haut de la montagne.
+
+*« La roche a bouché le tunnel. Les ingénieurs sont montés avec du bois il y a une demi-heure pour
+commencer à dégager. »*
+
+Un temps. Il baisse un peu la voix, et ce n'est plus un rapport :
+
+*« Ça va être long, camarade. »*
+
+**VORONIN** — *« Une explosion ? Ça arrive souvent ? Avez-vous besoin de main-d'œuvre ? »*
+
+**LE GARDE** — *« Une explosion ? Non, camarade. Il y a des tirs dans la journée pour casser la roche,
+mais pas la nuit, et pas dans les tunnels où les hommes travaillent. Ce qu'on m'a dit, c'est que le
+toit est descendu d'un coup. »*
+
+*« Des éboulements, il y en a. Des petits. Un homme pris sous une plaque, on le sort, ça arrive
+peut-être une fois par mois. Comme celui-là, non. Jamais depuis que je suis ici, et je suis ici depuis
+l'automne. »*
+
+Sur la main-d'œuvre, il regarde derrière vous — vers les trois cents personnes qui attendent.
+
+*« Des bras, camarade, il y en a. C'est pour ça qu'on est là : si on les laisse monter, ils montent
+tous. Le tunnel fait deux mètres de large. On ne peut pas y mettre cent hommes. Ce qu'il faut, c'est
+du bois pour soutenir le toit au fur et à mesure, et le bois, on va le chercher en ville. »*
+
+**VORONIN** — *« Au lieu de monter, dites-nous avec qui nous pouvons nous entretenir. »*
+
+**MJ** — Il appelle deux fois, et un homme plus âgé remonte la ligne — même manteau, une sacoche en
+bandoulière, une lampe à la main.
+
+**LE SERGENT** — *« Les dernières informations, personne ne les a, camarade capitaine. Ils dégagent, et
+tant qu'ils n'ont pas percé, on ne sait rien. »*
+
+Il montre deux directions avec sa lampe.
+
+*« Pour les blessés, c'est le médecin, là-bas sur l'esplanade. C'est lui qui a vu ceux qu'on a sortis.
+Il est de garde au dispensaire d'habitude, on l'a fait venir. »*
+
+*« Et pour savoir qui est en bas, c'est le camarade Doroshenko, du bureau de la mine. Il est là-dedans
+avec les registres de descente. Je vous préviens, il est de mauvaise humeur : il essaie de faire le
+compte depuis deux heures et il n'y arrive pas. Les feuilles disent trente et un hommes descendus. Les
+contremaîtres disent qu'ils étaient plus. »*
+
+**VORONIN** — *« Mais que s'est-il passé exactement ? »*
+
+**LE SERGENT** — *« Je n'étais pas en haut, camarade capitaine. Je vous dis ce qui se raconte, et ça ne
+dit pas la même chose selon à qui on parle. Les uns disent que le toit est descendu parce que le
+boisage était vieux — ce tunnel-là est ouvert depuis deux ans et on n'a jamais refait les bois. Les
+autres disent qu'il y a eu une secousse avant. Quelques secondes avant. »*
+
+*« Moi j'étais en bas. Je n'ai rien senti. Mais il y a des hommes qui étaient au troisième étage et qui
+disent que si. »*
+
+## Le rescapé, sur l'esplanade
+
+**MJ** — Vous traversez l'esplanade. Le sol est en terre battue, couvert de poussière grise sur
+plusieurs centimètres, et elle se soulève à chaque pas.
+
+Cinq brancards sont posés par terre, en ligne. Deux hommes sont assis à côté, enveloppés dans des
+couvertures. Plus loin, une bâche, et des formes dessous qu'on a alignées aussi.
+
+Le médecin est accroupi près du brancard qui vient d'arriver. La quarantaine bien tassée, mal rasé,
+les manches remontées, du sang séché sur l'avant-bras qui n'est pas le sien. Il découpe une jambe de
+pantalon aux ciseaux pendant qu'un ouvrier tient une lampe au-dessus. **Il ne vous a pas vus arriver
+et il ne vous verra pas.**
+
+Les deux hommes assis sous leurs couvertures sont remontés sur leurs jambes : ce sont deux des sept.
+Ils sont gris de la tête aux pieds, cheveux compris, et la poussière leur a fait des traînées sur le
+visage là où ça a coulé.
+
+**VORONIN** — *« Camarade, comment allez-vous ? Qu'est-ce qui s'est passé ? »*
+
+**MJ** — Celui à qui vous parlez met un moment à tourner la tête. Il parle trop fort, comme quelqu'un
+qui s'entend mal.
+
+**LE RESCAPÉ** — *« Quoi ? »*
+
+Il faut répéter.
+
+*« Ça va. Ça va, oui. »*
+
+Il regarde ses mains, les retourne, et les repose sur ses genoux.
+
+*« J'étais à la bouche du tunnel. Pas au fond. Ceux qui étaient au fond… »*
+
+Il ne finit pas. Il recommence autrement :
+
+*« D'abord il y a eu un bruit. Un bruit grave, et long. Ça ne faisait pas le bruit de la pierre qui
+casse. Et ça venait du fond du tunnel, pas de l'entrée. »*
+
+*« Après, le sol a bougé. Une secousse. Une seule. »*
+
+*« Et après, le plafond est tombé. Au fond d'abord, et ça s'est rapproché de nous. »*
+
+*« Et quand ça s'est arrêté, l'air est sorti du tunnel. Il m'a mis par terre. »*
+
+**KRASNOFF** — *« Que voulez-vous dire ? »*
+
+**LE RESCAPÉ** — *« Quand un tunnel tombe, l'air est poussé devant. Ça fait un coup, une fois, et c'est
+fini. Celui qui est à l'entrée le prend dans le dos. Là, ça a soufflé vers l'extérieur, et longtemps.
+Le temps de compter jusqu'à dix, peut-être plus. »*
+
+Il regarde Krasnov· comme un homme qui attend qu'on lui dise qu'il se trompe.
+
+*« Pour que l'air sorte comme ça, il faut qu'il y ait de l'air là-dedans. Beaucoup. Un volume. Mais ce
+tunnel-là, on est en train de le creuser. Il s'arrête. Derrière le front de taille, c'est de la roche
+pleine. »*
+
+Un temps.
+
+*« Alors je ne sais pas d'où il venait, cet air. »*
+
+**MJ** — Le deuxième homme sous sa couverture a tourné la tête pendant qu'il parlait, et il écoute.
+
+## Tarasov, l'ingénieur
+
+**MJ** — Un homme monte et redescend depuis que vous êtes là. La cinquantaine, un casque de cuir, une
+règle pliante qui dépasse de sa poche, et il ne porte rien. À chaque passage en bas, il parle à deux ou
+trois personnes, puis il remonte. Personne ne l'arrête et tout le monde s'écarte quand il passe.
+
+**VORONIN** — *« Interpellons-le avant qu'il entre dans la baraque. »*
+
+**MJ** — Il s'arrête parce que Voronin· est en uniforme, pas parce qu'on l'a appelé.
+
+**TARASOV** — *« Tarasov, ingénieur. Vous avez une minute, pas plus. »*
+
+*(Ce nom est de moi : la note ne prévoit pas ce personnage, et il n'a pas vocation à resservir.)*
+
+**TARASOV** — *« Le tunnel est bouché sur une trentaine de mètres, peut-être quarante. Je ne saurai
+qu'en perçant. On ne peut pas creuser vite : chaque mètre dégagé, il faut poser du bois pour tenir le
+toit, sinon on enterre l'équipe de secours avec les autres. On avance de huit à dix mètres par jour,
+dans le bon cas. Donc trois jours. Quatre, si la roche est mauvaise. »*
+
+Sur la cause, il est plus lent.
+
+*« Le boisage était vieux, oui. Mais un boisage vieux, ça craque, ça travaille, ça prévient. Celui-là
+n'a pas prévenu. »*
+
+Il regarde la montagne.
+
+*« Et il y a le souffle d'air. Pour qu'il sorte autant d'air, il faut un volume derrière. Or ce que j'ai
+sur mes plans, derrière le front de creusement, c'est de la roche. Pleine. On ne l'a jamais percée,
+personne n'est jamais allé au-delà. »*
+
+*« Je n'ai pas d'explication, camarade capitaine, et je n'en aurai pas avant d'avoir percé. »*
+
+Il fait un pas vers la baraque, puis il se retourne.
+
+**TARASOV** — *« Vous êtes de Moscou ? Alors obtenez-moi du bois. J'ai demandé deux wagons de rondins
+au combinat il y a une heure et demie, on me répond que c'est affecté à la cokerie. Si j'ai le bois
+cette nuit, je gagne une journée. »*
+
+**VORONIN** — *« Nous allons faire notre possible, camarade. En attendant, pouvons-nous nous rendre
+utiles ? »*
+
+**TARASOV** — *« Utiles ? En haut, non. Vous n'êtes pas mineurs et je n'ai pas de temps à perdre à vous
+surveiller. »*
+
+Il allait repartir. Il s'arrête.
+
+*« Mais si vous savez écrire, oui. Doroshenko a les feuilles de descente du poste de nuit. Elles disent
+trente et un. Les contremaîtres disent qu'ils étaient plus de quarante, parce qu'il y a toujours des
+hommes qui descendent à la place d'un autre, ou en plus, ou pour finir un travail. »*
+
+*« Tant que je ne sais pas combien il y a d'hommes là-dedans, je ne sais pas quand m'arrêter de
+creuser. Et eux, dehors — »* il désigne la foule du menton — *« ils ne savent pas s'ils attendent
+quelqu'un ou s'ils attendent pour rien. »*
+
+*« Il faut remonter la liste autrement : prendre les contremaîtres un par un, prendre les familles une
+par une, et croiser. Personne ne l'a fait parce que personne n'a quatre hommes à y mettre. Vous, vous
+êtes quatre, et vous ne servez à rien d'autre cette nuit. »*
+
+## Doroshenko, et le compte
+
+**MJ** — Il est épais, assis à une table trop petite, devant trois piles de feuilles et une lampe. Il
+ne se lève pas et il ne demande pas qui vous êtes — Tarasov dit trois mots, montre les quatre, et
+ressort.
+
+**DOROSHENKO** — *« Vous savez écrire ? »*
+
+Il pousse une pile vers vous sans attendre la réponse.
+
+*« Voilà les feuilles de descente du poste de nuit. Trente et un noms, un par ligne, avec le numéro de
+l'équipe. C'est ce qui est écrit. »*
+
+Il pose la main sur la deuxième pile.
+
+*« Ça, c'est les équipes théoriques. Et là — »* il montre la troisième, en désordre — *« ce que les
+contremaîtres m'ont dit depuis deux heures. Ça ne tombe jamais pareil. »*
+
+*« Il y a des hommes qui sont descendus et qui ne sont sur aucune feuille. Il y a des hommes qui sont
+sur les feuilles et qui ne sont pas descendus. Et dehors il y a trois cents personnes qui attendent de
+savoir laquelle des deux. »*
+
+*« Prenez de quoi écrire. Il faut sortir et leur demander, un par un, qui ils attendent. Moi je reste
+ici et je croise avec ce que j'ai. »*
+
+## La nuit, en trois moments
+
+**MJ** — Vous remontez la file, vous demandez un nom, vous l'écrivez, vous passez au suivant. Les gens
+répondent. Plusieurs vous remercient.
+
+**Vers une heure.** Une femme vous donne un nom que vous avez déjà cherché deux fois dans les listes de
+Doroshenko : il n'y est pas. Elle insiste, elle dit qu'il est descendu, qu'elle lui a préparé sa
+gamelle. Quand vous lui demandez son équipe, elle dit qu'il n'en a pas — il descend quand on lui dit de
+descendre.
+
+**Vers trois heures.** Vous arrivez devant un garçon de seize ans en chemise, sans manteau, couvert de
+poussière, qui n'a pas bougé de place depuis que vous êtes arrivés.
+
+C'est Kassym. Il vous reconnaît et il se redresse — le même mouvement que sur le quai, le matin, quand
+il a rangé sa pancarte derrière son dos.
+
+**KASSYM** — *« Camarades. »*
+
+**MJ** — Et il attend qu'on lui demande, parce qu'il ne va pas le dire tout seul.
+
+**PETRENKO** — *« Camarade Kassym, vous avez des connaissances disparues ? »*
+
+**KASSYM** — *« Oui, camarade. »*
+
+Il répond tout de suite, et il se tient droit pour le dire.
+
+*« Mon père. Volkoff, Askar. Il est chef d'équipe. »*
+
+Il attend que le crayon écrive avant de donner le suivant. Il épelle quand il voit qu'on hésite.
+
+*« Mon oncle. Volkoff, Bulat. »*
+
+*« Ma mère. Volkova, Saule. »*
+
+*« Ma sœur. Volkova, Aksinia. Elle a dix-neuf ans. »*
+
+*« Mes frères. Volkoff, Dmitri. Volkoff, Timour. Timour a quatorze ans, il est inscrit comme
+porteur. »*
+
+Il s'arrête. Il a donné six noms sans se tromper et sans s'interrompre.
+
+*« Ils sont tous en bas. »*
+
+Un temps.
+
+*« Je peux voir la liste, camarade ? Celle de ce qui est écrit. Pour savoir s'ils y sont. »*
+
+**PETRENKO** — *« Camarade, je n'ai pas le temps. Nous faisons au mieux et au plus vite. »*
+
+**KASSYM** — *« Oui. Oui, camarade. Pardon. »*
+
+**MJ** — Il recule d'un demi-pas pour vous laisser passer au suivant, et il se remet exactement où il
+était, les bras le long du corps.
+
+Puis, quand vous êtes déjà à deux personnes de lui :
+
+**KASSYM** — *« Camarade ! »*
+
+Il ne vous rattrape pas. Il parle de sa place.
+
+*« Demain matin. Je viens quand même. À l'heure qu'on a dit. »*
+
+**Vers quatre heures.** Dans la baraque, Doroshenko étale vos feuilles à côté des siennes et passe une
+demi-heure à comparer. Quand il relève la tête, il a un chiffre.
+
+**DOROSHENKO** — *« Quarante-trois. Peut-être quarante-quatre — il y a un nom que deux personnes
+différentes m'ont donné et qui pourrait être le même homme. »*
+
+Il regarde ses feuilles.
+
+*« J'en avais trente et un. »*
+
+**MJ** — Dehors, le ciel a commencé à changer de couleur du côté de l'est. Il est cinq heures moins le
+quart, et il fait toujours aussi froid. Sur l'esplanade, le médecin dort assis contre une roue de
+camion.
+
+---
+
+**MJ** — Vous redescendez par un camion qui ramène des hommes vers les baraquements. Le trajet se fait
+debout, comme à l'aller, et il fait plus froid qu'en arrivant.
+
+Il est cinq heures et demie quand vous poussez la porte du couloir. La salle commune est vide et le
+poêle est éteint. Dans vos chambres, les lits sont faits, les valises sont là où vous les avez
+laissées.
+
+**Dans combien de temps vous vous levez, et qu'est-ce que vous faites en premier ?**
+
+---
+
+# Jour 2 — le 4 mai
+
+## Le matin — Kassym est là
+
+**MJ** — Vous sortez vers neuf heures. Kassym est dehors, assis sur la marche, et il se lève quand la
+porte s'ouvre. Il s'est changé — chemise propre, la même usée aux coudes — mais il a toujours de la
+poussière dans les cheveux, à la racine, là où il n'a pas pu l'enlever.
+
+**KASSYM** — *« Camarades. »*
+
+Il le dit avant qu'on lui demande quoi que ce soit, et il a préparé sa phrase :
+
+*« Ils déblaient. Ils ont dit qu'on vient me chercher quand ils percent. Je ne peux rien faire là-bas,
+je resterais debout à regarder. »*
+
+Un temps.
+
+*« Alors je suis avec vous. C'est ce qu'on m'a dit de faire, et c'est ce que je fais. »*
+
+**MJ** — Au réfectoire, il y a du thé noir et du pain de la veille. Kassym reste debout près de la porte
+pendant que vous buvez, et il refuse la première fois qu'on lui propose quelque chose.
+
+## Au secteur transport — les trois derniers
+
+**MJ** — Vingt minutes de marche. Kassym vous mène par un chemin différent de la veille, puis s'arrête,
+revient sur ses pas, et reprend le premier. Il ne commente pas.
+
+Le secteur de jour n'a rien à voir avec la veille au soir. Les convois roulent : un train de wagonnets
+chargé descend pendant que vous arrivez, et il faut s'écarter des voies. Du bruit, de la poussière
+rouge, des hommes partout. Devant la cabane, deux hommes attendent avec des papiers à la main.
+
+**GUSEV·** — *(à Voronin)* *« Camarade capitaine, je pense que nous devrions interroger les trois
+personnes restantes en même temps. Sinon nous allons perdre beaucoup de temps. »*
+
+**VORONIN** — *« Camarade Nikitine, voulez-vous bien nous permettre d'interroger les camarades
+Bondarenko, Shcherbakov et Bakhytov en même temps ? Faites-les venir, nous n'avons pas que ça à
+faire. »*
+
+**FADDEI** — *« Bondarenko est là, sur le quai. Shcherbakov est sur la voie, j'envoie quelqu'un,
+comptez une demi-heure. Bakhytov, non : il est parti avec le convoi de huit heures. Il redescend vers
+onze heures et demie. »*
+
+**MJ** — Il sort sur le pas de la porte et crie deux noms ; un gamin part en courant le long de la
+voie. Puis il revient et reste debout, les mains dans le dos.
+
+**FADDEI** — *« Je vous les fais venir. Mais je vous dis ce que ça coûte, camarade capitaine, parce que
+c'est moi qui devrai l'expliquer ce soir. Bondarenko décharge un camion qui doit repartir. S'il
+s'arrête, le camion attend, et il y en a deux derrière. »*
+
+Un temps.
+
+*« Je ne dis pas non. Je dis que je le note. »*
+
+---
+
+**VORONIN** — *« Déclinez votre nom et votre poste. Puis dites-nous ce que vous savez sur les incidents
+de ces dernières semaines. »*
+
+**SHCHERBAKOV** — *(il parle le premier, et vite)* *« Shcherbakov, Boris Ilitch. Entretien des voies,
+depuis deux ans. Et je vais vous dire tout de suite ce que je dis à tout le monde : la voie est bonne.
+Je la marche deux fois par semaine, le ballast de la courbe a été repris en mars, et il n'y a pas un
+rail fatigué sur les cinq kilomètres. »*
+
+Il serre sa casquette.
+
+*« Pour le 27, j'étais là. C'est moi qui ai regardé, avant qu'on dégage. Le rail n'était pas tordu,
+camarade capitaine. Tout le monde dit tordu, mais il n'était pas tordu. »*
+
+*« Les deux rails sont tenus bout à bout par une plaque de chaque côté, avec quatre boulons. Les
+boulons étaient desserrés. Pas cassés, pas arrachés — **desserrés**. Et le bout du rail avait été
+poussé de côté de la largeur d'une main. À vide, un wagonnet passe dessus. En charge, il chasse. »*
+
+Il s'arrête, et il ajoute ce qui le préoccupe vraiment :
+
+*« Il faut une clé pour faire ça. Une grande, à long manche. Et il faut savoir sur quel joint. »*
+
+**BONDARENKO** — *(il attend que l'autre ait fini)* *« Bondarenko, Youri. Chargement et déchargement.
+Moi je ne sais rien, camarade. Je charge ce qu'on me dit, je décharge ce qu'on me dit. Les pièces et
+tout ça, je ne les vois pas. »*
+
+Un silence.
+
+*« La seule fois où j'ai vu quelque chose, c'est… »*
+
+**MJ** — Il s'arrête. Il regarde Shcherbakov, puis le plancher.
+
+*« Non. Rien. Ça n'a rien à voir. »*
+
+**VORONIN** — *« Pardon, que vouliez-vous dire ? Vous savez ce que risque quelqu'un qui dissimule ? »*
+
+**MJ** — Bondarenko devient très droit.
+
+**BONDARENKO** — *« Non, camarade capitaine, je ne dissimule rien. C'est que ça n'a rien à voir, et je
+ne veux accuser personne. »*
+
+Il le dit deux fois, *« je ne veux accuser personne »*, avant de continuer.
+
+*« Un soir, je suis parti tard. On avait un camion en retard et j'ai fini après les autres. Il faisait
+nuit. En passant devant le hangar aux wagonnets, il y avait quelqu'un debout à côté de la porte. »*
+
+*« J'ai dit bonsoir, parce que j'ai cru que c'était le camarade Udovenko. On ne m'a pas répondu, et la
+personne est partie vers les bureaux. »*
+
+Un temps.
+
+*« Ce n'était pas lui. C'était une femme. »*
+
+Il lève les mains, à moitié.
+
+*« Je ne sais pas laquelle, camarade. Il faisait noir, je l'ai vue trois secondes, de dos, à vingt pas.
+Je dis une femme à cause de la silhouette, c'est tout. Et il y a trois femmes dans ce secteur, et elles
+ont toutes des raisons d'être là. Voilà pourquoi je ne voulais pas le dire. »*
+
+Sur la date, il cherche.
+
+*« Avant le dernier, celui du rail. Une semaine avant, peut-être deux. Je ne peux pas vous dire le
+jour. »*
+
+**MJ** — Shcherbakov repart vers la voie, Bondarenko vers son camion — qui attend toujours, et le
+chauffeur est descendu de la cabine pour fumer. Faddei est resté dans son coin pendant tout
+l'interrogatoire. Quand les deux sont sortis, il le dit sans vous regarder :
+
+**FADDEI** — *« Trois femmes dans ce secteur, camarade capitaine. Kazakova, Vasyukova, Plotnikova. Et
+moi, je les ai toutes les trois sous mes ordres. »*
+
+## La page 2 du carnet — le croisement
+
+**VORONIN** — *« Vous auriez d'autres éléments, camarade ? »*
+
+**FADDEI** — *« D'autres éléments. »* Il sort son carnet, le pose sur la table et tourne une page.
+*« Ce que j'ai noté pour moi. Ce n'est pas un rapport. »*
+
+*[Accessoire : la page 2 du carnet. Ils la lisent eux-mêmes. Les horaires, les huit noms et leurs
+postes, et en bas : « Convois lourds ce mois : 184, 194, 204, 212, 225. »]*
+
+**FADDEI** — *« Les convois lourds, ce sont ceux que la fonderie attend. Trois cents tonnes et plus.
+Quand l'un de ceux-là n'arrive pas, le haut-fourneau tourne au ralenti le lendemain, et c'est le
+combinat qui appelle. Les autres, on peut les rattraper dans la semaine. Ceux-là, non. »*
+
+**PETRENKO** — *« Regardez, camarades. Les convois lourds concordent avec les incidents. »*
+
+**MJ** — Faddei prend le carnet des mains de Petrenko. Il regarde la page 2, puis il revient à la
+page 1, puis il refait le chemin dans l'autre sens, avec l'ongle du pouce. Il met un moment.
+
+**FADDEI** — *« Cent quatre-vingt-quatre. Cent quatre-vingt-quatorze. Deux cent douze. Deux cent
+vingt-cinq. »*
+
+Il lève les yeux.
+
+*« C'est écrit chez moi depuis le début. Des deux côtés. Je n'ai jamais mis les deux pages l'une à côté
+de l'autre. »*
+
+Il s'assoit sur le coin de la table, ce qu'il n'avait pas fait depuis que vous le connaissez.
+
+*« Le deux cent quatre est passé. Le 14. Rien ce jour-là. »*
+
+Un temps.
+
+*« Mais quatre sur cinq. »*
+
+**MJ** — Sur la question qui vient ensuite, il répond tout de suite, parce qu'il le sait par cœur :
+
+**FADDEI** — *« Le prochain lourd, c'est le 6 au matin. Trois cent vingt tonnes, la fonderie l'a
+confirmé hier. Et après, le 9. »*
+
+Il regarde le calendrier épinglé au mur, une feuille d'almanach avec les jours barrés.
+
+*« On est le 4. »*
+
+**GUSEV·** — *(bas)* *« Camarade capitaine, ce chargement lourd me paraît être un bon appât. Ça vaut le
+coup d'essayer ? »*
+
+**VORONIN** — *(tout bas)* *« Nous verrons, camarade. Nous verrons. »*
+
+---
+
+**MJ** — Faddei vous raccompagne jusqu'à la porte. Sur le seuil, il s'arrête.
+
+**FADDEI** — *« Camarade capitaine. Le 6, c'est après-demain. »*
+
+Un temps.
+
+*« Si vous voulez que je ne fasse rien de particulier ce jour-là, dites-le-moi. Et si vous voulez que je
+fasse quelque chose, dites-le-moi aussi. Mais ne me laissez pas deviner. Parce que si je décide tout
+seul de faire garder le hangar, et que c'était une bêtise, c'est moi qui l'aurai faite. »*
+
+**VORONIN** — *« Ne faites rien de particulier le 6, camarade. Et surtout, ne dites rien. »*
+
+**FADDEI** — *« Bien. »*
+
+**MJ** — Il n'ajoute rien, et c'est ce qu'il y a de mieux à faire. Il rentre et referme la porte. À
+travers la fenêtre sale, vous le voyez reprendre sa place debout devant la table, et les deux hommes
+qui attendaient dehors entrent derrière lui.
+
+**MJ** — Le convoi de huit heures arrive au dépôt. Dix wagonnets chargés, un locotracteur en tête, des
+hommes qui sautent à terre avant l'arrêt. Le conducteur descend de la plateforme : la trentaine,
+kazakh, le visage noir de poussière sauf autour des yeux, les mains enveloppées de chiffons à la place
+de gants. Il vous a vus, et il commence par vérifier ses attelages un par un.
+
+C'est Timur Bakhytov, et il a trois quarts d'heure avant de repartir.
+
+## Midi, et le point d'étape
+
+**MJ** — Au réfectoire, la file commence dehors. Kassym mange avec vous cette fois, parce que Petrenko
+a posé une gamelle devant lui sans rien demander. Il mange vite et il ne parle pas.
+
+Vers midi et demi, un homme entre, cherche dans la salle, et vient dire deux mots à Kassym à l'oreille.
+Kassym écoute, hoche la tête, et l'homme repart.
+
+**KASSYM** — *« Ils ont fait quatre mètres cette nuit. »*
+
+Il le dit à son assiette, et il recommence à manger.
+
+---
+
+**MJ** — Début d'après-midi, la salle commune est vide. Vous poussez trois bancs et vous étalez ce que
+vous avez.
+
+**PETRENKO** — *« Les déraillements : on sait comment, on sait quand, on a réduit à trois personnes, et
+on a une nuit. C'est le dossier le plus avancé, et de loin. Les quatre autres, on ne les a pas
+ouverts. »*
+
+*« L'urbaniste disparu — Pavlenko fait sonder les lacs depuis cinq jours. L'homme travaillait pour un
+Allemand. Le noyé du service du Directeur, classé accident en deux jours. La machine explosée, deux
+ingénieurs déjà inculpés et en attente de jugement. Et les cadres malades, que Pavlenko appelle une
+faiblesse de constitution. »*
+
+**KRASNOFF** — *« Et l'accréditation pour les archives, qu'on n'a pas utilisée. »*
+
+**MJ** — Sur la table, le calendrier. **Matin du 4 : barré.** Il reste cet après-midi, puis deux jours
+pleins, puis le 7 — et le train part le 10 au soir.
+
+**KRASNOFF** — *« Le dispensaire. Les cadres malades sont là-bas, le noyé est passé par là-bas, et
+c'est le seul endroit où on trouvera des écrits que Pavlenko n'a pas rédigés. »*
+
+**VORONIN** — *« Alors le dispensaire. »*
+
+## L'après-midi — le dispensaire, premier passage
+
+**MJ** — Kassym vous y mène. Trois minutes — le dispensaire est à deux cents mètres du logement —
+et il se trompe de rue une fois : il s'en rend compte au
+bout de trente mètres, revient sans rien dire, et prend la bonne.
+
+Le dispensaire est un bâtiment en dur, long, blanchi à la chaux, deux marches devant la porte. Il y a
+du monde dehors : une dizaine de personnes assises contre le mur, deux camions arrêtés dans la rue. À
+l'intérieur, le couloir est occupé sur toute sa longueur — des hommes couchés sur des brancards posés à
+même le sol, des femmes assises par terre à côté d'eux, un va-et-vient permanent entre les salles. Ça
+sent la poussière de roche, le désinfectant et le sang.
+
+**Ce sont les blessés de la mine**, descendus dans la nuit et au petit matin. Au fond du couloir, une
+infirmière âgée passe d'un brancard à l'autre avec une cuvette. Et dans la deuxième salle, porte
+ouverte, vous reconnaissez le médecin d'hier soir. Même chemise. Il n'a pas dormi non plus.
+
+**VORONIN** — *« Camarade, nous venons de Moscou et on nous a chargés d'une mission. Je comprends que
+nous ne tombons pas bien. Pouvons-nous vous poser quelques questions très rapidement ? »*
+
+**MJ** — Il ne s'arrête pas. Il finit de passer une bande autour d'un bras et il noue avant de
+répondre.
+
+**NESTEROFF** — *« Vous êtes ceux d'hier soir. Vous êtes restés jusqu'à quelle heure ? »*
+
+Quand on lui répond, il hoche la tête une fois, et ça n'a l'air de rien.
+
+*« Bon. »*
+
+Il passe au brancard suivant, et il parle en marchant.
+
+*« Je ne peux pas m'asseoir avec vous, camarade capitaine. J'ai quarante personnes dans ce couloir et
+deux infirmières. Je ne m'assoirai pas avant ce soir, et ce soir je dormirai. Alors c'est comme ça :
+vous me suivez et vous parlez pendant que je travaille. Je réponds à ce que je peux. »*
+
+Il relève les yeux une seconde, et il vous regarde vraiment pour la première fois.
+
+*« Et si vous tenez à ce que ça aille vite, l'un de vous peut tenir la cuvette. »*
+
+**MJ** — Il y a une cuvette émaillée posée par terre, à vos pieds, à moitié pleine d'eau rougie.
+
+**KRASNOFF** — *(il la ramasse et la tient)*
+
+**MJ** — Nesteroff ne dit pas merci, mais il ralentit d'un demi-pas pour qu'il puisse suivre, et il ne
+la lui reprendra pas de tout l'entretien.
+
+---
+
+**VORONIN** — *« Les cadres malades. Depuis trois semaines. »*
+
+**NESTEROFF** — *« Sept. Quatre morts. Et je vais vous dire ce que j'ai dit à Pavlenko, pour que vous
+l'ayez de ma bouche et pas de la sienne : ce n'est pas une faiblesse de constitution. »*
+
+Il découvre un torse, écoute, recouvre.
+
+*« Ça commence par des douleurs au ventre. Au bout de quelques jours, tout le tube digestif est atteint
+— ils ne peuvent plus rien avaler, plus rien garder. Après, ils ne se nourrissent plus du tout. Après,
+ils ne se réveillent plus. Les quatre sont morts comme ça. Les trois autres en sont au deuxième ou au
+troisième stade. »*
+
+**PETRENKO** — *« Votre avis ? »*
+
+**NESTEROFF** — *« Une contamination alimentaire. Et mon raisonnement tient, camarade : ils mangent au
+même endroit, ils travaillent au même endroit, et personne d'autre en ville n'a ça. Quand sept
+personnes qui partagent quelque chose tombent malades de la même façon, on cherche ce qu'elles
+partagent. »*
+
+Il s'arrête net, la main en l'air au-dessus d'un pansement.
+
+*« J'ai fait analyser l'eau. Elle est propre. »*
+
+Il repose la main et termine son nœud.
+
+*« Alors je ne sais pas ce qu'ils partagent. Je sais seulement qu'ils partagent quelque chose. »*
+
+**GUSEV·** — *« Si ça vient de l'alimentation, pourquoi seulement sept ? »*
+
+**MJ** — Il s'arrête vraiment, cette fois, et il se tourne vers lui.
+
+**NESTEROFF** — *« C'est la bonne question, camarade. C'est celle qui m'empêche de dormir — enfin, une
+des deux. »*
+
+Il reprend sa marche vers la salle du fond.
+
+*« Si c'était le réfectoire, j'en aurais trois cents, pas sept. Si c'était un lot de farine ou de
+poisson, j'en aurais eu cinquante d'un coup et puis plus rien. Là, c'est sept, étalés sur trois
+semaines. Un, puis deux, puis encore un. Ça ne ressemble à aucune contamination que je connaisse. »*
+
+Il pousse une porte du coude.
+
+*« Alors soit ils partagent quelque chose de très étroit — quelque chose que sept personnes consomment
+et que les autres ne consomment pas — soit… »*
+
+Il s'interrompt et pose la cuvette sur une table.
+
+*« Soit ils ne sont pas sept. »*
+
+Un temps.
+
+*« J'ai des ouvriers qui sont venus ici avec des douleurs au ventre ce mois-ci. Plusieurs. Je ne les ai
+pas examinés comme j'ai examiné les quatre morts — on ne fait pas d'analyses pour un ouvrier qui a mal
+au ventre, camarade : on lui donne du charbon et on le renvoie au travail. »*
+
+*« Je ne peux pas vous dire que c'est le même mal. Je peux vous dire que je ne l'ai jamais vérifié. »*
+
+*(« Du charbon » : du charbon végétal, qu'on avale pour absorber ce qui irrite l'estomac. Le remède
+standard et gratuit du mal de ventre.)*
+
+**KRASNOFF** — *« Est-ce que vous avez autopsié au moins un mort ? »*
+
+**NESTEROFF** — *« Non. »*
+
+Il le dit sans se défendre.
+
+*« Pour ouvrir un corps, il me faut une raison écrite. La police a classé les quatre en mort par
+maladie. Une mort par maladie, on ne l'ouvre pas : on la déclare, on rend le corps à la famille, et la
+famille l'enterre. J'ai demandé une fois. On m'a répondu qu'il n'y avait rien à chercher. »*
+
+Il rince ses mains dans la cuvette que tient Krasnov·, et il les secoue.
+
+*« Et je vais être honnête avec vous : je n'ai pas insisté. J'ai quarante personnes dans le couloir
+aujourd'hui et j'en avais trente la semaine dernière. »*
+
+Il se redresse et regarde vers une porte, au fond, qui est fermée.
+
+*« Mais le quatrième est mort avant-hier. Il est encore là. Sa famille est à Sverdlovsk, elle a été
+prévenue, elle ne viendra pas avant plusieurs jours. »*
+
+Un temps. Il ne le dit pas comme une proposition : comme un fait qu'il met devant vous.
+
+*« Si quelqu'un me donne une raison écrite, je peux l'ouvrir ce soir, quand le couloir sera vide. Vous
+auriez le résultat demain matin. »*
+
+**VORONIN** — *« Je vous fais la demande écrite immédiatement, camarade. »*
+
+**MJ** — Il vous fait entrer dans la petite pièce qui lui sert de bureau : une table, une chaise, des
+registres, une fenêtre sur la cour arrière. Il sort une feuille d'un tiroir et la pose devant Voronin·
+avec un encrier.
+
+Pendant que vous écrivez, il reste debout de l'autre côté de la table et il lit à l'envers. Quand c'est
+fini, il tourne la feuille vers lui, la relit, et la plie en deux.
+
+**NESTEROFF** — *« Bien. Je l'ouvre ce soir. Il me faut deux heures. »*
+
+C'est la première fois qu'il ne repart pas tout de suite. Il range la feuille dans un registre, debout,
+et il ajoute sans qu'on lui ait rien demandé :
+
+*« Et je vais reprendre les ouvriers. J'ai les entrées du mois dans ce cahier — ceux qui sont venus pour
+le ventre, les dates, et ce que je leur ai donné. Si c'est le même mal, ça se verra sur les dates et sur
+ce qu'ils décrivent. Quelques heures. »*
+
+Il pose la main à plat sur un registre épais.
+
+*« Vous aurez les deux demain matin. »*
+
+## Le relevé, et les deux rapports qui manquent
+
+**VORONIN** — *« Donnez-nous le rapport écrit sur les sept. »*
+
+**MJ** — Il sort une chemise d'un casier et en tire une feuille manuscrite qu'il pose sur la table.
+
+*[Accessoire : `out/carnet-nesteroff.pdf` — une feuille de son carnet, écrite vite, à l'encre, avec une
+rature. Sept lignes : nom, fonction, premiers symptômes, entrée, état. **Aucune colonne
+d'affectation.**]*
+
+**NESTEROFF** — *« Mon relevé. Je le tiens depuis le deuxième mort. La police a mon rapport officiel,
+celui que vous avez sans doute déjà. Celui-ci est ce que j'ai noté pour moi, avec les dates. Les dates
+ne sont pas dans l'autre. »*
+
+**GUSEV·** — *« Quels sont vos rapports avec le bureau de la police, et son responsable en
+particulier ? »*
+
+**MJ** — Il repose ce qu'il avait en main. Il regarde la porte du bureau, qui est ouverte. **Il ne la
+ferme pas.**
+
+**NESTEROFF** — *« Mes rapports avec le camarade Pavlenko. Un rustre sans éducation et gonflé
+d'orgueil. »*
+
+Il le dit posément, et il continue sans baisser la voix.
+
+*« Il arrive avec sa conclusion, et il attend que mon rapport la confirme. Quand il ne la confirme pas,
+il me demande si je suis sûr. Et quand je dis que je suis sûr, il écrit sa conclusion quand même. »*
+
+*« Le noyé, il y a quatre jours. Il m'a dit : c'est une chute, la rive s'est éboulée. Avant que j'aie
+regardé le corps. »*
+
+Un temps.
+
+*« Je suis médecin depuis dix-huit ans, camarade. Je n'ai pas peur de me tromper. J'ai horreur qu'on se
+serve de ma signature. »*
+
+*« Et ce n'est pas la première fois. La jeune femme du Komsomol, à la fin du mois dernier. Celle-là, je
+l'ai autopsiée — parce qu'une morte de vingt ans, on l'ouvre. J'ai remis mon rapport. Il y a un homme
+en prison pour ça, et il y sera jusqu'à ce qu'on l'envoie au camp. »*
+
+Il range son encrier dans le tiroir, et il le dit en le rangeant :
+
+*« J'ai gardé ma copie. Elle est quelque part dans ce casier. Si vous la voulez, il faudra que je la
+cherche, et je n'ai pas le temps aujourd'hui. »*
+
+**VORONIN** — *« Parlez-nous du noyé, camarade. »*
+
+**NESTEROFF** — *« Kurbanoff. Quarante-deux ans, cadre au service du Directeur. On l'a sorti de l'eau le
+30 au matin. Il avait un choc à la tête. Ça, c'est vrai, et c'est ce que j'ai écrit. Ce que j'ai écrit
+aussi, c'est que je ne peux pas dire si le choc est venu avant l'eau ou après. »*
+
+Un temps.
+
+*« Dans le rapport de la police, il est écrit : *chute accidentelle, choc à la tête, affaire résolue*.
+Les deux premières phrases sont de moi. La troisième n'est pas de moi. »*
+
+**KRASNOFF** — *« Vous avez identifié le choc lors de l'autopsie ? »*
+
+**NESTEROFF** — *« Non. Examen externe. On me l'a amené mouillé, je l'ai regardé sur une table, j'ai
+noté ce que je voyais : une plaie à l'arrière du crâne, pas de plaie ailleurs, les poumons je n'en sais
+rien puisque je ne l'ai pas ouvert. Même raison que pour les autres : mort accidentelle, donc pas
+d'autopsie. »*
+
+Il range le registre dans son casier.
+
+*« Et pour celui-là, c'est fini de toute façon. On l'a rendu au service le 1er, et il est enterré
+depuis. Si vous voulez savoir s'il est mort avant d'entrer dans l'eau, camarade, il aurait fallu me le
+demander il y a quatre jours. »*
+
+**VORONIN** — *« Nous viendrons demain matin chercher votre rapport d'autopsie, les ouvriers trouvés
+dans le registre, et votre rapport sur le meurtre au Komsomol. »*
+
+**NESTEROFF** — *« L'autopsie et les ouvriers, oui. Demain matin, les deux. »*
+
+Sur le troisième point, il s'arrête.
+
+*« Le rapport sur la jeune femme du Komsomol. Je vous le trouverai. Mais je vous le dis maintenant pour
+que vous ne veniez pas pour rien : ce n'est pas une copie que j'ai rangée proprement. C'est une feuille
+dans un casier où il y a trois ans de feuilles. Demain matin, je sortirai de table à six heures. J'aurai
+le temps de chercher avant que le couloir se remplisse. »*
+
+Un temps.
+
+*« Et si je la trouve, camarade capitaine, lisez-la avant de la donner à qui que ce soit. »*
+
+**MJ** — Il reprend la cuvette des mains de Krasnov· et il retourne dans le couloir.
+
+## Deux séquences jouées en alternative — et non retenues
+
+### A — le palais administratif *(gratuit, une question)*
+
+**MJ** — Le palais administratif est à l'autre bout de la ville, du côté de Sotsgorod, dans le même pâté
+de maisons que le bureau d'études. C'est le plus gros bâtiment de Magnitogorsk qui ne soit pas une
+usine : trois étages en dur, un perron, des fenêtres alignées, et une façade qui a été finie — ce qui ne
+se voit nulle part ailleurs. On y trouve le siège de l'entreprise sidérurgique, la mairie, et les locaux
+du Parti.
+
+*(Ce n'est **pas** le bâtiment où la police les a reçus : le poste de la milice est dans un secteur clos
+de barbelés, avec miradors et casernes. La source place le palais avec le bureau d'études.)*
+
+Le bureau du personnel est au premier étage, à droite. Un comptoir en bois, quatre guichets dont deux
+ouverts. L'accréditation signée par Pavlenko sert pour la première fois : l'employé la lit, la rend, et
+ne demande rien d'autre.
+
+**L'EMPLOYÉ** — *« Les fiches du personnel, c'est moi. Vous avez des noms ? »*
+
+**MJ** — Il va chercher un tiroir à fiches, le pose sur le comptoir, et les sort une par une. Il lit à
+voix haute, en ne gardant que ce qui est utile.
+
+*« Lebedev, Konstantin Pavlovitch. Ingénieur en chef, fonderie. **Affecté secteur 4** depuis le 2
+mars. »*
+
+*« Ignatieva, Nina. Comptable principale. **Bureau de contrôle, secteur 4**, depuis le 11 mars. »*
+
+*« Blokhin, Fiodor. Contremaître fonderie. **Secteur 4.** »*
+
+*« Gratchev. Ingénieur adjoint, réseau hydraulique. **Secteur 4.** Maltseva, contrôle qualité, **secteur
+4**. Rjevski, ouvrier moulage, **secteur 4**. Koulikova, entretien machines, **secteur 4**. »*
+
+Il remet la dernière fiche dans le tiroir et referme.
+
+*« Voilà. Autre chose ? »*
+
+### B — les familles *(un créneau, et elles ferment une porte)*
+
+**MJ** — Trois adresses, trois côtés de la ville. Kassym vous mène de l'une à l'autre et attend dehors à
+chaque fois. **On en joue une, on raconte les deux autres.**
+
+Celle qu'on joue : **la veuve de Blokhin**, le contremaître, dans une chambre de baraquement avec deux
+enfants et la mère de son mari. Elle vous fait asseoir et vous propose du thé.
+
+Ce qu'elle raconte, dans le désordre : qu'il a commencé par dire qu'il avait mal au ventre et qu'il a
+continué à y aller trois jours · qu'il est rentré un soir sans pouvoir monter l'escalier · qu'au
+dispensaire on lui a dit que c'était une intoxication et qu'il fallait attendre · qu'il est mort le
+cinquième jour.
+
+Puis :
+
+**LA VEUVE** — *« On m'a dit que la chambre est à lui. Alors j'ai demandé où on va, nous. »*
+
+*(un temps)*
+
+*« On m'a dit qu'on verrait. C'était il y a dix jours. »*
+
+**PETRENKO** — *« Qu'est-ce qu'il mangeait ? »*
+
+**LA VEUVE** — *« À la maison. Le matin et le soir. Il n'aimait pas le réfectoire, il disait que la
+queue mangeait la moitié de la pause. Il emportait sa gamelle. C'est moi qui la préparais. »*
+
+**MJ** — Les deux autres visites donnent la même chose autrement. L'un des sept mangeait au réfectoire
+tous les jours. Un autre n'y allait jamais. Un troisième alternait.
+
+### C — le réfectoire *(ce qu'il coûte, pour ce qui est déjà écrit)*
+
+**MJ** — Le réfectoire B est à l'autre bout du quartier administratif. Quarante minutes de marche aller
+— Kassym vous fait passer par les planches, et il y a un camion embourbé qui bloque le passage, donc
+vous contournez.
+
+Sur place, c'est l'heure creuse. Un homme en tablier passe une serpillière entre les tables, les
+cuisines sont fermées jusqu'au soir, et il faut attendre vingt minutes que le responsable revienne.
+
+**LE RESPONSABLE** — *« Lebedev, oui. Il mangeait ici tous les midis, à la même table, avec les gens du
+bureau de contrôle. La camarade Ignatieva aussi. Blokhin ? Non, pas ici. Lui c'est le C, je crois, ou le
+D. Il n'y a que les cadres du bureau qui viennent ici. »*
+
+Il propose de vérifier sur ses listes de cartes, ce qui prendra encore un quart d'heure.
+
+**MJ** — *(Et c'est là, une fois, sans ironie et sans y revenir :)*
+
+Vous avez marché quarante minutes et attendu vingt pour qu'un homme en tablier vous confirme ce qui est
+écrit à la quatrième colonne du rapport que vous avez sous le bras depuis hier.
+
+## Le secteur 4
+
+**MJ** — Vingt minutes. Kassym vous y mène sans hésiter cette fois.
+
+Le secteur 4 est un bloc de bâtiments neufs, accolés, montés les uns contre les autres au fur et à
+mesure — la brique est encore claire et les joints n'ont pas noirci. Ça occupe l'équivalent de deux ou
+trois pâtés de maisons.
+
+Il y a deux grandes halles — un grand bâtiment industriel d'un seul volume, sans étages ni cloisons.
+Dans la première, on coule : il fait une chaleur qu'on sent de la porte, la lumière est orange, et le
+bruit est tel qu'on parle en criant. Dans la seconde, plus calme, des hommes travaillent sur des moules
+en sable alignés sur des tables.
+
+Entre les deux, des bâtiments plus bas : un local plein de tuyaux et de vannes, une chaufferie dont la
+porte reste ouverte, un quai où l'on charge, et un bureau vitré où trois personnes écrivent.
+
+**Il est quatre heures moins dix.** Le poste se termine à six heures. Il y a dans ce secteur, en ce
+moment, entre cent cinquante et deux cents personnes au travail.
+
+**MJ** — Un homme en veste de cuir traverse la cour avec une planchette à la main, vous voit, et change
+de direction pour venir vers vous. La cinquantaine, le visage rouge de la chaleur de la halle. Il a
+l'air plus inquiet qu'autre chose.
+
+**ZYKOV** — *« Camarades ? Vous cherchez quelqu'un ? »*
+
+**VORONIN** — *« Camarade, nous enquêtons sur les malades de ce secteur. »*
+
+**MJ** — Il baisse sa planchette.
+
+**ZYKOV** — *« Ah. »*
+
+C'est du soulagement, et il ne le cache pas.
+
+*« Parce que j'ai fait trois rapports, camarades. Trois. Le premier en avril. On m'a répondu que
+c'étaient des intoxications et que je devais surveiller ce que mes hommes achètent au marché. »*
+
+Il se présente — contremaître de la halle de moulage — et il parle vite, comme quelqu'un qui a préparé
+ça depuis longtemps.
+
+*« Sur mon équipe, j'en ai eu quatre. Quatre en six semaines. Deux sont revenus au bout d'une semaine,
+un est encore chez lui, et un n'est pas revenu du tout. »*
+
+*« Et ce n'est pas que chez moi. Le contremaître de la fonderie en a eu aussi, et le camarade Blokhin
+lui-même, qui est mort. Et des gens du bureau. »*
+
+Il montre le bâtiment vitré du menton.
+
+*« Une comptable. Un ingénieur. Des gens qui ne descendent même pas dans la halle. »*
+
+Il s'arrête.
+
+*« C'est ça que je ne comprends pas, camarade capitaine. Les miens travaillent à la chaleur et dans la
+poussière, d'accord, je peux comprendre qu'ils tombent. Mais ceux du bureau ? Ils sont assis toute la
+journée. Qu'est-ce qu'un homme de la halle et une comptable peuvent bien avoir en commun ? »*
+
+## Le poste de mesure
+
+**MJ** — Zykov vous indique la porte : un appentis accolé au local des tuyaux, une seule pièce, deux
+tables sous une fenêtre. Il y fait frais — c'est le seul endroit du secteur où on n'entend pas la halle.
+
+Deux hommes y travaillent. L'un relève des aiguilles sur un panneau de cadrans et recopie les chiffres
+dans un cahier, à heures fixes. L'autre, plus âgé, fait des additions. Sur le mur, des feuilles
+punaisées : des colonnes de chiffres, une par jour.
+
+**PETRENKO** — *« Qu'est-ce que vous mesurez ici, camarades ? »*
+
+**LE PLUS ÂGÉ** — *(il repose son crayon, et il répond avec le sérieux d'un homme qu'on interroge
+rarement sur son travail)* *« L'eau et la vapeur. La vapeur pour la halle, l'eau pour tout le reste.
+Débit, pression, consommation. Je relève quatre fois par jour, lui deux fois la nuit, et on reporte. »*
+
+Il montre le mur.
+
+*« Chaque feuille, c'est un jour. Chaque colonne, c'est une antenne — une branche du réseau. »*
+
+*(« Antenne » : une dérivation du réseau d'eau, une branche qui part du tuyau principal pour desservir un
+endroit précis.)*
+
+**MJ** — Krasnov· regarde les feuilles. Il y a cinq colonnes par feuille, et les chiffres sont stables
+d'un jour à l'autre, sauf une.
+
+**LE PLUS ÂGÉ** — *(il suit le regard)* *« Ah. Celle-là, oui. C'est l'antenne du couloir. Elle a baissé
+fin mars et elle est restée basse. »*
+
+Il hausse les épaules.
+
+*« J'ai signalé. On m'a dit qu'il n'y avait pas de fuite, donc pas de problème. Et c'est vrai : une
+baisse de débit sans fuite, ce n'est pas un problème. »*
+
+Il reprend son crayon.
+
+*« Ça veut juste dire que quelque chose freine dans le tuyau. »*
+
+**KRASNOFF** — *« Mais depuis, la pression est revenue ? »*
+
+**L'HOMME** — *« Non. Elle n'est jamais remontée. »*
+
+Il se lève, va au mur, décroche trois feuilles et les étale sur la table.
+
+*« Tenez. Vous voulez le jour ? Je l'ai. »*
+
+Il suit la colonne du doigt, feuille après feuille.
+
+*« Jusqu'au 25 mars, elle est à son chiffre normal. **Le 26, elle perd presque un cinquième.** Le 27,
+pareil. Et depuis, elle n'a plus bougé d'un pouce. »*
+
+*« Cinq semaines à la même valeur basse. Ce n'est pas une fuite — une fuite, ça s'aggrave ou ça se
+répare. Ce n'est pas une vanne mal ouverte, on a vérifié deux fois. »*
+
+Il range les feuilles en pile sans les remettre au mur.
+
+*« C'est un tuyau qui a rétréci. Quelque chose est dedans, et ça n'a pas bougé depuis cinq semaines. »*
+
+Il regarde Krasnov·, qui est manifestement le seul dans la pièce à qui ça parle.
+
+*« Si vous voulez savoir ce que c'est, il n'y a qu'un moyen : ouvrir la conduite. »*
+
+## Le couloir de liaison, et le robinet déposé
+
+**KRASNOFF** — *« Si vous pouvez ouvrir, ouvrez ! »*
+
+**MJ** — L'homme pose son crayon et met sa veste.
+
+*« Moi je ne peux pas, je mesure. Mais Vassili est à l'entretien, il a les clés et il a le temps à cette
+heure-ci. »*
+
+Il passe la tête par la porte, crie un nom vers le local des tuyaux, et il vous emmène.
+
+---
+
+**MJ** — Le couloir de liaison est un passage couvert d'une quarantaine de mètres qui relie la halle de
+fonderie à l'atelier de moulage. Sol de béton, murs de brique, une rangée de fenêtres hautes, et des
+tuyaux qui courent au plafond sur toute la longueur.
+
+Et il y a du monde. Pendant que vous attendez Vassili, vous voyez passer deux hommes avec un bac de
+sable, une femme avec des papiers qui vient du bureau vitré et qui va vers la halle, un contremaître, et
+trois ouvriers qui rentrent de leur pause.
+
+**C'est le seul passage entre les deux halles.** Pour aller d'un bout du secteur à l'autre, tout le monde
+passe par ici. Y compris les gens du bureau.
+
+À mi-couloir, contre le mur, un tuyau descend du plafond et se termine par un robinet de laiton au-dessus
+d'une petite vasque de ciment.
+
+Pendant que vous êtes là, deux personnes y boivent. La deuxième attend que la première ait fini.
+
+---
+
+**MJ** — Vassili arrive avec une caisse à outils. L'homme du poste de mesure lui explique en montrant le
+plafond, puis le robinet.
+
+**VASSILI** — *« C'est l'antenne, oui. Le robinet est au bout. Je coupe au-dessus et je dépose. Dix
+minutes. »*
+
+**MJ** — Il ferme une vanne trois mètres plus haut sur une échelette — une petite échelle fixée au mur —
+laisse couler ce qui reste, et attaque le raccord à la clé. Le robinet résiste, puis tourne.
+
+Il le dévisse complètement et le tient dans sa main.
+
+**MJ** — Il s'arrête de parler.
+
+Le filetage du robinet et tout l'intérieur du corps sont tapissés d'une substance épaisse, translucide,
+gélatineuse, d'un gris très pâle. Ça adhère au métal. Ça ne ressemble ni à du calcaire, ni à de la
+rouille, ni à de la boue.
+
+Et il y en a aussi dans le tuyau, en couronne, sur le pourtour — ce qui réduit le passage d'un bon
+cinquième.
+
+*(« Le robinet est déposé » : démonté et retiré de la conduite. Il n'est plus en service, et le tuyau est
+ouvert.)*
+
+## Ce que Krasnov· établit sur la substance, sans jet
+
+**MJ** — Vassili vous tend le robinet sans se faire prier : il est content que quelqu'un d'autre le
+tienne. Krasnov· l'examine à la fenêtre, puis il demande la lampe et regarde l'intérieur du tuyau
+sectionné.
+
+Ce n'est pas du calcaire : le calcaire est dur, blanc, et il se détache en écailles quand on le gratte à
+l'ongle. Ça, c'est souple — ça cède sous l'ongle et ça revient.
+
+Ce n'est pas de la rouille non plus : le laiton ne rouille pas, et la couche a la même épaisseur sur le
+laiton du robinet et sur l'acier du tuyau.
+
+**L'épaisseur est régulière sur tout le pourtour.** Ce n'est pas quelque chose qui est tombé dedans et
+qui s'est accumulé en bas : c'est quelque chose qui s'est **déposé partout en même temps, comme une
+peau**.
+
+La couche s'arrête net à l'endroit où Vassili a coupé. Au-delà, vers l'amont, elle continue — on la voit
+sur un bon mètre, aussi loin que la lampe porte.
+
+Et quand on gratte, la substance ne sent rien. Elle n'a pas d'odeur du tout.
+
+**MJ** — Vassili s'est reculé d'un pas. L'homme du poste de mesure, lui, regarde ses feuilles, puis le
+tuyau, puis les feuilles.
+
+**L'HOMME** — *« Un cinquième. C'est exactement ce que j'avais. »*
+
+## Le laboratoire — faire analyser la substance
+
+**MJ** — Il est six heures moins le quart. Le bureau de contrôle est à soixante mètres, de l'autre côté
+de la halle de moulage, et il est encore ouvert.
+
+Avant ça, il faut prélever. Vassili n'a rien pour ça ; l'homme du poste de mesure va chercher un bocal à
+la chaufferie — un bocal de verre à couvercle de fer-blanc, qui a contenu de la graisse et qu'on a mal
+lavé. Krasnov· racle l'intérieur du robinet au couteau de Vassili : la substance se détache en lambeaux
+souples, et il en remplit le fond du bocal sur deux doigts.
+
+Le robinet lui-même, Vassili le pose dans sa caisse à outils.
+
+**VASSILI** — *« Je le garde. Vous me direz si vous le voulez. »*
+
+---
+
+**MJ** — Vous poussez la porte. Il fait chaud là-dedans : il y a un poêle, et il tire bien.
+
+Deux longues tables de travail occupent le milieu de la pièce. Sur l'une, de la verrerie sèche à
+l'envers sur un torchon ; sur l'autre, une rangée de bouteilles dont les étiquettes ont été écrites à la
+main. Dans le coin près de la fenêtre, une balance est protégée par une cloche de verre, et quelqu'un a
+posé une casquette à côté.
+
+Deux hommes finissent leur journée. L'un rince des éprouvettes au-dessus d'un bac en les tenant par le
+fond. L'autre est assis et écrit.
+
+Celui qui écrit lève la tête. La cinquantaine, des lunettes, une blouse qui a été blanche.
+
+**LE CHIMISTE** — *« C'est pour quoi ? »*
+
+**MJ** — Quand Krasnov· pose le bocal sur la table et explique d'où ça vient, il le prend, l'incline vers
+la fenêtre, le fait tourner.
+
+**LE CHIMISTE** — *« Qu'est-ce que vous voulez que je vous dise ? Je fais du métal, camarade. Carbone,
+soufre, phosphore, silicium. Je vous dose un acier en quatre heures et je vous dis d'où vient le
+défaut. »*
+
+Il repose le bocal.
+
+*« Ça, ce n'est pas du métal. Je peux vous le brûler et vous dire ce qu'il en reste. Je peux chercher
+l'arsenic et le plomb, ça je sais faire. Au-delà, je ne saurai pas nommer ce que je vois. »*
+
+Un temps.
+
+*« Donnez-moi une demande écrite et deux jours. Je vous dirai ce que je peux. »*
+
+## Le soir du 4
+
+**MJ** — Il est six heures passées. Le secteur se vide : les hommes sortent par la porte du quai de
+chargement, par groupes, et il y a une file le long du mur de ceux qui attendent on ne sait quoi.
+
+Kassym vous attend dehors. Il n'a pas bougé de l'après-midi et il n'a rien demandé.
+
+Le trajet jusqu'au baraquement fait trente-cinq minutes. Il fait encore jour, mais la lumière est basse
+et le vent s'est levé.
+
+Au réfectoire, la carte vous fait passer par la porte de côté. Vous mangez à sept heures : de la soupe de
+chou, du pain, du poisson salé. Kassym mange avec vous — il ne refuse plus.
+
+Dans la salle commune, les hommes rentrés de la journée parlent de la mine. Ils disent six mètres
+aujourd'hui, et que ça va plus vite depuis qu'il y a du bois.
+
+**MJ** — Vous vous couchez vers huit heures et demie, et cette fois vous dormez.
+
+---
+
+# Jour 3 — le 5 mai
+
+## Le dispensaire au petit matin — deuxième passage
+
+**MJ** — Vous vous réveillez à cinq heures et demie avec le baraquement, et pour la première fois vous
+avez dormi neuf heures. Il fait froid et le ciel est dégagé — le premier matin clair depuis votre
+arrivée. Depuis la porte du baraquement, on voit le mont Magnitnaïa à l'est, et on distingue à l'œil nu
+les points qui bougent sur les gradins.
+
+Kassym est là à six heures, comme convenu. Il a dormi aussi ; ça se voit.
+
+**KASSYM** — *« Ils sont à vingt-deux mètres. Mon oncle dit qu'il y a entre quarante et soixante mètres à
+percer. »*
+
+Il le dit comme un relevé, pas comme une plainte.
+
+*(Son oncle est en bas. Il voulait dire : on lui a dit. **Ne pas relever.**)*
+
+---
+
+**MJ** — Trois minutes de marche dans le froid. Kassym ne parle pas.
+
+Le dispensaire à six heures et demie n'a rien à voir avec la veille. Le couloir est vide — on a sorti les
+brancards, et il ne reste que les traces : des marques au sol, une pile de linges contre un mur, l'odeur
+du désinfectant qu'on a repassé partout. Une infirmière balaie. Elle vous laisse entrer sans rien
+demander.
+
+Au fond, derrière la porte qui était fermée hier, il y a de la lumière.
+
+**MJ** — Nesteroff en sort au moment où vous arrivez. Il a un tablier de caoutchouc par-dessus sa chemise
+et il est en train de le dénouer. Ses avant-bras sont rouges — il vient de se laver, longuement.
+
+Il ne dit pas bonjour.
+
+**NESTEROFF** — *« Vous êtes en avance. »*
+
+Il va jusqu'au bureau, pousse la porte du pied, et s'assoit — **la première fois que vous le voyez
+assis**.
+
+*« Je l'ai ouvert. »*
+
+Il reste un moment sans rien dire, les mains à plat sur la table.
+
+*« J'ai dix-huit ans de métier et je n'ai jamais vu ça. »*
+
+*« Tout le tube digestif est noir. De l'œsophage jusqu'au bas. Pas abîmé, pas enflammé : **noir**, comme
+une viande qu'on aurait laissée trop longtemps. Les parois sont mortes sur toute la longueur. »*
+
+Il lève les yeux.
+
+*« Le reste du corps est normal. Le cœur, les poumons, le foie. Rien. »*
+
+Un temps.
+
+*« Et je n'ai rien trouvé dedans. Pas de résidu, pas de dépôt, rien dans l'estomac que de l'eau. Ce qui a
+fait ça est passé, et c'est parti. »*
+
+**VORONIN** — *« Est-ce que vous avez les cinq noms du registre, camarade ? »*
+
+**MJ** — Il sort de sa poche de poitrine un bout de papier plié en quatre, déchiré sur un bord, et il le
+pose sur la table sans le déplier.
+
+**NESTEROFF** — *« Cinq. »*
+
+*[Accessoire : un bout de papier déchiré, écrit debout, à l'encre, sans titre ni mise en page — à
+recopier à la main.]*
+
+```
+Vu le registre. 5 autres, même tableau.
+
+Krivine P.    chaufferie     14.IV   revenu 18.IV
+Soutyrine M.  chaufferie     21.IV   revenu 24.IV
+Lapine G.     manutention    23.IV
+Oussatchev    manutention    27.IV   revenu 30.IV
+(koulak, br. 9)              30.IV
+
+Les 3 revenus sont les mêmes douleurs, en pire.
+Les 2 autres je ne les ai pas revus. Partis ou morts, je ne sais pas.
+
+Même mal que les sept. Je le confirme.
+```
+
+**NESTEROFF** — *« Les trois qui sont revenus, je les ai réexaminés dans ma tête en relisant. C'est le
+même tableau. Première visite : douleurs, je donne quelque chose pour le ventre, je renvoie. Deuxième
+visite trois ou quatre jours après : ils ne gardent plus rien. »*
+
+*« Les deux autres ne sont jamais revenus. Je ne sais pas ce qu'ils sont devenus. Personne ne me prévient
+quand un ouvrier disparaît des listes. »*
+
+Il pose le doigt sur la dernière ligne.
+
+*« Et celui-là n'a pas de nom. C'est un koulak de la brigade d'entretien. On me l'a amené, je l'ai soigné,
+on l'a remmené. Dans mon registre il est écrit « koulak, brigade 9 », et c'est tout ce que j'ai. »*
+
+Un temps.
+
+*« Ça fait douze, camarade capitaine. Pas sept. »*
+
+---
+
+**NESTEROFF** — *« Ce que je leur ai donné, camarade, c'est ce qu'on donne contre un poison. C'est même
+la seule chose qu'on ait. »*
+
+Un temps.
+
+*« Je leur ai donné le bon remède sans le savoir, et ça ne les a pas sauvés. »*
+
+Il replie son tablier sur le dossier de la chaise.
+
+## La copie du rapport sur Zina Krylova
+
+**MJ** — Sur le rapport du Komsomol, il se lève : la pause est finie.
+
+**NESTEROFF** — *« Je l'ai. »*
+
+Il ouvre le casier du bas, en sort une chemise déjà préparée, posée sur le dessus de la pile.
+
+*« J'ai cherché à cinq heures, avant de me laver. Elle était où elle devait être, c'est moi qui ne savais
+plus. »*
+
+*[Accessoire : `out/autopsie-zina.pdf` — une page, format médical, en-tête du dispensaire et non de la
+milice.]*
+
+**MJ** — Ce que vous y lisez, en cinq constats : le froid et la neige ont empêché d'estimer l'heure de la
+mort · strangulation à la cordelette, quelques fibres retrouvées · la taille des marques évoque une corde
+de maintien de pantalon · des marques de lutte, elle s'est débattue · et le dernier, écrit avec la
+prudence d'un homme qui ne veut accuser personne :
+
+> *« Les marques aux poignets et la résistance constatée rendent difficilement compatible une
+> strangulation effectuée par un seul opérateur. »*
+
+**NESTEROFF** — *(il remet sa blouse et boutonne les poignets)* *« J'ai prévenu la section quand je l'ai
+écrit. On m'a dit qu'on passerait prendre l'exemplaire. »*
+
+*« Personne n'est venu. »*
+
+## Le corps sur la banquette
+
+**MJ** — Nesteroff sort dans le couloir. Vous le suivez vers la porte, et c'est en passant que vous le
+voyez.
+
+Sur une banquette à l'écart, près du rideau qui ferme le fond du couloir, il y a un corps sous un drap. Le
+drap ne le couvre pas entièrement — il a glissé, ou on l'a posé trop petit.
+
+Et ce qui dépasse n'est pas dans une position qu'un corps peut prendre. Un bras part en arrière depuis
+l'épaule selon un angle que l'articulation ne permet pas. La jambe visible est pliée de côté au niveau du
+genou. Le visage est découvert : la bouche et les yeux sont ouverts.
+
+**NESTEROFF** — *(il voit que vous vous êtes arrêtés)* *« Celui-là, on me l'a amené hier au soir. Piotr
+Karpenko. Koulak déporté, manutentionnaire aux entrepôts. On l'a trouvé au petit matin sur la berge, et on
+l'a vu partir pêcher la veille au soir. »*
+
+Il ne soulève pas le drap.
+
+*« Il n'y a pas d'autopsie prévue. C'est un koulak : on constate, on déclare, on enterre. Il part
+aujourd'hui ou demain. »*
+
+Un temps.
+
+*« Et je vais vous dire ce que je pense, puisque vous êtes là et que vous me l'avez demandé pour l'autre.
+Je ne sais pas ce qui plie un homme comme ça. »*
+
+**KRASNOFF** — *(à Voronin)* *« Camarade capitaine, devrions-nous demander l'autopsie de cet homme ? »*
+
+**VORONIN** — *« Qu'en pensez-vous, camarade ? »*
+
+**KRASNOFF** — *(en regardant Nesteroff)* *« Je dirais oui. »*
+
+**NESTEROFF** — *« Écrivez-la. »*
+
+**MJ** — Il s'appuie au mur du couloir pendant que Voronin· écrit, et il regarde le corps sous le drap.
+
+*« Ce soir, alors. Après le couloir. »*
+
+Il prend la feuille, la plie, et la met dans sa poche de blouse avec l'autre.
+
+*« Ça fera deux nuits, camarade capitaine. Je dis ça pour que vous le sachiez, pas pour que vous changiez
+d'avis. Demain matin, même heure. »*
+
+## Le topo de Petrenko
+
+**MJ** — Dehors, sur les marches. Petrenko sort son carnet et récapitule pendant que vous marchez.
+
+**PETRENKO** — *« **Les déraillements.** On sait comment : des boulons desserrés, un moyeu limé, un axe
+scié. On sait quand : la nuit, dans un secteur vide de six heures du soir à cinq heures du matin. On sait
+qui, à trois près : les trois femmes du secteur. Et on sait **quand ça recommencera** — cette nuit, pour
+le convoi de demain matin. »*
+
+*« **L'empoisonnement.** Douze malades, pas sept. Le robinet est déposé, donc c'est fini. Ce qu'il y avait
+dedans, personne ne sait le nommer, et l'analyse tombe le 7. »*
+
+*« **Le noyé du service du Directeur.** Le médecin n'a pas écrit ce que la police lui fait dire. Le corps
+est enterré. On n'a interrogé personne. »*
+
+*« **La jeune femme du Komsomol.** Une page dit qu'il fallait être deux pour l'étrangler. Il y a un homme
+seul en prison pour ça, et il part au camp le 9. »*
+
+*« **Le pêcheur** — depuis ce matin. Autopsie ce soir. »*
+
+Il referme le carnet.
+
+*« Et nous n'avons pas ouvert : la machine qui a explosé avec ses deux ingénieurs au bloc 27, l'urbaniste
+disparu, et les archives pour lesquelles nous avons une signature depuis avant-hier. »*
+
+## Le bloc 27 — les ingénieurs, puis Maxim
+
+**MJ** — Huit minutes de marche. Kassym s'arrête à cent mètres du bâtiment.
+
+**KASSYM** — *« Je vous attends ici, camarades. Moi je n'entre pas là-dedans. »*
+
+Il ne dit pas pourquoi, et il ne faut pas lui demander.
+
+**MJ** — Le bloc 27 est un bâtiment bas, en brique, avec des fenêtres trop petites et placées trop haut.
+Un garde lit vos papiers trois fois — pas par méfiance, par application. Dedans, ça sent l'urine froide et
+le désinfectant par-dessus. On vous fait attendre debout dans un couloir, sans qu'on vous dise pourquoi,
+pendant un quart d'heure. Un homme passe avec un seau. Une porte claque deux fois quelque part.
+
+Puis on vous installe dans une pièce avec une table et trois chaises, et on amène les deux ingénieurs
+ensemble.
+
+**MJ** — **Dmitri Sorokin** et **Ivan Malysheff**, quarante et cinquante ans. Ils ne sont pas marqués —
+les gardes ne touchent pas les cadres — mais ils n'ont pas été rasés depuis trois semaines et ça se voit.
+Ils s'assoient et ils attendent qu'on parle. Quand on leur demande ce qui s'est passé, ils répondent
+**comme des techniciens**, calmement, en se relayant.
+
+*« Quelque chose est entré dans le réseau de canalisations et a été emporté par le courant jusqu'à la
+machine. »*
+
+*« À un endroit, les tuyaux font un coude. Ça s'est arrêté là et ça a formé un bouchon. La pression est
+montée derrière, la température avec, et la pièce a lâché. »*
+
+**PETRENKO** — *« C'était quoi ? »*
+
+**SOROKIN** — *« Du limon aggloméré autour d'une branche, probablement. Ou un déchet. Le fleuve sert de
+décharge en amont, on y jette de tout. »*
+
+**MALYSHEFF** — *« Sauf que les grilles sont en place. On est allés vérifier le lendemain, avant qu'on
+nous arrête. Elles sont en place et elles sont saines. »*
+
+Un silence.
+
+**SOROKIN** — *« C'est le seul point de notre explication qui ne tient pas, camarade. Nous le savons. Et
+nous n'avons pas d'autre explication. »*
+
+Il hausse les épaules, sans amertume.
+
+*« Personne n'est venu nous écouter. On nous a dit que c'était réglé. »*
+
+---
+
+**KRASNOFF** — *« Montrons-leur les résidus du robinet. »*
+
+**MJ** — Krasnov· décrit : une couche souple, translucide, gris très pâle, d'épaisseur régulière sur tout
+le pourtour du tuyau comme du robinet, qui cède sous l'ongle et revient, qui adhère au laiton comme à
+l'acier, et qui n'a aucune odeur.
+
+Sorokin écoute sans rien dire. Malysheff se penche en avant au milieu de la description.
+
+**MALYSHEFF** — *« Sur quelle longueur ? »*
+
+**MJ** — Quand on lui répond — au moins un mètre en amont, aussi loin que la lampe portait — il regarde
+Sorokin. Sorokin regarde la table.
+
+**SOROKIN** — *« Les grilles. »*
+
+**MALYSHEFF** — *« Les grilles, oui. »*
+
+Il se tourne vers vous, et il parle vite maintenant.
+
+*« Camarade, notre explication avait un trou et c'était celui-là : pour faire un bouchon dans un coude, il
+faut que quelque chose d'assez gros soit entré dans le réseau. Et les grilles l'auraient arrêté. »*
+
+*« Mais si ça entre **en suspension**, dispersé dans l'eau, ça passe la grille sans difficulté. Ça
+traverse, ça circule, et ça se dépose ensuite sur les parois — partout, à la même épaisseur. C'est ce que
+vous décrivez. »*
+
+*« Et là où le tuyau fait un coude et où le courant ralentit, ça s'accumule plus vite qu'ailleurs. »*
+
+**SOROKIN** — *« Jusqu'à fermer le passage. »*
+
+Un silence.
+
+**SOROKIN** — *« Qu'est-ce que c'est, camarade ? »*
+
+**MJ** — Et c'est une vraie question. Ils n'ont aucune idée de la réponse, et ils ne font pas semblant.
+
+---
+
+**MJ** — Sorokin pose les mains à plat sur la table, et il parle sans élever la voix.
+
+**SOROKIN** — *« Camarade capitaine. Je vais vous dire une chose, une fois, et ensuite je ne vous en
+parlerai plus. On nous reproche d'avoir négligé la surveillance du réseau. Si ce qui a bouché cette
+conduite est entré par l'eau, en suspension, invisible à l'œil et incapable d'être arrêté par une grille —
+alors il n'y a pas eu de négligence. On ne surveille pas ce qu'on ne peut pas voir. »*
+
+*« Les grilles étaient en place. Elles sont encore en place. N'importe qui peut aller le vérifier. »*
+
+**MALYSHEFF** — *« Nous avons demandé à y être conduits. Sous escorte, menottés, comme on voudra. On nous
+a répondu que l'affaire était instruite. »*
+
+**SOROKIN** — *« C'est tout. »*
+
+Il retire ses mains de la table.
+
+*« Nous attendons le jugement. Négligence ayant entraîné un arrêt de production : ça fait quelques années.
+Nous le savons tous les deux. »*
+
+**MJ** — Et il ne le redira plus.
+
+---
+
+**MJ** — Un garde ouvre la porte : l'entretien est fini, et personne ne vous avait dit qu'il était limité.
+
+Dans le couloir, en sortant, vous passez devant une autre porte ouverte. À l'intérieur, un homme jeune est
+assis par terre contre le mur, les genoux remontés. Deux gardes discutent à trois pas de lui, et l'un dit
+quelque chose qui fait rire l'autre.
+
+Sur la porte, une ardoise : un nom à la craie. **KAZAKOFF, M.**
+
+**GUSEV·** — *« Attendez, camarade. Ce Kazakoff, c'est celui du meurtre au Komsomol ? Interrogeons-le
+pendant que nous sommes là. »*
+
+**MJ** — Le garde hausse les épaules et ouvre la porte en grand.
+
+*« Celui-là ? Il est à vous. »*
+
+Et à son collègue, en s'éloignant : *« Il va demander sa mère. »*
+
+**MJ** — Maxim Kazakoff a dans les vingt-cinq ans. Il se lève quand vous entrez et il reste debout, les
+bras le long du corps, contre le mur du fond. Il a une croûte à l'arcade et le poignet gauche serré dans
+l'autre main. Il regarde la porte restée ouverte, puis vous.
+
+**MAXIM** — *« Ils ont dit que je sors pas. »*
+
+**MJ** — Quand on lui demande s'il a tué Zina Krylova :
+
+**MAXIM** — *« Non. »*
+
+Il le dit tout de suite, sans s'énerver, comme on répond à une question qu'on a déjà entendue cent fois.
+
+Quand on lui demande pourquoi il a signé :
+
+*« L'homme a dit que je signe et après je rentre. J'ai signé. »*
+
+Un temps.
+
+*« Je suis pas rentré. »*
+
+**MJ** — Quand on lui demande où il était ce soir-là, il ne sait pas quel soir on lui parle. Quand on le
+lui explique, il ne sait pas. Il dit qu'il était à sa chambre, puis qu'il était dehors, puis qu'il ne sait
+plus. **Il ne ment pas : il n'a aucun moyen de dater quoi que ce soit.**
+
+Sur la photographie et la mèche de cheveux trouvées chez lui :
+
+*« C'est à moi. Elle m'a donné la photo. Les autres ils rigolaient et elle elle rigolait pas. »*
+
+Il regarde ses mains.
+
+*« Elle était gentille avec moi. »*
+
+**MJ** — Ça dure un quart d'heure et vous n'obtenez rien d'autre. En sortant, il demande une chose, une
+seule, et ce n'est pas à propos du meurtre.
+
+**MAXIM** — *« Vous pouvez dire qu'on me rende ma veste ? »*
+
+**VORONIN** — *(aux gardes)* *« Où est sa veste, camarades ? Allez la chercher et rendez-la-lui. »*
+
+**MJ** — Le garde écoute l'ordre, regarde Voronin·, et va chercher la veste sans un mot. Il la rapporte au
+bout de deux minutes. Maxim la prend, l'enfile, et il remonte les épaules dedans.
+
+Il ne dit pas merci. Il ne sait pas qu'il faut.
+
+## Le site de l'explosion
+
+**MJ** — Vous mangez au réfectoire du secteur, et vous repartez en début d'après-midi. Dix minutes de
+marche. Kassym vous mène jusqu'à une halle ouverte sur un côté, où une chaîne est à l'arrêt et où il n'y a
+presque personne — deux hommes qui démontent quelque chose, et c'est tout.
+
+**Et on voit ce qui s'est passé avant qu'on vous l'explique.**
+
+Un gros tuyau, d'un bon mètre de diamètre, court le long du mur à hauteur d'épaule. Sur deux mètres, il
+est ouvert — pas percé : **ouvert**, les bords du métal retournés vers l'extérieur comme une boîte de
+conserve qu'on aurait déchirée de l'intérieur.
+
+Autour, tout a été nettoyé et réparé. Le sol est propre, les supports ont été remplacés, il y a de la
+peinture fraîche sur deux brides. Mais la chaîne ne tourne pas.
+
+**L'OUVRIER** — *(il vous voit et s'approche en s'essuyant les mains)* *« Il manque des pièces. On a tout
+remis en état en six jours et on attend depuis dix-sept. Elles viennent de Leningrad. »*
+
+Il montre le tuyau éventré.
+
+*« Vous voulez voir ? Tout le monde veut voir. »*
+
+**VORONIN** — *« Montrez-nous. »*
+
+**MJ** — Il vous fait monter sur un échafaudage de deux planches le long du tuyau, pour qu'on voie
+l'intérieur. **Le métal est déchiré de l'intérieur vers l'extérieur.** Pas d'entaille, pas d'amorce de
+coupure : la paroi a cédé sur une ligne et s'est retournée. Ce qui était dedans est sorti d'un coup.
+
+*« Soixante atmosphères, camarade. On a retrouvé un morceau de tôle à vingt mètres, planté dans le mur du
+fond. »*
+
+Il montre le mur, où il y a effectivement une réparation en brique neuve.
+
+*« Il y avait quatre hommes dans la halle. Personne n'a été touché, c'est un hasard. »*
+
+**MJ** — Il descend et vous emmène trente mètres en amont, où le tuyau sort du sol.
+
+*« Les grilles sont là. »*
+
+Il dévisse une plaque et vous montre. Deux grilles l'une derrière l'autre, à mailles d'un centimètre,
+**intactes, en place, propres**.
+
+*« Elles sont bonnes. Elles l'étaient avant, elles le sont après. On les a sorties devant le camarade
+Pavlenko. Les ingénieurs disaient qu'une branche était passée. Par là, camarade, il ne passe pas un
+doigt. »*
+
+Puis, sans qu'on lui demande :
+
+*« Et il y a eu les bruits. Quelques secondes avant que ça pète. Un sifflement — mais pas un sifflement de
+vapeur, on connaît. Très aigu, et qui montait et descendait. »*
+
+Il cherche ses mots.
+
+*« Comme une bête qui crie. Un cochon qu'on tue, mais en plus haut. On nous a dit que c'était le métal qui
+travaillait. »*
+
+Il hausse les épaules : il n'y croit pas, et il n'a rien d'autre à proposer.
+
+**MJ** — La halle a été nettoyée après l'accident : le sol, les machines, les supports. **Le haut, non.**
+Les poutres, les conduites qui passent au plafond, les dessus de coffrets électriques — personne n'y est
+monté.
+
+**KRASNOFF** — *« Je monte inspecter les poutres et les conduites. »*
+
+**MJ** — L'ouvrier vous trouve une échelle et la tient.
+
+Sur le dessus des poutres, du côté qui fait face au tuyau, il y a des éclaboussures. On ne les voit pas
+d'en bas : elles sont sur la face supérieure, et le plafond est sombre.
+
+Elles sont sèches. **Grises, mates, craquelées, et elles s'effritent quand on les gratte** — ça tombe en
+poussière, comme de la peinture qui pèle. Il y en a aussi sur le dessus d'un coffret électrique et sur une
+conduite qui passe au-dessus du tuyau éventré, toujours du côté exposé. **Et il y en a beaucoup** : la
+projection est allée dans toutes les directions depuis le point de rupture.
+
+**MJ** — Krasnov· en gratte un peu dans sa main. C'est de la poussière, et ça ne ressemble plus à rien.
+Mais **la forme des éclaboussures est lisible** : ce sont des traînées, projetées en étoile, et elles ont
+séché là où elles sont tombées.
+
+**Ce qui est parti de ce tuyau était liquide, ou gélatineux. Pas solide.**
+
+*(Et ce qui reste, dix-sept jours après, est une poudre grise qui s'effrite — exactement ce que le chimiste
+trouvera au fond de son bocal après deux jours.)*
+
+**L'OUVRIER** — *(en bas, il lève la tête)* *« Qu'est-ce qu'il y a là-haut, camarade ? »*
+
+**MJ** — Puis, quand on le lui dit :
+
+**L'OUVRIER** — *« Ah ça. Oui, il y en avait partout. »*
+
+Il le dit sans y attacher d'importance.
+
+*« Quand on a dégagé, le premier jour, il y en avait sur tout le sol et sur les carters. Une saleté grise,
+molle, qui collait. Ça ne partait pas à l'eau froide — il a fallu gratter, et on a fini à la brosse et au
+pétrole. On a mis deux jours rien que pour ça. »*
+
+**KRASNOFF** — *« Et vous en avez pensé quoi ? »*
+
+**L'OUVRIER** — *« Du limon. De la crasse de tuyau. L'eau du fleuve n'est pas toujours bien propre,
+camarade — on prend ce qui vient. »*
+
+Il lève à nouveau la tête vers les poutres, et là il s'interrompt.
+
+*« Mais en haut, non. Personne n'est monté en haut. On a nettoyé ce qu'on voyait. »*
+
+Un temps.
+
+*« Et ce qu'on a gratté, on l'a mis dans des seaux et on l'a vidé dehors, dans la fosse. Il y a dix-sept
+jours. Il ne doit plus rien y avoir. »*
+
+## Fin de journée — préparer la nuit
+
+**MJ** — Vous arrivez au secteur transport au moment où il se vide. Les derniers wagonnets rentrent au
+hangar et Udovenko les compte en les faisant entrer. La cabane est encore éclairée. Faddei est dedans,
+seul, et il range des papiers dans une caisse.
+
+Il lève les yeux et il comprend avant qu'on parle.
+
+**FADDEI** — *« C'est pour cette nuit. »*
+
+Il repose ce qu'il a en main.
+
+*« Le convoi part à six heures demain matin. Trois cent vingt tonnes, et c'est le 238. Les wagonnets sont
+rentrés, ils sont dans le hangar, et Udovenko va mettre la barre dans dix minutes. Après ça, il n'y a plus
+personne ici jusqu'à cinq heures. »*
+
+Il attend.
+
+*« Dites-moi ce que vous voulez que je fasse. »*
+
+**VORONIN** — *« Ne faites rien, camarade. Nous nous posterons cette nuit. Nous sommes d'accord que vous
+n'avez rien dit à personne ? »*
+
+**FADDEI** — *« Rien à personne. Mais je vais vous dire ce que je n'ai pas pu cacher, camarade capitaine,
+parce que c'est vous qui l'avez fait. »*
+
+Il compte sur ses doigts, sans reproche — il constate.
+
+*« Avant-hier, vous avez interrogé Moskalev, Udovenko et Vasyukova dans cette cabane, et vous avez fait
+sortir Vasyukova. Ce matin, j'ai fait venir Shcherbakov et Bondarenko en arrêtant un déchargement. Hier
+soir, vous êtes allés voir Kazakova à son bureau et vous lui avez demandé où elle était le 27. »*
+
+Il ouvre les mains.
+
+*« Il y a neuf personnes dans ce secteur. Les neuf savent que Moscou est là et que Moscou pose des
+questions sur les déraillements. Ça, ce n'est pas moi qui l'ai dit. »*
+
+Un temps.
+
+*« Ce que personne ne sait, c'est le 238. »*
+
+**MJ** — Dehors, Udovenko met la barre du hangar. On l'entend du dedans.
+
+**FADDEI** — *« Je ferme et je rentre, comme tous les soirs. Si quelqu'un me voit faire autrement, il se
+demandera pourquoi. Demain à cinq heures, je serai là. S'il s'est passé quelque chose cette nuit, vous me
+trouverez ici. »*
+
+---
+
+# La nuit du 5 au 6 — la veille
+
+**Le dispositif retenu à la table** : Voronin et Petrenko derrière la pile de traverses, à vingt-cinq
+mètres de la porte · Krasnoff et Gusev contre le mur de l'écurie, côté chemin, à cent mètres. Installation
+à la nuit tombée, relais par paires, deux heures chacun. Pas de sifflet — Voronin l'a refusé : un sifflet
+dans un secteur vide à trois heures du matin s'entend jusqu'aux baraquements.
+
+**Trois heures passées.** Larissa Kazakova monte le chemin de la ville, passe devant l'écurie à trois
+mètres de Krasnoff — qui la reconnaît —, longe le dépôt, passe à une dizaine de mètres des traverses, et
+marche droit à la porte du hangar. Elle lève la barre, la pose contre le mur, tire le panneau de quarante
+centimètres et entre. **Elle laisse la porte entrouverte, et aucune lumière ne s'allume.**
+
+Voronin et Petrenko traversent les vingt-cinq mètres. De l'intérieur sort un raclement de métal sur métal,
+court, répété, qui reprend toutes les trois ou quatre secondes. Ils entrent, avancent à l'oreille entre
+deux rangées où l'on ne passe pas de front, et à six mètres Petrenko gratte une allumette.
+
+Elle est accroupie contre une roue, une scie à métaux dans la main droite, les avant-bras noirs jusqu'au
+coude. **Elle se lève et elle part en courant vers le fond** — et le fond du hangar est le fond : les
+caisses y montent jusqu'au plafond et la seule porte est derrière eux.
+
+**LARISSA** — *« Il me fallait encore une nuit. »*
+
+**MJ** — Faddei, réveillé chez lui, sort le wagonnet du service en cinq minutes : une craie, une croix sur
+le flanc, le numéro recopié sur le tableau de service, et deux coins de bois sous les roues pour que
+personne ne l'attelle par habitude. Il garde l'essieu et la scie, qu'il met dans la caisse où dorment déjà
+le moyeu, le harnachement et le rail.
+
+Puis il se tourne vers elle.
+
+**FADDEI** — *« Tu as travaillé pour moi pendant un an. »*
+
+**LARISSA** — *« Oui. »*
+
+**FADDEI** — *« Pourquoi mes wagonnets ? »*
+
+**LARISSA** — *« Parce que je sais où ils vont. »*
+
+**MJ** — Il ne répond rien. Il reprend sa lanterne et il sort, et vous l'entendez marcher jusqu'au dépôt,
+où il allume une lampe qui restera allumée jusqu'au jour.
+
+**MJ** — Quarante minutes de marche jusqu'au poste de la milice. Elle marche entre vous sans qu'on ait
+besoin de la tenir. À un moment elle demande si elle peut remettre son fichu correctement, et elle le
+refait en marchant.
+
+Au poste, un agent de permanence très jeune dort sur une chaise et se réveille en sursaut. Il lit vos
+papiers trois fois. Il ne sait pas quoi faire d'une femme arrêtée par des gens de Moscou à cinq heures
+moins le quart, et il le dit avec les mots de quelqu'un qui a peur de se tromper.
+
+**L'AGENT** — *« Le camarade Pavlenko arrive à huit heures. »*
+
+Il la met dans une pièce au fond, avec un banc et une porte qui ferme. Il vous demande votre nom à chacun,
+l'écrit, et il note les faits qu'on lui relate.
+
+---
+
+# Jour 4 — le 6 mai
+
+## Deux heures de repos
+
+**MJ** — Vous rentrez au baraquement à six heures et quart. Il y fait le même froid que dehors et la salle
+commune est vide : tout le monde est parti au travail. Vous vous allongez tout habillés.
+
+À huit heures, Kassym est assis sur le banc devant la porte. Il attend depuis un moment et il ne vous a pas
+réveillés.
+
+## Les archives — le registre d'entrée
+
+**MJ** — L'accréditation signée par Pavlenko tient : on vous ouvre dans la matinée, sans attente.
+
+C'est une pièce aveugle au sous-sol, une table, quatre chaises, une ampoule et un radiateur qui ne chauffe
+pas. Les dossiers sont en rayonnages derrière une cloison, et vous n'y avez pas accès : c'est l'archiviste
+qui va les chercher. Un homme d'une soixantaine d'années, en blouse grise.
+
+**L'ARCHIVISTE** — *« Quelle affaire ? »*
+
+**VORONIN** — *« Qu'est-ce qui existe ? »*
+
+**L'ARCHIVISTE** — *« Il y a un registre d'entrée. Vous pouvez le consulter. »*
+
+**MJ** — Il revient avec un grand livre relié : une ligne par affaire déposée, la date, le numéro,
+l'intitulé en trois mots, le nom de l'agent instructeur, et une colonne *suite donnée* où il est écrit
+*classée* ou rien du tout. Pour les douze derniers mois, il y a entre cent vingt et cent cinquante lignes.
+
+**MJ** — **Test de Torche pour dépouiller le registre** — à Désavantage ce matin pour tout le monde, sauf
+Petrenko dont *Méticuleux* l'annule. Il lui faut une heure, et il sort deux lignes.
+
+Du 14 mars : **disparition de matériel, zone de déchargement ouest**, instructeur O. Belousoff, *classée*.
+Du 2 avril : **homicide, quartier du Komsomol**, instructeur Vinogradoff, *classée*. Victime : Z. Krylova.
+
+**MJ** — Vous avez le rapport d'autopsie de Zina Krylova dans votre chemise depuis hier matin.
+
+## Le dossier des disparitions, et la page qui manque
+
+**MJ** — L'archiviste revient avec une chemise mince. Référence `1932-03/ENT`, deux feuillets, une liasse
+de plaintes agrafée derrière, et un bordereau de classement signé par Pavlenko. L'agent instructeur est
+**O. Belousoff**, la superviseure **Y. Nikitina**. Ouvert le 14 mars, classé le 28.
+
+Cinq plaintes, du 3 janvier au 12 mars, déposées par trois personnes seulement — Petrov, Gordeeva,
+Savchenko. Quatorze courroies, trois bobines de câble, dix-huit bidons d'huile. L'instructeur a fait son
+travail : il a recoupé les dates avec les arrivées de convois, et il note que les écarts apparaissent
+toujours dans les quarante-huit heures, toujours sur des consommables, toujours sur trois entrepôts des
+seize, tous au quai ouest.
+
+À la fin, la liste des personnes entendues se termine ainsi :
+
+> *« S. Orloff, tenancier — gare de Magnitogorsk — »*
+
+**MJ** — La phrase n'est pas finie, et la section V enchaîne au-dessous : décision de clôture, signée
+Pavlenko, qui s'arrête sur *« L'enquête est close à compter de ce jour. »*
+
+Et dans la marge, de la main d'Igor : *« Belousoff — voir avec Nikitina pour réaffectation. »*
+
+**VORONIN** — *« Qui a consulté ce dossier depuis qu'il est chez vous ? »*
+
+**MJ** — Il retourne derrière sa cloison et revient avec un cahier de communication, où chaque sortie de
+dossier est portée à la main avec le nom et la date.
+
+**L'ARCHIVISTE** — *« Personne. Vous êtes les premiers. »*
+
+**VORONIN** — *« Et quand il vous est arrivé, vous comptez les feuilles ? »*
+
+**L'ARCHIVISTE** — *« Je porte la cote, la date et le nombre de pièces annoncé par le déposant. Je ne
+compte pas les feuilles. »*
+
+**MJ** — Il le dit sans se troubler, parce que c'est la procédure et qu'il l'applique depuis quatorze ans.
+
+**Donc : le dossier n'a pas été touché depuis son dépôt. Ce qui manque manquait déjà en arrivant ici.**
+
+## Chez Pavlenko
+
+**MJ** — Son bureau, porte ouverte comme toujours, et il parle assez fort pour que la salle commune
+entende. Quand vous entrez, il se lève.
+
+**IGOR** — *« Alors c'est vrai. »*
+
+Il a été prévenu par son agent de permanence à huit heures. Il fait le tour de son bureau et il vous serre
+la main à tous les deux.
+
+*« Une femme. Du bureau. »* — *il secoue la tête* — *« Et nous, on cherchait du côté des conducteurs. »*
+
+**MJ** — Il dit *on*. Personne de sa section n'a travaillé sur ce dossier.
+
+**IGOR** — *« Elle a signé ? »*
+
+**VORONIN** — *« Elle a reconnu les quatre incidents. »*
+
+**IGOR** — *« Parfait. Parfait. Alors c'est un élément contre-révolutionnaire isolé, et ça ira vite. »*
+
+**VORONIN** — *« Vous vantez les mérites de votre bureau, mais nous avons dû faire le travail à votre
+place. Maintenant, dites-moi sur quels dossiers vous êtes. »*
+
+**MJ** — Il encaisse sans rien dire pendant deux secondes. Puis il sourit, et c'est un sourire qui monte
+jusqu'aux yeux, ce qui est pire.
+
+**IGOR** — *« Vous avez raison, camarade capitaine. Vous avez entièrement raison. C'est ce que j'écrirai :
+la commission de Moscou a obtenu en trois jours ce que ma section n'a pas obtenu en un mois. »*
+
+*« Vous voulez que je vous dise sur quoi nous sommes ? Deux agents sur la disparition, depuis onze jours.
+Un troisième que j'ai dû envoyer aux mines. Et moi. Nous sommes quatre, camarade, pour cent quatre-vingt
+mille personnes et un chantier qui tue trois hommes par semaine. »*
+
+**MJ** — Il dit ça sans élever la voix, assis, les mains à plat sur le bureau. **Et c'est vrai.**
+
+**VORONIN** — *« Nous avons vu le camarade Nesteroff au dispensaire. Il possède des documents que
+personne n'est jamais venu chercher. »*
+
+**MJ** — Il se redresse.
+
+**IGOR** — *« Quels documents ? »*
+
+**MJ** — *(à Gusev, sans jet)* Cette fois il a répondu trop vite, et il n'a pas déplacé d'encrier.
+
+**VORONIN** — *« Pour les archives, nous nous en occupons nous-mêmes. »*
+
+**IGOR** — *« Comme vous voudrez. »*
+
+**MJ** — Il vous raccompagne, et sur le pas de la porte, du ton le plus léger qu'il sait faire :
+
+**IGOR** — *« Nesteroff est un homme difficile. Il a eu des problèmes avec la direction du complexe l'an
+dernier. Je dis ça pour vous, pas pour lui. »*
+
+## Yelena Nikitina, dans la cour
+
+**MJ** — Dans la salle commune, au bureau du fond près de la fenêtre, une femme d'une trentaine d'années
+écrit. Elle porte l'uniforme correctement, ce qui n'est pas le cas des deux agents présents.
+
+**VORONIN** — *« Nous cherchons la camarade Nikitina. »*
+
+**MJ** — Un des agents désigne le fond de la salle du menton sans lever la tête. La voix d'Igor, dans son
+bureau, s'arrête une seconde puis reprend. Elle a entendu son nom : elle repose son stylo et se lève avant
+que vous soyez arrivés.
+
+**VORONIN** — *« Vous avez supervisé le dossier des disparitions de matériel. »*
+
+**YELENA** — *« Oui. Mars dernier. »*
+
+**VORONIN** — *« Pourquoi a-t-il été classé ? »*
+
+**YELENA** — *« Les éléments réunis ne permettaient pas d'établir un lien entre les faits. Le dossier avait
+été monté avec soin, mais il ne concluait pas. »*
+
+**MJ** — C'est exactement ce que dit la décision de clôture, dans les mêmes termes.
+
+Derrière vous, la porte du bureau d'Igor s'ouvre en grand.
+
+**IGOR** — *« Ah, vous avez trouvé la camarade Nikitina. »*
+
+**MJ** — Il traverse la salle et vient se placer à côté d'elle — pas à côté de vous, **à côté d'elle** — et
+il enchaîne sans qu'on l'ait sollicité.
+
+**IGOR** — *« C'est un dossier que j'ai suivi personnellement. Trois responsables d'entrepôts qui comptent
+mal, camarades. Ça arrive plus souvent qu'on ne croit. »*
+
+**MJ** — Yelena n'a pas bougé. Elle regarde devant elle.
+
+**VORONIN** — *« Camarade Nikitina, prenez votre manteau. Nous allons marcher. »*
+
+**MJ** — Un silence d'une seconde et demie dans la salle commune. Les deux agents ne lèvent pas la tête, ce
+qui est une façon d'écouter.
+
+**IGOR** — *« Bien sûr. Bien sûr. »* — *puis, un ton plus haut, à la cantonade* — *« La camarade Nikitina
+est à votre entière disposition. Comme nous tous. »*
+
+---
+
+**MJ** — Dehors, la cour du baraquement de la police : de la boue gelée en surface qui cède dessous, les
+barbelés, un mirador de bois où personne ne monte jamais.
+
+Elle marche à côté de vous, les mains dans les poches, et elle attend. Elle ne pose aucune question, elle
+ne cherche pas à savoir ce que vous voulez, elle ne remplit pas le silence.
+
+**VORONIN** — *« Maintenant que nous sommes entre nous, pouvez-vous nous dire comment s'est passé ce
+dossier, et pourquoi Belousoff a été muté ? Et faites attention à ce que vous allez nous dire : les gens
+qui nous envoient ont besoin de vérité, et ils ne plaisantent pas. Mais ça, vous le savez. »*
+
+**MJ** — Elle continue de marcher pendant que vous parlez, et elle ne tourne pas la tête vers le bâtiment
+une seule fois.
+
+**YELENA** — *« Je le sais, camarade capitaine. »*
+
+Un temps de trois pas.
+
+*« Voilà le déroulement. Cinq plaintes sont arrivées entre janvier et mars, de trois responsables
+d'entrepôts. L'agent Belousoff a demandé à les regrouper plutôt qu'à les traiter séparément. J'ai donné
+mon aval le vingt et un mars. Il a rendu son dossier. Le chef de section l'a examiné et l'a classé le
+vingt-huit, au motif que les éléments ne permettaient pas d'établir un lien. »*
+
+*« La réaffectation de l'agent Belousoff a pris effet le premier avril, dans le cadre du rééquilibrage
+annuel des effectifs. Le rééquilibrage a lieu tous les ans à la même période. Vous pouvez le vérifier :
+les ordres de mouvement sont au service du personnel, et il y en a onze cette année, dans toute la section
+et dans les services voisins. »*
+
+**MJ** — Elle a donné les six dates sans en chercher une seule. Elle n'a pas hésité, elle ne s'est pas
+reprise, elle n'a pas cherché votre regard pour voir si ça passait.
+
+**YELENA** — *« Vous me demandez de faire attention à ce que je dis. Je vous ai donné des faits qui sont
+tous écrits quelque part, et vous pouvez les contrôler tous. Je ne vois pas ce que je pourrais ajouter qui
+le soit aussi. »*
+
+**MJ** — Vous avez fait le tour de la cour. Elle s'arrête à une dizaine de mètres de la porte, pas
+davantage, et elle attend.
+
+**YELENA** — *« L'agent Belousoff est à la surveillance des mines. Si vous voulez savoir ce qu'il pensait
+de son propre dossier, c'est à lui qu'il faut le demander. »*
+
+**MJ** — Vous repassez la porte. Igor est debout près du bureau d'un de ses agents, un dossier à la main
+qu'il n'ouvre pas. Il se redresse en vous voyant entrer.
+
+**IGOR** — *« Alors ? Elle a pu vous aider ? »*
+
+**MJ** — La question est posée à vous, pas à elle, alors qu'elle est à un mètre.
+
+Yelena remet son manteau au clou, se rassoit à son bureau du fond, reprend son stylo et se remet à écrire.
+Elle n'a plus un regard pour personne.
+
+**IGOR** — *« C'est un bon élément. Un peu rigide, mais un bon élément. »*
+
+**MJ** — Il vous raccompagne jusqu'à la porte. Dehors, il fait midi et le dégel a transformé la cour en
+bourbier.
+
+---
+
+*(Maquette : le meneur tient les quatre, et nomme chaque prise de parole.)*
+
+## Midi — la gare ou les mines
+
+**MJ** — Kassym est dehors, contre la palissade, à l'endroit où vous l'avez laissé ce matin. Il a les
+mains enfoncées dans les manches et les bottes dans la boue jusqu'à la cheville. Il se redresse quand vous
+sortez, et il ne demande rien.
+
+Il est midi passé. Le soleil a ramolli la cour pendant que vous étiez à l'intérieur, et à chaque pas il
+faut tirer sur la jambe pour décoller la semelle.
+
+**PETRENKO** — *« Classé le vingt-huit mars. Muté le premier avril. Quatre jours. »*
+
+**MJ** — Il a son carnet ouvert dans la main, et il ne le referme pas.
+
+**KRASNOFF** — *« Et sa liste s'arrête au milieu d'un nom. Celui qui a écrit la suite est vivant, et on
+sait où il est. »*
+
+**PETRENKO** — *« On sait aussi où est le nom. Le tenancier de la gare — l'homme sous la bâche, le premier
+matin. C'est à dix minutes. »*
+
+**GUSEV·** — *« Et on lui demande quoi ? Pourquoi son nom est sur une liste ? Il répondra qu'on ne l'a
+jamais interrogé. Ce sera vrai. »*
+
+Un temps.
+
+*« Pavlenko a dit tout à l'heure : un troisième que j'ai dû envoyer aux mines. Nikitina dit : rééquilibrage
+annuel. Ce n'est pas la même phrase. »*
+
+**VORONIN** — *« Les mines. »*
+
+**MJ** — Il se tourne vers Kassym.
+
+**VORONIN** — *« Camarade, combien de temps pour le mont Magnitnaïa ? »*
+
+**KASSYM** — *« À pied, une heure et quart, camarade. Un peu plus, avec la boue. »*
+
+Il cherche la suite.
+
+*« Les camions de la relève partent du carrefour, devant le dispensaire, à une heure. Ils montent les
+équipes du déblaiement. Ils vous prendront. Vous, ils vous prennent. »*
+
+**MJ** — Il ne demande pas ce que vous allez faire aux mines. Il se met en route devant vous, et pour la
+première fois depuis trois jours, c'est lui qui marche plus vite que vous.
+
+## Le camion de la relève
+
+**MJ** — À une heure, il y a deux camions au carrefour et une quarantaine d'hommes qui attendent en
+silence, la pelle sur l'épaule. Ils ont tous le même visage : celui de gens qui ont dormi quatre heures et
+qui y retournent. Quand ils voient vos manteaux, ils s'écartent de la ridelle sans qu'on leur demande rien.
+
+Vous montez. Kassym monte derrière vous, et personne ne lui dit rien non plus.
+
+Le camion passe le pont sur l'Oural, et de jour vous voyez ce que la nuit du 3 vous avait caché : la
+montagne n'est pas noire, elle est rouge. Une colline trapue, posée sur la steppe — et au-dessus d'elle
+flotte un voile de poussière qui ne retombe jamais. Des chevalements de fer sont plantés sur ses flancs
+comme des épingles.
+
+À mi-chemin, l'homme serré contre toi parle à son voisin sans tourner la tête.
+
+**L'OUVRIER** — *« Trente-trois mètres à six heures. »*
+
+**L'AUTRE** — *« On y arrivera. On y arrive toujours. »*
+
+**MJ** — Kassym a entendu. Il ne bouge pas.
+
+## Au pied du mont
+
+**MJ** — Le camion s'arrête sur l'esplanade, au même endroit que l'autre nuit. Les projecteurs sont éteints
+sur leurs mâts. Vous sautez dans une boue rouge, et avant de l'entendre vous sentez le grondement : il monte
+du sol, et il vous passe dans les paumes quand vous vous rattrapez à la ridelle. En deux minutes, la
+poussière s'est posée sur vos manteaux.
+
+Les équipes partent en file vers la route en lacet, et une autre en redescend à leur place, qui tousse. Une
+toux grasse, profonde, qui vient de partout à la fois.
+
+Sur la piste d'à côté monte une colonne d'hommes en gris, quatre par quatre, avec un garde devant et un
+garde derrière. Personne dans la colonne ne lève la tête.
+
+**KASSYM** — *« Je serai en bas du lacet, camarades. Quand vous voudrez redescendre, je suis là. »*
+
+**MJ** — Il ne part pas. Il attend qu'on lui dise oui.
+
+**VORONIN** — *« Va. »*
+
+**MJ** — Il s'en va sans courir, et il ne se retourne pas.
+
+Au premier carrefour, un garde vous arrête et lit vos papiers. Il les lit jusqu'au bout, tampons compris.
+
+**VORONIN** — *« L'agent Belousoff, de la milice. »*
+
+**LE GARDE** — *« Le milicien ? »*
+
+**MJ** — Il désigne du menton un croisement plus bas, là où deux pistes se rejoignent : une guérite en
+planches, plantée à l'endroit où passent les colonnes.
+
+**LE GARDE** — *« Il compte. »*
+
+**MJ** — Vous le voyez à cinquante mètres, avant qu'il vous voie. Un jeune homme en capote de la milice,
+debout dans l'encadrement de sa guérite, une planchette serrée contre la poitrine. Chaque fois qu'une
+colonne passe devant lui, il trace des traits au crayon. Il ne parle à personne, et personne ne lui parle.
+
+## La guérite
+
+**MJ** — Il vous voit à vingt mètres. Il se redresse, et il ne sort pas de sa guérite. Une colonne arrive
+au croisement à ce moment-là : il la compte jusqu'au dernier homme, il trace ses traits, et seulement
+ensuite il lève les yeux vers vous.
+
+Vingt-cinq ans, peut-être. La capote est trop propre pour l'endroit, brossée le matin même. La poussière
+rouge a déjà recouvert ses bottes.
+
+**VORONIN** — *« Capitaine Voronin, commission de Moscou. Vous êtes l'agent Belousoff ? »*
+
+**OLEG** — *« Agent Belousoff, surveillance du carrefour, camarade capitaine. »*
+
+**VORONIN** — *« Vous avez instruit le dossier des disparitions de matériel, en mars. »*
+
+**OLEG** — *« Oui, camarade capitaine. Les éléments réunis ne permettaient pas d'établir un lien entre les
+faits. Le dossier a été classé le vingt-huit mars. »*
+
+**PETRENKO** — *« Nous l'avons lu ce matin. C'est le dossier le mieux tenu de vos archives. »*
+
+**MJ** — Quelque chose passe sur son visage, une demi-seconde, et ça se referme. Il regarde par-dessus vos
+épaules, vers la piste, comme pour voir qui est venu avec vous.
+
+**OLEG** — *« Merci, camarade. Le chef de section l'a examiné, et il a estimé qu'il ne concluait pas. Il
+avait raison. »*
+
+**VORONIN** — *« Et votre mutation ? »*
+
+**OLEG** — *« Ma réaffectation s'inscrit dans le rééquilibrage annuel des effectifs. Elle a pris effet le
+premier avril. »*
+
+**MJ** — Une autre colonne monte. Il se détourne de vous au milieu de votre silence, compte, trace. Vous
+attendez qu'il ait fini, parce qu'il n'y a rien d'autre à faire.
+
+**GUSEV·** — *« Rééquilibrage annuel des effectifs. C'est la phrase de la camarade Nikitina, au mot
+près. »*
+
+**OLEG** — *« C'est la phrase du dossier, camarade. »*
+
+**MJ** — Il soutient le regard de Gusev· plus longtemps que celui des autres, et c'est lui qui le baisse le
+premier, vers sa planchette.
+
+**OLEG** — *« Vous direz au camarade Pavlenko que je suis à mon poste. »*
+
+## Le risque
+
+**MJ** — Personne ne répond tout de suite. Derrière vous, un wagonnet passe sur ses rails, tiré par un
+cheval qui garde la tête basse.
+
+**KRASNOFF** — *« Agent Belousoff. Votre liste de personnes entendues s'arrête au milieu d'une ligne — sur
+un nom, et sur un tiret. La page qui suivait n'est pas aux archives, et personne n'a sorti le dossier
+depuis qu'il y est entré. »*
+
+*« Celui qui l'a classé, c'est le camarade Pavlenko. Je pense que c'est lui qui a retiré cette page. Et je
+pense que c'est pour ça que vous comptez des prisonniers à un carrefour. »*
+
+**MJ** — Il l'a dit à voix normale, à un croisement où passent des gardes.
+
+**OLEG** — *« Vous le répéteriez devant lui ? »*
+
+**KRASNOFF** — *« Je viens de le dire devant vous. »*
+
+**MJ** — Oleg regarde Krasnoff, puis les trois autres, l'un après l'autre. Il s'arrête sur Voronin — ici,
+c'est l'uniforme qui décide.
+
+**VORONIN** — *« Le camarade Krasnoff parle pour la commission. »*
+
+**MJ** — Une colonne monte. Cette fois, il la regarde passer sans vous quitter des yeux, et il ne trace pas
+un seul trait.
+
+**OLEG** — *« Sur quel nom elle s'arrête ? »*
+
+**PETRENKO** — *« "S. Orloff, tenancier, gare de Magnitogorsk." Et un tiret. »*
+
+**MJ** — Il ferme les yeux une seconde.
+
+**OLEG** — *« Celui-là, je ne l'avais pas entendu. Je demandais à l'entendre. »*
+
+Il remet son crayon dans sa poche.
+
+*« Ce n'étaient pas des erreurs de comptage. Une seule zone, une seule tranche horaire, rien que des
+consommables : quelqu'un prélève, et il prélève avec méthode. Je n'avais pas de preuve. J'avais un
+dossier. »*
+
+*« Ma piste suivante, c'était Orloff. Le petit homme de la gare sait tout ce qui entre et tout ce qui sort
+par là. Est-ce qu'il y trempe lui-même, je ne sais pas. Mais il sait. »*
+
+**MJ** — Gusev· n'a rien dit depuis tout à l'heure. Il regarde la piste, du côté où Oleg regardait quand
+vous êtes arrivés.
+
+## La page qui n'existe plus
+
+**VORONIN** — *« Qu'est-ce qu'il y avait sur cette page ? »*
+
+**MJ** — Il ne réfléchit pas. Il regarde la piste et il récite, sur le ton d'une leçon apprise — parce que
+c'est lui qui l'a écrite, et qu'il l'a relue cent fois depuis.
+
+**OLEG** — *« Les faits constatés ne relèvent ni de l'erreur de comptage ni de la négligence. La
+concentration des écarts sur une seule zone, une seule tranche horaire et une seule catégorie de
+marchandise indique un prélèvement organisé. Je demande l'autorisation d'entendre le tenancier de la gare,
+S. Orloff, et d'obtenir le tableau des affectations de la zone de déchargement ouest. »*
+
+**MJ** — Personne ne dit rien. Une colonne passe devant la guérite, et il ne la compte pas.
+
+**PETRENKO** — *« Quand l'avez-vous déposée ? »*
+
+**OLEG** — *« Le vingt-deux mars. »*
+
+**MJ** — Petrenko n'a pas besoin d'ouvrir son carnet. Classé le vingt-huit. Six jours.
+
+**PETRENKO** — *« Et ces affectations, vous les avez eues ? »*
+
+**OLEG** — *« On me les a promises. Et puis j'ai été muté. »*
+
+**VORONIN** — *« Vous mettriez tout ça par écrit ? »*
+
+**OLEG** — *« Non, camarade capitaine. »*
+
+Il le dit sans s'excuser.
+
+*« Vous m'avez demandé ce qu'il y avait sur la page, je vous l'ai dit. Je ne l'écrirai pas une deuxième
+fois. »*
+
+Un temps.
+
+*« La camarade Nikitina. Elle vous a parlé ? »*
+
+**VORONIN** — *« Elle nous a donné la version officielle. »*
+
+**OLEG** — *« Elle a eu raison. »*
+
+**MJ** — Il ressort son crayon. La colonne suivante arrive au croisement, il la compte homme par homme, et
+il trace ses traits. Il ne vous regarde pas partir.
+
+## La descente
+
+**MJ** — Kassym est en bas du lacet, assis sur une traverse, à côté d'une femme qui tient une gamelle fermée
+sur ses genoux. Il se lève quand il vous voit.
+
+**PETRENKO** — *« Des nouvelles, camarade Kassym ? »*
+
+**MJ** — Il met une seconde à répondre, parce que c'est Petrenko qui demande.
+
+**KASSYM** — *« Trente-six mètres. L'ingénieur dit : demain soir, si la roche tient. »*
+
+Il n'ajoute rien.
+
+**MJ** — Le camion du retour ramène l'équipe que vous avez vue redescendre. Ils sont assis par terre, le dos
+contre les ridelles, et la plupart dorment avant le pont. Celui qui est en face de toi tousse sans se
+réveiller.
+
+Kassym s'est mis à l'arrière, et il regarde la montagne tout le trajet, jusqu'à ce que les premiers
+baraquements la cachent.
+
+Le camion vous dépose au carrefour du dispensaire. Il est quatre heures et demie, et le jour tiendra encore
+deux heures.
+
+**MJ** *(à la table)* — L'après-midi y est passée.
+
+## Le soir du 6
+
+**MJ** — Au réfectoire du soir, de la kacha d'orge grise, une soupe claire où flottent des légumes fanés,
+du pain noir. Kassym mange avec vous. Il a gardé son bonnet sur la tête et il ne dit rien.
+
+Vous avez pris la table du fond, contre le mur.
+
+**PETRENKO** — *« Les plaintes viennent de trois entrepôts. Celle du sept, Gordeeva, a signalé la rotation
+des ouvriers. Si quelqu'un tient les affectations de la zone ouest, c'est elle. »*
+
+**KRASNOFF** — *« Et Orloff après. Avec quelque chose dans la main, cette fois. »*
+
+**VORONIN** — *« Les entrepôts demain matin. La gare l'après-midi. »*
+
+**GUSEV·** — *« Et Kazakoff ? »*
+
+**VORONIN** — *« Il est en cellule. Il ne bougera pas. »*
+
+**MJ** — Personne ne le contredit.
+
+**KRASNOFF** — *« Les entrepôts, on pourrait y passer ce soir. Voir les lieux avant de parler à qui que ce
+soit. »*
+
+**MJ** — Voronin regarde Petrenko, qui a les yeux rouges, puis sa propre montre.
+
+**VORONIN** — *« Une heure. On regarde, on ne parle à personne, et on rentre dormir. »*
+
+**GUSEV·** — *« Et on ne se montre pas. »*
+
+**MJ** — Sur le pas du réfectoire, Kassym attend qu'on lui dise s'il vient.
+
+**VORONIN** — *« Rentre chez toi, camarade. Demain, six heures. »*
+
+**KASSYM** — *« Six heures. »*
+
+**MJ** — Il le répète, et il part vers les yourtes sans se retourner.
+
+## Le quai ouest, à la nuit tombante
+
+**MJ** — Dix-sept minutes de marche. Vous passez au large du secteur de Faddei, dont vous connaissez
+maintenant les chemins, et le jour baisse pendant que vous marchez. Quand vous arrivez, il reste juste
+assez de lumière pour distinguer les formes.
+
+Un quai de béton mal coulé s'étire sur deux cents mètres, et derrière lui trois hangars dressent leurs
+toits bombés. Les grandes portes coulissantes sont tirées. Il n'y a personne sur le quai, aucun wagon sur
+la voie — rien que les rails, qui brillent encore un peu.
+
+Ça sent le métal froid et le carton mouillé. Tout au bout, une guérite a sa lampe allumée.
+
+À l'entrée du sept, un tableau noir est cloué au mur. Il faut s'approcher à un pas pour lire la craie.
+
+**MJ** *(lu une fois)* — *« Arrivées, quai ouest. Deux avril, dix-huit wagons. Onze avril, vingt-cinq
+wagons. Vingt-quatre avril, vingt wagons. Six mai, vingt-deux wagons. »*
+
+**MJ** — Petrenko a sorti son carnet et il recopie, en penchant la page vers le peu de jour qui reste.
+
+**PETRENKO** — *« Six mai. C'est aujourd'hui. »*
+
+**KRASNOFF** — *« Et le quai est vide. »*
+
+**MJ** — Voronin regarde la voie vide, puis la guérite allumée au bout du quai.
+
+**VORONIN** — *« On reste. »*
+
+## La guérite
+
+**MJ** — Il fait nuit maintenant. La seule lumière du quai est celle de la guérite, tout au bout : une lampe
+à pétrole derrière une vitre sale, et une silhouette assise.
+
+**GUSEV·** — *« S'il nous voit à quatre, demain toute la zone ouest le sait. »*
+
+**PETRENKO** — *« Un, ça se voit moins. »*
+
+**MJ** — Il sort sa blague à tabac de sa poche intérieure et il la soupèse.
+
+**VORONIN** — *« Vas-y. Nous, on est partis. »*
+
+**MJ** — Les trois autres repartent par le chemin d'où vous êtes venus, assez fort pour qu'on les entende
+s'en aller. Petrenko longe le quai seul, les mains visibles.
+
+Le gardien a la soixantaine, une pelisse râpée sur les épaules et une théière sur le poêle. Il ne se lève
+pas.
+
+**PETRENKO** — *« Bonsoir, camarade. Il fait froid pour veiller. »*
+
+**MJ** — Il lui tend la blague ouverte. Le gardien la regarde, le regarde, et en prend une pincée sans un
+mot.
+
+*(Petrenko lance son dé de tabac : 3. Il reste à d6.)*
+
+**LE GARDIEN** — *« Pour veiller, il fait toujours froid. »*
+
+**PETRENKO** — *« Le train de ce soir, il arrive à quelle heure ? »*
+
+**LE GARDIEN** — *« Quand il arrive. Dix heures, onze heures. Ils déchargent la nuit, ceux des premiers
+wagons. »*
+
+**PETRENKO** — *« Les portes ne sont pas fermées à clé. »*
+
+**LE GARDIEN** — *« Qu'est-ce que vous voulez emporter ? Une machine sur le dos ? »*
+
+**MJ** — Il roule sa cigarette, l'allume à la lampe, tire deux fois.
+
+**PETRENKO** — *« Et la nuit, il sort quelque chose, d'ici ? »*
+
+**LE GARDIEN** — *« Il en sort toutes les nuits. Je ne compte pas, moi. Ça ne part pas vers la ville, ça
+part vers la gare. Il y a un petit trapu qui vient avec sa charrette. Pas causant. »*
+
+**MJ** — Il le dit comme on parle de la pluie. Il ne demande pas qui vous êtes.
+
+**PETRENKO** — *« Bonne nuit, camarade. »*
+
+**LE GARDIEN** — *« Merci pour le tabac. »*
+
+## Le wagon
+
+**MJ** — Petrenko retrouve les trois autres derrière le premier hangar. Ils sont revenus par l'arrière, sans
+lumière.
+
+**PETRENKO** — *« Dix heures, onze heures. Et les caisses partent vers la gare, avec un petit homme et une
+charrette. »*
+
+**KRASNOFF** — *« Il faut voir les premiers wagons, et le chemin de la gare. »*
+
+**MJ** — Sur une voie de garage, à une cinquantaine de mètres du quai, un vieux wagon de marchandises est
+posé sur des rails envahis d'herbe. La porte coulissante est entrouverte de deux mains. Dedans, une
+paillasse, une couverture pliée, une gamelle retournée : c'est là que le gardien dort le jour. De la porte,
+on voit le début du quai et l'angle nord du sept, et le chemin qui part vers la gare passe à vingt mètres.
+
+**GUSEV·** — *« Il dort ici le jour. Il est dans sa guérite la nuit. »*
+
+**VORONIN** — *« Deux qui regardent, deux qui dorment. On change toutes les deux heures. Personne ne bouge
+sans réveiller les autres. »*
+
+**MJ** — Voronin et Gusev· prennent le premier tour. Petrenko et Krasnoff s'allongent sur la paillasse, qui
+sent la sueur et le tabac froid. Krasnoff s'endort en une minute ; Petrenko met plus longtemps, parce qu'il
+est trop fatigué.
+
+Il fait de plus en plus froid. La lampe de la guérite brûle au bout du quai, et rien ne bouge.
+
+Vers dix heures moins dix, loin vers l'ouest, un coup de sifflet. Puis un deuxième, plus près. Une lanterne
+apparaît au bout de la voie et grossit en se balançant.
+
+## Le déchargement
+
+**MJ** — Le train entre au pas, et la locomotive s'arrête à la hauteur de la guérite dans un grand souffle
+de vapeur qui monte dans la lumière de la lampe. Les wagons s'immobilisent derrière elle l'un après
+l'autre, en se cognant ; le dernier choc vous arrive dans le plancher.
+
+Des hommes sortent du noir, du côté des baraquements. Une quinzaine, en vestes matelassées, deux avec des
+lanternes. Personne ne parle. Les portes des wagons coulissent l'une après l'autre dans un bruit de fer.
+
+Un homme massif est debout au bord du quai, une lanterne à la main, et il ne la pose jamais. Il donne les
+ordres d'un geste ou d'un mot, et les hommes vont où il montre.
+
+**VORONIN** — *« Le chef d'équipe. »*
+
+**GUSEV·** — *« Zykov. »*
+
+**MJ** — Les premiers wagons sont les vôtres — ceux qui se sont arrêtés à la hauteur de l'angle nord du sept.
+Un seul homme y travaille. Grand, voûté, il porte les caisses seul, sur l'épaule, de la porte du wagon à la
+porte du hangar. Des allers-retours réguliers, sans s'arrêter.
+
+Vers onze heures, Voronin réveille les deux autres d'une main sur l'épaule. Il ne dit rien ; il montre la
+porte du doigt.
+
+L'homme des premiers wagons sort une caisse. Au lieu de la porter vers le hangar, il tourne à droite et va
+la poser contre le mur nord, dans l'ombre, là où la lumière des lanternes n'arrive pas. Il retourne au
+wagon, en sort une deuxième, la pose sur la première.
+
+Une troisième. Une quatrième.
+
+Il tire une bâche sur les quatre et la coince avec une planche. Puis il reprend son va-et-vient vers le
+hangar, du même pas qu'avant.
+
+**KRASNOFF** *(à voix basse)* — *« Quatre. »*
+
+**MJ** — Sur le quai, le chef d'équipe n'a pas tourné la tête vers le mur nord. Pas une fois — et il regarde
+partout ailleurs.
+
+À un moment, il appelle sans élever la voix :
+
+**ZYKOV** — *« Anton ! Le six, après. »*
+
+**MJ** — L'homme des premiers wagons lève la main sans répondre et passe au wagon suivant.
+
+Le déchargement dure jusqu'à une heure passée. Les portes se referment l'une après l'autre. Les hommes
+repartent vers les baraquements comme ils sont venus, sans un mot, et les lanternes s'éloignent. La
+locomotive reste à quai, éteinte. La lampe du gardien brûle toujours au bout.
+
+Contre le mur nord du sept, une bâche. Dessous, quatre caisses.
+
+## Une heure et demie
+
+**MJ** — Le quai est vide. La locomotive refroidit en craquant, et à chaque craquement vous croyez entendre
+quelqu'un. La lampe du gardien brûle à cinquante mètres de la bâche.
+
+**PETRENKO** *(à voix basse)* — *« Ce qu'il y a dedans, c'est écrit dessus. »*
+
+**GUSEV·** — *« Si on touche à la bâche, le petit homme le verra en arrivant. »*
+
+**KRASNOFF** — *« On ne la touche pas. On regarde dessous, et on remet la planche où elle était. »*
+
+**MJ** — Voronin regarde sa montre. Il est une heure et demie passée.
+
+**VORONIN** — *« Vas-y. Dix minutes. »*
+
+**MJ** — Krasnoff sort du wagon. Il y a cinquante mètres de ballast entre la voie de garage et le mur nord,
+des cailloux gelés qui roulent sous la semelle, et à mi-chemin il faut passer dans la lumière de la
+lampe, en bord de cercle.
+
+**MJ** — **Sauvegarde de Dextérité** pour traverser sans bruit. Krasnoff avance quand la locomotive craque
+et s'arrête quand elle se tait : **Avantage**. Réussie.
+
+**MJ** — Il arrive contre le mur. Il soulève la planche, la pose à plat dans la boue, et il relève un coin
+de la bâche. Il fait noir dessous.
+
+Il gratte une allumette entre ses deux mains, sous la bâche, et la toile garde la lumière.
+
+Les quatre caisses sont en bois blanc, cerclées de feuillard. Sur chacune, une étiquette collée,
+tamponnée, écrite à l'encre violette.
+
+*« Entrepôt n° 7 — câble 4 mm² — 2 bobines. »*
+*« Entrepôt n° 7 — ampoules industrielles — 1 lot. »*
+*« Entrepôt n° 4 — courroies de transmission — 12. »*
+*« Entrepôt n° 4 — joints de robinetterie — 40. »*
+
+L'allumette lui brûle les doigts. Il la secoue, il rabat la bâche et remet la planche à sa place.
+
+**MJ** — Au retour, il repasse au bord de la lumière. Dans sa guérite, le gardien n'a pas levé la tête.
+
+**KRASNOFF** *(dans le wagon)* — *« Câble, ampoules, courroies, joints. Le sept et le quatre. »*
+
+**MJ** — Petrenko écrit dans le noir, sans voir sa page.
+
+## Deux heures
+
+**MJ** — Vers deux heures, un grincement de roue monte du chemin de la gare. Un homme petit, trapu, pousse
+devant lui une charrette à bras, deux roues et deux brancards, sans lanterne. Il passe à vingt mètres du
+wagon. Il ne regarde ni à droite ni à gauche, parce qu'il connaît le chemin.
+
+Il va droit au mur nord. Il enlève la planche, plie la bâche en quatre et la pose au fond de la charrette.
+Il charge les caisses une à une, en soufflant à chaque fois, puis il cale la planche en travers
+par-dessus.
+
+Il n'a pas jeté un regard vers la guérite, et le gardien n'en a pas jeté un vers lui.
+
+Il reprend ses brancards et il repart par où il est venu.
+
+**VORONIN** *(à voix basse)* — *« On le prend maintenant. Avec les caisses, c'est le flagrant délit. »*
+
+**GUSEV·** — *« Si on le prend, on a un transporteur et quatre caisses. Si on le suit, on a l'endroit où il
+les met. »*
+
+**PETRENKO** — *« Et les étiquettes y seront encore. »*
+
+**MJ** — La charrette grince déjà à cinquante mètres. Voronin se décide.
+
+**VORONIN** — *« Gusev· et moi, on suit. Vous deux, vous rentrez dormir. Demain matin, il faut quelqu'un qui
+tienne debout devant Gordeeva. »*
+
+**MJ** — Krasnoff ouvre la bouche, puis il la referme. Petrenko est déjà en train de remettre la couverture
+pliée sur la paillasse, comme il l'a trouvée.
+
+Voronin et Gusev· se glissent hors du wagon, et le noir les avale à dix pas.
+
+## La charrette
+
+**MJ** — La charrette grince devant vous. Vous ne la voyez pas, vous l'entendez, et c'est assez. Quand le
+grincement s'arrête, vous vous arrêtez aussi.
+
+Le chemin longe les voies vers l'est. Les entrepôts restent derrière, puis il n'y a plus que des wagons
+vides sur des voies mortes. Au bout, une lueur rouge : le poêle d'un café, éteint mais pas froid.
+
+**GUSEV·** *(dans un souffle)* — *« La gare. »*
+
+**MJ** — La charrette ne monte pas sur le quai. Elle passe derrière, entre les wagons garés, là où il n'y a
+personne. Le café, sous sa bâche, est vide. Vous suivez à trente pas, au grincement.
+
+Derrière la gare, après le château d'eau, une rangée de vieux wagons de marchandises posés sans roues sur
+des traverses. Ils servent de remises. Le dernier a un cadenas neuf, qui brille même sans lumière.
+
+L'homme ouvre le cadenas et fait glisser la porte. Il décharge les quatre caisses, une à une, en
+soufflant. Il referme et il reverrouille. Puis il repart avec sa charrette vide, vers les baraquements de
+l'est cette fois, et le grincement s'éloigne.
+
+**VORONIN** *(à sa montre)* — *« Deux heures quarante. »*
+
+**MJ** — Vous restez seuls devant le wagon cadenassé. Les planches de la paroi sont mal jointes, avec une
+fente large comme un doigt à hauteur d'épaule.
+
+Gusev· colle son œil à la fente, et Voronin gratte une allumette dans le creux de sa main, contre le bois.
+
+Dedans, une quinzaine de caisses en bois blanc sont empilées contre la paroi du fond, avec quelques sacs.
+Contre la paroi, tout près, la caisse du dessus porte l'encre violette :
+
+*« Entrepôt n° 7 — câble 4 mm² — 2 bobines. »*
+
+Derrière, il y a d'autres étiquettes, trop loin pour être lues.
+
+L'allumette s'éteint.
+
+**VORONIN** *(la main sur le cadenas)* — *« On ouvre. Une caisse, et on a la preuve dans les mains. »*
+
+**GUSEV·** — *« Une caisse sortie la nuit d'un wagon forcé, c'est nous qui l'avons volée. On revient de jour,
+avec un témoin et un papier. »*
+
+**MJ** — Voronin garde la main sur le cadenas un moment, puis il la retire.
+
+**VORONIN** — *« Petrenko fera le procès-verbal. Il adore ça. »*
+
+**MJ** — Vous rentrez par l'autre côté des voies, loin du café. Il est trois heures et demie quand vous
+retrouvez vos paillasses. Krasnoff dort. Petrenko a laissé son carnet ouvert sur la sienne, et la
+dernière ligne n'est pas finie.
+
+## Le 7 au matin
+
+**MJ** — Le 7 mai, six heures. Kassym est devant le baraquement avant vous, son bonnet sur la tête. Voronin
+et Gusev· ont dormi deux heures et demie, et ça se voit. Petrenko a rasé sa joue gauche et pas la droite.
+
+Dix-sept minutes de marche jusqu'au quai ouest. Dans le jour, vous ne le reconnaissez pas. La locomotive
+est partie. Il y a du monde partout, des chariots, des hommes qui portent à deux. Contre le mur nord du
+sept, il n'y a rien.
+
+Sur le quai, le chef d'équipe d'hier soir est debout, les mains dans le dos. Il vous regarde entrer au
+sept. Il ne bouge pas.
+
+**MJ** — Au fond du sept, derrière une cloison de planches, une femme d'une cinquantaine d'années, un carnet
+sous le bras, compte des bobines de câble avec un gamin de quinze ans.
+
+**LE GAMIN** — *« … quarante-cinq, quarante-six. »*
+
+**GORDEEVA** — *« Le bordereau dit quarante-huit. Recompte. »*
+
+**MJ** — Elle se tourne vers vous sans lâcher sa ligne.
+
+**GORDEEVA** — *« Si c'est pour les plaintes, les noms de votre dossier, c'est de l'histoire ancienne.
+Petrov est parti au lourd, et les deux gars du déchargement ont tourné trois fois. Ici, personne ne
+reste. »*
+
+**LE GAMIN** — *« Quarante-six. »*
+
+**GORDEEVA** — *« Encore. »*
+
+**PETRENKO** — *« Camarade Gordeeva. Vous réclamez du monde chaque semaine. Vous avez donc les affectations
+de la zone ouest ? »*
+
+**MJ** — Elle le regarde pour la première fois, puis elle ouvre un tiroir sous la cloison. Elle en sort une
+liasse de feuilles quadrillées tenues par une ficelle et la pose sur la planche, sans un mot.
+
+*(Aide de jeu : le tableau des affectations, six mois, une ligne par semaine.)*
+
+**MJ** — La grille est serrée, au crayon, avec des noms rayés et réécrits par-dessus. Petrenko suit les
+lignes du doigt.
+
+**PETRENKO** — *« Les premiers wagons. Anton… »*
+
+**KRASNOFF** — *« Nikiforov, A. Semaine du 3 janvier. Semaine du 15 janvier. »* *(il tourne la page)*
+*« Février. Mars. »*
+
+**PETRENKO** *(il ouvre le dossier sur ses genoux)* — *« Les cinq trains des plaintes. 31 décembre,
+15 janvier, 6 février, 24 février, 10 mars. »*
+
+**KRASNOFF** — *« Il est là aux cinq. »* *(un temps)* *« Il est là à toutes. »*
+
+**MJ** — Gordeeva n'a pas levé les yeux de ses bobines.
+
+**LE GAMIN** — *« Quarante-six. »*
+
+**MJ** — Elle écrit quelque chose dans son carnet, puis elle referme le carnet sur son pouce.
+
+**VORONIN** — *« Vos plaintes s'arrêtent le 12 mars. »*
+
+**GORDEEVA** — *« J'ai écrit deux fois. On m'a répondu que mes hommes comptaient mal. Maintenant je note, et
+je ne transmets plus. »*
+
+**KRASNOFF** — *« Vous notez quoi ? »*
+
+**MJ** — Elle hésite. Puis elle lui tend le carnet, ouvert à une page, sans le lâcher tout à fait.
+
+*« Train du 15 janvier — câble 4 mm², 3 bobines ; gaine, 22 m. Plainte. »*
+*« Train du 10 mars — câble, 2 bobines ; ampoules, 1 lot. Plainte. »*
+*« Train du 11 avril — câble, 2 bobines. »*
+*« Train du 24 avril — ampoules, 1 lot ; câble, 1 bobine. »*
+
+Sous la dernière ligne, l'encre est fraîche :
+
+*« Train du 6 mai — câble, 2 bobines. »*
+
+**MJ** — Petrenko recopie les quatre lignes. Krasnoff regarde la cinquième et ne dit rien.
+
+**GUSEV·** — *« Et le chef d'équipe, Zykov ? »*
+
+**GORDEEVA** — *« Il tient son équipe. Je n'ai rien à lui reprocher. »*
+
+**MJ** — Elle a repris son carnet. Elle le dit sur le ton qu'on prend pour dire le contraire, et elle
+n'ajoute rien.
+
+## Le quai et l'allée du fond
+
+**MJ** — Vous ressortez du bureau de Gordeeva. Le hangar est long et sombre, la lumière ne tombe que par
+les lucarnes du toit. Au fond, dans une allée trop étroite pour deux, un homme range des caisses. Il est
+grand et voûté.
+
+Dehors, sur le quai, le chef d'équipe n'a pas bougé.
+
+**VORONIN** — *« Gusev· et moi, le quai. Vous deux, le fond. »*
+
+**MJ** — Personne n'a parlé de les séparer. Ils sont simplement à deux bouts du hangar, et vous êtes quatre.
+
+**MJ** — *Sur le quai.* Zykov est massif et se tient debout, les mains dans le dos. Il vous voit venir de loin
+et parle le premier.
+
+**ZYKOV** — *« La commission. On m'a dit. »*
+
+**GUSEV·** — *« Qui décharge quoi, chez vous ? »*
+
+**ZYKOV** — *« Les premiers wagons, Nikiforov. C'est mon meilleur. Rapide, il compte juste, il ne casse rien.
+Les premiers wagons, c'est ceux qui comptent, on vide pendant que la locomotive est encore chaude. J'y
+mets celui en qui j'ai confiance. »*
+
+**MJ** — Il a répondu vite, sans chercher ses mots.
+
+**VORONIN** — *« Les écarts d'inventaire, depuis janvier ? »*
+
+**ZYKOV** — *« Les inventaires sont faits par des gamins qui ne savent pas compter. »*
+
+**VORONIN** — *« Et vos hommes qui changent trois fois en six mois ? »*
+
+**MJ** — Pour la première fois, il bute.
+
+**ZYKOV** — *« Les hommes partent. Ils partent toujours. »*
+
+**VORONIN** — *« Pourquoi ceux-là ? »*
+
+**ZYKOV** — *« … »* *(il regarde Voronin, puis Gusev·)* *« Qui vous envoie, camarades ? Le camarade Pavlenko
+a déjà regardé tout ça. »*
+
+**MJ** — Il le dit comme on montre un papier tamponné.
+
+**GUSEV·** *(à Voronin, bas)* — *« On a ce qu'il faut. »*
+
+**MJ** — Vous le laissez debout. Quand vous vous retournez, au bout du quai, il vous suit encore des yeux.
+
+**MJ** — *Dans l'allée du fond.* Nikiforov pose une caisse, en prend une autre. Il ne lève pas les yeux quand
+Krasnoff s'arrête à côté de lui.
+
+**KRASNOFF** — *« Vous êtes aux premiers wagons, je crois. »*
+
+**MJ** — Il pose la caisse. Pour la première fois, il parle plus de trois mots.
+
+**NIKIFOROV** — *« Les premiers wagons ? Personne n'en veut. C'est le froid, c'est la nuit, c'est tout le
+poids. Ceux qui ont le bras long passent au second train. Moi, j'ai pas le bras long. »*
+
+**PETRENKO** — *« Depuis combien de temps ? »*
+
+**NIKIFOROV** — *« Longtemps. »*
+
+**MJ** — Il reprend sa caisse. Il ne dira rien de plus, et il ne vous regarde toujours pas.
+
+**MJ** — *Dehors, contre le mur du sept, tous les quatre.* Kassym est assis sur un rail un peu plus loin.
+
+**PETRENKO** *(il lit ses notes)* — *« Zykov dit : mon meilleur, celui en qui j'ai confiance. »*
+
+**KRASNOFF** — *« Nikiforov dit : la corvée dont personne ne veut, faute de bras long. »*
+
+**MJ** — Un temps.
+
+**GUSEV·** — *« On ne met pas son meilleur homme à la corvée. Pas six mois. »*
+
+**VORONIN** *(il regarde vers l'allée du fond)* — *« On y retourne. Pas toi, Petrenko. Il a peur des
+papiers. »*
+
+## La seconde visite
+
+**MJ** — Vous êtes trois à revenir dans l'allée du fond. Petrenko est resté dehors, près de Kassym.
+Nikiforov vous voit arriver. Il pose sa caisse, et il ne la reprend pas.
+
+**KRASNOFF** — *« Votre chef dit que vous êtes son meilleur. Les premiers wagons, c'est sa confiance. »*
+
+**MJ** — Nikiforov regarde ses mains.
+
+**VORONIN** — *« Toi, tu dis que c'est la corvée. Les deux ne tiennent pas ensemble. »*
+
+**MJ** — Il ne répond pas. Au bout du hangar, dans le carré de lumière de la grande porte, la silhouette du
+chef d'équipe passe sur le quai, puis repasse.
+
+Nikiforov l'a vue aussi.
+
+**NIKIFOROV** *(très bas)* — *« Si je dis quelque chose… il se passe quoi pour moi ? »*
+
+**MJ** — Il attend. Il vous regarde enfin, l'un après l'autre.
+
+**GUSEV·** — *« Celui qui parle le premier est un témoin. Les autres sont des voleurs. »*
+
+**MJ** — Nikiforov avale sa salive.
+
+**NIKIFOROV** — *« Les premiers wagons. On me dit lesquelles. Je les mets de côté, contre le mur. Après,
+c'est plus à moi. »*
+
+**KRASNOFF** — *« Qui vous dit lesquelles ? »*
+
+**MJ** — Il ne répond pas. Ses yeux vont vers la grande porte, vers le quai, et reviennent à ses mains.
+
+**GUSEV·** — *« Et après le mur ? »*
+
+**NIKIFOROV** — *« Je sais pas. Ça part. »* *(un temps)* *« C'est pour celui du café, à la gare. Tout le
+monde sait ça. »*
+
+**MJ** — Il le dit comme on dit qu'il pleut.
+
+**NIKIFOROV** — *« Vous lui direz pas que c'est moi. »*
+
+**MJ** — Il ne dit pas à qui. Il a repris sa caisse.
+
+Quand vous ressortez, le soleil est haut. Il est onze heures passées. Contre le mur du sept, Petrenko n'a
+rien écrit depuis une demi-heure. Il attend de savoir.
+
+---
+
+## Deux branches pour l'après-midi du 7
+
+Le matin est fini, et la répétition joue les deux suites possibles l'une après l'autre : **la gare**
+(branche A) et **Pavlenko** (branche B). Toutes deux partent du même point, le 7 à onze heures, devant
+le sept.
+
+## Branche A — la gare, l'après-midi
+
+**MJ** — Le 7, une heure de l'après-midi. Vous traversez la ville vers l'est. Au bord d'une mare, trois
+agents de police en bottes sondent l'eau avec des perches, pendant qu'un quatrième les regarde faire.
+
+Le quai de la gare est le même. Le café aussi, sous sa bâche entre deux wagons, avec le samovar cabossé
+et la planche posée sur deux fûts. Sacha Orloff vous voit arriver de loin, comme la première fois.
+
+Mais cette fois il ne vient pas à vous. Il finit de servir un homme en casquette, lentement, et il
+attend que vous ayez traversé les vingt mètres.
+
+**ORLOFF** — *« La commission. Du thé ? Il est mauvais, mais il est chaud. »*
+
+**MJ** — Il sert quatre verres sans attendre la réponse. Kassym reste au bord du quai.
+
+**VORONIN** — *« Les entrepôts de la zone ouest perdent du matériel depuis janvier. Du câble, des
+courroies, des ampoules. »*
+
+**ORLOFF** — *« Tout se perd, à Magnitogorsk, camarade. Le câble, les clous, les bottes. Tout se vend
+aussi. Et comme tout passe par la gare, on vient me demander. »* *(il sourit)* *« Je sers du thé.
+J'entends des choses. »*
+
+**PETRENKO** — *« Lesquelles ? »*
+
+**ORLOFF** — *« Qu'il y a un marché, et qu'il y a des acheteurs. Des kolkhozes qui n'ont pas de câble,
+des chantiers qui n'ont pas d'ampoules. Ce n'est pas un secret. »*
+
+**MJ** — Il ne donne aucun nom. Il parle volontiers, et il ne dit rien.
+
+**GUSEV·** — *« À la zone ouest, le chef d'équipe et son homme des premiers wagons ne racontent pas la
+même histoire. »*
+
+**MJ** — Orloff repose la théière. Pendant un moment, il ne sourit plus.
+
+**ORLOFF** — *« Zykov est un bon chef d'équipe. Je ne connais pas ses hommes. »* *(un temps)* *« Mais si
+vous cherchez comment une caisse quitte un quai, cherchez qui la porte. Il y a un homme, Cheskov.
+Viktor. Il a une charrette et il transporte pour qui le paie. Un simple transporteur. »*
+
+**MJ** — Il le dit comme on se débarrasse d'une pièce de petite monnaie.
+
+**ORLOFF** — *« Et puisque vous cherchez des acheteurs : la cantinière du bloc 9 a des ampoules qu'elle
+n'a pas payées. Un contremaître des fours, Lebedev, revend du câble aux kolkhozes de la rive est. »*
+
+**PETRENKO** *(il écrit)* — *« Vous accepteriez de mettre ça par écrit ? »*
+
+**ORLOFF** — *« Je sers du thé, camarade. Je n'écris pas. »*
+
+**MJ** — Gusev· le regarde verser un second verre à Voronin, qui n'a pas touché au premier.
+
+**ORLOFF** — *« Vous êtes les premiers depuis longtemps à poser les bonnes questions. »*
+
+**MJ** — Il dit ça en souriant, et en regardant chacun de vous dans les yeux.
+
+Quand vous repartez, il est trois heures. Il n'a pas demandé ce que vous saviez, ni d'où vous le
+teniez.
+
+---
+
+*— la répétition 1 s'arrête ici. Branche A : le 7 à trois heures, en quittant la gare. La branche B repart du 7 à onze heures, devant le sept —*

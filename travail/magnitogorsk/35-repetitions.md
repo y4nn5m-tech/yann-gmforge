@@ -152,6 +152,26 @@ deux ne valent pas deux fois deux.
 > trois autres. Dispersés, il ne peut en suivre qu'un — **et il devra choisir lequel**, ce qui est
 > une information sur lui que la table peut lire.
 
+**Ouvrir la note du lieu avant de jouer le lieu.** Les notes étaient justes ; c'est la conduite qui
+a inventé.
+
+Relevé après coup sur une seule séance :
+
+| Ce que la note dit | Ce qui a été joué |
+|---|---|
+| dispensaire : **200-250 m, 3 min** du logement *(`50-temporalite.md`, tableau mesuré à l'échelle)* | « vingt minutes de marche » |
+| yourte de Kassym : **750-800 m, 10 min** | « il a huit kilomètres de boue et il les fait tous les soirs » |
+| le noyé est trouvé au **lac artificiel**, lieu 4 | « sorti du fleuve, en aval de la station de pompage » |
+| son rapport : noyade franche, poumons pleins, **aucun coup à la tête**, et **une marque au mollet comme une très grosse corde** | *« il avait un choc à la tête, c'est vrai, et c'est ce que j'ai écrit »* |
+
+**La dernière est la plus coûteuse** : elle confirme la version d'Igor que le rapport démolit, et
+elle supprime le seul indice du dossier — la marque au mollet, qui est ce qui relie le noyé à ce
+qui vit dans l'eau.
+
+> **Le réflexe à prendre, et il tient en dix secondes** : avant d'ouvrir un lieu, relire sa fiche
+> dans `25-lieux-et-presences.md` et la ligne du tableau des distances. **Ce qui s'invente en
+> séance contredit toujours quelque chose qui était écrit.**
+
 **On ne joue pas une tâche, on joue ce qu'on y rencontre.** Recenser trois cents personnes une par
 une, fouiller un entrepôt, relire une liasse de bons : la tâche se décrit en deux phrases, et le
 meneur ne joue que les **rencontres** qu'elle provoque — une famille, un nom qui manque, quelqu'un
@@ -446,6 +466,59 @@ papiers, et vous avancez. »*
 > remède : relancer par le décor comme la note le prescrit, et donner à chacun une petite prise —
 > une question qu'il peut poser sans se découvrir, un savoir qui lui appartient, un geste qui coûte
 > quelque chose.
+
+---
+
+## Le fil de la répétition 1 — ce qui a été joué, et dans quel ordre
+
+**Le dialogue intégral est dans `36-repetitions-dialogue.md`**, dans cet ordre. Ce tableau sert à s'y
+retrouver et à voir ce que les créneaux ont réellement coûté.
+
+| | Matin | Après-midi | Soir et nuit |
+|---|---|---|---|
+| **Jour 1 — 3 mai** | le train, l'arrivée, Orloff sous sa bâche, Kassym, les chambres | **le briefing chez Pavlenko**, puis **le secteur transport** : Faddei, Moskalev, Udovenko, Anna, Plotnikova, Larissa | la salle commune · **22 h 30, la sirène** : la mine, le cordon, le rescapé, Tarasov, le compte des hommes, **les six noms de Kassym** |
+| **Jour 2 — 4 mai** | lever à neuf heures · **secteur transport** : Shcherbakov et Bondarenko ensemble, la silhouette de femme, **la page 2 du carnet et le croisement des convois lourds** | **le dispensaire** (1er passage) puis **le secteur 4** : le poste de mesure, **le robinet déposé**, le laboratoire | repas, coucher à huit heures et demie |
+| **Jour 3 — 5 mai** | **le dispensaire** (2e passage, récolte) : l'autopsie, les douze, l'autopsie de Zina, **le corps du pêcheur** · puis **le bloc 27** : les ingénieurs, Maxim | **le site de la machine** : les grilles, le sifflement, **les éclaboussures sur les poutres** · fin de journée chez Faddei | **la nuit de veille** : Larissa prise au hangar, conduite au poste |
+| **Jour 4 — 6 mai** | deux heures de repos · **les archives** : le registre d'entrée, le dossier amputé · **Pavlenko**, puis **Yelena dans la cour** | — | — |
+
+> **Le décompte des créneaux n'a pas été tenu, et il faut le savoir avant de s'appuyer là-dessus.**
+> L'après-midi du jour 2 a porté le dispensaire **et** le secteur 4 **et** le laboratoire ; la journée du
+> jour 3 a porté le dispensaire, le bloc 27, le site de la machine **et** la visite à Faddei. À ce rythme,
+> les huit créneaux de `90-creneaux.md` ne veulent plus rien dire.
+>
+> **Ce n'est pas un défaut de la répétition** — on y testait des scènes, pas un budget. Mais pour mener la
+> vraie partie sur huit demi-journées, il faudra trancher lesquelles de ces visites sont gratuites et
+> lesquelles coûtent.
+
+### Les règles dégagées pendant les jours 2 à 4
+
+**Un jet ne distribue pas l'information.** Si l'information est là, les personnages la trouvent. Le dé
+d'usage mesure **l'usure** : sur un échec, il descend d'un cran, et c'est tout. Faire dépendre une
+découverte d'un jet réussi, c'est du d20-pour-voir, pas du Cthulhu Hack. *(Et quand les joueurs ne voient
+pas ce qui est sous leurs yeux — la phrase coupée du dossier d'archives —, on les laisse chercher un
+moment, puis on leur donne.)*
+
+**Récolter ne coûte pas de créneau.** Venir chercher un résultat qu'on a commandé la veille n'est pas une
+enquête. **Le test** : est-ce que quelqu'un a travaillé pour eux entre-temps ? Si oui, c'est une récolte,
+et elle est gratuite — c'est la contrepartie de ce qu'ils ont déjà payé, et ça récompense ceux qui lancent
+des choses à l'avance. **Le piège inverse** : s'ils se mettent à interroger en récoltant, ça redevient une
+enquête et ça coûte le créneau.
+
+**Ce qui se gagne par une idée ne se perd pas sur un dé.** Krasnov· monte inspecter les poutres parce qu'il
+a pensé que le haut n'avait pas été nettoyé. Un test de Torche servirait à chercher sans savoir où ; lui
+sait où, et personne d'autre n'y a pensé. **Pas de jet.**
+
+**Un résultat négatif n'est pas une porte fermée** — à condition que le PNJ qui le rend dise **pourquoi ce
+négatif est anormal**. *« Une matière organique laisse toujours quelque chose. Celle-là n'a rien laissé du
+tout. Je ne sais pas quoi en faire, camarade. »*
+
+**Interroger ensemble fait gagner du temps et change les réponses.** Un homme devant son collègue ne se
+plaint pas de sa hiérarchie et ne raconte pas ce qu'il a vu si ça met l'autre en cause. Ce que les joueurs
+gagnent en créneaux, ils le paient en franchise — **et on ne le leur annonce jamais.**
+
+**Menacer marche, et ça se paie ailleurs.** Bondarenko a parlé parce qu'on lui a rappelé ce qu'il risquait.
+Shcherbakov l'a vu faire, et il le racontera le soir dans la salle commune — qui est le seul endroit où
+les ouvriers parlent.
 
 ---
 
@@ -1104,3 +1177,688 @@ comprend n'est pas une ellipse que la table comprend.
 |---|---|
 | **Les ordres de mission manquaient** | chacun des quatre reçoit le sien dans sa scène d'ouverture, et un seul était fabriqué. Réglé — `scripts/ordres-mission.py` |
 | **Trois incohérences de l'ordre de Voronin** | la mention de remise par Tikhonoff s'imprimait sur tous, le numéro de registre était identique partout, la liste d'équipe ne se construisait pas par soustraction. Réglées |
+
+---
+
+## La nuit de veille — ce que la répétition a corrigé
+
+**Le plan était retourné, et personne ne s'en était aperçu.** La première version mettait l'écurie
+au nord et faisait arriver Larissa par là. Or elle loge au baraquement 5, et les baraquements sont
+au sud : elle monte par le chemin de la ville. Avec l'écurie au nord, **un poste contre son mur
+passait la nuit à surveiller un chemin que personne n'empruntait** — un zéro, pas un demi-échec.
+
+Le plan est maintenant lu du sud au nord : la ville, l'écurie, le dépôt, les traverses, le hangar,
+et la voie du mont qui ferme en haut. **Les trois postes sont sur son trajet**, à des distances
+différentes, et aucun n'est un zéro. Ce qui se perd : le « mauvais endroit la bonne nuit » n'est
+plus produit par la géographie — il reste atteignable en se postant *dans* le hangar aux bêtes,
+mais c'est devenu une erreur qu'il faut commettre exprès. L'échange vaut le coup.
+
+> **Une contradiction attrapée au passage** : Plotnikova disait *« la grande de l'administration »*
+> alors que la source donne une **empreinte de petit pied** comme indice de Larissa. Corrigé en
+> *« la petite »* — la fonction du témoignage ne bouge pas (il y a deux femmes dans ce bureau, il
+> faut une question de plus) et le croisement avec l'empreinte devient disponible pour qui l'a
+> relevée.
+
+### Rendre la main à chaque poste qu'elle traverse
+
+**La faute de la répétition, et elle est grosse.** Le poste de l'écurie voit passer quelqu'un à
+trois mètres, et j'ai enchaîné sur le poste suivant sans leur demander ce qu'ils faisaient. Deux
+joueurs venaient d'avoir la scène de leur nuit et on la leur a prise.
+
+Elle traverse trois postes : **trois arrêts, trois fois la main rendue.** Au passage devant
+l'écurie, au passage devant les traverses, à la porte quand elle soulève la barre. S'ils ne bougent
+pas, elle sort de leur champ et on passe au suivant.
+
+### « Est-ce qu'on voit qui c'est ? »
+
+**Répondre en décrivant, jamais en refusant.** *« Vous voyez quelqu'un de petit dans un manteau
+d'homme trop grand, avec un fichu. Vous voyez qu'elle marche sans hésiter, comme quelqu'un qui
+connaît l'endroit. Vous ne voyez pas son visage : la lumière est dans votre dos et il y a
+vingt-cinq mètres. »*
+
+**Et ne pas dire « c'est une femme ».** Dire le manteau, le fichu, la taille, la démarche. La
+conclusion appartient à la table.
+
+### Rester n'est pas approcher — la distinction qui débloque les jets
+
+La première formulation disait « pas de jet de discrétion », et elle était trop raide. Deux choses
+se confondaient :
+
+- **rester caché** — quatre hommes immobiles derrière un tas de traverses, face à quelqu'un qui ne
+  cherche personne : **aucun jet**, il n'y a rien à battre ;
+- **s'approcher** — traverser vingt-cinq mètres de gravier gelé, remonter trois allées dans le
+  noir : une action tentée une fois, le corps décide, l'échec coûte. **Sauvegarde.**
+
+**Des Sauvegardes et rien d'autre dans cette scène.** Un test de Torche pour courir détournerait le
+dé d'usage de ce qu'il mesure — et il mangerait la ressource qui sert à fouiller le hangar juste
+après. Le détail des quatre jets est dans `preparation/magnitogorsk/80-sabotages.md`, *La nuit de
+veille*.
+
+> **Aucun jet dont l'échec est rattrapé trois minutes plus tard.** C'est le cas de la plupart des
+> « est-ce que je vois ? » qu'on est tenté de faire lancer. Le jet d'identification n'existe qu'à
+> dix ou quinze mètres, là où les deux réponses se défendent, et il ne se paie que si elle
+> s'échappe.
+
+**L'Avantage est la monnaie des idées de joueurs.** Avancer pendant qu'elle scie et s'arrêter quand
+elle s'arrête : Avantage. C'est le seul modificateur du jeu, autant s'en servir pour récompenser ce
+qui le mérite plutôt que de dire « bonne idée » et jeter quand même à sec.
+
+### Deux placements joués, et leur prix
+
+**Écurie + traverses** — ils l'ont eue, et ils ont eu son visage deux fois. Mais pendant les
+quarante secondes où deux hommes étaient dans l'allée, **la porte n'était tenue par personne** : si
+elle avait couru vers la sortie au lieu du fond, elle sortait. Le fond du hangar les a sauvés, pas
+leur dispositif.
+
+**Dedans + flanc du hangar** — aucune course, aucune fuite, la tenaille se referme. Prix : six
+heures enfermés dans le noir, la barre remise de l'extérieur par les deux autres, et **un pari
+total sur la date** — si elle ne vient pas, ils ressortent à cinq heures avec deux hommes bons à
+rien pour la journée.
+
+> **L'action est le prix d'un choix, pas une scène obligatoire.** C'est ce qui lui donne du sens :
+> ceux qui gardent leur confort à vingt-cinq mètres paient en course.
+
+### Le mercredi d'Anna a enfin une raison
+
+La chronologie du 27 la fait partir chercher le pain au secteur nord à cinq heures quarante-cinq.
+**La distribution se tient le mercredi, dans les entrepôts** — ça lui donne une raison d'être
+dehors à cette heure-là **ce jour-là et aucun autre**, ce dont la construction a besoin.
+
+---
+
+## Les encarts de conduite, scène par scène
+
+**Ils ont été écrits dans `36-repetitions-dialogue.md` au fil des scènes, puis déplacés ici** pour que 36
+redevienne le dialogue seul. Ils suivent l'ordre du dialogue, et chaque sous-titre reprend le titre de la
+scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
+
+### Le secteur transport — l'après-midi du jour 1 · La feuille du 27 avril
+
+> **Elle ne dira rien tant que son chef sera dans la pièce.** Ce qu'elle cache est une petite faute
+> de service et elle croit risquer sa place. Si quelqu'un la fait sortir, ou fait sortir Faddei, elle
+> parle. Sinon, elle tient.
+
+### Le secteur transport — l'après-midi du jour 1 · Dehors, derrière la cabane — l'aparté de Gusev·
+
+> **Elle vient de dire la seule chose qui compte, et elle croit avoir avoué autre chose.** La
+> présence de personne n'est attestée le 27 avril au matin. La feuille ne vaut rien ce jour-là, et le
+> 27 est le jour où la voie a été bloquée une journée entière.
+
+> **Anna n'a désigné personne : elle a fait de Plotnikova un témoin.** Quelqu'un était aux écuries le
+> matin du 27, et une personne peut dire qui. Rien de plus. Les écuries sont à soixante mètres, il
+> est cinq heures et quart, et Plotnikova y est.
+
+### Le secteur transport — l'après-midi du jour 1 · Plotnikova, aux écuries
+
+> **Aucune pause avant, aucune pause après.** Six éléments, l'information est le troisième, et rien ne
+> la distingue des cinq autres. Si personne ne relève, elle ne le redira pas.
+>
+> **Elle n'a pas de montre, mais son matin est une horloge.** Elle ne donnera jamais d'heure : elle
+> donne des gestes, et c'est aux joueurs de les convertir — *« à quelle heure sortez-vous le
+> fumier ? »*
+>
+> **Et « la petite de l'administration » n'est pas un nom** : il y en a deux dans ce bureau.
+
+> **Il n'y a pas d'équipe du soir au secteur transport, et c'est une correction de fond.**
+> Les convois roulent de jour. Vers six heures on rentre le matériel, on range, et les hommes s'en
+> vont : il ne reste **personne**, pas même un gardien. **Onze heures de secteur désert**, et c'est
+> ce qui rend les nuits possibles.
+
+### Le secteur transport — l'après-midi du jour 1 · Larissa Kazakova, à l'administration
+
+> **Elle est de l'autre côté d'une cloison de planches depuis le début.** Elle a entendu sortir les
+> feuilles et parler du 27. Elle a eu une heure.
+>
+> **Déférence correcte en surface, et le seul vrai signal est qu'elle est trop prête.** Une saboteuse
+> qui se fait remarquer par son aplomb est une mauvaise saboteuse : son sang-froid ne doit pas être
+> dans le ton, mais dans la précision.
+
+> **Elle n'a pas demandé pourquoi le 27, et le meneur ne le souligne pas.** Trois personnes l'ont
+> demandé avant elle, en situation — Plotnikova, Moskalev, Udovenko. Si les joueurs ont entendu, la
+> quatrième qui ne demande rien se détache toute seule. Sinon c'est perdu, et c'est acceptable.
+
+> **Pas de jet pour lire les gens.** Cthulhu Hack n'a que Torche et Bagou. Lire les gens, pour un
+> agent d'infiltration qui en vit depuis quinze ans, **est un fait de fiche** — et un fait de fiche
+> donne des observations, jamais un verdict. Les dés reviennent si un PJ veut la **pousser** : test
+> de Bagou, et à Désavantage, parce qu'elle est chez elle, debout, avec une collègue dans la pièce et
+> son chef derrière la cloison.
+
+> **Comptage** : `50-temporalite.md` donne zéro créneau au jour 1, mais le briefing a fini vers trois
+> heures et ils ont enchaîné trois heures chez Faddei. **Cocher l'après-midi du 3 mai** et leur
+> laisser ce gain : le temps est la monnaie de cet acte, ils l'ont dépensé, ils doivent en voir la
+> trace.
+
+### La nuit du 3 — la mine · Le cordon
+
+> **Trois choses retirées de cette scène, et il faut qu'elles le restent.** *« On entend taper de
+> l'autre côté »* — ce garde ne peut pas le savoir, et c'est un espoir fabriqué pour pousser les
+> joueurs vers la montagne : **le déblaiement durera quatre jours et il n'y aura personne de vivant
+> derrière.** *Le jargon minier* — carreau, poche, bouchon, étais, niveau quatre : cinq mots opaques
+> dans une réplique, et le garde n'est pas mineur. *Igor Pavlenko sur place* — un éboulement ne relève
+> pas de la milice, et il ne s'exposera pas la nuit sur un accident dont il n'est pas comptable.
+
+### La nuit du 3 — la mine · La nuit, en trois moments
+
+> **On ne joue pas la collecte.** Demander trois cents fois *« qui attendez-vous ? »* n'a aucun
+> intérêt : on ne joue pas une tâche, on joue ce qu'on y rencontre. Le travail se dit en deux phrases,
+> et trois moments se jouent.
+
+> **Le bois est en suspens et il se paie.** Deux wagons de rondins existent, à la gare de marchandises,
+> affectés à la cokerie par le service des approvisionnements. Les détourner demande une signature
+> au-dessus de ce service, donc le palais administratif. **La permanence de nuit ne signe rien : elle
+> réveille quelqu'un** — et faire tirer du lit un cadre du combinat à une heure du matin est un acte
+> d'autorité que seuls des envoyés de Moscou peuvent se permettre. Ça marche, et celui qu'on réveille
+> s'en souviendra. **S'ils y vont le matin, ils paient deux fois** : un créneau, et la journée qu'ils
+> voulaient gagner, parce que le bois arrivé à midi ne sert plus. Détail dans `50-temporalite.md`.
+
+> **Kassym au matin du jour 2 — la règle retenue.** S'ils sont montés cette nuit et savent pour sa
+> famille, **il est là**, et il explique que le déblaiement continue, qu'on le tiendra au courant, et
+> qu'il ne peut rien faire — alors autant être avec eux. S'ils ne sont pas montés, **il est absent**,
+> et c'est son absence qui leur apprend ce qui s'est passé. Dans les deux cas, il n'a pas dormi : il se
+> trompe deux fois de chemin dans la journée, lui qui connaît la ville par cœur.
+
+### Jour 2 — le 4 mai · Au secteur transport — les trois derniers
+
+> **Interroger ensemble fait gagner du temps et change les réponses.** Un homme devant son collègue ne
+> se plaint pas de sa hiérarchie, ne dénonce pas une négligence, et ne raconte pas ce qu'il a vu si ça
+> met l'autre en cause. **Ce que les joueurs gagnent en créneaux, ils le paient en franchise.** Ne
+> jamais l'annoncer : le jour où ils interrogeront quelqu'un seul, la différence sautera aux yeux.
+
+> **La menace a marché, et elle se paie.** Shcherbakov a vu qu'on fait parler un homme en lui rappelant
+> ce qu'il risque, et il le racontera ce soir. Dans la salle commune, les ouvriers sauront demain
+> comment les quatre de Moscou obtiennent des réponses — et c'est exactement ce qui ferme les bouches
+> là-bas.
+
+> **Seul, ce témoignage ne vaut rien, et c'est le principe.** Ce qui désigne, c'est la convergence :
+> une silhouette de femme au hangar réduit à **trois sur neuf** · le pointage du 27 ne vaut rien, donc
+> leur position est invérifiable ce jour-là · Plotnikova était à son poste à l'écurie · Vasyukova était
+> au secteur nord pour le pain · **et la troisième s'est lavé les mains noires à l'abreuvoir à cinq
+> heures trois quarts.** On ne cherche pas une preuve : **on fabrique des occasions de mentir.**
+
+### Jour 2 — le 4 mai · Midi, et le point d'étape
+
+> **Le bois promis à Tarasov n'a pas été cherché, et personne n'y pense.** Il reste en suspens — à
+> jouer dans une répétition ultérieure, en scène isolée.
+
+### Jour 2 — le 4 mai · L'après-midi — le dispensaire, premier passage
+
+> **Le registre des entrées, et la réponse à tenir prête.** C'est un cahier d'une ligne par personne —
+> nom, date, motif en trois mots, ce qu'on a donné — trente à cinquante entrées par jour depuis
+> l'ouverture. **Il ne se feuillette pas utilement à quatre dans un couloir**, et c'est pour ça que
+> Nesteroff propose de le faire : il connaît ses abréviations. **S'ils veulent le faire eux-mêmes, ça
+> coûte un créneau** et ça donne presque la même chose — ils auront les entrées, pas les visages : lui
+> se souvient **lesquels sont revenus une deuxième fois**, et c'est ça qui distingue un mal de ventre
+> ordinaire d'un empoisonnement qui s'aggrave.
+
+### Jour 2 — le 4 mai · Le relevé, et les deux rapports qui manquent
+
+> **Les dates sont l'information, et c'est pour ça que ça doit être un papier.** Les écarts entre deux
+> premiers symptômes : **6, 7, 7, 6, 5, 3 jours.** Ça s'accélère, et ça se voit d'un coup d'œil sur une
+> colonne. Lu à voix haute, c'était perdu.
+>
+> **Et la question « où travaillaient-ils ? » doit se poser**, donc aucune colonne d'affectation nulle
+> part. Nesteroff ne l'a pas notée : il pense alimentation, pas lieu de travail.
+
+### Jour 2 — le 4 mai · Deux séquences jouées en alternative — et non retenues
+
+> **Elles ont été jouées pour voir ce qu'elles donnent, puis écartées : les PJ sont allés directement
+> au secteur 4.** Elles restent ici parce qu'une vraie table les demandera.
+
+> **Il a dit « secteur 4 » sept fois en moins d'une minute et il n'a aucune idée de ce qu'il vient de
+> donner.** Si personne à la table ne relève, personne ne relèvera. **Et il ne faut surtout pas en faire
+> un accessoire** : une liste « nom → bureau » donnerait le point commun d'un bloc, en silence. Ça se
+> dit oralement, nom par nom, et c'est en entendant le même bâtiment pour la quatrième fois que
+> quelqu'un relève la tête.
+
+> **L'hypothèse alimentaire ne tient pas.** Les familles servent à **éliminer**, pas à désigner — et il
+> ne faut surtout pas y glisser une flèche vers l'eau. Elles ferment une porte, elles n'en ouvrent
+> aucune.
+>
+> **Et la chambre de la veuve est le geste gratuit** : quatre envoyés de Moscou peuvent faire en sorte
+> qu'on lui réponde. Ça ne sert à rien pour l'enquête, et ça se saura dans les baraquements — le seul
+> endroit où les ouvriers parlent. Même mécanisme que le bois de l'ingénieur.
+
+> **La colonne `RÉFECTOIRE HABITUEL` du dossier de police porte B, B, C, B, C, D, C.** Trois cantines.
+> Un joueur qui relit le dossier le voit sans sortir. Laisser faire le déplacement une fois : c'est
+> comme ça qu'on apprend à relire ses papiers avant de marcher. **Et ça ne se cumule pas avec les
+> familles** — les deux ferment la même porte, et le dossier n'a que deux créneaux.
+
+### Jour 2 — le 4 mai · Le secteur 4
+
+> **La planchette n'est pas un accessoire et ne doit pas le devenir** : les dates sont déjà sur la
+> feuille de carnet de Nesteroff. Il les lit à voix haute, et c'est tout.
+
+> **Comment on amène l'eau : on ne dirige pas, on met dans le champ.** À chaque fois que quelqu'un du
+> secteur 4 parle aux joueurs, **il boit** — sans commentaire, sans temps d'arrêt, au milieu d'autre
+> chose. Zykov s'interrompt en plein milieu d'une phrase (*« Attendez. »*), va au robinet, boit à la
+> main, revient et reprend où il en était · un ouvrier interrogé a une tasse en fer-blanc posée sur une
+> caisse · un autre répond en s'essuyant la bouche du revers de la manche · deux hommes se croisent et
+> l'un attend que l'autre ait fini. **Trois ou quatre fois dans l'après-midi, sans jamais appuyer.** Au
+> bout d'un moment, quelqu'un à la table le dit tout seul.
+
+### Jour 2 — le 4 mai · Le poste de mesure
+
+> **La date est le 26 mars, et elle doit précéder les premiers symptômes** — le carnet de Nesteroff
+> place Lebedev au 29 mars. L'avantage du 26 est qu'il est **relevable au jour près**, parce qu'il est
+> écrit sur une feuille punaisée au mur.
+
+> **Si la méthode du robinet ne prend pas, il y a un second filet** : un convalescent revenu du
+> dispensaire, pâle, remis au travail. **Il a bu, et il s'en souvient** — parce qu'il a eu le temps d'y
+> penser, couché, pendant une semaine.
+
+### Jour 2 — le 4 mai · Ce que Krasnov· établit sur la substance, sans jet
+
+> **Le robinet est déposé, et personne n'a eu à ordonner qu'on le condamne** — Krasnov· a demandé qu'on
+> ouvre, et ouvrir c'est déposer. **Les nouveaux cas s'arrêtent à partir d'aujourd'hui.** Les malades en
+> cours ne guériront pas. **Ne jamais le leur annoncer** : ils le constateront, ou pas.
+
+### Jour 2 — le 4 mai · Le laboratoire — faire analyser la substance
+
+> **Le 7 au matin, il les fait chercher. L'échantillon n'a pas survécu** : la substance s'est rétractée
+> en séchant, et il reste au fond une pellicule grise, craquelée, qui se réduit en poudre quand on remue
+> le bocal. *« Vous voyez. J'ai travaillé sur ça, pas sur ce que vous m'avez donné. »*
+>
+> **Le résultat** : du carbone, de l'eau, des traces de fer et de cuivre qui viennent du tuyau. Pas
+> d'arsenic, pas de plomb, rien de toxique, rien d'identifiable. **Et c'est cohérent avec l'autopsie** —
+> Nesteroff trouvera un corps nécrosé et aucune trace de la substance. Les deux résultats disent la même
+> chose par deux chemins, et c'est plus inquiétant qu'un poison identifié.
+>
+> **Un résultat négatif n'est pas une porte fermée** — à condition que celui qui le rend dise pourquoi ce
+> négatif est anormal : *« Une matière organique laisse toujours quelque chose. Des sels, des graisses,
+> de l'azote. Il y a toujours un reste. Celle-là n'a rien laissé du tout. Je ne sais pas quoi en faire,
+> camarade. »*
+
+### Jour 2 — le 4 mai · Le soir du 4
+
+> **Comptage** : le 4 mai est barré, les deux cases. **Mais ils ont fait le dispensaire puis le secteur 4
+> dans la même demi-journée** — une entorse, qui s'explique parce que Nesteroff ne s'arrête jamais et
+> qu'ils lui ont parlé en marchant. **La règle à tenir** : un créneau, c'est une demi-journée passée
+> quelque part ; deux lieux dans la même demi-journée, c'est possible **une fois**, quand le premier est
+> expédié, et ça ne se reconduit pas.
+
+### Jour 3 — le 5 mai · Le dispensaire au petit matin — deuxième passage
+
+> **Chaufferie et manutention ne recoupent ni la fonderie ni la comptabilité** : le service n'est pas le
+> point commun. Mais le nombre passe de sept à douze, et **un koulak sans nom y est** — celui que
+> personne n'aurait jamais compté.
+
+### Jour 3 — le 5 mai · Le corps sur la banquette
+
+> **La demande écrite n'est pas un accessoire fabriqué : ce sont les joueurs qui l'écrivent**, à la table,
+> sur une vraie feuille. C'est le seul papier du scénario qui vienne d'eux, et c'est la deuxième fois
+> qu'ils en signent un.
+
+> **La règle de la récolte.** Venir chercher un résultat qu'on a commandé **ne coûte pas de créneau** : le
+> créneau du dispensaire a été payé la veille, et ce matin ils ne sont pas venus enquêter mais récolter.
+> **Le test** : est-ce que quelqu'un a travaillé pour eux entre-temps ? Si oui, c'est une récolte. **Le
+> piège inverse** : s'ils se mettent à interroger en récoltant, ça redevient une enquête et ça coûte le
+> créneau.
+
+### Jour 3 — le 5 mai · Le topo de Petrenko
+
+> **Les deux dossiers qu'on est tenté d'écarter ont chacun leur crochet, et il est déjà posé.** Le
+> déserteur, c'est Igor lui-même qui l'a présenté comme *« lié à un complot d'envergure
+> internationale »* et *« il travaillait pour un Allemand »* — de tous les dossiers, c'est celui qui
+> ressemble le plus à leur mission écrite. Et le noyé était un cadre **du service du Directeur**, qui est
+> l'homme qui a écrit à Moscou. Aucun des deux n'a besoin d'être poussé : les deux phrases ont été dites.
+
+### Jour 3 — le 5 mai · Le bloc 27 — les ingénieurs, puis Maxim
+
+> **Problème pratique, et il n'est pas grave : ils n'ont rien sur eux.** Le bocal est resté au laboratoire
+> et le robinet est dans la caisse à outils de Vassili. Reste la description — et devant deux ingénieurs,
+> une bonne description vaut presque l'objet.
+
+> **Ce qui suit se joue platement. Aucun jet.** Il ne comprend pas ce qu'on lui reproche, il ne comprend
+> pas ce qui va lui arriver, et il a signé.
+
+### Jour 3 — le 5 mai · Le site de l'explosion
+
+> **Pas de jet.** Un test de Torche servirait à chercher sans savoir où ; Krasnov· sait où, et personne
+> d'autre n'y a pensé. **Ce qui se gagne par une idée ne se perd pas sur un dé.**
+
+> **La seule substance encore en place dans cette halle est celle que Krasnov· a sous les yeux**, à quatre
+> mètres du sol, sèche et friable. Et il en faudrait de la fraîche — or il y en a de la fraîche à
+> exactement un endroit : dans la conduite du secteur 4, en amont du point où Vassili a coupé.
+
+> **Trois incidents, trois lieux, la même chose.** Le tuyau du secteur 4, celui qui a explosé ici, et — si
+> Nesteroff a raison sur ce qu'il appelait de la vase — les narines et les oreilles d'un homme mort sur la
+> berge.
+
+### Jour 3 — le 5 mai · Le créneau est une monnaie, pas une horloge
+
+> **C'est la dérive de conduite qu'il a fallu corriger ici.** Donner des horaires au quart d'heure — *« il
+> est deux heures et quart, vous avez consommé une demi-heure »* — invite à compter les heures, et dès
+> qu'on compte les heures, le créneau n'a plus de sens.
+>
+> **Un lieu visité dépense un créneau**, que la scène ait duré vingt minutes à la table ou deux heures en
+> fiction. Le trajet, l'attente, les gens qu'on ne trouve pas, celui qui est en réunion, les quarante
+> minutes de queue : tout ça est **dans** le créneau, et c'est précisément ce qu'on n'a pas à jouer.
+>
+> **Ce qui se dit à la table** : le moment de la journée — le matin, le début d'après-midi, la fin de
+> journée — et rien de plus précis, **sauf quand l'heure compte vraiment** : le convoi de six heures, le
+> poste qui finit, le réfectoire qui ferme.
+>
+> Conséquence immédiate : le site de la machine a consommé l'après-midi du 5. **Les archives, ce sera
+> demain.**
+
+### La nuit du 5 au 6 — la veille
+
+> **Le déroulé complet, les quatre postes et leur prix, les trois arrêts où le meneur rend la main, les
+> quatre Sauvegardes et les trois fenêtres d'intervention sont dans
+> `preparation/magnitogorsk/80-sabotages.md`, section *La nuit de veille*.** Le plan du secteur est
+> `scripts/plan-secteur-transport.py`. Ce qui suit n'est que le fil de ce qui a été joué.
+
+> **Ce que ce placement a failli coûter** : pendant les quarante secondes où les deux étaient dans
+> l'allée, **la porte n'était tenue par personne**. Si elle avait couru vers la sortie au lieu du fond,
+> elle sortait, et Krasnoff était encore à soixante mètres. **Le fond du hangar les a sauvés, pas leur
+> dispositif.**
+
+> **Rien d'autre ne se décide ici.** L'agent de permanence n'a pas à réclamer une qualification juridique
+> à quatre officiers de Moscou : il enregistre et il attend son chef. **Le choix des mots appartient au
+> rapport de mission, à l'épilogue** — pas à cette nuit.
+
+### Jour 4 — le 6 mai · Deux heures de repos
+
+> **Fatigue : Désavantage sur les jets de Torche de la matinée, et rien d'autre.** Pas de Désavantage
+> général — il punirait une réussite et banaliserait le seul modificateur du jeu. **Petrenko a
+> *Méticuleux*, avantage sur un document : les deux s'annulent.** La fatigue ne punit pas le groupe, elle
+> redistribue qui fait quoi, et elle donne sa matinée au personnage dont c'est le métier.
+>
+> *(Et Kassym n'est au courant de rien : sur un chantier de deux cent mille personnes, ce que l'équipe de
+> Faddei sait à cinq heures du matin ne sort pas du secteur transport avant un jour ou deux.)*
+
+### Jour 4 — le 6 mai · Les archives — le registre d'entrée
+
+> **Le registre d'entrée est le bon dispositif pour ce créneau**, parce qu'il règle la question que les
+> joueurs posent toujours : comment demander un dossier dont on ignore l'existence. On ne le demande pas —
+> on dépouille un registre, et ça prend une heure. **Ne jamais donner les deux lignes sans qu'ils aient
+> cherché, et ne jamais donner le registre déjà annoté.**
+>
+> **Et les deux lignes sortent ensemble ou pas du tout.** N'en donner qu'une, c'est choisir pour eux
+> lequel des deux dossiers ils vont ouvrir.
+>
+> **Le jet ne distribue pas l'information** : si elle est là, les personnages la trouvent. Le dé mesure
+> l'usure, et un échec fait descendre la Torche d'un cran — pas la découverte.
+
+### Jour 4 — le 6 mai · Le dossier des disparitions, et la page qui manque
+
+> **La preuve est la phrase coupée, et rien d'autre.** Pas de trace de tampon au verso : les sept dossiers
+> s'impriment en recto seul. Si les joueurs ne voient pas la coupure, **les laisser chercher un moment
+> puis la leur donner** — l'information est dans le document qu'ils tiennent, elle leur appartient.
+
+### Jour 4 — le 6 mai · Chez Pavlenko
+
+> **Le mot tombe de sa bouche, pas de la leur**, et il ne sera pas repris : c'est lui qui instruit, c'est
+> lui qui rédige. Les joueurs voient comment ça se décide ici — en six secondes, par un homme qui ne lit
+> pas le dossier. Ils peuvent protester, ce qui ne changera rien, ou se taire, ce qui ne changera rien non
+> plus. **Ne jamais souligner.**
+
+> **Voronin vient de donner deux informations qu'Igor n'avait pas** : qu'un document dort chez Nesteroff,
+> et que la commission travaille les archives sans lui. **Igor a maintenant une raison d'aller au
+> dispensaire** — où il ne trouvera rien, puisque les PJ ont déjà le rapport, et où il apprendra que
+> quelqu'un l'a pris avant lui. À partir de là, **il cesse de parler et il commence à agir.**
+
+### Jour 4 — le 6 mai · Yelena Nikitina, dans la cour
+
+> **La menace est le mauvais levier sur elle, et c'est écrit** — *« ce qui fissure : pas la menace, la
+> reconnaissance professionnelle »*. Elle a déjà calculé ce que coûtait de parler, il y a cinq semaines,
+> quand Igor lui a passé un savon pour avoir validé l'initiative d'un bon agent. **Elle a choisi de se
+> taire, et elle le referait.**
+>
+> **Ce que la menace produit quand même** : elle se protège, donc elle devient parfaitement
+> administrative. Tout ce qu'elle dit est vrai et vérifiable. **Elle ne ment sur rien ; elle se tait sur
+> une seule chose.**
+>
+> **Et elle donne quand même quelque chose** : elle renvoie vers Belousoff. Ça ne lui coûte rien — le nom
+> est imprimé sur le dossier — et ça déplace la question sur quelqu'un qui n'a plus de carrière à
+> protéger.
+>
+> **Ce qui l'aurait ouverte** : dire que le dossier d'Oleg était bon. Pas « votre agent avait raison »,
+> pas « Pavlenko a étouffé l'affaire » — simplement reconnaître le travail. Elle ne contredira pas, et ce
+> silence-là est la fissure. Le second pas, c'est de lui montrer qu'on en veut à Igor et pas à elle :
+> alors elle dit que la mutation était un ordre direct et qu'elle n'a pas été consultée.
+
+> **Ce qui se passe après leur départ, et qu'ils ne voient pas** : il la convoque et il ferme la porte, ce
+> qu'il ne fait jamais. Il lui reproche d'être sortie parler à des gens de Moscou sans lui en référer.
+> Elle ne répond pas. **C'est la deuxième fois en cinq semaines, et pour la même raison.** Elle ne dira
+> rien aujourd'hui non plus — mais la prochaine fois qu'on l'abordera, ce ne sera plus la même femme.
+
+### Jour 4 — le 6 mai · Midi — la gare ou les mines
+
+> **Kassym, et les mines.** Sa famille est sous terre là-haut. Il ne remercie pas, il ne dit pas qu'il est
+> content : il marche plus vite. **Ne jamais le commenter**, et ne pas lui faire réclamer de nouvelles
+> ici — il les aura au pied du puits.
+
+> **Les deux branches tiennent, et ce n'est pas au meneur de les départager.** Orloff sans rien à lui
+> opposer, c'est Orloff au premier palier : il nie, et il dit vrai quand il dit qu'on ne l'a jamais
+> entendu. La conclusion d'Oleg est précisément ce qui arme la visite à la gare — *« si le groupe va aux
+> mines tôt, tant mieux »* (`87-disparitions.md`).
+
+### Jour 4 — le 6 mai · Au pied du mont
+
+> **Oleg n'est pas au fond : il surveille.** C'est une punition de poste, pas de métier, et elle se montre
+> sans se dire — un agent instructeur qui compte des têtes dix heures par jour. Le garde qui dit
+> *« le milicien »* et *« il compte »* a tout résumé. **Ne rien ajouter.**
+
+### Jour 4 — le 6 mai · La guérite
+
+> **Les deux leviers ne sont pas les mêmes, et c'est ce que la scène montre.** Yelena s'ouvre à la
+> reconnaissance professionnelle. Sur Oleg, le même compliment produit l'inverse : *« le dossier le mieux
+> tenu de vos archives »*, c'est exactement ce qu'Igor enverrait pour savoir s'il se tient tranquille.
+> **Il croit à un test**, et sa dernière phrase le dit sans le dire.
+
+> **La version officielle mot pour mot est déjà une information** — si quelqu'un la remarque. Gusev· la
+> relève parce que le joueur a entendu Yelena à midi : **pas de jet**, ça se gagne à l'oreille. Si
+> personne ne la relève, ne pas la souligner.
+
+> **Ne rien proposer à la table.** Ce qui fait basculer Oleg est une prise de risque, pas un jet de Bagou :
+> un PJ doit dire une chose qui le mettrait en danger si Oleg la rapportait. *« Vous direz au camarade
+> Pavlenko… »* est la seule aide, et c'est Oleg qui la donne.
+
+### Jour 4 — le 6 mai · Le risque
+
+> **Ce qui fait la prise de risque — trois choses, et le joueur les a toutes mises** : **un fait
+> vérifiable** (la phrase coupée, le cahier de sortie), **un nom** (Pavlenko), et **à voix haute, dans un
+> lieu public**. Une demi-mesure — *« on a des doutes sur certaines personnes »* — ne le fait pas
+> basculer : c'est ce que dirait quelqu'un qu'on envoie pour le tester.
+
+> **Voronin engage la commission, et ce n'est pas une formalité.** Oleg ne croit pas un homme : il croit
+> un groupe dont le chef ne s'est pas désolidarisé. Si personne ne couvre celui qui a parlé, il hésite
+> encore — il donne Orloff, pas la page.
+
+> **Le trait qu'il ne trace pas** est le seul signe de la bascule. **Ne jamais le commenter.**
+
+### Jour 4 — le 6 mai · La page qui n'existe plus
+
+> **Laisser le silence après la récitation.** C'est le moment où le dossier change de nature : on ne
+> cherche plus qui vole des courroies, on tient un chef de section par le col. **Ne jamais le dire** —
+> le silence et la colonne qu'il ne compte pas suffisent.
+
+> **Ce que la page donne, et le meneur doit l'avoir net** : elle nomme Orloff, et explique pourquoi la
+> liste s'arrête au milieu de son nom — c'était une demande d'audition. Elle réclame les affectations,
+> la piste qui attend les PJ aux entrepôts : on a arrêté Oleg à un wagon de la vérité. Et elle date la
+> peur d'Igor — déposée le 22, classée le 28. *(Soumis à Nikitina le 20, aval le 21 : `71-rapports-textes.md`.
+> La conclusion vient le lendemain.)*
+
+> **Ne pas en faire un allié.** Il ne quittera pas les mines et il n'écrira rien. Il donne, et il retourne
+> compter. *« Elle a eu raison »* dit ce qu'il a payé, et pourquoi il ne reprochera rien à Yelena.
+
+### Jour 4 — le 6 mai · La descente
+
+> **« Demain soir, si la roche tient » est une horloge, et c'est Kassym qui la donne.** La galerie rouvre le
+> soir du 7. Les joueurs n'ont pas à savoir ce que ça change : seulement qu'il se passe quelque chose
+> demain soir, et que Kassym l'attend. **Ne pas y revenir.**
+
+### Jour 4 — le 6 mai · Le soir du 6
+
+> **« Il ne bougera pas » est faux** : Maxim part pour le goulag le 9. **Ne jamais le leur épargner, ne
+> jamais le leur reprocher** (`90-creneaux.md`). *(Ouvert : ils n'ont pas ouvert le dossier du Komsomol
+> aux archives, donc ils ne connaissent pas la date — leur choix n'est pas éclairé.)*
+
+### Jour 4 — le 6 mai · Le quai ouest, à la nuit tombante
+
+> **Le tableau se lit, il ne se donne pas.** Le MJ le lit une fois, sans appuyer sur aucune ligne, et il
+> n'en fait jamais un papier. Tant qu'ils sont devant, ils peuvent le relire : il est au mur. **Ce qui
+> compte, c'est ce qu'ils emportent** — le 24 avril se croise demain avec le carnet de Gordeeva (*« deux
+> écarts depuis la clôture, dont un sur le convoi du 24 avril »*, `87`). Qui ne l'a pas noté devra
+> revenir.
+
+> **« On reste » a un prix, et la table le connaît** : deux heures de sommeil la nuit d'avant, et une
+> deuxième nuit dehors. Demain matin, la fatigue vaut comme ce matin — Désavantage aux jets de Torche.
+> **Le soir ne coûte pas de créneau. Il coûte du sommeil.**
+
+### Jour 4 — le 6 mai · La guérite
+
+> **Le gardien donne Cheskov sans savoir ce qu'il donne** — et c'est pour ça qu'il le donne. Il récite la
+> ligne du Parti dès qu'on insiste : on ne lui pose pas la question deux fois, et il ne témoignera jamais.
+
+> **Le tabac n'achète pas l'information** : elle était là, le gardien l'aurait dite pour rien. Il achète la
+> bonne grâce, et qu'il ne parle pas demain de ce visiteur. Le dé d'usage descend sur 1 ou 2, et c'est
+> tout.
+
+### Jour 4 — le 6 mai · Le wagon
+
+> **Personne ne propose de se séparer** — et c'est la décision qui compte, dans quelques minutes : suivre la
+> charrette, ou garder les caisses. **Ne pas la poser à leur place.**
+
+> **L'heure du train n'est pas dans la préparation** — seulement le prélèvement la nuit du 6 au 7 et
+> Cheskov vers deux heures (`87`). Retenu : arrivée vers dix heures, déchargement à la lanterne. C'est ce
+> qui fait voir le prélèvement lui-même, et pas seulement le transport — et ce qui donne sa matière à la
+> version « corvée » de Nikiforov : *« c'est le froid, c'est la nuit »*.
+
+### Jour 4 — le 6 mai · Le déchargement
+
+> **Ce que les PJ ont vu, et qu'aucun papier ne leur donnera** : le prélèvement lui-même, fait par un seul
+> homme en dix minutes, sans un mot, comme une routine. **Rien de spectaculaire, et c'est tout l'effet.**
+> Ne pas l'habiller.
+
+> **« Anton » est un prénom, rien de plus.** Le dossier porte *« A. Nikiforov, ouvrier déchargement — regard
+> fuyant lors des questions sur les premiers wagons »*. Le lien se fait si quelqu'un l'a noté ou s'en
+> souvient. **Ne pas aider** : le tableau des affectations donnera le nom entier.
+
+> **Le chef d'équipe qui ne regarde jamais le mur nord** est un fait observable, pas une conclusion. Pas de
+> jet : il est là pour qui regarde le chef plutôt que les caisses.
+
+### Jour 4 — le 6 mai · Une heure et demie
+
+> **Pourquoi un jet ici, et pas pour regarder le déchargement.** Regarder depuis le wagon, c'est rester :
+> pas de jet. Traverser cinquante mètres de ballast au bord d'une lumière, c'est s'approcher :
+> **Sauvegarde**. Et l'échec coûte, mais plus tard. La planche ne revient pas tout à fait à sa place,
+> Cheskov le remarque en arrivant, il charge quand même, et **le lendemain Orloff est prévenu**. Le palier
+> suivant est plus dur. Personne ne le dit à la table.
+
+> **L'allumette sous la bâche est une idée de joueur, et elle se paie en Avantage, pas en « bonne idée ».**
+> Une allumette grattée à découvert se voit de la guérite.
+
+> **Ce que disent les étiquettes, et le meneur doit l'avoir net** : les mêmes catégories que les plaintes
+> du dossier (câble et ampoules au sept, courroies et joints au quatre). **Ne jamais le faire remarquer.**
+
+### Jour 4 — le 6 mai · Deux heures
+
+> **Ils se séparent, et personne ne l'a suggéré.** C'est la meilleure occasion de la campagne de découvrir
+> que deux équipes valent deux créneaux, et ils la découvrent par la fatigue, pas par le calcul. **Le gain
+> est réel** : Petrenko et Krasnoff dormiront quatre heures et n'auront pas la fatigue demain matin.
+> Voronin et Gusev· la porteront.
+
+> **Arrêter Cheskov maintenant n'est pas une erreur, et ça ne se punit pas.** Pris avec les caisses, il nie
+> mal. Il ne parle que s'il comprend qu'il paiera seul. **Le nom d'Orloff ne vient que des joueurs** : ils
+> l'ont par Oleg, et le gardien a dit « vers la gare ». S'ils le lancent, au bluff, Cheskov croit qu'on
+> sait tout et il parle (`87`). S'ils ne le lancent pas, il se tait, et Orloff est prévenu au matin.
+> **Suivre est plus lent cette nuit et plus rapide demain.**
+
+> **Un encart de meneur ne prête pas aux PJ ce qu'ils n'ont pas.** À ce stade, Orloff est pour eux un nom
+> à entendre, pas un coupable.
+
+### Jour 4 — le 6 mai · La charrette
+
+> **Suivre ne demande pas de jet.** La charrette grince, on la suit à l'oreille, et personne n'est sur le
+> chemin. Cheskov connaît son trajet, et ce trajet évite exprès les gens.
+
+> **Une seule étiquette est lisible, et c'est une de celles de cette nuit.** Le reste se devine : le stock,
+> pas le prélèvement d'un soir. **Ne pas lire les autres pour eux.**
+
+> **Ne pas forcer le cadenas, c'est le choix des PJ, pas une consigne.** S'ils forcent : la preuve est dans
+> leurs mains tout de suite, et Cheskov trouve le cadenas cassé à sa prochaine venue. Orloff sait alors
+> exactement où ils en sont.
+
+### Jour 4 — le 6 mai · Le 7 au matin
+
+> **Le matin rapporte moins, et ça se sent une fois.** Gordeeva répond entre deux chiffres, et le carnet ne
+> sort que parce qu'on l'a demandé. L'après-midi, elle l'aurait sorti seule. **Ne pas le dire.**
+
+> **La permanence de Nikiforov n'est trouvée que parce qu'ils la cherchent.** Ils ont le prénom « Anton »
+> d'hier soir et ils le traquent dans la grille. Sans ce prénom, il leur faut l'idée de croiser la grille
+> avec les dates des plaintes. **La grille est pénible à lire, et c'est voulu** (`87`).
+
+> **La ligne du 6 mai n'est pas un cadeau.** Les écarts se constatent dans les quarante-huit heures
+> (`87`), donc elle compte ce matin le train d'hier soir. Les deux bobines sont celles de l'étiquette lue
+> sous la bâche. **Le meneur ne fait pas le lien.**
+
+> **Zykov a vu les PJ entrer au sept.** Il n'a rien fait, pas encore.
+
+### Jour 4 — le 6 mai · Le quai et l'allée du fond
+
+> **La séparation vient de la géographie, pas d'une consigne.** L'un est sur le quai, l'autre au fond du
+> hangar, et ils sont quatre. **C'est le cas le plus fréquent à table.** S'ils avaient convoqué les deux
+> ensemble, Zykov aurait parlé, Nikiforov aurait acquiescé, et rien ne serait sorti (`87`).
+
+> **La contradiction se relève parce que Petrenko lit ses notes à voix haute.** Si personne ne compare,
+> elle est perdue pour ce créneau. Elle revient plus tard, par Gordeeva ou par les papiers. **Le meneur ne
+> la souligne jamais.**
+
+> **Zykov a été pressé.** Il a cité Pavlenko comme un bouclier. **Il prévient Orloff ce soir** (`87`),
+> c'est-à-dire après la visite de l'après-midi à la gare, si elle a lieu. Le palier d'Orloff se durcit
+> pour le lendemain, pas pour aujourd'hui.
+
+> **Personne n'a dit « on vous a vus cette nuit ».** S'ils l'avaient dit, Zykov aurait prévenu Orloff tout
+> de suite, et Cheskov ne serait plus revenu au réduit. **La planque est un atout tant qu'elle reste
+> secrète.**
+
+### Jour 4 — le 6 mai · La seconde visite
+
+> **L'aveu, c'est la question.** *« Il se passe quoi pour moi ? »* : Nikiforov ne raconte pas, il négocie
+> (`87`). **Il ne dit que ce qu'il sait** : les caisses, le mur, et c'est tout. Il ne sait pas où va la
+> marchandise, et c'est sincère.
+
+> **Il ne nomme jamais Zykov.** Son regard vers le quai, et « vous lui direz pas », sont les faits. **Ne
+> pas compléter la phrase pour lui.**
+
+> **« Celui du café, à la gare » : il ne sait pas ce qu'il donne.** C'est énorme, et ça doit tomber à plat,
+> sans réaction du meneur. La formule désigne Orloff sans le confondre avec l'homme à la charrette.
+
+> **La promesse de Gusev· engage.** À l'épilogue, inculper Zykov, Nikiforov et Cheskov arrête le trafic
+> deux semaines (`87`). Ce qu'ils ont promis ici sera dû ce jour-là. **Ne pas en discuter maintenant.**
+
+> **Zykov les a vus retourner au fond.** Il savait déjà qu'il préviendrait Orloff ce soir. Il sait
+> maintenant aussi que Nikiforov a été travaillé.
+
+### Jour 4 — le 6 mai · Deux branches pour l'après-midi du 7
+
+> **Une règle avant les branches.** N'importe qui du réseau qui apprend que l'emplacement du réduit est
+> connu le fait vider la nuit suivante. C'est pour ça que le test sur Igor ne marche que si les PJ n'en
+> ont parlé qu'à lui. Dans la branche A, ils se taisent donc sur le réduit devant Orloff.
+
+### Jour 4 — le 6 mai · Branche A — la gare, l'après-midi
+
+> **Palier 1, puis palier 2, dans la même conversation.** Le palier 1 vient tout seul : des trafics « en
+> général », aucun nom. Le palier 2 vient parce que Gusev· pose sur la table Zykov et le chef des
+> premiers wagons. **Orloff les sent proches, alors il lâche Cheskov et deux acheteurs sacrifiables**
+> (les sources). **Jamais un mot contre Zykov ni Nikiforov**, à aucun palier. Le réduit n'a pas été
+> nécessaire pour atteindre le palier 2 : les sources l'écrivent *« (+ réduit évoqué) »*, en plus.
+
+> **Il donne le nom de l'homme à la charrette.** Les PJ l'ont vu cette nuit, et Orloff ne le sait pas.
+> **Ce qu'il sacrifie, c'est ce qu'ils avaient déjà.** Un joueur attentif le remarque. Le meneur ne le
+> dit pas.
+
+> **Les deux acheteurs ne mènent nulle part.** Si les PJ y vont, ils trouvent ce qu'Orloff a dit — des
+> ampoules non payées, du câble revendu — et rien derrière, comme pour Petrov.
+
+> **Personne n'a parlé du réduit, de la nuit, ni de « celui du café ».** La planque reste secrète, et
+> Nikiforov n'est pas brûlé. **Le réduit reste en place**, puisque personne du réseau ne sait qu'il est
+> connu.
+
+> **Ce soir, Zykov prévient Orloff** (`87`). Orloff saura alors que Nikiforov a été travaillé. Il ne
+> saura toujours rien du réduit ni de la nuit.
+
+> **« Il n'a pas demandé ce que vous saviez. »** Un homme qui ne pose aucune question en sait déjà
+> assez. C'est un fait. **Ne pas en tirer de conclusion pour eux.**

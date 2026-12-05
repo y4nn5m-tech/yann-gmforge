@@ -208,8 +208,13 @@ Faddei est revenu.
 
 - **La page manquante des disparitions.** La liste des personnes interrogées s'interrompt sur
   « S. Orloff, tenancier — gare de Magnitogorsk — ».
-- **Oleg Belousoff réaffecté à la surveillance des mines au 1er avril**, juste après avoir voulu
-  creuser.
+- **La mutation de Belousoff, et elle vit dans la marge, pas dans le texte.** L'annotation d'Igor
+  sur ce dossier — *« Belousoff — voir avec Nikitina pour réaffectation. »* — est le seul endroit
+  où la clôture et la mutation se touchent. **Ne jamais la remettre dans le corps dactylographié** :
+  une décision de personnel écrite dans une décision d'enquête offre la causalité toute faite, et
+  elle rend l'annotation inutile. Dans la marge, c'est Igor qui relie les deux de sa main, et
+  *« voir avec Nikitina »* donne Yelena dans le même geste. **La date du 1er avril ne figure plus
+  sur le document** : elle se demande à Yelena, au service du personnel, ou à Belousoff.
 - **Yelena Nikitina en superviseure** du dossier, avec son aval daté.
 - **Igor instructeur en personne du seul vrai sabotage** — et il le classe comme les autres.
 - **Les réfectoires B, C et D** dans le tableau des victimes de l'empoisonnement. Un rapport de

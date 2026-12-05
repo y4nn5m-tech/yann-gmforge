@@ -185,7 +185,7 @@ la présence.**
 | | |
 |---|---|
 | **nuit du 26 au 27** | le rail est tordu au virage du km 3,5 |
-| **5 h 45** | Anna part au secteur nord chercher le pain. Elle passe devant les écuries — c'est le chemin. **La porte est ouverte, Plotnikova parle à quelqu'un** |
+| **5 h 45** | Anna part au secteur nord chercher le pain — **la distribution se tient le mercredi**, dans les entrepôts, et c'est la seule raison qu'elle ait d'être dehors à cette heure-là ce jour-là. Elle passe devant les écuries, qui sont sur le chemin. **La porte est ouverte, Plotnikova parle à quelqu'un** |
 | **vers 6 h** | le convoi part à vide vers la mine |
 | **8 h 30 – 9 h** | il redescend chargé. **La voie cède au km 3,5.** Bloquée une journée |
 | **7 h 15** | Anna rentre. La porte des écuries est fermée. **Larissa est à sa place au bureau** |
@@ -225,7 +225,7 @@ elle n'existe que si quelqu'un l'attrape au passage.
 > *« J'arrive, j'allume la lanterne, je sors le fumier des six premiers box. Après je monte le
 > fourrage du fond. Je remplis l'abreuvoir, et là je commence à regarder les pieds.*
 >
-> *La grande de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit
+> *La petite de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit
 > que je n'en savais rien. Elle s'est lavé les mains à l'abreuvoir, je lui ai donné un chiffon.
 > **Elle les avait noires.***
 >
@@ -240,7 +240,7 @@ elle n'existe que si quelqu'un l'attrape au passage.
 > — et c'est du vrai travail d'enquête. Arrivée à cinq heures, fumier, fourrage, abreuvoir : le
 > passage se situe **avant six heures**, donc avant que le convoi ne parte.
 
-> **« La grande de l'administration » n'est pas un nom** — il y a deux femmes dans ce bureau. Il
+> **« La petite de l'administration » n'est pas un nom** — il y a deux femmes dans ce bureau. Il
 > faut une question de plus.
 
 > **Les mains noires sont l'ancre, et elles ne prouvent rien.** Pour Plotnikova, c'est une femme de
@@ -258,8 +258,110 @@ elle n'existe que si quelqu'un l'attrape au passage.
 
 ### Étape 5 — la flagrance, ou la confrontation
 
-- **La flagrance** : trois postes, une ou plusieurs nuits.
+- **La flagrance** : trois postes, une ou plusieurs nuits. Tout le détail ci-dessous.
 - **Ou la confrontation**, maintenant possible sans l'avoir surprise.
+
+---
+
+## La nuit de veille
+
+**Le plan du secteur est un accessoire MJ** — `scripts/plan-secteur-transport.py`, une A5 à
+l'italienne qui se redessine à main levée devant les joueurs en trente secondes. Il porte les
+distances, les deux portes de l'écurie, l'embranchement, et les trois postes. **C'est lui qu'on
+ouvre quand ils demandent où ils se mettent**, et c'est tout ce qu'on leur donne : on énumère ce
+qui existe, jamais ce qui serait bon.
+
+### La géographie décide de la nuit
+
+Le secteur se lit du sud au nord : **la ville, l'écurie, le dépôt, les traverses, le hangar**, et la
+voie du mont ferme en haut. Il n'y a **qu'un accès**, le chemin de la ville, ni clôture ni gardien.
+
+**Larissa loge au baraquement 5 et monte par ce chemin.** Elle passe donc devant l'écurie, longe le
+dépôt, coupe vers la porte du hangar. **Les trois postes sont sur son trajet, à des distances
+différentes — c'est là qu'est le choix**, et il se fait à neuf heures du soir, le plan sous les
+yeux, pas à trois heures du matin.
+
+| Poste | Ce qu'on a | Ce qu'on n'a pas |
+|---|---|---|
+| **③ mur de l'écurie** | on la voit à trois mètres, on la reconnaît | cent mètres de la porte : elle sera dedans avant qu'on y soit |
+| **① traverses** | la porte de face à 25 m, et elle passe à dix mètres en montant | vingt-cinq mètres de découvert pour la rejoindre |
+| **② flanc du hangar** | deux pas de l'angle, on entend la barre | on ne voit ni venir ni entrer : on ne sait que quand c'est fait |
+| **dedans** | elle est prise entre eux et la porte, sans course | six heures enfermés dans le noir, la barre remise de l'extérieur |
+
+> **Le secteur s'arrête à six heures du soir et personne ne revient avant cinq heures du matin.**
+> Udovenko rentre les wagonnets à la main, met la barre, et s'en va. Onze heures de secteur désert.
+
+### Le déroulé, et où le meneur rend la main
+
+Elle arrive **vers trois heures**. Manteau d'homme trop grand, fichu serré, pas régulier, **sans
+lanterne** — elle travaille dans le noir, elle connaît l'endroit.
+
+**Rendre la main à chaque poste qu'elle traverse, et attendre.** Un poste qui voit passer quelqu'un
+est un poste qui décide ; enchaîner sur le poste suivant lui vole sa scène. Trois arrêts : au
+passage devant l'écurie, au passage devant les traverses, à la porte quand elle soulève la barre.
+
+Elle entre, **laisse la porte entrouverte**, va au fond à droite, pose l'outil avec précaution, et
+scie. Le raclement reprend toutes les trois ou quatre secondes.
+
+### Les jets — quatre possibles, jamais les quatre
+
+**Des Sauvegardes, et rien d'autre.** Pas de dé d'usage ici : la Torche sert à chercher, et la
+fouille vient *après* l'arrestation — retrouver le wagonnet saboté, lire les marques d'outil,
+trouver le chiffon huileux derrière une roue. Une poursuite qui mange le dé punirait deux fois.
+*(Le test est dans `modele/MODELE-systemes.md` : tente une fois → Sauvegarde ; tente plusieurs fois
+sur la durée → dé d'usage.)*
+
+| Jet | Quand | Ce que l'échec coûte |
+|---|---|---|
+| **Sagesse** | **seulement à dix ou quinze mètres**, quand elle passe près des traverses | on ne l'a pas reconnue — et ça ne se paiera que si elle s'échappe |
+| **Dextérité** | pour **approcher** : traverser les vingt-cinq mètres, ou remonter les allées | elle entend, elle part avec de l'avance |
+| **Dextérité** | pour **lui couper la route** à la porte | elle sort |
+| **Constitution** | dehors, si elle est sortie : cent mètres après six heures d'immobilité | on s'arrête les mains sur les genoux |
+
+> **Aucun jet pour rester caché.** Elle ne cherche personne : elle vient travailler dans un secteur
+> qu'elle croit désert. **Rester n'est pas approcher** — c'est le mouvement qui se jette.
+
+> **Et aucun jet dont l'échec est rattrapé trois minutes plus tard.** À trois mètres on reconnaît
+> un visage, c'est un fait ; à vingt-cinq mètres on ne le distingue pas, et un jet réussi
+> n'invente pas de lumière.
+
+**L'Avantage est la monnaie des idées.** Le grondement de l'usine couvre les pas → Avantage dehors.
+Le sol gelé craque → Désavantage pour qui traverse à découvert sans précaution. **Et le joueur qui
+avance pendant qu'elle scie et s'arrête quand elle s'arrête prend l'Avantage**, parce qu'il a vu ce
+que le décor offrait.
+
+### La fuite — la source l'écrit, et il faut lui retirer un mot
+
+*« Prise sur le fait, Larissa tentera **vainement** de fuir mais, **rattrapée**, n'opposera pas de
+résistance et passera facilement aux aveux. »* Les deux mots décident de l'issue avant les dés.
+**Elle fuit, et le reste s'arbitre.**
+
+Ce n'est pas une course de vitesse — vingt-six ans, petite, nourrie comme tout le monde ici, contre
+quatre policiers de Moscou. **C'est une course dans le noir, et le noir est à elle** : allées de
+soixante centimètres où l'on ne passe pas de front, caisses empilées jusqu'au plafond, terre battue
+molle par endroits. Ce sont eux qui jettent, pour franchir ce qu'elle franchit sans y penser.
+
+**L'échec est permis, et c'est ce qui rend les dés honnêtes.** Si elle s'échappe sans avoir été
+reconnue, le dossier reste ouvert par l'autre chemin — le registre, Plotnikova, le carnet de
+Faddei. Elle ne reviendra simplement plus au hangar.
+
+### Les trois fenêtres d'intervention
+
+| Quand | Ce qu'on obtient |
+|---|---|
+| **sur le chemin, avant la porte** | une femme qui marche la nuit dans son secteur. Pas d'aveu : elle n'avoue que prise au travail. La nuit est brûlée et elle ne reviendra pas |
+| **dans le hangar, outil en main** | **la flagrance**. Elle avoue immédiatement, et le dossier bascule entier |
+| **à la sortie, le travail fait** | les mains noires et l'outil, mais le sabotage est **dans un wagonnet qu'il faut retrouver**. Krasnov· sait quoi chercher ; si personne n'y pense, ils ont une femme sale et pas de sabotage |
+
+### Ce qu'elle dit
+
+Elle avoue sans résistance et **sans regret**, sauf celui de n'avoir pas eu le temps. Son mari est
+tombé du haut fourneau n° 2, sa fille de cinq ans est morte de maladie en plein hiver, son fils de
+trois ans de malnutrition il y a deux mois. Ils étaient venus volontaires.
+
+Quatre incidents, et **elle a fait attention à ne blesser personne**. Le lendemain elle avait
+rendez-vous pour acheter autre chose que des limes, et le bâtiment qu'elle visait est **le palais
+administratif**. Elle ne donnera pas le nom du vendeur.
 
 ---
 

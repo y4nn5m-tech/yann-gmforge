@@ -304,7 +304,7 @@ On y arrive par le gardien, par la planque, ou par le voisin de Berezki qui l'a 
 
 ### Sacha Orloff — les paliers, et ils sont déjà écrits
 
-Les trois paliers sont dans `sources/magnitogorsk-aides-ia/`. **Deux précisions pour la table :**
+Les trois paliers sont dans `sources/magnitogorsk-aides-ia/`. **Quatre précisions pour la table :**
 
 - **C'est le même Orloff que pour les sabotages.** Un groupe qui l'a déjà travaillé sur les
   explosifs de Larissa arrive avec un capital — ou avec une dette. `85-secteur-transport.md` le
@@ -312,6 +312,15 @@ Les trois paliers sont dans `sources/magnitogorsk-aides-ia/`. **Deux précisions
   s'en souvient.**
 - **Un créneau à la gare peut servir les deux dossiers** — à ajouter à la table des lieux partagés
   de `90-creneaux.md`.
+- **Les deux acheteurs qu'il lâche au palier 2 ne mènent nulle part** : on y trouve ce qu'il a dit,
+  et rien derrière.
+- **Il s'en sort parce qu'il est utile, pas faute de preuves.** Il dénonce (`105` : *« le risque de
+  dénonciation est réel — surtout avec Sacha Orloff »*), et la Guépéou garde ceux qui la
+  renseignent. Les PJ peuvent le citer dans leur rapport, avec « celui du café » de Nikiforov et le
+  chef de gare qui l'a vu payer le réduit. Ça nourrit le rapport, mais ça ne le fait pas tomber.
+  **Pendant le scénario, ils n'arrêtent personne** : ils n'ont *« aucune attribution
+  d'intervention »* (`105`). S'ils le font arrêter quand même, la cellule est chez Igor : Igor
+  instruit lui-même, Orloff se tait, et l'initiative est mal vue à Moscou.
 
 ---
 
@@ -444,8 +453,9 @@ Une table de PNJ aléatoires pour la zone ouest est dans `sources/magnitogorsk-a
 
 ## Ce que le dossier donne vraiment
 
-**Il ne donne pas de coupable, et c'est voulu.** Orloff s'en sort toujours. Inculper Zykov,
-Nikiforov et Cheskov arrête le trafic deux semaines. Les têtes restent.
+**Il ne donne pas de coupable, et c'est voulu.** Orloff s'en sort toujours, parce qu'il est utile
+(*Sacha Orloff — les paliers*). Inculper Zykov, Nikiforov et Cheskov arrête le trafic deux semaines.
+Les têtes restent.
 
 **Ce qu'il donne, c'est Igor** — et sous une forme qui tient dans un rapport :
 

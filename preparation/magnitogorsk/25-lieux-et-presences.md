@@ -477,6 +477,21 @@ charrette.
 **Les caisses y portent encore les étiquettes d'entrepôt.** C'est la seule preuve matérielle de tout
 le dossier.
 
+**Il est vidé la nuit suivante si quelqu'un du réseau apprend que son emplacement est connu.** Au
+retour, le wagon est vide et balayé, et un vieux cadenas rouillé a remplacé le neuf.
+
+**C'est Igor qui prévient Orloff**, s'il apprend où sont les caisses. Il y va lui-même le soir, au
+café de la gare, comme un client qui prend un thé. Il suffit que les PJ lui aient dit « à la gare »,
+sans parler du château d'eau : Orloff n'a qu'une planque là-bas, et ces deux mots lui suffisent. Si
+les PJ suivent Igor, ils le voient boire un thé au café, et rien de plus.
+
+**Il contient une quinzaine de caisses et quelques sacs**, des entrepôts n° 7 et n° 11. Celles du
+n° 4 sont parties avant.
+
+**C'est Orloff qui le paie**, au chef de gare, chaque mois, en liquide, sans reçu. Si les PJ
+demandent qui le loue, un agent va voir le chef de gare et revient vingt minutes plus tard avec la
+réponse. Il ne le rapporte à Igor que si les PJ lui ont montré pourquoi ils demandent.
+
 ## Où ça mène
 
 - **Les entrepôts** — si Cheskov est lâché, on remonte à Zykov et Nikiforov par l'autre bout.

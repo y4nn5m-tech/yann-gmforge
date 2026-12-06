@@ -479,7 +479,9 @@ retrouver et à voir ce que les créneaux ont réellement coûté.
 | **Jour 1 — 3 mai** | le train, l'arrivée, Orloff sous sa bâche, Kassym, les chambres | **le briefing chez Pavlenko**, puis **le secteur transport** : Faddei, Moskalev, Udovenko, Anna, Plotnikova, Larissa | la salle commune · **22 h 30, la sirène** : la mine, le cordon, le rescapé, Tarasov, le compte des hommes, **les six noms de Kassym** |
 | **Jour 2 — 4 mai** | lever à neuf heures · **secteur transport** : Shcherbakov et Bondarenko ensemble, la silhouette de femme, **la page 2 du carnet et le croisement des convois lourds** | **le dispensaire** (1er passage) puis **le secteur 4** : le poste de mesure, **le robinet déposé**, le laboratoire | repas, coucher à huit heures et demie |
 | **Jour 3 — 5 mai** | **le dispensaire** (2e passage, récolte) : l'autopsie, les douze, l'autopsie de Zina, **le corps du pêcheur** · puis **le bloc 27** : les ingénieurs, Maxim | **le site de la machine** : les grilles, le sifflement, **les éclaboussures sur les poutres** · fin de journée chez Faddei | **la nuit de veille** : Larissa prise au hangar, conduite au poste |
-| **Jour 4 — 6 mai** | deux heures de repos · **les archives** : le registre d'entrée, le dossier amputé · **Pavlenko**, puis **Yelena dans la cour** | — | — |
+| **Jour 4 — 6 mai** | deux heures de repos · **les archives** : le registre d'entrée, le dossier amputé · **Pavlenko**, puis **Yelena dans la cour** | **les mines** : le camion de la relève, la guérite, **Oleg Belousoff** et la page qui n'existe plus, la descente | le soir du 6 · **la nuit du convoi** : le quai ouest, le déchargement, Nikiforov écarte les caisses, **la charrette de Cheskov jusqu'au réduit**, retour à trois heures et demie |
+| **Jour 5 — 7 mai** | **les entrepôts** : Gordeeva et son carnet (cinquième ligne), les affectations · **Zykov et Nikiforov séparés**, la contradiction · **Nikiforov avoue** : « celui du café, à la gare » | **deux branches** : **A**, la gare (Orloff, paliers 1 et 2, Cheskov lâché) · **B**, Pavlenko (réticent, « demain ») · **B2**, l'agent réquisitionné et **le réduit saisi plein** | A : Zykov prévient Orloff · B : le réduit est vidé dans la nuit |
+| **Jour 6 — 8 mai** | B seulement : le wagon vide, balayé, avec un vieux cadenas | — | — |
 
 > **Le décompte des créneaux n'a pas été tenu, et il faut le savoir avant de s'appuyer là-dessus.**
 > L'après-midi du jour 2 a porté le dispensaire **et** le secteur 4 **et** le laboratoire ; la journée du
@@ -519,6 +521,47 @@ gagnent en créneaux, ils le paient en franchise — **et on ne le leur annonce 
 **Menacer marche, et ça se paie ailleurs.** Bondarenko a parlé parce qu'on lui a rappelé ce qu'il risquait.
 Shcherbakov l'a vu faire, et il le racontera le soir dans la salle commune — qui est le seul endroit où
 les ouvriers parlent.
+
+### Les règles dégagées pendant les jours 4 et 5
+
+**Le soir ne coûte pas de créneau, il coûte du sommeil.** La nuit du convoi est gratuite au tableau des
+créneaux, et elle se paie le lendemain : dans la branche B, les PJ dorment l'après-midi.
+
+**Rester ne demande pas de jet, et suivre à distance non plus.** Seul s'approcher en demande un.
+
+**Le tabac n'achète pas l'information** : elle était là, et elle aurait été dite pour rien. Il achète de
+la bienveillance.
+
+**Un échec n'ajoute pas d'alerte que la préparation ne prévoit pas.** L'employé de la gare qui aurait
+renseigné Orloff après un jet raté était une invention, et elle est retirée.
+
+**Un encart de meneur ne prête pas aux PJ ce qu'ils n'ont pas.** Relire chaque encart avec « qu'est-ce
+qu'ils savent, eux ? ».
+
+**Après une planque réussie, les entretiens confirment au lieu de révéler.** Ça ne gâche pas le matin :
+c'est le prix de la nuit.
+
+**Donner le fait, jamais la conclusion.** La réticence d'Igor, le cadenas changé, le café fermé à six
+heures sont des faits ; le lien entre eux appartient aux joueurs.
+
+**Toute idée réaliste des PJ marche**, même si elle court-circuite la préparation : la réquisition de
+l'agent dans la branche B2 en est l'exemple. On joue la conséquence.
+
+**La branche suit l'état d'Igor** (`91`) : *relâché*, il renvoie à demain (branche B) ; *tenu* par
+« Moscou », il cède (branche B2).
+
+### Les fautes de conduite des jours 4 et 5
+
+- Un encart prêtait aux PJ Orloff comme commanditaire (« Deux heures ») : corrigé, son nom ne vient que
+  d'eux, au bluff.
+- Un employé de la gare inventé renseignait Orloff après un jet raté : retiré.
+- « Dix-huit mois » dans la bouche de Gusev·, alors que les PJ n'ont que six mois d'affectations :
+  corrigé en « pas six mois ».
+- Trois personnages décrits « trapus » : corrigé en préparation, Cheskov seul le reste.
+- « Hôtel » pour le baraquement : corrigé dans la branche B.
+- La branche A consignée d'abord avec des lignes `>` dans le dialogue : remise en ordre depuis.
+- Des pieds de morceau sans rubrique « Aide ».
+- Les scènes du 7 rangées sous « Jour 4 » dans les encarts : renommées en « Jour 5 — le 7 mai ».
 
 ---
 
@@ -1781,7 +1824,7 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 > leurs mains tout de suite, et Cheskov trouve le cadenas cassé à sa prochaine venue. Orloff sait alors
 > exactement où ils en sont.
 
-### Jour 4 — le 6 mai · Le 7 au matin
+### Jour 5 — le 7 mai · Le 7 au matin
 
 > **Le matin rapporte moins, et ça se sent une fois.** Gordeeva répond entre deux chiffres, et le carnet ne
 > sort que parce qu'on l'a demandé. L'après-midi, elle l'aurait sorti seule. **Ne pas le dire.**
@@ -1796,7 +1839,7 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 
 > **Zykov a vu les PJ entrer au sept.** Il n'a rien fait, pas encore.
 
-### Jour 4 — le 6 mai · Le quai et l'allée du fond
+### Jour 5 — le 7 mai · Le quai et l'allée du fond
 
 > **La séparation vient de la géographie, pas d'une consigne.** L'un est sur le quai, l'autre au fond du
 > hangar, et ils sont quatre. **C'est le cas le plus fréquent à table.** S'ils avaient convoqué les deux
@@ -1814,7 +1857,7 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 > de suite, et Cheskov ne serait plus revenu au réduit. **La planque est un atout tant qu'elle reste
 > secrète.**
 
-### Jour 4 — le 6 mai · La seconde visite
+### Jour 5 — le 7 mai · La seconde visite
 
 > **L'aveu, c'est la question.** *« Il se passe quoi pour moi ? »* : Nikiforov ne raconte pas, il négocie
 > (`87`). **Il ne dit que ce qu'il sait** : les caisses, le mur, et c'est tout. Il ne sait pas où va la
@@ -1832,13 +1875,13 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 > **Zykov les a vus retourner au fond.** Il savait déjà qu'il préviendrait Orloff ce soir. Il sait
 > maintenant aussi que Nikiforov a été travaillé.
 
-### Jour 4 — le 6 mai · Deux branches pour l'après-midi du 7
+### Jour 5 — le 7 mai · Deux branches pour l'après-midi du 7
 
 > **Une règle avant les branches.** N'importe qui du réseau qui apprend que l'emplacement du réduit est
 > connu le fait vider la nuit suivante. C'est pour ça que le test sur Igor ne marche que si les PJ n'en
 > ont parlé qu'à lui. Dans la branche A, ils se taisent donc sur le réduit devant Orloff.
 
-### Jour 4 — le 6 mai · Branche A — la gare, l'après-midi
+### Jour 5 — le 7 mai · Branche A — la gare, l'après-midi
 
 > **Palier 1, puis palier 2, dans la même conversation.** Le palier 1 vient tout seul : des trafics « en
 > général », aucun nom. Le palier 2 vient parce que Gusev· pose sur la table Zykov et le chef des
@@ -1862,3 +1905,58 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 
 > **« Il n'a pas demandé ce que vous saviez. »** Un homme qui ne pose aucune question en sait déjà
 > assez. C'est un fait. **Ne pas en tirer de conclusion pour eux.**
+
+### Jour 5 — le 7 mai · Branche B — Pavlenko
+
+> **Igor a appris l'emplacement, et le réduit a été vidé dans la nuit.** C'est la règle posée avant les
+> branches. **Pour le meneur, la cause est certaine : c'est Igor.**
+
+> **Pour les PJ, le signal est brouillé.** Zykov a été pressé le matin, et il les a vus retourner voir
+> Nikiforov. Il prévient donc Orloff le soir (`87`). Les PJ ne peuvent pas savoir lequel des deux
+> avertissements a fait vider le wagon. **Mais Zykov ignorait l'existence du réduit**, et le meneur le
+> sait. Si un joueur raisonne jusque-là, c'est son travail. Le meneur ne le fait pas pour lui.
+
+> **Ce qu'Igor a appris** : l'emplacement, l'étiquette, et le fait que la commission relie Zykov à lui.
+> **Ce qu'il n'a pas appris** : la nuit, la charrette, Cheskov, Nikiforov. Gusev· a coupé court à la
+> question sur le château d'eau.
+
+> **Sa réticence est un fait.** Son excuse est vraie, puisque ses hommes sont aux lacs. Ce qui ne tient
+> pas, c'est le reste : *« pas mon domaine »* pour des caisses volées, Zykov nié avant qu'on le lui
+> demande, et le rapport sur le pas de la porte. **Donner le fait, jamais la conclusion.**
+
+> **Les PJ restent témoins.** Ils ont lu l'étiquette, et ils ont vu changer le cadenas. Le procès-verbal
+> de l'agent dit « vide », et ils le signent ou non. **Leur parole vaut ce qu'elle vaut à Moscou, pas
+> ici.**
+
+### Jour 5 — le 7 mai · Branche B2 — l'agent, tout de suite
+
+> **Il n'y a pas de jet : l'idée suffit.** Une commission de Moscou qui réquisitionne un agent devant
+> témoins, Igor ne peut pas la refuser. **Il n'a pas le temps de prévenir qui que ce soit** : les PJ
+> partent avec son agent, et il reste à sa porte.
+
+> **C'est la seule preuve matérielle du dossier** (`25`, les sources). Les étiquettes sont une **preuve
+> directe contre Zykov, Nikiforov et Cheskov**. **Rien, dans le wagon, ne nomme Orloff ni Igor.** Le
+> carnet de Gordeeva confirme : les dates des caisses tombent sur ses lignes, et celles d'hier sur la
+> cinquième. **Pas de caisse du 4, celui de Petrov** : elles sont parties avant.
+
+> **Orloff a tout vu passer.** Il n'a pas bougé. **Et le café fermé à six heures, c'est un fait** : ne pas
+> dire pourquoi.
+
+> **Ce soir, tout le réseau sait.** Zykov prévient Orloff pour Nikiforov (`87`). Orloff a vu la saisie de
+> ses yeux. Igor a le procès-verbal, puisque son agent le lui rapporte. **Il n'y a plus de réduit à
+> vider : il n'y a plus de stock.** Le réseau ne change rien de visible.
+
+> **Si les PJ demandent qui loue le wagon**, l'agent va voir le chef de gare et revient vingt minutes
+> plus tard : **Orloff paie tous les mois, en liquide**, sans reçu. Il ne signe toujours rien, mais un
+> homme l'a vu payer. **L'agent le rapporte aussi à Igor.**
+
+> **Les PJ n'arrêtent personne : leur rapport suffit** (`25`, le dispensaire : *« ce sont eux,
+> l'autorité »*). Ils peuvent y citer Orloff, avec le mot de Nikiforov et le chef de gare. **Il s'en sort
+> quand même, parce qu'il est utile** : il dénonce, et la Guépéou le garde (`105`). S'ils le font arrêter
+> pendant le scénario, la cellule est chez Igor : Igor ne le libère pas, il instruit lui-même, comme le 6,
+> et Orloff se tait.
+
+> **Ce que les PJ ont maintenant** : la nuit du convoi, avec eux pour témoins ; les caisses, saisies
+> devant un agent ; le procès-verbal, signé par la plaignante ; le carnet ; les affectations ; l'aveu de
+> Nikiforov. **Sur Orloff, ils n'ont que le mot de Nikiforov, « celui du café »**, et le chef de gare
+> s'ils pensent à lui. Sur Igor, ils ont le dossier amputé et Oleg.

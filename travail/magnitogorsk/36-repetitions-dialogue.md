@@ -5150,3 +5150,185 @@ teniez.
 ---
 
 *— la répétition 1 s'arrête ici. Branche A : le 7 à trois heures, en quittant la gare. La branche B repart du 7 à onze heures, devant le sept —*
+
+## Branche B — Pavlenko
+
+**MJ** — Le 7, onze heures passées, devant le sept. Le quai se remplit pour la relève de midi.
+
+**PETRENKO** — *« Pour saisir des caisses, il faut la milice. Un agent, un procès-verbal. Sinon c'est
+notre parole contre un cadenas. »*
+
+**VORONIN** — *« La milice, c'est Pavlenko. »*
+
+**GUSEV·** — *« Oui. On va voir ce qu'il en fait. »*
+
+**MJ** — Vous traversez la ville vers le centre. Dans un terrain vague, derrière les baraquements, deux
+hommes en bottes creusent la boue à la pelle, sous l'œil d'un troisième.
+
+Le bureau de police est presque vide. La salle commune est déserte, à part deux agents qui écrivent. Au
+fond, à sa table, Yelena Nikitina lève les yeux quand vous entrez, puis elle les baisse.
+
+La porte d'Igor est ouverte. Cette fois il ne se lève pas.
+
+**IGOR** — *« Camarades. Asseyez-vous. »*
+
+**MJ** — La chaise des visiteurs est plus basse que la sienne. Sur le bureau, un dossier est posé face
+contre la table. Il referme un tiroir du genou.
+
+**PETRENKO** — *« Il y a des caisses de l'entrepôt n° 7 dans un vieux wagon sans roues, derrière le
+château d'eau de la gare. Nous voulons un agent pour l'ouvrir et en faire l'inventaire. »*
+
+**IGOR** — *« Derrière le château d'eau. »*
+
+**MJ** — Il répète les mots lentement, comme s'il les recopiait.
+
+**IGOR** — *« Vous les avez vues, ces caisses ? »*
+
+**PETRENKO** — *« Une étiquette, par une fente. Entrepôt n° 7, câble. »*
+
+**IGOR** — *« Une étiquette. »* *(il fait tourner son stylo entre ses doigts)* *« Et vous étiez derrière
+le château d'eau pour quelle raison, camarades ? »*
+
+**GUSEV·** — *« Nous marchons beaucoup. »*
+
+**MJ** — Igor rit, un peu trop longtemps.
+
+**IGOR** — *« Les vols dans les entrepôts, ce n'est pas mon domaine, camarades. C'est la direction du
+combinat qui compte ses caisses. Et mes hommes sont aux lacs, vous les avez vus en venant. Je n'ai
+personne aujourd'hui. »*
+
+**VORONIN** — *« Aujourd'hui. »*
+
+**IGOR** — *« Demain. Je vous envoie un agent demain matin, à huit heures, devant votre baraquement.
+C'est ce que je peux faire. »*
+
+**MJ** — Il le dit sans élever la voix, les mains à plat sur le bureau. Et ses hommes sont vraiment aux
+lacs.
+
+**VORONIN** — *« Le chef d'équipe Zykov nous a dit de voir avec vous. »*
+
+**IGOR** — *« Zykov ? Je ne le connais pas. »* *(un temps)* *« Enfin, de nom. Un chef d'équipe. Il y en
+a cent, sur le chantier. Je ne peux pas les connaître tous. »*
+
+**MJ** — Personne ne lui demandait s'il le connaissait.
+
+Il se lève pour vous raccompagner. Sur le pas de la porte, du ton le plus léger qu'il sait faire :
+
+**IGOR** — *« Votre rapport… il parlera du travail de la section ? »* *(et, sans attendre)* *« Je
+demande parce qu'il faut que ce soit exact. C'est tout. »*
+
+**MJ** — Dehors, il est un peu plus de midi. Aucun de vous n'a dormi plus de trois heures cette nuit.
+
+**GUSEV·** — *« On dort. Demain, huit heures. »*
+
+---
+
+**MJ** — Le 8 mai, huit heures, devant le baraquement. Il n'y a personne.
+
+À neuf heures moins le quart, un agent arrive, essoufflé, avec de la boue jusqu'aux genoux. Il a un
+papier signé de Pavlenko et une pince-monseigneur sous le bras.
+
+**L'AGENT** — *« On m'a dit la gare. Le château d'eau. »*
+
+**MJ** — Vous traversez la ville. Derrière le château d'eau, le vieux wagon sans roues n'a pas bougé.
+
+Le cadenas n'est plus le même. Celui d'avant-hier était neuf, et celui-ci est vieux, rouillé jusque dans
+la serrure.
+
+L'agent fait sauter l'anse à la pince, puis il tire la porte.
+
+Le wagon est vide. Il n'y a ni caisse, ni sac, ni étiquette. Le plancher a été balayé, et on voit encore
+les traces du balai dans la poussière.
+
+**L'AGENT** — *« Un wagon vide, camarades. »*
+
+**PETRENKO** — *« Le cadenas n'est pas celui d'avant-hier. »*
+
+**L'AGENT** *(il hausse les épaules)* — *« Un cadenas, c'est un cadenas. »*
+
+**MJ** — Il écrit trois lignes sur son papier, contre la paroi du wagon, et il vous le tend à signer. Il
+y a écrit : *« Wagon de réforme, voie de service, gare de Magnitogorsk. Ouvert en présence de la
+commission. Vide. »*
+
+Il est dix heures.
+
+---
+
+*— branche B : elle s'arrête le 8 à dix heures, devant un wagon vide —*
+
+## Branche B2 — l'agent, tout de suite
+
+*(B2 repart du bureau d'Igor, sur sa réplique « Demain » : les PJ ne prennent pas le lendemain.)*
+
+**IGOR** — *« Demain. Je vous envoie un agent demain matin, à huit heures, devant votre baraquement.
+C'est ce que je peux faire. »*
+
+**MJ** — Voronin se retourne vers la salle commune. Il reste deux agents, qui écrivent.
+
+**VORONIN** — *« Celui-là. »*
+
+**L'AGENT** *(sans lever la tête)* — *« Il faut voir avec le camarade Pavlenko. »*
+
+**IGOR** — *« Il est de permanence, camarade capitaine. »*
+
+**VORONIN** — *« La commission a besoin de lui pour deux heures. Vous écrirez dans votre registre que
+c'est moi qui l'ai pris. »*
+
+**MJ** — Igor regarde l'agent, puis Voronin. Au fond de la salle, Yelena a cessé d'écrire.
+
+**IGOR** — *« Bien sûr. Allez-y. »* *(plus haut, pour la salle)* *« La section est à la disposition de
+la commission. Comme toujours. »*
+
+**MJ** — L'agent prend sa casquette. Igor reste dans l'encadrement de sa porte et vous regarde sortir.
+Il ne dit plus rien.
+
+---
+
+**MJ** — Le 7, deux heures moins le quart. Vous retraversez la ville vers l'est, avec l'agent qui marche
+un pas derrière vous.
+
+Pour aller au château d'eau, on passe le long du quai. Sous sa bâche, Sacha Orloff sert un thé. Il vous
+voit passer avec un agent en uniforme, et il voit vers où vous allez.
+
+Il finit de servir son client. Il ne bouge pas.
+
+Derrière le château d'eau, le vieux wagon sans roues est là, avec son cadenas neuf.
+
+**L'AGENT** — *« Je n'ai rien pour l'ouvrir. »*
+
+**MJ** — Il revient du dépôt dix minutes plus tard avec une barre à mine prêtée par les cheminots.
+L'anse du cadenas saute au deuxième coup.
+
+Dedans, il fait sombre et ça sent la paille. Il y a quinze caisses et six sacs. Petrenko compte à voix
+haute, et l'agent écrit sous sa dictée.
+
+**PETRENKO** — *« Entrepôt n° 7, câble 4 mm², deux bobines. Entrepôt n° 7, courroies. Entrepôt n° 11,
+ampoules, une caisse. Entrepôt n° 7… »*
+
+**MJ** — Neuf caisses portent l'étiquette du sept, quatre celle du onze, et deux n'en ont plus. Dans les
+sacs, il y a des clous et des boulons, sans aucune marque.
+
+**GUSEV·** — *« On ne laisse rien ici cette nuit. »*
+
+**VORONIN** — *« Petrenko reste avec l'agent. Je vais chercher Gordeeva. »*
+
+---
+
+**MJ** — Cinq heures. Un camion des entrepôts recule jusqu'au wagon, et Margarita Gordeeva en descend
+avec son bordereau sous le bras et le gamin qui comptait avec elle ce matin.
+
+Elle ne dit rien. Elle passe d'une caisse à l'autre, lit chaque étiquette et la compare à ses papiers.
+
+**GORDEEVA** — *« Celle-là, c'est le 11 avril. Celle-là, le 24. »* *(un temps)* *« Celles-là, c'est
+hier. »*
+
+**MJ** — Elle signe le procès-verbal de l'agent sous Petrenko, et elle fait charger.
+
+**GORDEEVA** — *« Savchenko voudra les siennes. Il ne signera rien, mais il les voudra. »*
+
+**MJ** — Quand le camion repart, il est six heures. Le café de la gare est fermé, et la bâche est
+baissée.
+
+---
+
+*— branche B2 : elle s'arrête le 7 à six heures, le camion parti et le café fermé —*

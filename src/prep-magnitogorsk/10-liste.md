@@ -156,13 +156,10 @@ qu'elle s'éloigne\
 :::
 
 ::: {.warn lab="Points ouverts de la répétition 1"}
-☐ **Le bilan de la nuit du convoi au 7 mai** — à montrer avant d'être écrit dans le carnet : le fil,
-les mines (Oleg Belousoff), les règles dégagées depuis le 6 au soir\
-☐ **La branche B — Pavlenko** — jouée en conversation, pas encore validée\
-☐ **Les décisions validées à porter dans la préparation** — le réduit vidé dans la nuit si quelqu'un
-du réseau apprend son emplacement ; le stock réduit à une quinzaine de caisses ; les deux acheteurs
-d'Orloff qui ne mènent nulle part ; *un jet ne distribue pas l'information*\
-☐ **Comment Igor prévient Orloff** — proposé : il y va lui-même le soir, au café de la gare\
+☐ **Si les PJ surveillent le réduit la nuit où il est vidé** — proposé : Cheskov seul, avec sa
+charrette ; Orloff jamais sur place\
+☐ **« Votre rapport… il parlera du travail de la section ? »** jouée hors filet dans la branche B —
+si elle sort là, elle ne sert plus de filet ensuite\
 ☐ **La cinquième ligne du carnet de Gordeeva** (« Train du 6 mai — câble, 2 bobines ») — l'ajouter
 ou non aux disparitions\
 ☐ **La promesse de Gusev· à Nikiforov** — à trancher à l'épilogue\

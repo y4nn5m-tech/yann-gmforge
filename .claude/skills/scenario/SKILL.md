@@ -20,7 +20,8 @@ scénario à l'autre. `<s>` est le nom du scénario.
 | **l'index** | `preparation/<s>/*-index.md` | par lieu, par PNJ, par jour, par dossier : les sections de la préparation à lire, désignées par leur **titre**, jamais par un numéro de ligne |
 | **le dialogue** | `travail/<s>/*-repetitions-dialogue.md` | ce qui se dit à la table pendant une répétition, et rien d'autre |
 | **le carnet** | `travail/<s>/*-repetitions.md` (pas le dialogue) | le pourquoi des répétitions : règle mère, règles dégagées, fil, fautes relevées, encarts de conduite |
-| **les questions** | `travail/<s>/*-questions.md` | chaque question de Yannick : sa formulation, la réponse retenue en deux ou trois lignes, la source |
+| **les questions de conduite** | `modele/QUESTIONS-conduite.md` | les questions sur le métier de meneur, valables pour tout scénario : la règle seule, sans exemple tiré d'un scénario |
+| **les questions** | `travail/<s>/*-questions.md` | les questions propres au scénario : sa formulation, la réponse retenue en deux ou trois lignes, la source. Une question générale n'y garde que son application, avec un renvoi à la règle |
 | **la page de suivi** | `src/prep-<s>/` | ce qu'il reste à faire, **et les points ouverts** : c'est leur seule place |
 | **la campagne** | `src/campagne-<s>/` | principes, arbitrages, journal |
 | **l'aide** | `src/aide-<s>*` | **le seul document que le meneur a sous les yeux le jour de la séance.** Elle se tire de la préparation, jamais l'inverse ; une campagne n'en a qu'une, mise à jour entre les séances |
@@ -73,7 +74,7 @@ aucune.
 | **le carnet** | voir la skill `repetition` ; hors répétition, une règle de conduite dégagée y va |
 | **la préparation** | chaque décision validée, dans le fichier qui la mène, phrase montrée avant |
 | **l'index** | une section créée ou renommée en préparation y est reportée, puis `python3 scripts/verifier-index.py <s>` doit sortir sans renvoi cassé |
-| **les questions** | les questions posées pendant l'étape |
+| **les questions** | les questions posées pendant l'étape, classées ; les questions de conduite si l'une est générale |
 | **la page de suivi** | les points ouverts ajoutés ou retirés, les tâches cochées |
 | **la campagne** | un arbitrage touché, une séance jouée au journal |
 | **l'aide** | « à reporter » : elle se met à jour en une passe, au moment que fixe la skill d'étape, depuis la préparation déjà corrigée, puis on compile pour les contrôles |
@@ -83,11 +84,14 @@ Chaque ligne se clôt par **« à jour »** (avec le chemin), **« rien à faire
 
 ## Mode question
 
-1. Chercher d'abord dans les questions : si elle y est, redonner la réponse retenue et dire qu'elle
-   a déjà été posée.
+1. Chercher d'abord dans les questions de conduite, puis dans celles du scénario : si elle y est,
+   redonner la réponse retenue et dire qu'elle a déjà été posée.
 2. Sinon, répondre depuis la préparation par l'index, puis le carnet, en citant fichier et titre.
-3. Ajouter la question au fichier des questions : sa formulation à lui, la réponse, la source.
-4. Répondre en conversation. Pas de fiche à relire : il retient en discutant.
+3. **La classer** : générale (le métier de meneur, vrai pour tout scénario), propre au scénario, ou
+   les deux. Générale : la règle dans les questions de conduite. Propre : dans celles du scénario.
+   Les deux : la règle d'un côté, l'application de l'autre avec un renvoi.
+4. L'écrire avec sa formulation à lui, la réponse, la source.
+5. Répondre en conversation. Pas de fiche à relire : il retient en discutant.
 
 ## Erreurs déjà faites
 

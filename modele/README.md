@@ -1,6 +1,6 @@
 # Le modèle
 
-Les onze fichiers de ce répertoire **sont** le modèle. Ils ne sont pas chargés par la chaîne de
+Les douze fichiers de ce répertoire **sont** le modèle. Ils ne sont pas chargés par la chaîne de
 fabrication : ils sont ce que la chaîne applique, et ce qu'on lit avant d'écrire un document.
 
 ```
@@ -15,6 +15,7 @@ MODELE-livrable-annote.md         le chapitre du scénario annoté
 MODELE-livrable-feuille.md        le chapitre de la feuille de conduite
 MODELE-accessoires.md             les objets qu'on pose sur la table — hors chaîne
 JOURNAL-passages.md               le retour d'expérience, scénario par scénario
+QUESTIONS-conduite.md             les questions de meneur, valables pour tout scénario
 ```
 
 ## Ce qui a changé, et pourquoi ce répertoire fait foi

@@ -25,7 +25,7 @@ scénario à l'autre. `<s>` est le nom du scénario.
 | **la campagne** | `src/campagne-<s>/` | principes, arbitrages, journal |
 | **l'aide** | `src/aide-<s>*` | **le seul document que le meneur a sous les yeux le jour de la séance.** Elle se tire de la préparation, jamais l'inverse ; une campagne n'en a qu'une, mise à jour entre les séances |
 | **les accessoires** | `scripts/`, listés dans la page de suivi | les objets de table : dossiers, cartons, planches, prétirés |
-| **les anciens documents** | `src/note-<s>`, `src/annote-<s>`, `src/feuille-<s>` | des passes antérieures. Quand le scénario a une aide tirée de la préparation, ils ne se mettent plus à jour : on y pioche, puis on les retire |
+| **les anciens documents** | `src/note-<s>`, `src/annote-<s>`, `src/feuille-<s>`, et toute aide écrite avant la préparation | des passes antérieures. **Dès que le scénario a une préparation, ils ne se mettent plus à jour**, même si la nouvelle aide n'existe pas encore : on y pioche, puis on les retire |
 | **les règles du jeu** | résumé : la section du jeu dans `modele/MODELE-systemes.md` · livre : `sources/<jeu>/`, retrouvé par l'index | |
 
 Un rôle absent pour ce scénario se dit (« pas de campagne pour ce scénario ») et ne se crée pas,

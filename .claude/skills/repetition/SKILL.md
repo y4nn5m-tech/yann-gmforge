@@ -76,7 +76,8 @@ Deux branches d'une même scène se consignent l'une après l'autre sous `## Bra
 
 Il se **montre** en conversation avant d'être écrit dans le carnet : fil de la journée, règles
 dégagées, fautes de conduite, liste de ce qui descend en préparation, et les « à reporter » de
-l'aide. Dans la même passe : la préparation d'abord, puis l'aide tirée d'elle, puis la compilation.
+l'aide. Dans la même passe : la préparation d'abord, puis l'aide tirée d'elle (skill `aide`, « Mettre à jour »),
+puis la compilation.
 
 ## Erreurs déjà faites
 

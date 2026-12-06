@@ -61,7 +61,7 @@ S'ils se sont conduits comme Igor lors d'un passage précédent, il refuse tout 
 :::
 
 ::: {.mj lab="Le nœud — ce que quatre échantillons produisent ensemble"}
-La machine, la tuyauterie de la Section D, les orifices du pêcheur, plus tard la traînée du
+La machine, la tuyauterie du secteur 4, les orifices du pêcheur, plus tard la traînée du
 campement. **Quatre sites, quatre réseaux différents, la même matière.** C'est le seul recoupement
 que la table doit faire elle-même, et il n'exige aucun jet — seulement d'avoir prélevé.\
 *Sergei porte des flacons à insectes, une pince et un carnet de croquis. C'est le seul du groupe

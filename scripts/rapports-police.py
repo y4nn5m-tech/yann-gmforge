@@ -819,9 +819,7 @@ rien avoir remarqué. Regard fuyant lors des questions sur les premiers wagons d
 <div class="cadre"><p>Les éléments réunis ne constituent pas des preuves suffisantes de l'existence
 d'un lien entre les faits constatés. Les écarts relevés relèvent vraisemblablement d'erreurs de
 comptage lors des inventaires ou de problèmes d'organisation imputables aux équipes concernées, ce
-qui ne relève pas du champ d'action de la police. L'enquête est close à compter de ce jour. L'agent
-Belousoff est réaffecté à la surveillance des mines à compter du 1<sup>er</sup> avril 1932 dans le
-cadre du rééquilibrage annuel des effectifs.</p></div>
+qui ne relève pas du champ d'action de la police. L'enquête est close à compter de ce jour.</p></div>
 
 <div class="sign">
   O. Belousoff — agent instructeur &nbsp;·&nbsp; Y. Nikitina — superviseure<br>

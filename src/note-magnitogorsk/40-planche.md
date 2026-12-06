@@ -14,12 +14,13 @@ alors que quatre d'entre elles ont manifestement été écrites pour ce scénari
 +------------------------------+--------------------+----------------------------------------------------+
 | Trait                        | Où ça tombe        | Ce qu'on dit, et quand                             |
 +==============================+====================+====================================================+
-| *Méticuleux* — avantage aux  | **Les             | La page manquante du dossier Oleg : chaque feuille |
-| jets de Torche impliquant la | disparitions de    | est tamponnée au recto et l'encre bave au verso de |
-| lecture de documents         | matériel**         | la précédente. C'est un jet de Torche sur un       |
-|                              |                    | document, donc avec avantage : **c'est sa          |
-|                              |                    | découverte**. Le lui dire en ouvrant le carton,    |
-|                              |                    | pas après                                          |
+| *Méticuleux* — avantage aux  | **Les              | La page manquante du dossier des disparitions :    |
+| jets de Torche impliquant la | disparitions de    | la liste des personnes interrogées s'arrête au     |
+| lecture de documents         | matériel**         | milieu de l'entrée sur Orloff, et la clôture       |
+|                              |                    | enchaîne comme si de rien n'était. **C'est sa      |
+|                              |                    | découverte** — le document imprimé ne porte        |
+|                              |                    | aucune autre marque. Le lui dire en ouvrant        |
+|                              |                    | le carton, pas après                               |
 +------------------------------+--------------------+----------------------------------------------------+
 | *Méticuleux*                 | **Le meurtre au    | Le rapport d'autopsie est cité dans la synthèse de |
 |                              | Komsomol**         | Leonid et absent du dossier. Même avantage pour    |

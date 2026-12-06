@@ -822,7 +822,7 @@ PISTES = [
     _p("empoisonnement", "L'empoisonnement", "1932-08/EMP — ouvert",
        "« Constitutions faibles, rien de plus. » Contamination naturelle, on attend les analyses. "
        "Et c'est un mal pour un bien : la nature trie le bon grain de l'ivraie.",
-       "<b>Une larve s'est infiltrée dans une conduite d'eau potable</b> desservant la Section D "
+       "<b>Une larve s'est infiltrée dans une conduite d'eau potable</b> desservant le secteur 4 "
        "et y a laissé des résidus. Elle est partie, l'eau analysée est propre, "
        "<b>mais les résidus sont toujours dans le tuyau</b>.",
        "Double. Le rapport <b>démolit sa propre conclusion</b> : les victimes mangent aux "
@@ -849,7 +849,7 @@ PISTES = [
          "choix": ["Leur affectation de travail", "Leur âge",
                    "La date des premiers symptômes", "Leur baraquement"],
          "bonne": 0,
-         "pourquoi": "Elles travaillent toutes dans la <b>Section D</b>. "
+         "pourquoi": "Elles travaillent toutes dans le <b>secteur 4</b>. "
                      "Ne jamais ajouter cette colonne au document : la question doit se poser.",
          "ou": "88-empoisonnement.md:112"},
         {"q": "L'analyse de l'eau du robinet ne donne rien. Pourquoi ?",
@@ -1864,7 +1864,7 @@ LIEUX = [
              "aucune.",
      "sait": ["<b>Le lac artificiel</b> <i>(le noyé)</i> — 870 m · <b>la berge de l'Oural</b> "
               "<i>(le pêcheur)</i> — 400 m · <b>le lieu de l'explosion</b> <i>(la machine)</i> "
-              "— 750 m · <b>la Section D</b> <i>(l'empoisonnement)</i> — 600 m · "
+              "— 750 m · <b>le secteur 4</b> <i>(l'empoisonnement)</i> — 600 m · "
               "<b>le logement de Tkachenko</b> <i>(le déserteur)</i> — 250 m · "
               "<b>le hangar zéro</b> <i>(le culte)</i> — 1,2 km",
               "<b>Le hangar zéro ne coûte jamais un créneau</b> : c'est une soirée, et on y "

@@ -122,13 +122,17 @@ LEGENDE = [
 # **Deux annotations seulement**, et c'est tout ce que Kassym a à
 # écrire : où il habite, et où ils dorment.
 #
-# *Guépéou* et *prison* en sont sorties. Le scénario ne connaît pas de
-# bureau de la Guépéou — il a **le bureau de police**, celui d'Igor ; le
-# mot vient de la légende de la source et ferait croire à une antenne
-# locale, alors que les joueurs *sont* les envoyés de la Guépéou. Et la
-# prison est le lieu du dossier de la machine : l'écrire donne l'adresse
-# sans qu'ils aient eu à la demander. Quant au bureau de police, Kassym
-# les y conduit lui-même — il n'a rien à noter.
+# *Guépéou* et *prison* en sont sorties, et la raison est Kassym, pas la
+# source. **La légende officielle porte bien « 8 - Bureaux de la
+# Guépéou »** (p. 73) — mais c'est la seule occurrence du mot dans tout
+# le scénario : le texte n'en fait rien, aucune scène ne s'y passe, et
+# l'autorité locale décrite est **le bureau de police**, celui d'Igor.
+# L'écrire sur le plan ferait croire à une antenne qui n'existe pas,
+# alors que les joueurs *sont* les envoyés de la Guépéou.
+#
+# La prison est le lieu du dossier de la machine : l'annoter donne
+# l'adresse sans qu'ils aient eu à la demander. Et le bureau de police,
+# Kassym les y conduit lui-même — il n'a rien à noter.
 CRAYON = [
     ("chez moi", 21.5, 25.3, 11, 15, "l"),
     ("vous", 35.4, 49.2, 12, 15, "l"),

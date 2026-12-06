@@ -50,7 +50,7 @@ mort : **asphyxie, mais pas par noyade**. Décès la veille au soir.\
 
 ::: {.mj lab="La substance, si on pense à la lui montrer"}
 Il en a trouvé sur la victime — dans les aspérités : oreilles, bouche, narines, nombril. Il avait
-conclu à de la vase, un peu vite. **Troisième occurrence après la machine et la Section D.**
+conclu à de la vase, un peu vite. **Troisième occurrence après la machine et le secteur 4.**
 :::
 
 ### En remontant son fil

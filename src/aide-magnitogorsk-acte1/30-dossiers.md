@@ -300,7 +300,7 @@ Ce n'est pas une négligence médicale : c'est la ville. Le laisser voir sans le
 ::: {.head}
 [À dire]{.use}
 
-## L'empoisonnement — la Section D, sur place
+## L'empoisonnement — le secteur 4, sur place
 :::
 
 ::: {.obj lab="Objectif — faire tomber la cantine, puis trouver le robinet"}
@@ -328,7 +328,7 @@ qui tienne, et il faut le chercher à pied.
 - Les mêmes qu'au site de *La machine*.
 :::
 
-::: {.jeu lab="Ce qu'un témoin de la Section D peut livrer — 1d10"}
+::: {.jeu lab="Ce qu'un témoin du secteur 4 peut livrer — 1d10"}
 **1** Les malades ne mangent pas au même réfectoire · **2** mais ils travaillent tous ici ·
 **3** il y a aussi des ouvriers et des koulaks malades, diagnostiqués tard · **4** le robinet du
 couloir de liaison, où tout le monde boit · **5** untel y a bu juste avant de tomber · **6** les

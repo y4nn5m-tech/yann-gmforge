@@ -162,12 +162,12 @@ yourte, et ce que le joueur de Kassym y fait n'est arbitré par personne.
 ### B — De table : à trancher, et à prononcer
 
 ::: {.jeu lab="Neuf décisions à annoncer — le quand est dans le bloc suivant"}
-**B1 — Il n'y a pas un seul combat dans ce scénario.** Les larves sont « sensibles au feu, aux
+**B1 — Il n'y a pas de combat contre les larves.** Les larves sont « sensibles au feu, aux
 substances chimiques, aux sorts et aux effets de force » — c'est une information de monde, qui
 explique pourquoi celle de la machine est morte ébouillantée, **pas un levier tactique**. Toute
-agression tue l'agresseur, et l'expédition punitive de l'épilogue est fatale. Ne jamais présenter le
-point faible comme une piste. *Conséquence : la capacité **Entraîné** de Mikhaïl ne tombe nulle part,
-et c'est voulu — ne pas fabriquer une bagarre pour la lui donner.*\
+agression se retourne contre l'agresseur, et l'expédition punitive de l'épilogue est fatale. Ne jamais présenter le
+point faible comme une piste. *Le seul combat est Aksinia B, au double temporel : la capacité
+**Entraîné** de Mikhaïl tombe là, une fois par séance — les actes 2 et 3 en font une seule.*\
 **B2 — Le bassin vient avant la zone à gravité circulaire, et il faut emmener Aksinia.** Sans ça, pas
 de double : la source lie les deux événements sans le dire. Si le groupe la laisse au bassin, elle est
 **déjà** Aksinia B quand ils repassent. Et Aksinia A **meurt** : la source autorise le contraire, mais

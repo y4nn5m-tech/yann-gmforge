@@ -847,16 +847,38 @@ en ville.
 
 | Quand | Quoi |
 |---|---|
-| **3 mai, fin d'après-midi** — jour 1 | **une galerie s'effondre.** Explosion mal calibrée, rien de louche |
+| **3 mai, fin d'après-midi** — jour 1 | **une galerie s'effondre.** Pas d'explosion : la montagne s'ouvre d'elle-même. Rien de louche — mais rien d'ordinaire non plus |
 | **4 mai au matin** — jour 2 | **Kassym n'est pas au rendez-vous.** Sa famille est parmi les disparus |
+| **4 mai** | **on entend taper dans la conduite d'air**, faiblement. Le 5, on n'entend plus rien |
 | les jours suivants | déblaiement. **Des corps sortent au fur et à mesure.** Rien ne peut l'accélérer |
 | **à ta discrétion** | la galerie rouvre. **Aucun survivant de l'autre côté**, et certains manquent toujours |
 
 > **Igor n'en parle jamais spontanément.** Ce n'est pas un dossier, c'est un accident industriel
 > ordinaire — et c'est exactement pourquoi c'est la porte de l'acte 2.
 
-**Ceux qui manquent encore** sont descendus plus bas, par les galeries que l'effondrement a
-ouvertes, **en cherchant une autre sortie ou de l'eau**. Ils ne sont jamais remontés.
+### Ce qui s'est passé — et ce que personne ne sait
+
+**Une galerie de recherche, pas une exploitation.** Le minerai du mont sort à ciel ouvert, en
+gradins. Au troisième étage du puits, une seule galerie poursuit le minerai en profondeur : elle est
+ouverte depuis deux ans, large de deux mètres, et son boisage n'a jamais été refait. Une quarantaine
+d'hommes y travaillent, au front de taille et dans les chantiers du fond.
+
+**Le front arrive à quelques mètres d'un réseau de galeries naturelles que personne ne
+connaissait.** La paroi cède. L'air du réseau pousse dans la galerie : d'abord un bruit grave venu du fond, puis une
+secousse, puis le vieux boisage qui lâche sur trente ou quarante mètres, du fond vers l'entrée. Le
+souffle sort ensuite par la bouche, assez longtemps pour compter jusqu'à dix.
+
+| Où ils étaient | Ce qu'ils deviennent |
+|---|---|
+| **à la bouche** | soufflés, vivants : les rescapés de l'esplanade |
+| **sous la portion effondrée** | morts. Leurs corps sortent pendant le déblaiement et ne sont pas identifiables, dont la mère de Kassym et un de ses frères |
+| **au front et dans les chantiers du fond** | **vivants, enfermés** entre le bouchon et le front. De l'air, du matériel, pas d'eau. Ils s'installent un peu plus loin, dans le réseau naturel, à l'écart des répliques : c'est **le campement** (`101`). Ils tapent dans la conduite le 4. Quand la soif vient, quatre partent chercher de l'eau ; les autres restent, jusqu'à ce que quelque chose les chasse (`101`). Le 5, plus personne ne tape |
+
+**Les quatre jours, ce sont les quarante mètres de bouchon**, boisés au fur et à mesure, à huit ou
+dix mètres par jour. Ce n'est pas la profondeur de la mine.
+
+> **Personne en surface ne connaît le réseau.** Tarasov a seulement le souffle d'air et des plans qui
+> disent « roche pleine ». C'est ce qu'il dit, et rien de plus.
 
 ## Qui est là
 
@@ -864,7 +886,7 @@ ouvertes, **en cherchant une autre sortie ou de l'eau**. Ils ne sont jamais remo
 |---|---|---|
 | **Oleg Belousoff** | **surveillance**, dans une guérite ou au carrefour | tout le dossier des disparitions — voir `87-disparitions.md` |
 | **Les équipes de déblaiement** | creusent sans relâche, par rotations | *« On y arrivera. On y arrive toujours. »* |
-| **Les ingénieurs** | évaluent, calculent | **ce genre d'accident arrive** : artificiers mal formés, barrière de la langue |
+| **Les ingénieurs** | évaluent, calculent | **ce genre d'accident arrive** : un boisage vieux, une roche qu'on ne connaissait pas. **Pas de tir ce jour-là dans cette galerie** |
 | **Les mineurs** | descendent, remontent, toussent | la fraternité, et **la colère qui ne se dit pas** |
 | **Les gardes** | aux carrefours | rien. Ils vérifient les papiers |
 | *La famille de Kassym* | **sous terre** | *c'est pour ça qu'il n'est pas venu* |
@@ -877,7 +899,7 @@ ouvertes, **en cherchant une autre sortie ou de l'eau**. Ils ne sont jamais remo
 | | |
 |---|---|
 | **Les mineurs → l'accident** | *« Ça arrive. »* — **et personne n'en veut à personne**, ce qui est le plus dur à entendre |
-| **Les ingénieurs → les artificiers** | manque de formation, incompréhensions de langue. **Pas de sabotage** |
+| **Les ingénieurs → l'accident** | le boisage, la roche, et un souffle qu'ils ne s'expliquent pas. **Pas de sabotage** |
 | **Les mineurs → Igor** | rien. **Il n'est jamais venu**, et ce n'est pas un reproche : c'est normal |
 | **Oleg → les autres agents** | *« Ils savent pourquoi je suis ici. Personne ne me parle. »* |
 | **Oleg → Igor** | **la version officielle d'abord**, mot pour mot — *et c'est déjà une information* |

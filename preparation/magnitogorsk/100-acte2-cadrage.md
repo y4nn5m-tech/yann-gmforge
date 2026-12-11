@@ -43,14 +43,20 @@ extraits des débris ne sont pas identifiables.**
 
 ## Le raccord — comment ils descendent
 
-**Trois conditions, et elles sont déjà écrites :**
+**Quatre conditions :**
 
 1. **La galerie est rouverte le 7 mai au soir** — quatre jours de déblaiement. **La descente a lieu
    le 8**, dernier jour où elle ne coûte que trois jours de retard. *Calendrier complet dans
    `50-temporalite.md`.*
 2. **Aucun survivant n'est retrouvé** de l'autre côté, alors que certains manquent toujours.
 3. **Kassym demande**, une fois, et part seul si on refuse — `50-temporalite.md`. **Le levier est la
-   dette**, pas la pitié : il est vivant parce que leur train l'a retenu en surface.
+   dette**, pas la pitié : il est vivant parce que leur train l'a retenu en surface. Ses mots :
+   *« Demain, je descends. »* *(un temps)* *« Vous venez avec moi ? »* Il ne parle ni du train ni de
+   la dette : la collision d'horaires a déjà été dite.
+4. **La matière sort de la mine.** Le 7 au soir, un sauveteur ressort avec la substance des
+   incidents sur son pantalon : *« Ça colle partout, là-bas. Et ça ne sent rien. »* C'est la seule
+   raison de descendre qui appartienne à leur mission. **Kassym demande pour lui ; le rapport, lui,
+   a besoin d'une cause.** S'ils ne sont pas montés ce soir-là, elle est encore sur les étais le 8.
 
 > **Et s'ils refusent pour de bon** : un groupe d'ouvriers part chercher les survivants et revient
 > avec le récit du campement et **le fou**. *L'acte 2 se raconte au lieu de
@@ -98,7 +104,7 @@ les PJ voudraient faire demi-tour.
 
 | | |
 |---|---|
-| **La lampe** *(style tempête, **bougie** — pas de pétrole en pièce fermée)* | **la lumière du groupe.** Posée, elle n'occupe aucune main et éclaire les dés et les fiches |
+| **La lampe** *(style tempête, **bougie** — pas de pétrole en pièce fermée)* | **la lumière du groupe, et dans l'histoire c'est celle de Kassym.** Posée, elle n'occupe aucune main et éclaire les dés et les fiches |
 | **Les frontales** | **la lumière de chacun.** Mains libres, et elles ne montrent que ce qu'on regarde |
 
 ### Pourquoi deux niveaux — ils suivent la géographie des scènes
@@ -114,10 +120,31 @@ pencher sur la peinture, passer la corniche en file. Les autres restent dans la 
 
 | | |
 |---|---|
-| **Le dé de Torche** | quand il tombe, **tu souffles sur la bougie.** Rien à annoncer |
+| **Le dé de Torche** | **chaque frontale est la lampe d'un personnage** — voir « La Torche sous terre » |
 | **La limite invisible** *(strate 2)* | tu demandes à un joueur d'**éteindre sa frontale** en franchissant un point, sans explication |
 | **Le déphasage** *(strate 2)* | tu lui dis de **changer de place** de deux chaises, sans prévenir les autres |
-| **Les visages qui disparaissent** | **les scènes de désaccord** — faut-il remonter ? — se jouent sans se voir |
+| **Les visages qui disparaissent** | **les scènes de désaccord** — faut-il remonter ? — se jouent sans se voir. **Le geste** : la lampe du milieu part au bout de la table quand la fiction l'éloigne, Kassym qui s'écarte avec la sienne |
+
+### La Torche sous terre
+
+1. **Chaque joueur a une frontale et un dé de Torche devant lui : c'est sa lampe.** Au centre, la
+   lampe : celle de Kassym.
+2. **À chaque nouvelle scène, « Torche, tout le monde ».** Une scène, c'est un titre de la
+   préparation — la corde, le survivant, la peinture. **Kassym ne jette pas.** Un titre joué deux
+   fois ne se rejette pas : les effets Mœbius, intercalés, n'en coûtent qu'un.
+3. **Sur 1 ou 2, le joueur passe au dé inférieur**, sans rien annoncer.
+4. **Son d4 épuisé, il éteint sa frontale pour de bon.** Une frontale se prête avec son dé.
+5. **La lampe du milieu ne meurt qu'à la fin de la fuite**, par la description (`104`).
+
+Sous terre, aucun test de Torche pour chercher : ce qu'on éclaire se voit. Le dé ne se jette qu'à
+la scène.
+
+**Le bidon ne recharge rien** : le dé compte déjà l'huile.
+
+> **Pourquoi Kassym ne jette pas.** Laissés aux dés, les quatre dés des PJ meurent tous avant le
+> Nexus une partie sur trois, et la strate 2 se joue mal dans le noir complet. Sa lampe porte la
+> lumière commune : *« il part devant avec sa lampe, et ils choisissent de le suivre ou de le
+> laisser seul dans le noir »* devient littéral dès que leurs frontales sont mortes.
 
 ### Les quatre précautions
 
@@ -152,6 +179,26 @@ on leur recommandera cordes, pitons, chaussures et vêtements adaptés.
 > **Et le campement leur offre un rattrapage** : si la phase d'équipement a été négligée, le
 > matériel abandonné par les survivants est sur place. **Une seule fois.**
 
+**Au magasin du puits.** Les lampes ne se négocient pas : *« Prenez-les. Je ne compte pas les
+revoir. »* Les charges, si : *« Il y a quatre jours, la montagne s'est ouverte toute seule. Vous
+voulez lui en rajouter ? »* Elles s'obtiennent en les exigeant, et contre une signature au registre,
+**avec le grade**. Ce registre pèsera dans le rapport, pas avant.
+
+**Les lampes sont à huile**, en laiton cabossé, avec un bidon : une flamme petite et jaune, qui fume.
+Toute description sous terre part de cette lumière-là.
+
+**Les charges ne servent à rien sous terre.** Elles s'obtiennent, se signent, et ne trouvent aucun
+usage : leur seul poids est la ligne au registre, dans le rapport.
+
+**Les dés d'usage repartent à leur valeur de fiche** à l'entrée de la galerie : l'usure de l'acte 1
+n'est pas tenue.
+
+**Tarasov, au départ** : *« Je ne vous en empêcherai pas. Je ne vous enverrai personne non plus.
+Jusqu'aux étais neufs, c'est nous qui avons creusé : ça tient. Après, c'est la vieille galerie,
+jusqu'au front. Et au front, il y a un trou dans la montagne. Les traces passent par là. Elles
+descendent. »* Au bout de la vieille galerie, le front de taille est crevé sur le noir ; sur le
+dernier étai, la traînée grise du 7, séchée. **C'est là que l'acte 1 rend la main.**
+
 ---
 
 ## Le temps sous terre
@@ -167,6 +214,9 @@ différentes.** Le barillet n'est ni déclenchable, ni régulier, ni prévisible
 >
 > **C'est le renversement central de l'acte**, et il se joue en silence : on pose la feuille de côté
 > sans rien dire.
+
+**Après le front, le meneur ne donne plus l'heure.** Seule la montre de Voronin la donne, si un
+joueur la regarde : c'est leur temps à eux, pas celui de la surface.
 
 ---
 
@@ -237,6 +287,8 @@ série.
 > **Tout le reste est de l'inconfort, pas de l'horreur** — et c'est voulu. **Ne pas faire jeter aux
 > bulles, aux rotations, à l'écho temporel.** Si tout coûte de la Santé mentale, plus rien n'en
 > coûte.
+
+**Un jet d'horreur est un test du dé de Santé mentale** : il descend d'un cran sur 1 ou 2.
 
 ---
 

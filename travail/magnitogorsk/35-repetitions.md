@@ -362,6 +362,16 @@ chose : le meneur a vu un geste, l'a interprété, et donne l'interprétation au
 **Ce qui remplace la glose : le silence.** « Tu fais coulisser la porte. Trois hommes lèvent la
 tête. » Puis plus rien, et on attend. Si le silence dure, il est joué par ceux à qui il appartient.
 
+> **Récidive : décrire le silence au lieu de le faire.** *« Personne ne dit rien »*, *« personne ne
+> répond »*, *« un long moment passe »* : le meneur décide à la place des PJ qu'ils se taisent, et
+> combien de temps. Le silence des PJ ne se raconte pas. Le meneur finit sa phrase et attend.
+
+**Ne pas nommer l'émotion, ce n'est pas la taire.** Sur un PNJ, la glose est interdite (*« il est
+bouleversé »*), mais un geste maîtrisé seul ne dit pas le chagrin : il dit le contrôle. Il faut
+d'abord un signe que le corps ne commande pas — le souffle, un tremblement, un son, un arrêt net —,
+puis le geste. **Le test** : sans aucun adjectif, un joueur voit-il que ça lui coûte ? Et une
+deuxième perte ne rejoue pas la première : elle montre ce que la première a usé.
+
 > **C'est le même geste que « ne jamais donner la parole — attendre qu'elle vienne »**, que la note
 > du compartiment prescrit déjà. La glose est la façon dont un meneur donne la parole sans s'en
 > apercevoir.
@@ -480,8 +490,8 @@ retrouver et à voir ce que les créneaux ont réellement coûté.
 | **Jour 2 — 4 mai** | lever à neuf heures · **secteur transport** : Shcherbakov et Bondarenko ensemble, la silhouette de femme, **la page 2 du carnet et le croisement des convois lourds** | **le dispensaire** (1er passage) puis **le secteur 4** : le poste de mesure, **le robinet déposé**, le laboratoire | repas, coucher à huit heures et demie |
 | **Jour 3 — 5 mai** | **le dispensaire** (2e passage, récolte) : l'autopsie, les douze, l'autopsie de Zina, **le corps du pêcheur** · puis **le bloc 27** : les ingénieurs, Maxim | **le site de la machine** : les grilles, le sifflement, **les éclaboussures sur les poutres** · fin de journée chez Faddei | **la nuit de veille** : Larissa prise au hangar, conduite au poste |
 | **Jour 4 — 6 mai** | deux heures de repos · **les archives** : le registre d'entrée, le dossier amputé · **Pavlenko**, puis **Yelena dans la cour** | **les mines** : le camion de la relève, la guérite, **Oleg Belousoff** et la page qui n'existe plus, la descente | le soir du 6 · **la nuit du convoi** : le quai ouest, le déchargement, Nikiforov écarte les caisses, **la charrette de Cheskov jusqu'au réduit**, retour à trois heures et demie |
-| **Jour 5 — 7 mai** | **les entrepôts** : Gordeeva et son carnet (cinquième ligne), les affectations · **Zykov et Nikiforov séparés**, la contradiction · **Nikiforov avoue** : « celui du café, à la gare » | **deux branches** : **A**, la gare (Orloff, paliers 1 et 2, Cheskov lâché) · **B**, Pavlenko (réticent, « demain ») · **B2**, l'agent réquisitionné et **le réduit saisi plein** | A : Zykov prévient Orloff · B : le réduit est vidé dans la nuit |
-| **Jour 6 — 8 mai** | B seulement : le wagon vide, balayé, avec un vieux cadenas | — | — |
+| **Jour 5 — 7 mai** | **les entrepôts** : Gordeeva et son carnet (cinquième ligne), les affectations · **Zykov et Nikiforov séparés**, la contradiction · **Nikiforov avoue** : « celui du café, à la gare » | **deux branches** : **A**, la gare (Orloff, paliers 1 et 2, Cheskov lâché) · **B**, Pavlenko (réticent, « demain ») · **B2**, l'agent réquisitionné et **le réduit saisi plein** | A : Zykov prévient Orloff · B : le réduit est vidé dans la nuit · B2 : **la galerie rouverte**, la matière sur le pantalon d'un sauveteur, **Kassym demande** |
+| **Jour 6 — 8 mai** | B : le wagon vide, balayé, avec un vieux cadenas · B2 : **la bascule** — le calendrier dit en clair, le magasin du puits, les charges signées, Tarasov, **le front crevé** · **l'acte 2** : la galerie des traces, **le campement**, la fourche, **branche A** : l'errance, **la corde**, Baris, puis Andreï et l'éboulement, **le survivant** : Akim, Vassilisa remontée la première, **le retour au campement** : Akim veut un médecin, **l'escorte** : Gusev· le remonte au front et revient, les autres attendent avec Kassym, la montre s'arrête · **branche B** : **la peinture**, Krasnov· l'étudie et la recopie, **la corniche** : Anatoli, la frontale de Voronin morte, Krasnov· encordé tombe et voit Sacha, **la porte** : la stèle tombée, la copie comparée, « ils ont fermé », **le conduit** : les culs-de-sac, la flamme écrasée et le morceau de veste, Krasnov· encordé tombe et pend, *Érudit* : « ni l'eau ni nous » · **la strate 2** : la lampe hissée, le changement de bougie, **les tubes, l'ouïe** : la surdité jouée à la table, la montre saute de plusieurs heures, **le bassin** : les bottes au rebord, les jambes dans l'eau, Aksinia se nomme, la courte échelle, « depuis ce matin », **l'écho** : « Regardez la flamme » dans la voix de Petrenko, **le duplicata** : la lampe de Kassym en double, pleine, Voronin la prend et retrouve une lumière, **les tubes, la vue** : l'éboulis, la frontale de Petrenko morte, le tuyau par segments au-dessus d'eux, **la halte** : Aksinia apprend son père et Andreï, demande Dmitri, supplie de remonter ; Kassym part devant, le groupe suit avec une limite (la dernière frontale), **le déphasage** : Voronin deux places trop loin, **les tubes, le toucher** : le corps sans haut, « Anushka ou Dmitri », Kassym nie, le compte de cinq, la manche de Gusev· coupée, **l'attaque** : la gravité circulaire, Aksinia B tombe du plafond, A égorgée, B maîtrisée par Voronin, les deux pitons, la cicatrice, « elle voulait me tuer », « laquelle est la vraie ? », Kassym fait le nœud, **vers la troisième strate** : la veste sur le visage, le débat sur B, le changement de bougie, les deux frontales mortes à l'allumage, la Grande Galerie, le doigt de Gusev· dans la rigole, « Dmitri ! », « on ne perd pas le conduit de vue », **les rotations** : le petit tunnel qui ramène à une galerie identique, Petrenko veut le demi-tour, le tonneau, B récidive et Petrenko la remet au sol, la trotteuse recule (Voronin se tait), le conduit perdu, la tache de Gusev· grandit, **le barillet** : la ligne, Dmitri dans la chambre qui se branche, la bouche noire, « je ne pars pas sans lui », la séparation (Krasnov· part avec Kassym et Dmitri), des heures dans le noir contre cinq minutes, les rigoles comme avant la rotation, **la rencontre** : Aksinia appelle Dmitri, la bête à la limite de la lumière, « ne bougez pas », « un ange », Kassym frappe, tous figés en l'air, Dmitri mort, la main de Gusev· nettoyée, « Kassym », Kassym assis contre elle, ils suivent la bête, **le Nexus** : Aksinia refuse puis avance les yeux fermés, la ruche, le cœur qui bat, « c'est là qu'il voulait aller », Krasnov· vingt mètres sur la veine, les larves, la colonie s'arrête, une seconde de silence, « elles vous ont vus », **fin de l'acte 2** | — | — |
 
 > **Le décompte des créneaux n'a pas été tenu, et il faut le savoir avant de s'appuyer là-dessus.**
 > L'après-midi du jour 2 a porté le dispensaire **et** le secteur 4 **et** le laboratoire ; la journée du
@@ -550,6 +560,24 @@ l'agent dans la branche B2 en est l'exemple. On joue la conséquence.
 **La branche suit l'état d'Igor** (`91`) : *relâché*, il renvoie à demain (branche B) ; *tenu* par
 « Moscou », il cède (branche B2).
 
+**Une bascule a besoin d'une raison qui appartient à la mission des PJ.** Au soir du 7, dans la
+branche B2, rien ne les faisait descendre : leur rapport était presque fait, le retard les accuse, et
+Kassym, resté sur son banc pendant quatre jours, demandait sans peser. La demande d'un PNJ ne pèse que
+ce que la table a investi en lui. **La matière sort désormais de la mine**, sur le pantalon d'un
+sauveteur (`100`, « Le raccord ») : Kassym demande pour lui, le rapport a besoin d'une cause. Et
+Kassym reçoit une occasion par jour pendant les jours 2 à 5 (`60`).
+
+**Une réplique de PNJ se comprend sans le contexte que le meneur a en tête.** Si elle demande une
+explication, c'est qu'elle sous-entend trop. *« On les a comptées perdues hier soir »* et *« quarante
+mètres de neuf »* ont dû être redits : *« Je ne compte pas les revoir »*, *« Jusqu'aux étais neufs,
+c'est nous qui avons creusé »*.
+
+**Ce que la répétition invente sur une cause doit descendre en préparation le jour même.** La nuit
+du 3 avait joué un effondrement sans explosion — le souffle, la secousse, la roche pleine sur les
+plans — et la préparation disait encore « explosion mal calibrée ». Le meneur s'est contredit cinq
+jours plus tard, par la bouche du magasinier. La cavité est maintenant en préparation (`25`, « Ce qui
+s'est passé — et ce que personne ne sait »).
+
 ### Les fautes de conduite des jours 4 et 5
 
 - Un encart prêtait aux PJ Orloff comme commanditaire (« Deux heures ») : corrigé, son nom ne vient que
@@ -562,6 +590,127 @@ l'agent dans la branche B2 en est l'exemple. On joue la conséquence.
 - La branche A consignée d'abord avec des lignes `>` dans le dialogue : remise en ordre depuis.
 - Des pieds de morceau sans rubrique « Aide ».
 - Les scènes du 7 rangées sous « Jour 4 » dans les encarts : renommées en « Jour 5 — le 7 mai ».
+- Au soir du 7, première prise : le *« Demain matin »* de Voronin décidé par le meneur, sans aucune
+  raison dans la fiction. Une décision de PJ sans motif, en maquette, signale un trou de la
+  préparation : rejoué avec la trace.
+- Le 8, première prise : le magasinier attribuait l'effondrement à un artificier, contre ce que la
+  nuit du 3 avait joué ; et deux répliques trop elliptiques (les lampes, les étais). Corrigé.
+
+
+### Le bilan du soir du 7 et du matin du 8 — branche B2
+
+**Le fil.** Le 7 au soir, la galerie rouvre ; un sauveteur ressort avec la matière sur son pantalon,
+Krasnov· la prélève, Kassym demande une fois. Le 8 au matin, le calendrier dit en clair, les deux
+pages de Petrenko sous le matelas, le magasin du puits (les lampes données, les charges arrachées par
+le statut et signées), Tarasov qui ne les retient pas, et l'arrêt au front crevé sur le passage de
+main.
+
+**Descendu en préparation** : `100` (la condition 4 du raccord), `60` (les jours 2 à 5), `25` (la
+cavité, les coups dans la conduite, les ingénieurs), `101` (la stèle).
+
+**Resté ouvert**, dans la page de suivi : les trois soirées dehors, l'état des dés d'usage, les
+explosifs, le type de lampe.
+
+**L'aide** : « La bascule » et « Le nœud » repris dans la même passe.
+
+### Les règles dégagées à l'entrée de l'acte 2
+
+**Dans le noir, un lieu se découvre dans l'ordre où la lumière le touche**, pas dans l'ordre de la
+note. Le meneur donne d'abord ce qui arrive sans lumière — l'odeur, le sol sous les pieds, l'écho —,
+puis ce que la lampe posée éclaire. Le reste attend une frontale, c'est-à-dire un joueur qui décide
+d'aller voir. C'est la règle mère, *l'ordre de ce que le personnage perçoit*, dans l'acte où la lampe
+décide de tout.
+
+**En maquette, un PJ ne dit que ce que le meneur lui a montré.** Ce qu'il y a dans un tas, l'état d'un
+corps, ce que contient un flacon sont du monde, donc au meneur. Le PJ annonce ce qu'il fait (*« je fais
+l'inventaire »*), puis il réagit ou conclut sur ce qu'on vient de lui décrire (*« ils ne l'ont pas
+mangé »*). **Le test** : la réplique apprend-elle à la table un fait que le meneur n'a pas dit ? Si
+oui, c'est le meneur qui parle par sa bouche. C'est la frontière consignée plus haut, prise dans
+l'autre sens : là, le meneur faisait agir les PJ ; ici, il fait décrire le monde par eux.
+
+**Les fautes de la première prise du campement** : tout le lieu donné d'un bloc, y compris des
+affaires « contre la paroi » juste après que les lampes « ne trouvent plus les murs » ; une
+conclusion dite par le meneur (*« elle ne vient d'aucun des deux »*) ; un inventaire récité par
+Petrenko, l'absence de marque sur Dorofei dite par Krasnov·, le fond de la salle annoncé par Voronin
+avant d'y être allé ; les frontales oubliées. Rejoué trois fois.
+
+**Une ressource se tient sur la table, devant le joueur, jamais dans la tête du meneur.** Le dé de
+Torche est un vrai dé posé devant chacun, et c'est sa lampe : le meneur dit « Torche, tout le monde »
+à chaque scène, et il ne retient rien d'autre.
+
+**Une mécanique tirée aux dés ne doit pas pouvoir produire un état que la préparation ne sait pas
+jouer.** Le noir complet n'existe que dans la fuite, par la description ; laissé aux dés, il arrivait
+avant le Nexus une partie sur trois. D'où la lampe de Kassym, qui ne jette pas. **Le test** : simuler
+la mécanique sur toute sa durée avant de la mener, et regarder où tombe le pire cas.
+
+**La première prise de la Torche** faisait jeter le seul premier de la file : les cinq lampes brûlent
+ensemble et une seule s'usait, quatre fois trop lentement pour le calcul du modèle. Rejoué à cinq
+dés, puis à quatre.
+
+**Un événement de la préparation sans moment fixé se perd.** La montre de Voronin devait s'arrêter
+en première strate ; on a lu l'heure deux fois sans qu'elle s'arrête, parce que rien ne disait
+quand. Elle a trouvé sa place dans l'attente, au moment où l'on veut savoir combien de temps a
+passé. **Le test** : pour chaque événement « une fois dans la strate », écrire à quel moment il
+tombe le mieux.
+
+**Le meneur ne fait faire à un PJ ni geste choisi ni réplique.** Il peut lui imposer un mouvement, à
+condition d'en dire la cause : *« quelque chose te repousse d'un pas »*, *« un dégoût te fait
+reculer »*, et non *« tu recules d'un pas »*. Le corps subit, le joueur décide. Le reste du trouble
+se montre à la première action que le joueur choisit. **Récidive** de « là, le meneur faisait agir
+les PJ » : à la peinture, Krasnov· posait les doigts, reculait, se tenait à l'épaule de Voronin et
+disait « ça va passer », tout cela décidé par le meneur ; et la flaque était « comme une porte
+couchée », une image qui ne se dit pas. Rejoué.
+
+### Le bilan de l'acte 2 — branche B2
+
+**Le fil.** Le 8 mai, du campement au bord du Nexus. Strate 1 : le campement, la corde (Baris,
+Andreï sous l'éboulement), Akim au fond du puits, ramené puis escorté au front, la peinture, la
+corniche et Anatoli, la porte, le conduit. Strate 2 : les tubes en trois phases, le bassin et
+Aksinia, l'écho et la lampe en double, la halte et le déphasage, l'attaque — A égorgée par son
+double, B maîtrisée et attachée. Strate 3 : la Grande Galerie, les rotations où le conduit se perd,
+le barillet et Dmitri, la séparation, la rencontre où Dmitri meurt, le Nexus et l'alerte. À la fin :
+une frontale (Voronin d6) et la lampe de Kassym ; trois jets de Santé mentale, ceux du budget.
+
+**Le compte des étapes** : dix-huit jets de Torche du campement au Nexus, contre seize dans le
+modèle de la note. Sa conclusion tient : ils arrivent avec une ou deux lampes.
+
+**Descendu en préparation** : `102` (la gravité, Aksinia B, le Désavantage dans la zone, le plafond,
+la variante), `103` (la galerie identique, les rotations, le barillet, la rencontre, le Nexus en
+cinq temps, les larves sur les veines, le silence de l'alerte), `104` (le départ de la fuite,
+Aksinia qui fuit avec eux, le groupe qui se cache). Dans la note : la Santé mentale alignée sur le
+budget de `100`, *Entraîné* sur Aksinia B.
+
+**Resté ouvert**, dans la page de suivi : la cécité à la longue-vue, qui n'a pas été jouée.
+
+**L'aide** : l'acte 2 n'en a pas encore. Les « à reporter » de chaque scène, de la peinture au
+Nexus, sont son cahier des charges : elle se fera plus tard. L'aide de l'acte 1 est corrigée (la
+Torche de Kassym).
+
+### Les règles dégagées dans l'acte 2
+
+**Une table s'arrête.** Elle hésite, débat, revient sur ce qu'elle a décidé, et les PNJ présents ont
+leurs états d'âme. Jouer une halte chaque fois que la fiction en donne une raison : pendant une
+dizaine de scènes, la maquette les a enchaînées sans une seule.
+
+**Un PNJ présent n'est jamais un meuble.** Ce qu'il fait, ce qu'il dit à ses proches, sont des
+questions de joueur, et la préparation doit y répondre. Faute vue sur Aksinia B à la rencontre.
+
+**Une description que le meneur ne se représente pas ne se dit pas.** Dire ce que le corps sent, et
+une image du quotidien : le tonneau, le tiroir, la ruche. Séparer ce qui se ressemble : la rotation
+et le barillet, *dans* la veine et *sur* la veine. Fautes : la gravité, la galerie identique, la
+rotation, les larves.
+
+**Avant de jouer un mécanisme, poser les cas que la table posera.** La préparation n'en prévoyait
+souvent qu'un : le barillet à un seul pivot, l'agression par Kassym seul, aucun endroit où se
+tiennent les PJ au Nexus. **Le test** : *« et si le groupe se coupe ? et si c'est un PJ ? et ils
+sont où, exactement ? »*
+
+**Le sommet d'un acte se dit en temps**, un silence entre chacun, et par les sens, pas seulement
+par les formes.
+
+**Récidives** : un geste imposé à un PJ (le bras de Gusev· au Nexus, « tu le poses contre la paroi »
+à l'escorte) ; un PJ qui décrit le monde (les taches annoncées par Krasnov·) ; « Personne ne
+répond », trois fois — on décrit ce qui est.
 
 ---
 
@@ -1960,3 +2109,513 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 > devant un agent ; le procès-verbal, signé par la plaignante ; le carnet ; les affectations ; l'aveu de
 > Nikiforov. **Sur Orloff, ils n'ont que le mot de Nikiforov, « celui du café »**, et le chef de gare
 > s'ils pensent à lui. Sur Igor, ils ont le dossier amputé et Oleg.
+
+### Jour 5 — le 7 mai · Branche B2 — le soir du 7, la galerie
+
+> **Personne n'est derrière, et rien ne dit pourquoi.** Des traces qui descendent, c'est tout ce que
+> voient les sauveteurs. Ne parler ni de campement, ni de corps, ni d'Akim : c'est l'acte 2.
+
+> **Le sauveteur donne un fait, pas une conclusion.** « Ça colle » et « ça ne sent rien » : le
+> rapprochement avec le robinet appartient aux PJ. S'ils ne grattent pas, la traînée sèche sur la toile
+> et se rétracte (`88`, « Faire analyser la substance ») : pas de seconde chance sur lui. Elle reste
+> sur les étais le 8.
+
+> **Pas de jet pour le flacon.** Krasnov· a l'idée, et l'idée suffit.
+
+> **La matière sort de la mine, et c'est leur raison de descendre, pas celle de Kassym.** Kassym
+> demande pour lui. Le rapport a besoin d'une cause, et la cause est en bas.
+
+> **Kassym demande une fois.** Il ne parle ni du train ni de la dette : la collision d'horaires a déjà
+> été dite. S'ils refusent, il descend seul le 8.
+
+> **« Demain » est une réponse de PJ, pas une décision du meneur.** Le choix réel se pose le 8 au
+> matin (aide, « Ce qu'il faut leur donner avant qu'ils tranchent »).
+
+### Jour 6 — le 8 mai · Branche B2 — la bascule
+
+> **Le calendrier se dit une fois, en clair, par le meneur.** Ce n'est pas une possibilité à
+> suggérer : c'est le prix, et les PJ le connaissent. On le dit, puis on se tait.
+
+> **Les lampes ne sont pas le problème** : le magasinier ne compte pas les revoir. Ce qui se négocie,
+> ce sont les charges, et c'est là qu'on joue le statut. Le livret militaire suffit pour la lumière ;
+> les explosifs, il faut les exiger.
+
+> **Le registre signé est un fait.** La commission a pris des explosifs quatre jours après un
+> effondrement. Ne pas le commenter, ne pas le faire peser maintenant : il pèsera dans le rapport.
+
+> **La traînée sur le dernier étai confirme la trace du 7.** Pour une table qui n'est pas montée la
+> veille, c'est ici qu'elle la découvre.
+
+> **Torche au départ : d10 Petrenko, d10 Gusev·, d8 Krasnov·, d8 Voronin.** Kassym ne jette pas : sa
+> lampe est celle du milieu (`100`, « La Torche sous terre »). Le premier test vient à la première
+> étape, pas à l'entrée.
+
+### Jour 6 — le 8 mai · Branche B2 — le campement
+
+> **Avant de descendre, la table change.** La feuille du temps et les papiers quittent la table sans
+> un mot, une frontale éteinte devant chacun, la bougie au centre. Une seule consigne : *celui qui
+> s'écarte allume la sienne.* Après « Dix heures » au front, le meneur ne donne plus l'heure.
+
+> **Kassym avance, il ne pousse pas.** Il passe le premier jusqu'au campement, trouve le premier
+> corps, puis s'arrête à la fourche et attend qu'on lui indique une galerie : il ne sait pas plus
+> qu'eux.
+
+> **Le campement se découvre dans l'ordre où la lumière le touche.** L'odeur, le sol mou, la flaque
+> de la lampe posée entre les couchages. Les corps, le tas d'affaires, la traînée et les deux
+> galeries attendent qu'une frontale aille les chercher.
+
+> **Dorofei ne se commente pas.** Le meneur donne la peau intacte ; le « cœur, peut-être » est au
+> joueur, et le meneur se tait après.
+
+> **La traînée est une intuition sans preuve.** Ce qui est dans le flacon ne coule pas comme du sang,
+> et c'est tout : Krasnov· ne peut pas dire que c'est la matière, et il ne le pourra pas.
+
+> **Les gourdes ne s'expliquent pas.** Quatre pour onze, vides : la branche A se lit seule.
+
+> **Le matériel abandonné se laisse trouver**, il ne se propose pas. Équipés, ils n'en ont pas
+> besoin.
+
+### Jour 6 — le 8 mai · Branche B2 — la corde
+
+> **« Torche, tout le monde » en entrant dans la scène**, et rien d'autre. Le dé qui descend ne
+> s'annonce pas.
+
+> **L'errance se dit en durée, elle ne se joue pas.** Le corps — genoux, fumée, froid —, un passage
+> étroit, puis « ça dure ». Un seul moment du trajet, et c'est un moment subi qui ne coûte rien.
+
+> **L'heure ne vient que de la montre**, et seulement si un joueur la demande.
+
+> **Kassym ne demande rien.** Il pose sa lampe et déblaie : c'est le geste qui pose la question, et
+> les joueurs y répondent avec leurs mains.
+
+> **Le déblaiement se joue en trois moments** — la chaîne, la pierre qui glisse, la semelle —, pas en
+> une heure de pierres.
+
+> **Le corps de Kassym parle avant le rituel** : l'arrêt devant les bottes, la tête dégagée dans la
+> hâte, le bruit de gorge. Puis les gestes calmes, et sa main tremble. Trois signes, pas plus.
+
+> **« Mon père »** : deux mots, et seulement parce qu'on le lui demande. Puis le meneur s'arrête.
+
+> **Le risque se montre, il ne s'annonce pas** : deux pierres qui tiennent de travers.
+
+### Jour 6 — le 8 mai · Branche B2 — la corde, l'heure de plus
+
+> **La deuxième heure se joue par la technique, pas par la fatigue** : de biais, celle qu'on prend,
+> celle qu'on laisse. C'est le moment de donner la main au personnage qui sait regarder.
+
+> **L'éboulement ne punit pas la décision, il la scelle.** Le puits est plein, les pitons dessous : il
+> n'y aura pas de troisième heure. La blessure tombe sur celui qui tenait le haut, sans jet.
+
+> **La deuxième perte montre l'usure** : le bout des doigts, le nœud repris trois fois, la main qui ne
+> tremble plus. Elle ne rejoue pas la première.
+
+> **Le manteau sur les visages, la chemise** : ne pas les commenter. La table voit l'écho de Yaroslava,
+> ou non.
+
+### Jour 6 — le 8 mai · Branche B2 — le survivant
+
+> **La voix arrive avant la lumière.** Elle parle, s'arrête comme pour écouter, puis reprend. Le
+> meneur ne dit jamais qu'Akim parle à une morte : le joueur l'entend.
+
+> **Le fond du puits se découvre dans l'ordre de la frontale** : le visage ébloui, la jambe, la tête
+> de la femme sur ses genoux, puis le cou froid.
+
+> **Le blocage d'Akim se joue par l'attente.** Il se tait et ne bouge plus, et le meneur ne relance
+> pas. Quand il reprend, il a oublié. Ne jamais le corriger une deuxième fois.
+
+> **Il est poli, raisonnable, il remercie.** Ne jamais forcer le trait : la folie est dans le calme.
+
+> **Ne jamais dire depuis quand elle est morte.** Le cou froid et le corps qui monte raide suffisent.
+
+> **« Ton père est passé par le haut. »** Akim rend à Kassym l'espoir que la table vient d'enterrer.
+> Le meneur s'arrête là. Les joueurs savent, Kassym sait, Akim ne sait pas.
+
+### Jour 6 — le 8 mai · Branche B2 — le retour au campement
+
+> **Akim ne lâche pas sa femme.** Il ne discute pas : il rampe en la tirant. C'est Kassym qui la
+> charge, sans un mot.
+
+> **Devant le manteau, Kassym ralentit et ne s'arrête pas.** Il porte la morte d'un autre et laisse
+> son père derrière lui. Ne pas le commenter.
+
+> **La proposition d'Akim se dit calmement.** Il s'excuse, il organise, il sourit. Puis il part à
+> quatre pattes. Il ne supplie jamais.
+
+> **La lampe s'éloigne, et les visages avec elle.** Kassym va vers sa sœur et son frère, et le MJ pose
+> la lampe au bout de la table. La table débat dans le noir, sous la frontale de qui l'allume.
+
+### Jour 6 — le 8 mai · Branche B2 — l'escorte
+
+> **Kassym accepte par le corps** : il revient, il pose sa lampe, il s'assoit face à la galerie de
+> droite. Il ne dit pas oui.
+
+> **L'escorte se joue seule, à la frontale.** Le campement rétrécit derrière, puis il n'y a plus
+> qu'une lumière. Au retour, c'est la lampe de Kassym qu'on voit de loin.
+
+> **Akim reste lui-même jusqu'à la civière** : il bavarde, il conseille, il fait rassurer sa femme.
+> Jamais une plainte.
+
+> **La montre s'arrête pendant l'attente**, au moment où l'on veut savoir combien de temps a passé.
+> Elle se remonte, elle repart, et Voronin ne sait plus de quand. Le MJ ne commente pas.
+
+> **La surface ne descend pas.** Les mineurs prennent Akim et donnent une gourde, rien d'autre.
+
+### Jour 6 — le 8 mai · Branche B2 — la peinture
+
+> **L'odeur arrive avant la flaque, et la flaque avant la paroi.** La lampe de Kassym, tenue bas,
+> éclaire le sol. La peinture attend une frontale levée.
+
+> **La peinture se décrit par ce qu'elle fait à l'œil**, pas par ce qu'elle représente : une ligne
+> qui passe derrière une autre, sur une pierre plate. Ne jamais dire « trois dimensions ».
+
+> **Le jet est un choix.** Regarder ne coûte rien. On jette quand le joueur dit qu'il étudie.
+
+> **L'équilibre se montre à l'action suivante du joueur.** Le meneur décrit ce que voit celui qui
+> étudie, puis il s'arrête. Le trouble arrive quand le joueur bouge : le sol est trop tôt sous son
+> pied. Le meneur ne lui fait faire aucun geste.
+
+> **Kassym ne regarde pas la paroi.** Ne pas l'expliquer.
+
+### Jour 6 — le 8 mai · Branche B2 — la corniche
+
+> **L'air et l'odeur avant le gouffre, le corps avant le vide.** La lampe tenue bas trouve d'abord
+> Anatoli, puis le bord.
+
+> **Anatoli se décrit d'un bloc, puis jet pour tous.** La vision est immédiate. Le meneur ne commente
+> pas.
+
+> **Une frontale morte s'éteint au moment où on l'allume.** Le dé l'a dit à la scène ; la fiction le
+> montre quand il sert.
+
+> **Le danger se dit avant l'engagement** : « tu ne vois pas où est le bord ». Puis le meneur
+> s'arrête, et le joueur choisit la corde.
+
+> **L'échec encordé ne tue pas, il montre** : Sacha en morceaux, sans lampe, sous la frontale de
+> celui qui pend.
+
+### Jour 6 — le 8 mai · Branche B2 — la porte
+
+> **Le lieu change avant de se voir** : les pas sonnent autrement, la flamme se couche. La lampe
+> tenue bas trouve d'abord la stèle au sol ; les murs attendent une frontale.
+
+> **La stèle se comprend par la rainure** : trois blocs bout à bout, un passage de la même largeur,
+> une fente de la même longueur. Les joueurs disent « elle fermait ».
+
+> **La comparaison se fait page contre pierre**, et le meneur ne donne que les faits : les mêmes
+> croisements, au même endroit, à plat. « Ils ont fermé » est aux joueurs.
+
+> **Rejouée à la demande avec, sous chaque image, sa version en clair.** Une première version
+> disait des blocs « plus longs qu'un homme » pour une dalle « haute comme deux hommes » :
+> incohérent, corrigé en « plats comme des pierres tombales ». La version en clair n'est pas une
+> règle : le meneur la demande quand il la juge utile.
+
+### Jour 6 — le 8 mai · Branche B2 — le conduit
+
+> **Les culs-de-sac se disent d'un bloc** : trois branches, trois retours, puis la fatigue par le
+> corps — les jambes, la gourde — et Kassym qui s'assoit. On ne fait pas choisir chaque
+> embranchement : le découragement est voulu.
+
+> **Deux indices mènent au trou, aucun ne le montre** : la flamme posée s'écrase vers le bas, le
+> morceau de veste dit qu'un mineur est passé. Le joueur lève la tête. Si personne ne relève la
+> flamme, la redécrire une fois quand Kassym reprend la lampe ; ne jamais dire « en haut ».
+
+> **La montée se joue comme la corniche** : seul celui qui a étudié la peinture jette, la corde
+> annule le désavantage.
+
+> **Érudit change le doute en faits** : pas de trace d'outil, une profondeur égale partout, et ce
+> que le métier du personnage connaît. La conclusion est au joueur. Sans le profil, les mêmes faits
+> sans la phrase de métier, et personne ne tranche.
+
+> **Rejoué une fois** : « toile matelassée » s'entendait « matelas » ; « l'air froid est partout,
+> et il ne vient de nulle part » effaçait l'indice de la flamme.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, les tubes (l'ouïe)
+
+> **Le changement de bougie est une vraie pause** : la lumière de la pièce, une minute. C'est là
+> que tombent les effets de la strate 1 — l'équilibre de Krasnov·.
+
+> **La surdité se joue à la table, pas en description** : la main levée, la phrase coupée, dix
+> secondes de silence réel. On la décrit après coup.
+
+> **La montre se place sur une attente** : « ça a duré combien ? ». Sous les yeux de Voronin, un
+> saut d'un coup ; le meneur ne commente pas. Une première version du conduit la faisait retrouver
+> arrêtée, alors qu'elle tournait depuis l'escorte : la ligne a été retirée — trois moments, jamais
+> deux de suite.
+
+> **La lumière qui porte moins loin** ne coûte aucun dé : c'est la strate, pas la Torche.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, le bassin
+
+> **La salle d'abord, la voix ensuite, l'eau en dernier.** Les bottes et la veste au rebord disent
+> qu'on est entré dans l'eau avant que la voix parle ; la voix vient d'en haut et donne la direction ;
+> il faut une frontale levée pour voir le bloc.
+
+> **D'en bas, des jambes qui pendent** : elle se tient à une arête du plafond, la tête dans la poche
+> d'air. On croit d'abord à un corps. Kassym ne la reconnaît qu'au nom qu'elle donne.
+
+> **Le danger se dit avant l'engagement** : « si elle plonge et que personne ne la tient, quatre
+> mètres sur la pierre ». Le meneur s'arrête, les joueurs organisent la descente. La corde ne tient
+> à rien là-haut ; la courte échelle réduit la chute à un mètre, et personne ne jette.
+
+> **Kassym a un moment, et il est court** : son nom à elle, une phrase quand un PJ le lui demande,
+> la veste du rebord sur ses épaules, puis il la tient. Ce sont les PJ qui la sortent.
+
+> **Aksinia raconte en phrases hachées**, et seulement ce qu'on lui demande. La créature est « la
+> bête », « la chose », jamais « ça ». Le doyen est Dorofei (6).
+
+> **« Depuis ce matin »** : dite, et le meneur ne la relève pas. Si un joueur la relève, elle ne
+> sait pas.
+
+> **Sa lanterne n'est pas montrée** : elle brouillerait le duplicata de la scène suivante.
+
+> **Rejoué trois fois** : la corde lancée dans l'eau n'avait pas d'ancrage ; nager des heures sans
+> arrêt ne tenait pas, d'où la prise au plafond ; Kassym la reconnaissait à ses jambes.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, les effets Mœbius (l'écho, le duplicata)
+
+> **L'écho se dit avec la voix du joueur, mot pour mot** : une réplique notée en strate 1. Le
+> meneur s'arrête et ne commente pas ; il n'y a pas de logique à trouver.
+
+> **Le duplicata se montre en comparant, pas en décrivant** : les deux lampes côte à côte, chaque
+> marque retrouvée sur l'autre, puis on secoue les deux. Pleine contre à moitié vide.
+
+> **C'est la lampe de Kassym qui est en double.** Il la reconnaît la sienne à la main, trois mots.
+> Aksinia ne dit rien : sa lanterne perdue brouillerait la piste.
+
+> **La lampe trouvée s'allume et vaut une lampe neuve** : une frontale et un d8. Elle garde le
+> double sous les yeux du groupe jusqu'à l'attaque. Seul effet qui donne quelque chose.
+
+> **Un seul effet avant le duplicata** : le déphasage et la limite invisible restent pour « un
+> effet de plus », après la phase 2.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, les tubes (la vue)
+
+> **On l'entend, puis on la voit.** Le grondement en trois mouvements : il longe la paroi, change de
+> sens, monte. Il faut une frontale levée ; la lampe de Kassym ne porte pas assez loin.
+
+> **Le tuyau apparaît « d'un coup », un mètre à la fois** : le rythme est dans la répétition. Deux
+> coudes à angle droit, puis il disparaît dans l'ordre où il est venu, le mur intact.
+
+> **Il passe au-dessus d'eux, hors d'atteinte** : le toucher, c'est la phase 3. L'issue est en haut
+> d'un éboulis, sans jet.
+
+> **Une frontale épuisée se découvre quand on l'allume** : elle crachote et s'éteint, comme celle de
+> Voronin à la corniche. Le joueur le sait depuis son jet ; les autres l'apprennent là.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, la halte et le déphasage
+
+> **La halte vient de la fiction** : Aksinia ne peut plus marcher, et elle ne sait rien de son père.
+> Le meneur pose la question et laisse débattre. C'est le « faut-il remonter ? » de la strate 2.
+
+> **Kassym ne plaide pas** : « Dmitri est en bas », et il part devant. La lampe va au bout de la
+> table ; le débat se tient dans le noir, et elle revient quand ils le suivent.
+
+> **Les joueurs fixent la limite**, ici la dernière frontale. Le meneur la note et la tiendra.
+
+> **Pour le déphasage, l'ordre de marche se demande d'abord.** Puis on dit à celui de derrière
+> qu'il n'entend plus de pas, et à un autre qu'il a le déplacé devant lui. Personne ne change de
+> place à la table ; le déplacé n'a rien senti.
+
+> **Pas de jet de Torche** : même titre que l'écho et le duplicata.
+
+> **Faute de conduite, à reprendre au bilan** : jusque-là, la maquette enchaînait les scènes sans
+> les haltes qu'une vraie table prendrait — tergiverser, les états d'âme de Kassym et d'Aksinia, le
+> débat sur la suite. Les haltes donnent du vivant au groupe ; en jouer une chaque fois que la
+> fiction en donne une raison.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, les tubes (le toucher, Anushka)
+
+> **Le corps est sans visage** : si le groupe a trouvé les autres, il ne reste sur la liste
+> qu'Anushka et Dmitri. Kassym nie, Aksinia doute. C'est ce qui les retient près du corps.
+
+> **« S'ils s'attardent » se gagne par le débat** : le grondement arrive dans leur dos pendant
+> qu'ils parlent.
+
+> **Cinq secondes, comptées à voix haute, sans s'arrêter.** Qui n'a rien dit à « un » est dans le
+> passage du tuyau.
+
+> **Deux échappatoires** : contre la paroi, ou à plat ventre. Le tuyau passe au milieu, son bord
+> inférieur à hauteur de ventre — le corps d'Anushka le montre.
+
+> **Le frôlement remplace la blessure** : une manche coupée net, la peau intacte.
+
+> **Aksinia ne bouge pas seule** : quelqu'un la plaque, sinon Kassym le fait.
+
+> **Pas de jet d'horreur**, selon `100` › « Le budget d'horreur ». La planche de la note
+> (`30-chiffres`) compte pourtant ce corps en Santé mentale : écart à reprendre au bilan.
+
+### Jour 6 — le 8 mai · Branche B2 — la strate 2, l'attaque (le double temporel)
+
+> **La gravité d'abord, l'attaque ensuite** : on les laisse essayer, monter au mur, avoir la
+> nausée. Une image suffit : vous pouvez marcher sur les murs, celui d'en face vous voit la tête en
+> bas. Les murs ne sont pas lisses : roche gravée, texturée au millimètre (`20` › « Deuxième
+> strate »), elle tient sous la semelle.
+
+> **Le coup à la gorge ne se jette pas : il arrive.** Ce qui se joue, c'est le Moment d'après,
+> quand elle se rue sur le PJ le plus proche — celui qui soutenait Aksinia.
+
+> **On annonce le Moment, chacun dit son geste.** Ceux qui l'attaquent jettent leur Force, avec
+> Désavantage dans la zone. Elle n'a qu'une attaque, gardée pour sa cible. Maîtriser, c'est la
+> frapper à mains nues jusqu'à zéro en le disant.
+
+> **La Santé mentale se jette quand les deux sont là**, la morte et la vivante — pas au moment du
+> coup.
+
+> **Kassym cherche les différences, les PJ fouillent** : la pointe usée, le piton neuf, la
+> maigreur, la cicatrice au même endroit. La lampe en double est là pour qu'un joueur fasse le
+> lien ; si personne ne le fait, on n'aide pas.
+
+> **« Elle voulait me tuer », puis le silence.** Elle ne répondra plus à rien.
+
+> **Les haltes** : la fouille, puis le débat sur la corde — Kassym (« c'est ma sœur »), Gusev·
+> (« les deux sont ta sœur »). C'est Kassym qui fait le nœud.
+
+> **À trancher au bilan** : le « recoin sombre » de la source, dans un tunnel parfaitement
+> cylindrique (un tunnel secondaire qui débouche là ?) ; la variante « garder les deux vivantes »,
+> que le coup à la gorge, joué avant tout Moment, rend impossible ; le Désavantage de combat dans
+> la zone, validé, à descendre en préparation avec une phrase à montrer ; *Entraîné* compté comme
+> pas encore dépensé dans la session.
+
+### Jour 6 — le 8 mai · Branche B2 — vers la troisième strate (l'entrée de la Grande Galerie)
+
+> **Le corps d'Aksinia A reste sur place** : Kassym lui couvre le visage de sa veste. « Je
+> reviendrai la chercher. »
+
+> **La bougie se change à l'entrée** : l'entracte de la table, pas une pause dans la fiction.
+
+> **Les deux d4 épuisés se révèlent quand on allume** : la flamme crachote et meurt. L'une après
+> l'autre, avec un temps entre les deux.
+
+> **La dernière frontale rend la limite de Voronin pressante**, au moment où ils peuvent encore
+> remonter. C'est le débat que `100` demande : on ne le tranche pas pour eux. Si elle meurt après
+> le point de non-retour, ils voudront remonter et le conduit ne sera plus là — c'est ainsi que la
+> bascule se constate.
+
+> **Ne rien annoncer.** Le conduit est « encore en vue » ; il disparaîtra quand ils le chercheront.
+
+> **Noter qui touche la substance**, et le leur rappeler de loin en loin. Ici : Gusev·.
+
+> **Aksinia B joue le calme** : elle récidive à une rotation (variante 1) — emportés avec la paroi,
+> la corde se détend, et elle frappe.
+
+> **La montre de Voronin** : le moment de la strate 3 (la trotteuse recule) se garde pour une
+> attente, espacé du précédent (`50`).
+
+### Jour 6 — le 8 mai · Branche B2 — la Grande Galerie, les rotations
+
+> **Cartographier, c'est revenir.** Le petit tunnel ramène toujours à une grande galerie
+> identique ; on ne dit jamais si c'est la même.
+
+> **La rotation n'est pas le barillet.** Un tronçon tourne d'un demi-tour, comme un tonneau ; ils
+> restent debout. La seule trace : les rigoles ont changé de côté. Le barillet, lui, échange un
+> tronçon de dix mètres avec une galerie voisine, après une ligne de découpe : c'est Dmitri.
+
+> **La rotation fait tomber tout le monde** : Désavantage pour tous dans le Moment qui suit.
+> C'est l'occasion de B — la corde se détend.
+
+> **B vise la pointe.** Attachée et désarmée, elle frappe à 1. Maîtrisée, elle reste à zéro : le
+> premier coup à mains nues qui réussit la remet au sol ; un coup armé la tue.
+
+> **La montre sur une attente**, quand quelqu'un demande combien de temps a passé. On le dit à
+> Voronin, qui choisit de le répéter ou non.
+
+> **Le demi-tour reste possible jusqu'à la première rotation.** Après, le conduit perdu se
+> constate : on décrit la paroi, et on laisse la question sans réponse.
+
+> **Rappeler la substance** : la tache de Gusev· grandit.
+
+> **Faute de conduite, rejouée** : la galerie identique dite comme une liste (« dix mètres, les
+> deux rigoles… ») ne disait pas « identique » ; la rotation dite en une phrase longue, avec
+> « derrière vous », laissait croire qu'ils n'étaient pas dessus.
+
+### Jour 6 — le 8 mai · Branche B2 — la Grande Galerie, le barillet et Dmitri (la séparation)
+
+> **Le barillet s'annonce par la ligne** : on la décrit, on laisse les joueurs décider s'ils
+> passent. Le pivot dure une seconde — « comme un tiroir ». Il n'a ni fréquence ni régularité : le
+> meneur le déclenche quand il veut, et il peut revenir.
+
+> **La ligne revient : « qui est dedans, qui est dehors ? »** Quelques secondes, comme pour
+> l'ordre de marche ; chacun choisit.
+
+> **La lumière se partage d'elle-même** : la lampe suit Kassym, la frontale suit Voronin. Les
+> joueurs le voient, et ça pèse sur le choix.
+
+> **On alterne en scènes courtes**, chacune coupée sur une question.
+
+> **Ceux qui attendent attendent des heures** — la faim, le sommeil, le noir, la tache qui
+> grandit ; **ceux qui sont emportés vivent cinq minutes.** Constaté à la réunion, jamais
+> expliqué. Attendre ne fait pas jeter la Torche.
+
+> **Les rigoles du mauvais côté** sont l'indice : la chambre a emporté le groupe ailleurs dans le
+> temps. Si un joueur comprend, on ne confirme rien.
+
+> **Si Kassym et Dmitri partent seuls**, Kassym revient au pivot suivant ; si les PJ ne l'ont pas
+> attendu, ils le retrouvent au Nexus. **S'ils ne s'attendent pas, on ne force rien** : le Nexus
+> les réunit.
+
+> **Dmitri ne finit jamais une phrase** : il se fige au milieu d'un mot, trois secondes, puis
+> reprend ailleurs. Il sourit tout le temps. La bouche noire relie Dmitri à la tache de Gusev·.
+
+> **Dmitri gardé jusqu'à la scène suivante** : la larve vient.
+
+> **Rejoué** : la première version ne connaissait qu'un pivot et un groupe entier dehors. Yannick
+> a posé les cas — plusieurs pivots, un groupe coupé, deux chambres, Kassym et Dmitri seuls.
+
+### Jour 6 — le 8 mai · Branche B2 — la rencontre, la première larve (l'appel de Dmitri)
+
+> **Elle arrive à la limite de la lumière**, sans bruit. On ne la voit qu'une fois là.
+
+> **Dmitri l'appelle un ange, et ce n'est pas une scène de sauvetage** : il meurt en dix
+> secondes, quoi qu'ils fassent.
+
+> **Qui frappe décide de l'issue.** Kassym : la version qui marque sans tuer, tout le monde figé en
+> l'air de longues minutes. Un PJ : projeté à cent mètres, il retombe à 1 point de vie, hors de la
+> lumière, et les autres vont le chercher.
+
+> **Pas de jet** : la bête ne frappe pas, on ne se bat pas contre elle.
+
+> **Celui qui s'est sali aux rigoles est nettoyé** : la tache disparaît, la peau reste à vif. Pas
+> de jet s'il se laisse faire ; Sauvegarde de Constitution s'il se débat.
+
+> **Aksinia vit par ses frères** : elle appelle Dmitri, ne répond pas aux PJ, dit son nom à Kassym
+> après la mort de Dmitri. **Elle connaît la bête** : à plat contre la paroi, « ne bougez pas ».
+> **Sa paranoïa vise les PJ** : « ils étaient avec elle ». La corde reste.
+
+> **Kassym s'assoit contre elle**, sans la détacher : il ne lui reste qu'elle. Aux PJ d'avoir un
+> avis. Il ne passe plus devant.
+
+> **Faute de conduite, rejouée** : la première version laissait Aksinia B muette et immobile, comme
+> un meuble. Ce que fait un PNJ présent, et ce qu'il fait de ses frères, sont des questions de
+> joueur : la préparation doit y répondre.
+
+### Jour 6 — le 8 mai · Branche B2 — le Nexus, l'alerte (fin de l'acte 2)
+
+> **Le bruit avant la lumière** : le fourmillement s'entend longtemps avant la lueur.
+
+> **C'est le sommet de l'acte : la salle se dit en cinq temps**, un silence entre chacun —
+> l'approche, la galerie qui s'arrête, la ruche, les veines et le cœur, le violet. Des sens, pas
+> seulement des formes : les dents, les cheveux, l'orage.
+
+> **Où ils se tiennent** : à la bouche de leur galerie, au-dessus du vide. Une veine part de leurs
+> pieds, large comme un chemin.
+
+> **Les larves sont sur les veines, et loin** : la lueur est dedans, la veine près du bord est
+> vide. **Les voir, c'est marcher loin sur une veine**, et c'est ce qui déclenche l'alerte.
+
+> **Il faut crier**, et les mots arrivent en retard : le temps se dérègle sur ce que les PJ
+> choisissent de faire, jamais par un geste imposé.
+
+> **L'évidence que le corps ne tiendra pas, c'est le MJ qui la dit**, pas un PJ.
+
+> **L'alerte** : la plus proche s'arrête, puis toutes ; une seconde de silence ; puis elles
+> viennent. On coupe là.
+
+> **Aksinia sait** : elle refuse, avance les yeux fermés la main dans celle de Kassym, et c'est elle
+> qui dit « elles vous ont vus ».
+
+> **Pour l'acte 3** : la fuite commence avec Krasnov· à vingt mètres du bord, sur la veine.
+
+> **Fautes de conduite, rejouées** : la salle dite d'un bloc, trop légère pour le sommet de l'acte ;
+> un geste imposé à Gusev· pour montrer le temps ; les taches nommées par un PJ avant que le MJ les
+> décrive ; un « rebord » jamais décrit ; trois pas qui suffisaient à voir des larves au loin.
+

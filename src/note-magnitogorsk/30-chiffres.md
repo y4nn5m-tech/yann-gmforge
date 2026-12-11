@@ -159,8 +159,8 @@ sous terre.
 | Le campement                 | Deux cadavres, une traînée de sang         | **Aucun.** Ils sortent     |
 |                              |                                            | d'une ville qui tue        |
 +------------------------------+--------------------------------------------+----------------------------+
-| Le puits — Akim              | Il parle depuis des heures à sa femme      | **Santé mentale**          |
-|                              | morte                                      |                            |
+| Le puits — Akim              | Il parle depuis des heures à sa femme      | **Aucun** : hors du        |
+|                              | morte                                      | budget d'horreur (`100`)   |
 +------------------------------+--------------------------------------------+----------------------------+
 | La peinture                  | La géométrie, **seulement si on l'étudie** | **Santé mentale.** Échec : |
 |                              |                                            | troubles de l'équilibre    |
@@ -169,12 +169,12 @@ sous terre.
 | La corniche — Anatoli        | Le corps malaxé, le sang sorti par les     | **Santé mentale.** Second  |
 |                              | orifices                                   | test pour qui l'ausculte   |
 +------------------------------+--------------------------------------------+----------------------------+
-| Les tubes, phase 3           | Anushka tranchée net, les organes répandus | **Santé mentale**          |
+| Les tubes, phase 3           | Anushka tranchée net, les organes répandus | **Aucun** (`100`)          |
 +------------------------------+--------------------------------------------+----------------------------+
 | Le double                    | Aksinia B égorge Aksinia A                 | **Santé mentale**, avec    |
 |                              |                                            | **Désavantage pour Kassym**|
 +------------------------------+--------------------------------------------+----------------------------+
-| Le Nexus                     | Des milliers de larves sur les veines      | **Santé mentale**          |
+| Le Nexus                     | Des milliers de larves sur les veines      | **Aucun** (`100`)          |
 +------------------------------+--------------------------------------------+----------------------------+
 | La fuite — la salle d'Escher | La peau qui se chitinise                   | **Santé mentale.** La      |
 |                              |                                            | source le demande, et      |
@@ -183,8 +183,8 @@ sous terre.
 :::
 
 ::: {.warn lab="Alekseï tombe le premier, et il le sait"}
-Sept tests, un dé de Santé mentale à **d6** contre des d8 et deux d10. *Cartésien* lui offre une
-réussite automatique par session : lui dire de la garder pour le double d'Aksinia ou pour le Nexus.\
+Quatre tests, un dé de Santé mentale à **d6** contre des d8 et deux d10. *Cartésien* lui offre une
+réussite automatique par session : lui dire de la garder pour le double d'Aksinia ou pour la salle d'Escher.\
 Et **Kassym encaisse mieux que le bureaucrate et l'agent** (d10). Ne pas le protéger parce qu'il a
 seize ans : c'est lui qu'on envoie regarder.
 :::

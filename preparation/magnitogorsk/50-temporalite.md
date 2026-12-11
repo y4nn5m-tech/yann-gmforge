@@ -95,8 +95,8 @@ redresse comme sur le quai de la gare le matin même — et il attend la questio
 Puis il répond, droit, sans s'interrompre, en attendant que le crayon ait fini avant de donner le
 suivant. **Il épelle quand il voit qu'on hésite.**
 
-> *« Mon père. Volkoff, Askar. Il est chef de poste à la troisième. »*
-> *« Mon oncle. Volkoff, Bulat. »*
+> *« Mon père. Volkoff, Baris. Il est chef de poste à la troisième. »*
+> *« Mon oncle. Volkoff, Andreï. »*
 > *« Ma mère. Volkova, Saule. »*
 > *« Ma sœur. Volkova, Aksinia. Elle a dix-neuf ans. »*
 > *« Mes frères. Volkoff, Dmitri. Volkoff, Timour. Timour a quatorze ans, il est inscrit comme
@@ -465,7 +465,8 @@ ne tiennent plus.
 Trois moments, espacés, et jamais deux de suite :
 
 - **Première strate.** Il la regarde : elle s'est arrêtée. Il l'a remontée le matin même. Il la
-  remonte, elle repart. Il ne dit rien.
+  remonte, elle repart. Il ne dit rien. Le meilleur moment : une attente, quand on veut savoir
+  combien de temps a passé.
 - **Deuxième strate.** Elle avance de plusieurs heures d'un coup, sous ses yeux. Pas progressivement :
   d'un coup.
 - **Troisième strate.** La trotteuse recule. Quelques secondes seulement, puis elle repart à

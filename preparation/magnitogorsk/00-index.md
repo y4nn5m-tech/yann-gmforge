@@ -103,6 +103,7 @@ titre existe encore : un titre renommé casse le contrôle, pas l'index en silen
 
 - `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines »
 - `20-descriptions` › « Mont Magnitnaïa »
+- l'effondrement : `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines » › « Ce qui s'est passé — et ce que personne ne sait »
 - la nuit du 3 : `50-temporalite` › « Le calendrier » › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
 - Oleg : `87-disparitions` › « Les interviews » › « Oleg Belousoff — aux mines, à 5 km »
 - `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
@@ -172,6 +173,7 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 ### Kassym
 
 - `60-kassym` › « Kassym — le guide, et ce qu'il sait »
+- jours 2 à 5 : `60-kassym` › « Les jours 2 à 5 — un moment par jour, et c'est la table qui le prend »
 - `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » › « G — Kassym »
 - `25-lieux-et-presences` › « La yourte de Kassym et la zone des tentes »
 - à l'acte 2 : `100-acte2-cadrage` › « Kassym descend — tranché »
@@ -218,8 +220,9 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 
 - **26 avril → 2 mai, le voyage** : `30-scenes-introduction` › « Les quatre apartés » · `30-scenes-introduction` › « 6. Les sept jours de train » › « Ce qui tombe, et quand »
 - **3 mai, jour 1** : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » · `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko » · `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines » › « L'effondrement — la chronologie, et elle est fixe » · `50-temporalite` › « Le calendrier » › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
-- **4 → 7 mai, les jours d'enquête** : `50-temporalite` › « Le calendrier » · `60-kassym` › « Ce qu'il devient, au fil des sept jours » · `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
+- **4 → 7 mai, les jours d'enquête** : `50-temporalite` › « Le calendrier » · `60-kassym` › « Les jours 2 à 5 — un moment par jour, et c'est la table qui le prend » · `60-kassym` › « Ce qu'il devient, au fil des sept jours » · `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
 - **6 mai** : `87-disparitions` › « Le convoi du 6 mai — l'horloge »
+- **7 mai, le soir** : `100-acte2-cadrage` › « Le raccord — comment ils descendent »
 - **8 mai, la descente** : `100-acte2-cadrage` › « Le raccord — comment ils descendent » · `100-acte2-cadrage` › « L'équipement — la scène qui décide de tout »
 - **9 mai** : Maxim part, `89-komsomol` › « L'horloge » · Akim remonte s'ils ne sont pas descendus, `25-lieux-et-presences` › « Le dispensaire principal » › « Akim Korolyoff — la bascule »
 - **10 → 20 mai, les cinq jours volés** : `50-temporalite` › « Les cinq jours volés » · `50-temporalite` › « Ce que le retard coûte vraiment »
@@ -244,6 +247,7 @@ Le coût de chacun est dans `90-creneaux` › « Le coût par dossier » ; son r
 ## Les actes 2 et 3, et l'épilogue
 
 - `100-acte2-cadrage` › « Acte 2 — le cadrage »
+- la lumière et les dés de Torche : `100-acte2-cadrage` › « La lumière à la table — le dispositif » › « La Torche sous terre »
 - `101-acte2-strate1` › « Acte 2 — première strate : les disparus »
 - `102-acte2-strate2` › « Acte 2 — deuxième strate : les lois qui cèdent »
 - `103-acte2-strate3` › « Acte 2 — troisième strate : la Grande Galerie et le Nexus »

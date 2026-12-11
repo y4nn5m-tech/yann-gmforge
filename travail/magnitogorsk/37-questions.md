@@ -5,6 +5,108 @@ répondre.
 
 ---
 
+## Répétition 1 — l'acte 2
+
+**« Tu fais dire des choses à Petrenko qu'il ne sait pas, c'est le MJ qui dit ce que voit Petrenko
+non ? »**
+*La règle : `modele/QUESTIONS-conduite.md`, « Décrire, et le rythme ».* Ici : l'inventaire du tas
+d'affaires au campement se dit par le meneur, objet par objet ; Petrenko annonce qu'il le fait, et
+il conclut sur le pain (« ils ne l'ont pas mangé »). Même chose pour la peau intacte de Dorofei,
+que Krasnov· ne peut pas annoncer.
+*Source : carnet, « Les règles dégagées à l'entrée de l'acte 2 ».*
+
+**« Il va falloir m'expliquer clairement et simplement le mécanisme de Torche, car je ne suis pas
+certain d'être capable de tenir ce calcul. »**
+*La règle : `modele/QUESTIONS-conduite.md`, « Décrire, et le rythme ».* Ici : chacun a sa frontale
+et son dé ; « Torche, tout le monde » à chaque scène ; sur 1 ou 2, dé inférieur ; d4 épuisé,
+frontale éteinte. Kassym ne jette pas : sa lampe est celle du milieu.
+*Source : `100`, « La Torche sous terre ».*
+
+**« Comment ça se passe quand ils se retrouvent complètement dans le noir ? »**
+Ça n'arrive pas aux dés : la lampe du milieu, celle de Kassym, ne meurt qu'à la fin de la fuite,
+par la description. Sans frontale, un PJ ne quitte plus la lumière commune ; pour s'écarter, il
+emprunte la frontale d'un autre, avec son dé.
+*Source : `100`, « La Torche sous terre » ; `104`, « Première strate — la description, et la
+lumière qui meurt ».*
+
+**« Les PJ choisissent les actions de leur personnage. »** — et *« tu recules d'un pas ne me gêne
+pas, mais il faut plutôt dire qu'une force invisible ou un sentiment très fort l'oblige à reculer »*.
+*La règle : `modele/QUESTIONS-conduite.md`, « Décrire, et le rythme ».* Ici : à la peinture, le
+meneur décrit ce que Krasnov· voit en recopiant, puis s'arrête ; Krasnov· revient à la lampe, et le
+sol arrive trop tôt sous son pied.
+*Source : carnet, « Les règles dégagées à l'entrée de l'acte 2 ».*
+
+**« Si je comprends bien les PJ sont attirés par les murs et ils se mettent à marcher sur les murs
+puis le plafond ? »** — et *« les murs sont lisses ? de quelles matières ? Ce sont des questions que
+je me poserai en tant que joueur. »*
+Oui : la gravité tire vers la paroi la plus proche, le sol est là où sont les pieds. À dire :
+« Plus vous approchez d'un mur, plus il vous tire… Vous ne savez plus bien où est le haut. » Les
+murs ne sont pas lisses : roche gravée, texturée au millimètre, qui tient sous la semelle. Le type
+de roche n'est nulle part : à inventer si on le demande.
+*Source : `102`, « L'attaque » ; `20`, « Deuxième strate » et « Le conduit ».*
+
+**« La rotation, c'est le barillet, c'est ça ? »**
+Non. La rotation : un tronçon tourne d'un demi-tour, comme un tonneau ; ils restent debout, les
+rigoles ont changé de côté. Le barillet : une ligne de découpe, puis un tronçon de dix mètres
+s'échange avec une galerie voisine — c'est par là qu'arrive Dmitri.
+*Source : `103`, « Les rotations » et « Le barillet ».*
+
+**« Il ne peut pas y en avoir plusieurs ? Tous les combien, ça se décale ? Et si une partie est dans
+le barillet et l'autre en dehors ? »**
+Autant que le meneur veut, sans régularité. Un groupe coupé ne se retrouve pas en se cherchant :
+quand l'un attend à la ligne, l'autre revient au pivot suivant, et ceux qui ont attendu ont attendu
+bien plus longtemps. S'ils ne s'attendent pas, le Nexus les réunit. Kassym et Dmitri seuls : Kassym
+revient.
+*Source : `103`, « Le barillet ».*
+
+**« Qu'est-ce qui se passe si c'est un des PJ qui s'en prend à la créature ? »**
+Tous figés en l'air, puis l'une des trois issues. Un PJ : projeté à cent mètres, 1 point de vie,
+hors de la lumière. Kassym : la version qui marque sans tuer.
+*Source : `103`, « Agression — les trois issues ».*
+
+**« Qu'est-ce qu'elle fait dans tout ça avec Dmitri ? Elle lui parle, elle parle à Kassym ? Elle est
+catatonique ? »**
+Non : lucide, elle attend son occasion. Muette pour les PJ, elle réagit à ses frères ; elle connaît
+la bête ; elle s'en prend encore aux PJ.
+*Source : `102`, « L'attaque ».*
+
+**« Le rebord de quoi ? »** — au Nexus
+De leur galerie, qui s'arrête ouverte sur le vide, au-dessus de la ruche. Une veine part de leurs
+pieds vers le centre, large comme un chemin.
+*Source : `103`, « Le Nexus » — ajouté à la répétition.*
+
+**« Les créatures sont où, à l'intérieur des veines ou sur les veines ? »**
+Sur les veines : elles rampent à la surface. La lueur, elle, est dedans.
+*Source : `103`, « Les taches noires ».*
+
+**« Krasnov· peut marcher sur les veines s'il y a toutes les créatures qui fourmillent dessus ? »**
+Oui : elles sont loin, vers le centre, et près du bord la veine est vide. Pour les voir, il faut
+s'avancer de vingt mètres, et c'est ce qui les fait repérer.
+*Source : `103`, « Les taches noires » et « L'alerte ».*
+
+**« Les PJ vont comprendre qu'il faut fuir ? »**
+Fuir, oui : des milliers de bêtes viennent vers eux, et Aksinia le dit. Ce qu'ils doivent
+comprendre ensuite, c'est quitter la Grande Galerie : courir tout droit ne creuse pas l'écart.
+*Source : `104`, « L'écart » et « S'ils s'obstinent à courir tout droit ».*
+
+## Répétition 1 — la bascule
+
+**« Quand je lis cette répétition, là où on en est, je me dis que je ne vois pas dans quelle mesure
+les PJ voudront descendre dans la mine. »**
+*La règle : `modele/QUESTIONS-conduite.md`, « Les bascules ».* Ici : rien ne les y poussait, puisque
+la préparation le disait déjà (`100`, en tête). Deux ajouts : **la matière sort de la mine** le 7 au
+soir, sur le pantalon d'un sauveteur, ce qui donne au rapport une cause à aller chercher ; et
+**Kassym reçoit une occasion par jour** pendant les jours 2 à 5, pour que sa demande pèse.
+*Source : `100`, « Le raccord », condition 4 ; `60`, « Les jours 2 à 5 ».*
+
+**« Explique-moi ce qui s'est passé exactement dans cette mine, et comment les gens se sont retrouvés
+coincés si on n'a creusé que quarante mètres. »**
+Pas d'explosion : le front d'une galerie de recherche a crevé une cavité naturelle inconnue, et le
+vieux boisage a lâché sur trente à quarante mètres. Ceux du fond sont restés enfermés, avec de l'air
+mais sans eau ; ils ont tapé dans la conduite le 4, puis sont partis dans la cavité, qui descend. Les
+quarante mètres sont la longueur du bouchon, pas la profondeur de la mine.
+*Source : `25`, le mont Magnitnaïa, « Ce qui s'est passé — et ce que personne ne sait ».*
+
 ## Répétition 1 — le dossier des disparitions
 
 **« On est sûr à ce stade que les PJ savent qu'Orloff est commanditaire, et qu'ils en parleraient à

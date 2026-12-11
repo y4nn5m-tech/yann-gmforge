@@ -51,6 +51,9 @@ qu'on a détourné la source.
 Des ouvertures mènent à des tunnels plus petits. **Qui s'y engage retombe toujours sur une grande
 galerie identique** — sans pouvoir dire si c'est une autre ou la même.
 
+À dire : *« Vous ressortez dans une grande galerie. La même : même largeur, mêmes rigoles, mêmes
+motifs. Vous ne savez pas si c'est celle d'où vous venez. »*
+
 ---
 
 ## Le point de non-retour
@@ -64,6 +67,7 @@ galerie identique** — sans pouvoir dire si c'est une autre ou la même.
 > **À partir de là : le Nexus, puis la fuite de l'acte 3. S'ils survivent jusque-là.**
 
 **Ça ne s'annonce pas.** Ça se constate quand ils cherchent le conduit et qu'il n'y est plus.
+**À la table, le demi-tour reste possible jusqu'à la première rotation.**
 
 ---
 
@@ -76,6 +80,15 @@ galerie identique** — sans pouvoir dire si c'est une autre ou la même.
 | **1** | une section **pivote de 180°**, de quelques mètres derrière eux jusqu'au-delà de leur champ de vision — **les deux rigoles s'inversent** | emportés avec la paroi, **ils perdent l'équilibre.** Nausée |
 | **2** | **le couloir se tord** au lieu de tourner. Les coulées, jusqu'ici hélicoïdales, **deviennent rectilignes** | nausée plus forte — **les plus affaiblis vomissent**, ce qui n'est jamais agréable le ventre vide |
 | **3** | le couloir ne bouge pas : **les coulées se déplacent à grande vitesse** le long des parois | **réflexes exigés.** Qui tombe dans la substance **en est recouvert** |
+
+**Dans le Moment qui suit une rotation, tous ont Désavantage** : ils se relèvent.
+
+À dire, la variante 1 : *« Sans un bruit, le sol se met à tourner sous vous, comme un tonneau qui
+roule. Vous tombez. Trois secondes. Quand ça s'arrête, vous êtes debout, le ventre retourné, et les
+rigoles ont changé de côté. »*
+
+> **Aksinia B récidive à la première rotation** (variante 1) : emportés avec la paroi, la corde se
+> détend, et elle frappe.
 
 ---
 
@@ -111,6 +124,19 @@ dizaine de mètres.
 >
 > **C'est l'explication des cinq jours volés** — et elle n'a aucun effet direct sur eux. **Le
 > barillet n'est ni déclenchable, ni régulier, ni prévisible.**
+
+**Un groupe coupé par le barillet ne se retrouve pas en se cherchant.** Il se retrouve quand l'un
+attend à la ligne, et l'autre revient au pivot suivant. **Ceux qui ont attendu ont attendu bien plus
+longtemps.** Attendre ne fait pas jeter la Torche : le prix, c'est le noir et la tache.
+
+> **Les rigoles du mauvais côté sont l'indice** (si une rotation a eu lieu avant) : la chambre a
+> emporté le groupe ailleurs dans le temps. Si un joueur comprend, on ne confirme rien.
+
+**S'ils se séparent, on alterne en scènes courtes et on ne force rien : le Nexus les réunit. Toutes
+les galeries y mènent.**
+
+**Si Kassym et Dmitri partent seuls dans la chambre, Kassym revient au pivot suivant** : il a besoin
+d'eux pour sortir son frère. Si les PJ ne l'ont pas attendu, ils le retrouvent au Nexus.
 
 ---
 
@@ -155,6 +181,8 @@ Dieu.**
 
 ## La rencontre — la première larve
 
+**Dmitri gardé jusqu'à la scène suivante suffit : la larve vient.**
+
 **Deux déclencheurs, au choix :**
 
 | | |
@@ -189,7 +217,7 @@ cardiaque, il meurt en une dizaine de secondes.**
 ### Si eux-mêmes sont couverts de substance
 
 **La créature vient les nettoyer au pseudopode.** L'expérience est **sans danger** — mais il n'est
-pas certain qu'ils se laissent faire.
+pas certain qu'ils se laissent faire. La tache disparaît ; la peau reste à vif.
 
 ### Agression — les trois issues
 
@@ -203,6 +231,12 @@ minutes, **les muscles refusant de répondre.**
 | **L'agresseur projeté à cent mètres** | **gravement blessé ou tué**, à ta convenance |
 | **La variante lovecraftienne** | des **effets gravitationnels très localisés le démembrent** — mort lente, atroce, **pendant que ses camarades restent figés, impuissants** |
 | **La version qui marque sans tuer** | **tout le monde figé de longues minutes**, et la créature s'éloigne dans le calme. **C'est le choix qui sert quand le groupe tient à un PNJ — et il tient à Kassym.** |
+
+**Si c'est Kassym qui frappe, la version qui marque sans tuer.** **Si c'est un PJ qui frappe** :
+projeté à cent mètres, il retombe à 1 point de vie, hors de la lumière. Les autres, une fois
+libérés, vont le chercher.
+
+Le corps de Dmitri reste contre la paroi.
 
 ---
 
@@ -220,6 +254,27 @@ finiront par l'atteindre.**
 > *Des veines cristallines s'élancent des parois vers le centre, comme les stalactites d'un univers
 > dont la gravité serait fausse. Elles convergent en un point où palpite une lumière vive. »*
 
+**C'est le sommet de l'acte : ne pas le dire d'un bloc.** À la table, en cinq temps, avec un silence
+entre chacun :
+
+1. *« Cent mètres de plus. La lueur grandit à chaque pas, et le fourmillement aussi. Vous le sentez
+   dans vos dents. Vos cheveux se dressent sur votre tête. Ça sent l'orage. »*
+2. *« Et votre galerie s'arrête, ouverte sur le vide. »*
+3. *« Devant vous s'ouvre un espace immense, plus grand qu'une cathédrale. Vous n'en voyez ni le fond
+   ni le haut. Sur toutes les parois, il y a des trous ronds et noirs, comme le vôtre. Des centaines :
+   au-dessus, en dessous, en face. C'est comme une ruche géante, et vous êtes au bord d'une des
+   alvéoles. »*
+4. *« De chaque paroi partent des veines de cristal. Certaines sont fines comme un bras, d'autres
+   larges comme une route. Une lueur pâle coule dedans. Elles traversent le vide, et elles vont
+   toutes vers le milieu. Au milieu, elles se rejoignent en un point de lumière blanche, trop vive
+   pour qu'on la regarde. Elle bat lentement, comme un cœur. »*
+5. *« À chaque battement, tout devient violet : la roche, vos mains, vos visages. Et à chaque
+   battement, les parois ont l'air d'avancer vers vous, puis de reculer. »*
+
+**Où ils se tiennent** : à la bouche de leur galerie, au-dessus du vide. À dire : *« À vos pieds, une
+veine part du bord de votre galerie vers le centre. Elle est large comme un chemin. »* **Une veine se
+marche** : c'est celle que Dmitri veut suivre.
+
 ### Ce que ça fait d'y être
 
 | | |
@@ -236,6 +291,14 @@ finiront par l'atteindre.**
 **Sur les veines cristallines, d'étranges taches se déplacent.** En regardant mieux — jumelles,
 longue-vue, ou en s'approchant — **ce sont des centaines, peut-être des milliers de larves.**
 
+**Elles sont sur les veines, pas dedans** : c'est la lueur qui est dedans. **Et elles sont loin**, vers
+le centre ; près du bord, la veine est vide. À dire : *« Loin devant, vers le centre, des taches
+noires rampent sur les veines. Certaines montent, d'autres descendent. Près de vous, la veine est
+vide. »* **S'approcher, c'est marcher sur une veine, loin** : dix, vingt mètres. C'est le *« trop
+s'approcher »* de l'alerte. À dire : *« Ce sont des bêtes, comme celle de tout à l'heure. Des
+centaines, peut-être des milliers. Elles rampent sur les veines comme des fourmis sur une
+branche. »*
+
 > **Regarder directement la lumière vive du Nexus à la longue-vue entraîne une cécité** — passagère.
 > **Ou définitive, si tu y tiens.**
 
@@ -251,7 +314,8 @@ longue-vue, ou en s'approchant — **ce sont des centaines, peut-être des milli
 | **seuls** | soit ils **s'approchent trop** et se font repérer, soit ils font demi-tour et **croisent des larves** |
 | **sans entrer** — un œil depuis l'extrémité, puis demi-tour | **un barillet s'active plus loin** et fait apparaître **une larve, aussi surprise qu'eux**. *Ça leur laisse le temps de détaler* |
 
-> **Dès qu'une seule larve les détecte, toute la colonie marque un arrêt.**
+> **Dès qu'une seule larve les détecte, toute la colonie marque un arrêt.** Et le bruit s'arrête :
+> une seconde de silence complet.
 >
 > **Puis elles se mettent en mouvement, en nombre, dans leur direction.**
 

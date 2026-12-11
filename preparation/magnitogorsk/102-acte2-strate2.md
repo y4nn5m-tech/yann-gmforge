@@ -66,6 +66,9 @@ plusieurs coudes, et rejoint la paroi opposée.
 >
 > **Moins d'une minute en tout, quelques secondes de présence.**
 
+L'issue est en haut d'un éboulis : on y monte à quatre pattes, sans jet. Le tuyau passe au-dessus
+d'eux, hors d'atteinte : le toucher, c'est la phase 3.
+
 ### Phase 3 — le toucher
 
 **Un tunnel de trois mètres de diamètre, et un cadavre.** Tranché au niveau de l'abdomen, **la
@@ -81,6 +84,13 @@ sectionnés, se sont répandus à terre.
 > Au-delà : **le tuyau surgit à vingt mètres derrière eux, monte à hauteur de torse, et file sur
 > cinquante mètres en désintégrant tout ce qui occupe le centre de la galerie.**
 
+Si le groupe a trouvé les autres, il ne reste sur la liste qu'Anushka et Dmitri : on ne peut pas
+trancher. Kassym dit « ce n'est pas lui », Aksinia en doute, et c'est là qu'ils s'attardent.
+
+Le tuyau passe au milieu, son bord inférieur à hauteur de ventre : le corps d'Anushka le montre.
+On s'en sort contre la paroi ou à plat ventre. Compter cinq secondes à voix haute ; qui n'a rien dit
+à « un » est dans son passage.
+
 **C'est la seule scène de la strate où quelqu'un peut mourir**, et elle est entièrement évitable.
 
 ---
@@ -95,12 +105,16 @@ sectionnés, se sont répandus à terre.
 
 | Effet | Ce qui se passe | À la table |
 |---|---|---|
-| **Le déphasage** | un PJ est **téléporté deux mètres plus loin**, dans la même position, **sans en avoir conscience** | **lui dire de changer de place**, sans prévenir les autres. *Effet maximal en file indienne ou en reptation* |
+| **Le déphasage** | un PJ est **téléporté deux mètres plus loin**, dans la même position, **sans en avoir conscience** | **demander d'abord l'ordre de marche** ; puis dire à celui de derrière qu'il n'entend plus de pas, et à un autre qu'il a le déplacé devant lui. Celui qui est déplacé n'a rien senti. *Effet maximal en file indienne ou en reptation* |
 | **La limite invisible** | la lumière d'une source est **stoppée net**. Si la source franchit la limite, **elle semble cesser de fonctionner** | **faire éteindre une frontale** sans explication. Il faut revenir et contourner |
 | **L'écho temporel** | une phrase prononcée **bien plus tôt** par un PJ résonne dans le tunnel comme s'il venait de la dire | **reprendre mot pour mot** une réplique notée une heure avant |
 | **Le duplicata** | une **lanterne éteinte au sol**, strictement identique à l'une des leurs — **traces de choc comprises** — mais **le réservoir plein** | *à poser avant l'attaque* |
 
 > **Aucun n'a d'effet mécanique.** S'ils en cherchent la logique, il n'y en a pas à trouver.
+
+Le duplicata, c'est la lampe de Kassym : il la reconnaît, la sienne à la main. Le duplicata
+s'allume. Celui qui le prend a une lampe neuve : une frontale et un d8 de Torche. C'est le seul
+effet qui donne quelque chose, et il ne s'explique pas.
 
 ---
 
@@ -113,16 +127,25 @@ sectionnés, se sont répandus à terre.
 **En levant la lumière** : **un volume d'eau en lévitation**, à quatre mètres du sol, près du
 plafond.
 
-**Dedans, Aksinia Volkova** (10), la sœur de Kassym, **nage dans le noir depuis des heures** —
-persuadée que si elle se laisse couler, la chute la tuera. *(En réalité, elle serait seulement
-blessée.)*
+**Dedans, Aksinia Volkova** (10), la sœur de Kassym, **se tient au plafond, dans le noir, depuis
+des heures** — persuadée que si elle se laisse couler, la chute la tuera. *(En réalité, elle serait
+seulement blessée.)*
+
+Elle se tient à une arête du plafond, la tête dans la poche d'air, le corps dans l'eau : d'en bas,
+on voit des jambes qui pendent. Pour descendre, il faut qu'elle lâche et plonge pour ressortir
+par-dessous. La corde ne sert à rien, rien ne la tient là-haut. La courte échelle sous l'eau réduit
+la chute à un mètre, et personne ne jette ; si elle plonge sans personne dessous : quatre mètres,
+1d6 dégâts.
+
+Sur le rebord, ses bottes et sa veste, posées pour nager : elle est en blouse, salopette de toile et
+foulard (le portrait de la source), pieds nus. Kassym ne la reconnaît qu'au nom qu'elle donne.
 
 ### Ce qu'elle raconte, une fois descendue
 
 Elle traversait le bassin à la nage, cherchant une issue vers la surface, **quand elle a vu la
 créature approcher de la rive**. À cet instant précis, **l'eau et elle se sont retrouvées au
-plafond**. Elle a fini par lâcher sa lanterne, qui s'est éteinte en tombant. **Elle n'a pas arrêté
-de nager depuis.**
+plafond**. Elle a fini par lâcher sa lanterne, qui s'est éteinte en tombant. **Elle ne s'est pas lâchée
+depuis.**
 
 | Elle peut raconter | |
 |---|---|
@@ -131,13 +154,17 @@ de nager depuis.**
 | **La créature** | **c'est la première personne capable d'en donner une description** |
 | **Ce qui a suivi** | rien. **Ils se sont séparés** |
 
+Remise sur pied, elle demande son père et Andreï, puis Dmitri (« il est parti de l'autre côté »).
+Elle veut remonter et supplie Kassym ; il dit « Dmitri est en bas » et part devant. C'est le
+« faut-il remonter ? » de la strate 2, et les joueurs le tranchent dans le noir.
+
 > **Elle est exténuée, peut-être blessée, et n'a plus toute sa tête** après avoir croisé une larve
 > deux fois. **Elle ne sera d'aucune aide**, et peut rendre la progression plus difficile.
 
 ### Le détail qui ne sert pas encore
 
 **Si on fait concorder son récit avec le leur, ça ne colle pas** : elle pense avoir passé **beaucoup
-moins de temps** sous terre qu'eux.
+moins de temps** sous terre qu'eux. Elle dit « depuis ce matin ».
 
 > **Ne rien en faire.** C'est le premier signe des cinq jours volés, et il doit passer inaperçu —
 > ou intriguer sans réponse.
@@ -163,16 +190,35 @@ son double** si elle le recroise.
 **Dans une zone à gravité circulaire** — les murs attirent, on marche maladroitement sur les parois
 et le plafond, et l'oreille interne proteste.
 
+À dire : *« Plus vous approchez d'un mur, plus il vous tire. Le sol, c'est là où sont vos pieds.
+Vous ne savez plus bien où est le haut. »*
+
+**Dans la zone, toute action de combat se fait avec Désavantage** : on ne sait plus où est le haut.
+
 > **C'est pendant qu'ils expérimentent** qu'**Aksinia B surgit d'un recoin sombre et plante son
 > surin dans la gorge d'Aksinia A.**
 >
 > **Puis elle se rue sur le PJ le plus proche.**
 
+**À la table, le recoin sombre, c'est le plafond** : avec la gravité des murs, elle y attendait, et
+elle tombe sur eux.
+
 **Elle se démène comme une forcenée et ne peut être raisonnée : maîtrisée ou tuée.** Si elle est
 seulement maîtrisée, **elle fera semblant de se calmer, restera muette, et attaquera de nouveau à
 la première occasion.**
 
+**Aksinia B : 1 Dé de Vie, 4 points de vie, malus 0, une attaque, surin 2 dégâts.** Exténuée, elle ne
+tient que par la rage. **Maîtriser, c'est la frapper à mains nues jusqu'à zéro en le disant** : elle
+est au sol, tenue. **Maîtrisée, elle reste à zéro** : à chaque récidive, le premier coup à mains nues
+qui réussit la remet au sol ; un coup armé la tue.
+
+**Si on demande ce qu'elle fait : Aksinia B n'est pas catatonique.** Lucide, elle observe et attend
+son occasion. Elle ne répond pas aux PJ, mais elle réagit à ses frères : Dmitri, qu'elle appelle, et
+Kassym, à qui elle finit par dire son nom. Elle connaît la bête, qu'elle a croisée deux fois. Pour
+elle, les PJ protégeaient l'autre : elle s'en prend encore à eux.
+
 **Aksinia A ne survit que quelques secondes, étouffée dans son propre sang.**
+Le corps reste sur place : Kassym lui couvre le visage de sa veste.
 
 ### Les sept différences
 
@@ -192,6 +238,7 @@ la première occasion.**
 ### La variante — garder les deux vivantes
 
 **Aksinia A peut survivre sans casser la boucle.** Son double a été créé dans le passé, quoi qu'il
+arrive. **Pour la jouer, elle surgit avant de frapper** : un Moment pour l'arrêter. Sinon, le coup
 arrive.
 
 > **Deux Aksinia dans le groupe, chacune persuadée que l'autre veut la tuer.** C'est redoutable : **ça double la charge pour Kassym**, et ça pose une question que personne ne

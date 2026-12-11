@@ -28,6 +28,13 @@ bulle, un barillet, une rotation des rigoles. **Ne jamais attendre.**
 
 ## Troisième strate — la Grande Galerie en alerte
 
+**Au départ, deux choses, sans jet :**
+
+- **celui qui s'est avancé sur une veine revient d'abord au bord en courant** : c'est le premier
+  temps de la fuite ;
+- **dès l'alerte, Aksinia B n'entrave plus les PJ : elle fuit avec eux.** Kassym la détache en
+  courant.
+
 **Dès que les larves les ont identifiés, la galerie change.**
 
 | | |
@@ -44,6 +51,11 @@ bulle, un barillet, une rotation des rigoles. **Ne jamais attendre.**
 > **Toute pause, tout incident, tout ralentissement réduit l'écart.** Les joueurs doivent comprendre
 > vite **qu'il est dans leur intérêt de semer leurs poursuivants dans un environnement qui leur sera
 > moins favorable** — c'est-à-dire : **quitter la Grande Galerie.**
+
+### S'ils se cachent ou attendent
+
+**La colonie arrive en moins d'une minute. Rester, c'est la mort du groupe**, comme une course tout
+droit jusqu'au bout.
 
 ### S'ils s'obstinent à courir tout droit
 

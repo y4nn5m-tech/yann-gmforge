@@ -104,9 +104,9 @@ alors que quatre d'entre elles ont manifestement été écrites pour ce scénari
 |                              |                    | gêne. Sa corpulence annule son avantage au moment  |
 |                              |                    | exact où il en aurait le plus besoin               |
 +------------------------------+--------------------+----------------------------------------------------+
-| *Entraîné* — réussite auto   | **Nulle part**     | B1. Il n'y a pas un combat dans le scénario. Ne    |
-| du premier test de combat    |                    | pas fabriquer une bagarre pour la lui donner : il  |
-| de la session                |                    | a *Athlète*, et *Athlète* tombe cinq fois          |
+| *Entraîné* — réussite auto   | **Aksinia B**      | B1. Le seul combat : le double temporel, dans la   |
+| du premier test de combat    |                    | zone de gravité. Une fois par séance, et les actes |
+| de la session                |                    | 2 et 3 en font une seule                           |
 +------------------------------+--------------------+----------------------------------------------------+
 | *Artiste (chant)* — voix de  | **Le voyage · le   | La seule scène chaleureuse de la partie, et la     |
 | ténor                        | baraquement**      | source ne lui donne pas d'endroit. Le soir, salle  |

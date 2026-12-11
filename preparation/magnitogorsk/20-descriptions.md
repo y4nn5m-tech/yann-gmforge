@@ -639,7 +639,7 @@ descend du plan large au détail à hauteur d'homme.
 
 - Élargissement naturel de la galerie aménagé avec ce qu'on avait
 - Odeur de sueur ancienne, de cendre froide et de sang séché
-- Deux cadavres visibles immédiatement depuis l'entrée de la zone
+- Deux cadavres, au bord de la lumière
 - Traînée de sang épaisse et sombre s'éloignant dans un tunnel
 - Sang plus épais et plus sombre qu'à l'habitude mêlé d'une autre substance
 - Tissus entassés formant deux couchages grossièrement délimités
@@ -659,7 +659,6 @@ descend du plan large au détail à hauteur d'homme.
 - Mort par arrêt cardiaque sous l'effet d'une émotion intense
 - Aucune blessure aucune marque aucune explication rationnelle visible
 - Distance entre les deux corps indiquant qu'il est mort seul à l'écart
-- Regard du second fixé sur un point précis du tunnel opposé togorsk
 
 ### Les affaires abandonnées
 
@@ -672,13 +671,12 @@ descend du plan large au détail à hauteur d'homme.
 - Piton de spéléologie dévissé à moitié posé sur une corde non utilisée
 - Corde enroulée proprement contrastant avec le chaos général
 - Objet personnel de la famille Volkoff reconnaissable par Kassym
-- Marque griffonnée à la craie sur la paroi indiquant une direction nnel uniquement
 
 ### La traînée de sang
 
 - Traînée ne provenant d'aucun des deux cadavres présents
 - Largeur et régularité incompatibles avec un corps traîné par un homme
-- Substance noire mêlée au sang épaississant le sillon
+- Sang plus sombre épaississant le sillon
 - Substance rappelant vaguement les résidus trouvés sur les incidents en surface
 - Traînée ne s'interrompant pas ne bifurquant pas allant dans une seule direction
 - Bords de la traînée légèrement corrosifs sur la roche à y regarder de près
@@ -688,7 +686,7 @@ descend du plan large au détail à hauteur d'homme.
 - Quelque chose est venu ici et quelque chose est reparti
 - Certains sont partis chercher de l'eau d'autres ont fui autre chose
 - Personne n'est revenu de nulle part
-- Silence total sauf le souffle des personnages et leur propre cœur 1/1
+- Silence total sauf le souffle des personnages et leur propre cœur
 
 ---
 
@@ -715,13 +713,13 @@ descend du plan large au détail à hauteur d'homme.
 - Paroles adressées à une seconde personne qui ne répond jamais
 - Parois du puits trop lisses et humides pour y descendre sans corde
 - Akim Korolyoff au fond jambe cassée incapable de remonter seul
-- Corps de Vassilisa morte depuis plusieurs heures dans le noir avec lui
+- Corps de Vassilisa froid et raide dans le noir avec lui
 - Akim demandant de remonter sa femme en premier avec une certitude absolue
 - Silence d'Akim face au corps de Vassilisa d'une longueur insupportable
 - Reprise de la conversation avec elle comme si rien ne s'était passé
 - Regard d'Akim traversant les personnages pour se poser sur quelque chose d'absent
 - Refus catégorique de s'éloigner du puits une fois remonté
-- Proposition de garder Vassilisa pendant qu'il va chercher un médecin
+- Proposition aux personnages de garder Vassilisa pendant que lui va chercher un médecin
 
 ### La peinture — la caverne au sang
 
@@ -735,7 +733,7 @@ descend du plan large au détail à hauteur d'homme.
 - Monde semblant brusquement complètement plat après l'examen prolongé
 - Odeur légèrement différente du reste de la galerie à proximité de la peinture
 - Traînée reprenant de la flaque et continuant dans la même direction
-- Aucune trace humaine identifiable dans les alentours immédiats togorsk
+- Aucune trace humaine identifiable dans les alentours immédiats
 
 ### La corniche — le gouffre
 
@@ -749,7 +747,7 @@ descend du plan large au détail à hauteur d'homme.
 - Corps démembré de Sacha Savchenko visible six mètres plus bas
 - Paroi de la corniche lisse comme polie par un contact répété non humain
 - Au-delà de la corniche aucune trace de sang ni de créature
-- Silence du gouffre différent du silence de la galerie plus profond plus total nnel uniquement
+- Silence du gouffre différent du silence de la galerie plus profond plus total
 
 ### La porte — le sanctuaire
 
@@ -762,7 +760,10 @@ descend du plan large au détail à hauteur d'homme.
 - Symboles gravés sur la stèle rappelant vaguement la peinture de sang
 - Sentiment évident que ce lieu avait une valeur sacrée pour ses créateurs
 - Courant d'air froid venant du passage derrière la stèle renversée
-- Passage ouvert sur un réseau de tunnels d'une nature différente LE CONDUIT — LE PASSAGE VERS LA 2E STRATE
+- Passage ouvert sur un réseau de tunnels d'une nature différente
+
+### Le conduit — le passage vers la 2e strate
+
 - Morceau de tissu appartenant à un disparu au pied d'une paroi
 - Cercle parfait gravé quatre mètres plus haut sur la roche
 - Passage cylindrique d'une précision géométrique absolue
@@ -770,7 +771,7 @@ descend du plan large au détail à hauteur d'homme.
 - Motifs gravés rappelant ceux de la peinture de sang vue plus tôt
 - Impossibilité évidente d'une origine naturelle ou humaine
 - Froid plus intense à l'intérieur du conduit que dans la galerie
-- Son de sa propre respiration renvoyé différemment par les parois 1/1
+- Son de sa propre respiration renvoyé différemment par les parois
 
 ---
 

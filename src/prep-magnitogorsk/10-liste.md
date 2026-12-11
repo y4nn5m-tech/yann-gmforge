@@ -143,11 +143,13 @@ c'est le seul document où la couleur porte du sens*\
 les dés de Torche, Bagou et Santé mentale — *planche dans `src/note-magnitogorsk/40-planche.md`*\
 ☐ **Qui peut découvrir quoi** — chaque PJ a-t-il de quoi trouver ce que les autres ne peuvent pas ?
 *Gusev· est l'exception, c'est son métier*\
-☐ **L'agression d'une larve** — projection simple, démembrement, ou tout le monde figé pendant
-qu'elle s'éloigne\
+☑ ~~L'agression d'une larve~~ — *tranchée dans `103` : Kassym marque sans tuer, un PJ est
+projeté à 1 point de vie*\
 ☐ **Le sort d'Akim et de Dmitri** s'ils les remontent\
 ☐ **La cécité à la longue-vue** au Nexus — passagère ou définitive\
-☐ **La lumière quand les lampes meurent**, à la fin de la fuite — noir complet, ou on rallume\
+☐ **La lumière quand les lampes meurent**, à la fin de la fuite — noir complet, ou on rallume.
+*Proposé : la lampe du milieu tient jusqu'au point d'eau et meurt pendant que le plus vaillant
+plonge ; les autres l'attendent dans le noir*\
 ☐ **Le dîner chez Igor** — la seule porte gratuite vers Berezki\
 ☐ **Ce qu'Igor fait s'ils le confrontent** ouvertement avant la descente\
 ☐ **La rumeur sur Yelena** — la garder comme ce qui se dit dans son dos, ou la retirer\
@@ -169,5 +171,24 @@ les lui font donner comme suspects au palier 2\
 ☐ **Le convoi du 3 mai** — contradiction dans les disparitions\
 ☐ **« Arrivées du mois »** dans les lieux, contre cinq semaines au tableau\
 ☐ **La poussière** dans les lieux\
-☐ **Le camion des mines** — 8 km ou 5 km
+☐ **Le camion des mines** — 8 km ou 5 km\
+☐ **Trois soirées dehors d'affilée** (la veille, le convoi, la mine le 7) : le Désavantage tombe sur
+le « créneau du lendemain matin », et le 8 n'en a pas — proposé : sur le Bagou du matériel\
+☑ ~~Le nœud des quatre sites~~ — la galerie du 7 au soir remplace le campement, dans l'aide (« Le nœud »)\
+☑ ~~L'état des dés d'usage~~ — ils repartent à leur valeur de fiche à l'entrée de la galerie (`100`)\
+☑ ~~Les explosifs~~ — sans usage sous terre ; leur poids est la ligne au registre (`100`)\
+☑ ~~Le type de lampe~~ — à huile, en laiton, avec un bidon (`100`)\
+☑ ~~Torche sous terre, à la table~~ — tout le monde jette à chaque scène, Kassym non : sa lampe est
+celle du milieu (`100`, « La Torche sous terre »)\
+☑ ~~L'heure sous terre~~ — seule la montre de Voronin la donne (`100`, « Le temps sous terre »)\
+☐ **La montre au féminin** — Voronina n'en a pas. Proposé : l'heure ne se donne plus du tout\
+☐ **Si Kassym reste en bas** (strate 3), sa lampe reste avec lui : la lampe du milieu s'éteint à ce
+moment-là, et ils remontent aux frontales qui restent\
+☑ ~~Compter les étapes des strates 2 et 3~~ — *dix-huit jets à la répétition, contre seize au
+modèle : ils arrivent au Nexus avec une ou deux lampes, la conclusion tient*\
+☑ ~~Torche dans l'aide de l'acte 1~~ — *« La bascule » corrigée : Kassym ne jette pas*\
+☐ **Nettoyer `20-descriptions.md`** — des débris d'extraction en fin de ligne (« togorsk », « nnel
+uniquement », « 1/1 ») dans les lieux de surface ; ceux de l'acte 2 sont faits\
+☐ **Le sens d'une sauvegarde** — joué « d20 sous la caractéristique », comme The Black Hack ; à
+vérifier dans le livre, qui n'est qu'en photos
 :::

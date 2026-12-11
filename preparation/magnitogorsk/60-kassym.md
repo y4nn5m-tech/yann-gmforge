@@ -190,6 +190,22 @@ le premier jour.
 > **Ce qu'il faut pour qu'il parle** : du temps, et qu'ils l'aient traité en personne. Pas un jet.
 > Si la table l'a pris pour un porteur de valises, il se taira jusqu'au bout.
 
+## Les jours 2 à 5 — un moment par jour, et c'est la table qui le prend
+
+**Sa demande du 7 au soir pèse exactement ce qu'ils ont investi en lui.** En répétition, il est
+resté sur un banc pendant quatre jours, et sa question n'a rien pesé. Le meneur ne le pousse pas en
+avant : il lui donne **une occasion par jour**, courte, et il laisse les joueurs la prendre ou non.
+
+| Quand | L'occasion |
+|---|---|
+| **chaque midi** | il donne les mètres sans qu'on lui demande : *« Trente-deux. »* C'est une horloge pour la table, et une porte s'ils répondent |
+| **jour 2** | il se trompe deux fois de chemin, lui qui connaît la ville (`50`) |
+| **au réfectoire** | il mange avec eux **si on l'invite**. Sinon, il attend dehors |
+| **une fois, jour 3 ou 4** | une seule question sur eux, pas sur Moscou : *« Vous avez des frères, camarade ? »* Il ne la repose pas |
+
+**Le relevé à tenir** : à chaque occasion, une croix dans *domestique*, *gamin* ou *personne*. Le 7
+au soir, la colonne la plus remplie dit comment il demande, et ce qu'ils lui doivent.
+
 ## Ce qu'il devient, au fil des sept jours
 
 | Quand | Où il en est |

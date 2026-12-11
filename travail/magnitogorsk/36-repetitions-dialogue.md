@@ -2604,11 +2604,11 @@ il a rangé sa pancarte derrière son dos.
 
 Il répond tout de suite, et il se tient droit pour le dire.
 
-*« Mon père. Volkoff, Askar. Il est chef d'équipe. »*
+*« Mon père. Volkoff, Baris. Il est chef d'équipe. »*
 
 Il attend que le crayon écrive avant de donner le suivant. Il épelle quand il voit qu'on hésite.
 
-*« Mon oncle. Volkoff, Bulat. »*
+*« Mon oncle. Volkoff, Andreï. »*
 
 *« Ma mère. Volkova, Saule. »*
 
@@ -5331,4 +5331,2674 @@ baissée.
 
 ---
 
-*— branche B2 : elle s'arrête le 7 à six heures, le camion parti et le café fermé —*
+## Branche B2 — le soir du 7, la galerie
+
+**MJ** — Six heures et quart. Vous rentrez de la gare par le chemin du quai. Petrenko a encore la
+poussière du wagon sur les manches. Personne n'a dormi plus de deux heures et demie la nuit dernière.
+
+Devant le baraquement, Kassym est assis sur le banc, son bonnet sur la tête. Il se lève quand il vous
+voit.
+
+**KASSYM** — *« Ce soir, camarades. L'ingénieur l'a dit à midi : ce soir. »*
+
+**MJ** — Il ne dit rien d'autre. Il vous regarde.
+
+**GUSEV·** — *« On a dormi deux heures. »*
+
+**PETRENKO** — *« Moi, je monte. »*
+
+**VORONIN** — *« On monte tous. On dormira après. »*
+
+**MJ** — Kassym ne dit pas merci. Il se met en marche devant vous.
+
+---
+
+**MJ** — Sept heures. Le camion de la relève du soir part de la place, derrière le réfectoire. Vous
+montez à l'arrière avec les mineurs, Kassym le dernier. Personne ne parle.
+
+Sur le lacet, il fait déjà gris. Au-dessus du puits, le chevalement se découpe sur le ciel, et en
+dessous il y a des lampes, beaucoup plus que l'autre soir.
+
+Il y a du monde devant l'entrée : des familles, des femmes avec des gamelles fermées, des hommes en
+chemise. Vous restez au bord.
+
+**KASSYM** — *« Trente-six mètres hier. Il en restait deux. »*
+
+**MJ** — Neuf heures et demie. Un cri sort de la galerie, puis un deuxième, plus loin. La foule avance
+d'un pas, et un garde la repousse sans conviction.
+
+Tarasov sort, gris de poussière, une lampe à la main. Il parle aux contremaîtres, pas à la foule.
+
+**TARASOV** — *« On est passés. Quatre hommes vont voir. Personne n'entre d'autre. »*
+
+---
+
+**MJ** — Onze heures. Les quatre sauveteurs ressortent l'un derrière l'autre. Ils n'ont personne avec
+eux.
+
+Le dernier passe à deux mètres de vous. Il s'essuie les mains sur son pantalon, longtemps, puis il
+regarde ses paumes.
+
+**LE SAUVETEUR** — *« Ça colle partout, là-bas. Sur la roche, sur les étais. »* *(il renifle ses
+doigts)* *« Et ça ne sent rien. »*
+
+**MJ** — Sur la toile de son pantalon, il reste une traînée grise, presque transparente.
+
+Tarasov monte sur une caisse.
+
+**TARASOV** — *« Il n'y a personne de l'autre côté. »* *(un temps)* *« Il y a des traces. Elles
+descendent. On ne descend pas : rien n'est étayé en dessous. »*
+
+**MJ** — Une femme pose sa gamelle. Personne ne pleure.
+
+**KRASNOV·** — *« Camarade. Votre jambe. »*
+
+**MJ** — Krasnov· sort un flacon à insectes de sa poche. Le sauveteur le laisse gratter, sans
+comprendre. La matière se détache de la toile comme un lambeau.
+
+**KRASNOV·** *(à mi-voix, aux trois autres)* — *« C'est la même chose qu'au robinet. »*
+
+**GUSEV·** — *« Et qu'à la machine. »*
+
+**MJ** — Kassym n'a pas bougé : il regarde l'entrée de la galerie.
+
+---
+
+**MJ** — Minuit moins le quart. La foule se défait. Kassym s'approche de vous, il enlève son bonnet et
+se redresse, comme sur le quai le premier matin.
+
+**KASSYM** — *« Demain, je descends. »* *(un temps)* *« Vous venez avec moi ? »*
+
+**MJ** — Il ne le redira pas.
+
+**GUSEV·** — *« Le rapport est attendu le 17. »*
+
+**KRASNOV·** — *« Le rapport dit quoi, sur quatre morts ? Qu'on ne sait pas ? »*
+
+**VORONIN** — *« Demain matin, avec des lampes. Tarasov nous dira par où. »*
+
+**MJ** — Kassym remet son bonnet et dit oui de la tête. Il ne redescend pas avec vous : il s'assoit sur
+une traverse, face à l'entrée.
+
+Le dernier camion part à minuit. Il fait froid.
+
+---
+
+## Branche B2 — le 8 au matin, la bascule
+
+**MJ** — Le 8 mai, sept heures. Vous avez dormi cinq heures. Avant que vous ne descendiez, voici ce
+qu'il faut savoir.
+
+Votre dernier train, c'est le 10 au soir. Il met sept jours, et le rapport est attendu à Moscou le 17.
+Aucun ordre ne vous demande de descendre, et aucun ne vous l'interdit.
+
+**GUSEV·** — *« Si on descend aujourd'hui, on remonte quand ? »*
+
+**MJ** — Personne ne le sait. Tarasov non plus.
+
+**PETRENKO** — *« Alors on écrit avant. Ce qu'on a. »*
+
+**MJ** — Petrenko s'assoit à la table de la chambre et remplit deux pages de son écriture de bureau :
+la nuit du convoi, la saisie, les noms. Il plie les feuilles en quatre.
+
+**VORONIN** — *« Pour qui ? »*
+
+**PETRENKO** — *« Pour celui qui les trouvera. »*
+
+**MJ** — Il les glisse sous son matelas.
+
+---
+
+**MJ** — Huit heures. Vous prenez le camion de la relève du matin, sur la place derrière le
+réfectoire. La poussière rouge du lacet se colle à vos manteaux d'hier.
+
+En haut, devant l'entrée de la galerie, Kassym est sur sa traverse, à l'endroit où vous l'avez laissé.
+Il a les yeux rouges et le bonnet sur la tête. Il se lève.
+
+**KASSYM** — *« Il faut des lampes, camarades. Le magasin est là-bas. »*
+
+---
+
+**MJ** — Le magasin du puits est une baraque en planches, avec un comptoir et des étagères derrière.
+Le magasinier a une cinquantaine d'années et une seule oreille. Il vous écoute jusqu'au bout sans
+rien dire.
+
+**VORONIN** — *« Cinq lampes, des cordes, des pitons. Des bottes pour ceux qui n'en ont pas. »*
+
+**LE MAGASINIER** — *« Pour descendre où ? »*
+
+**VORONIN** — *« Derrière la galerie. »*
+
+**LE MAGASINIER** *(il secoue la tête)* — *« Tarasov a dit : personne. »*
+
+**MJ** — Voronin pose son livret militaire ouvert sur le comptoir. Le magasinier le lit en entier, la
+page des affectations comprise, puis il le referme et le lui rend.
+
+**LE MAGASINIER** — *« Les lampes, prenez-les. Je ne compte pas les revoir. »*
+
+**MJ** — Il pose cinq lampes à huile de mineur sur le comptoir, en laiton cabossé, avec un bidon. Puis
+deux rouleaux de corde, un sac de pitons et un marteau. Pour les bottes, il ne lui reste que des
+pointures trop grandes.
+
+**GUSEV·** — *« Et des charges. Si un passage est bouché. »*
+
+**MJ** — Le magasinier croise les bras.
+
+**LE MAGASINIER** — *« Il y a quatre jours, la montagne s'est ouverte toute seule. Vous voulez lui en
+rajouter ? »*
+
+**VORONIN** — *« Le camarade Krasnov· et moi savons les poser. Vous le noterez dans votre registre :
+c'est la commission qui les a prises. »*
+
+**MJ** — *(test de Bagou de Voronin, d6 : on ne joue pas l'information, on joue l'exigence. 4, le dé ne
+descend pas.)*
+
+Le magasinier regarde le livret militaire, toujours posé sur le comptoir. Il va au fond et revient avec
+une caisse de bois. Il en sort quatre bâtons, une boîte de détonateurs et un rouleau de mèche, et il
+écrit lentement dans son registre.
+
+**LE MAGASINIER** — *« Signez là. Avec le grade. »*
+
+**MJ** — Voronin signe.
+
+---
+
+**MJ** — Neuf heures et demie. Tarasov vous attend devant l'entrée, les mains noires. Il a vu les
+lampes.
+
+**TARASOV** — *« Je ne vous en empêcherai pas. Je ne vous enverrai personne non plus. »* *(un temps)*
+*« Jusqu'aux étais neufs, c'est nous qui avons creusé : ça tient. Après, c'est la vieille galerie,
+jusqu'au front. Et au front, il y a un trou dans la montagne. »* *(un temps)* *« Les traces passent
+par là. Elles descendent. »*
+
+**MJ** — Vous allumez les lampes. La flamme est petite, jaune, et elle fume un peu.
+
+Vous entrez. Les étais sont neufs et sentent la sève. Après le dernier, la vieille galerie continue,
+avec ses bois noirs. Au bout, le front de taille est crevé sur le noir. Sur le dernier étai, à hauteur
+d'épaule, il y a une traînée grise. Elle a séché. On dirait une peau.
+
+Au-delà du trou, l'air qui vient du fond est froid et ne bouge pas. Les lampes des sauveteurs sont restées
+derrière vous, à l'entrée.
+
+**MJ** — La galerie est ouverte, et personne ne vous attend en bas. Qu'est-ce que vous faites ?
+
+---
+
+## Branche B2 — le 8 mai, la première strate : le campement
+
+**MJ** — *(il retire de la table la feuille du temps, les dossiers et le plan, sans un mot. Il pose
+une frontale éteinte devant chaque joueur, allume la bougie de la lampe tempête au centre, et éteint
+le plafonnier.)*
+
+**MJ** — Tant que vous êtes ensemble, la lampe du milieu vous éclaire. Celui qui s'écarte allume la
+sienne.
+
+**MJ** — Dix heures. Kassym passe le premier. Il enjambe les pierres du front, la lampe tenue devant
+lui, et il passe de l'autre côté. Sa lumière reste un moment dans le trou, puis elle descend.
+
+**VORONIN** — *« En file. Moi derrière lui. Petrenko au milieu. »*
+
+**MJ** — De l'autre côté, le bruit de la mine s'arrête d'un coup. Vous entendez vos semelles, et la
+flamme qui grésille dans le laiton. L'air est froid et il ne bouge pas : la fumée de vos lampes monte
+droit.
+
+La galerie descend en pente douce. Elle est plus basse que celle des mineurs, et la roche est brute,
+pleine de bosses. Dans la poussière du sol, il y a des traces de pas, beaucoup, qui se chevauchent.
+Toutes les pointes vont dans le même sens : vers le bas.
+
+**GUSEV·** — *« Combien ? »*
+
+**MJ** — Huit, dix. Ils marchaient les uns sur les autres. Sur la paroi de gauche, à hauteur
+d'épaule, des mains ont laissé leur marque dans la poussière, l'une après l'autre.
+
+Kassym s'arrête. Il met ses mains en porte-voix.
+
+**KASSYM** — *« Aksinia ! »* *(un temps)* *« Dmitri ! »*
+
+**MJ** — Sa voix s'en va. Vous n'entendez plus que la flamme.
+
+Il repart.
+
+---
+
+**MJ** — À un carrefour, une lanterne de mineur est couchée sur le flanc, le verre éclaté. Les traces
+prennent à droite. Plus loin, une pioche est appuyée debout contre la paroi, le manche en haut.
+
+L'odeur arrive avant le reste : de la cendre froide, et de la sueur.
+
+Kassym s'arrête. Devant lui, les parois s'écartent. Sa lampe éclaire un rond de sol, et autour c'est
+noir.
+
+**VORONIN** — *« Ensemble. »*
+
+**MJ** — Vous avancez derrière lui. Sous vos semelles, le sol devient mou : des couvertures, un
+manteau, des tissus étalés en deux tas. On a dormi ici.
+
+Voronin pose sa lampe par terre, entre les deux tas. Le rond de lumière s'élargit. Au bord, des
+pierres sont posées en ligne sur le sol, comme une petite clôture.
+
+Kassym ne s'est pas arrêté avec vous. Sa lampe s'éloigne sur la gauche, puis elle descend : il s'est
+accroupi.
+
+---
+
+**KRASNOV·** — *« J'y vais. »*
+
+**MJ** — *(le joueur de Krasnov· allume sa frontale.)* Ta lumière trouve Kassym, puis ce qu'il
+regarde. Une forme allongée, un tissu sur le visage. Il soulève le coin, il le repose.
+
+**KASSYM** — *« Yaroslava. »*
+
+**MJ** — Le tissu est plié en deux. En dessous, elle a les mains croisées. Ses jambes sont écrasées et
+sa poitrine est enfoncée.
+
+**KRASNOV·** — *« La voûte. Elle est morte de ses blessures. Quelqu'un l'a couchée comme ça. »*
+
+**MJ** — Tu tournes la tête, et ta lumière tourne avec. Elle tombe sur des bottes, dix pas plus loin.
+Puis des jambes.
+
+Un homme d'une soixantaine d'années est couché sur le dos, seul. Il a les yeux ouverts et la bouche
+ouverte. Ses mains sont fermées sur rien, devant sa poitrine.
+
+**KASSYM** *(derrière toi)* — *« Le vieux Dorofei. »*
+
+**MJ** — Krasnov· défait sa chemise, retourne ses bras, regarde sa nuque. La peau est intacte partout.
+Ni coup, ni plaie, ni sang.
+
+**KRASNOV·** — *« Le cœur, peut-être. »*
+
+**MJ** — *(il éteint sa frontale et revient vers la lampe.)*
+
+---
+
+**PETRENKO** — *« Ils avaient forcément des affaires. »*
+
+**MJ** — *(le joueur de Petrenko allume sa frontale.)* Tu longes le bord de la lumière. La paroi
+arrive, et contre elle il y a un tas : des sacs, des vêtements, des objets en vrac.
+
+**PETRENKO** — *« Je l'amène à la lumière. Et je fais l'inventaire. »*
+
+**MJ** — *(il éteint.)* Tu t'agenouilles devant la lampe. Une veste, retournée à l'envers. Un
+chapelet dont le fil a cassé : les perles roulent quand tu le soulèves. Un carnet ouvert sur une page
+blanche, avec un crayon glissé dans la reliure. Un morceau de pain entier, dur comme une pierre quand
+tu le tapes sur la roche.
+
+**PETRENKO** — *« Ils ne l'ont pas mangé. »*
+
+**MJ** — Sous la veste, il y a une corde roulée proprement et des pitons, dont un à moitié dévissé.
+Au fond du tas, des gourdes en fer-blanc. Tu les comptes : quatre. Tu les secoues l'une après
+l'autre. Elles sont légères, et rien ne bouge dedans.
+
+**VORONIN** — *« Pour combien de gens ? »*
+
+**KASSYM** — *« Onze. »*
+
+**MJ** — Un temps.
+
+**GUSEV·** — *« Ils avaient soif. »*
+
+**MJ** — Kassym tire du bout du tas un bonnet de feutre gris, à bordure brodée de rouge. Il le
+regarde longtemps.
+
+**KASSYM** — *« Dmitri. »*
+
+**MJ** — Il le plie et le met dans son manteau.
+
+---
+
+**VORONIN** — *« Je vais voir le fond. »*
+
+**MJ** — *(le joueur de Voronin allume sa frontale.)* Tu marches, ta lumière devant tes pieds. Au
+troisième pas, elle passe sur une bande sombre au sol, large comme deux mains. Tu la suis des yeux :
+d'un côté, elle s'éclaircit et se perd sur la roche, à trois pas des couvertures. De l'autre, elle
+file droit vers le fond, régulière, et elle ne s'interrompt pas.
+
+Tu t'accroupis. Le dessus est sec, et dessous ça colle encore. C'est du sang, plus épais et plus
+sombre que du sang. Le long de ses bords, la poussière est lisse.
+
+**VORONIN** *(sans se retourner)* — *« Krasnov·. »*
+
+**MJ** — Krasnov· vient, gratte, et remplit un deuxième flacon. Dans le flacon, ça ne coule pas. Ça
+tient en un paquet, qui glisse d'un bloc quand il le penche.
+
+**GUSEV·** *(depuis la lampe)* — *« C'est la même chose qu'hier ? »*
+
+**KRASNOV·** — *« Ce n'est pas que du sang. Je ne peux pas vous dire quoi. »*
+
+**MJ** — Voronin suit la bande jusqu'au fond. Ta lumière trouve la paroi, et un trou noir dedans, une
+galerie aussi basse que celle par où vous êtes venus. La traînée y entre. Tu balaies sur la gauche :
+à quatre mètres, il y en a une deuxième, toute pareille. La roche des deux est brute, personne ne l'a
+taillée.
+
+**MJ** — *(il éteint.)* Kassym vous a rejoints. Il est debout entre les deux galeries, sa lampe à la
+main. Il regarde l'une, puis l'autre. Puis il vous regarde.
+
+---
+
+## Branche B2 — le 8 mai, branche A : la corde
+
+**MJ** — Kassym attend.
+
+**VORONIN** — *« La gauche. Celle sans sang. »*
+
+**MJ** — Kassym y entre le premier. Torche, tout le monde.
+
+*(Petrenko d10 : 7. Gusev· d10 : 6. Krasnov· d8 : 4. Voronin d8 : 1, il pose un d6 à la place. Rien
+ne s'annonce.)*
+
+**MJ** — La galerie se resserre vite. Au bout de cent pas, vous marchez courbés. Puis il faut se
+mettre à genoux. Kassym pousse sa lampe devant lui sur la roche, et il rampe derrière. Vous faites
+pareil, et la fumée de la flamme vous revient dans les yeux. Le froid de la pierre traverse le tissu
+des pantalons.
+
+À un endroit, il faut passer de profil, une épaule d'abord, en vidant ses poumons. Petrenko reste
+pris aux hanches, dans son manteau de ville. Voronin le tire par les poignets, et il passe.
+
+Ça dure. Les boyaux se suivent et se ressemblent. Vous ne savez plus si vous descendez.
+
+**GUSEV·** — *« Quelle heure ? »*
+
+**MJ** — Voronin, ta montre marque une heure moins dix.
+
+---
+
+**MJ** — Devant, la lampe de Kassym s'arrête. Le boyau débouche dans une galerie plus haute, où l'on
+tient debout, et elle est pleine de pierres jusqu'au plafond. Sa lumière éclaire un mur d'éboulis.
+
+Kassym s'accroupit. À hauteur de genou, une corde sort des pierres. Elle est en chanvre goudronné,
+comme celles du magasin ce matin. Il tire dessus. Elle est tendue, et elle ne vient pas.
+
+Il pose sa lampe. Il prend une pierre à deux mains, la pose derrière lui, et en prend une autre.
+
+**MJ** — Il ne vous dit rien.
+
+**VORONIN** — *« On l'aide. Krasnov·, avec moi. Gusev·, tu passes les pierres derrière. Petrenko, la
+lumière. »*
+
+**MJ** — Vous vous mettez en chaîne. Les pierres passent de main en main, et la poussière monte dans
+la lumière. Au bout d'un moment, Kassym a les ongles en sang. Il continue.
+
+Une pierre se dérobe sous les mains de Krasnov·. Tout le tas glisse d'un pouce, et du gravier tombe
+du plafond en pluie fine. Vous vous figez. Le gravier s'arrête.
+
+Vous recommencez, plus doucement.
+
+Une heure passe comme ça. Puis la corde se tend dans les pierres, et Kassym dégage une semelle de
+botte.
+
+---
+
+**MJ** — Vous dégagez des jambes, puis un dos. Un homme est couché sur le ventre, la corde nouée
+autour de la taille.
+
+Kassym s'est arrêté de creuser. Il regarde les bottes.
+
+Puis il dégage la tête tout seul, vite, à mains nues, en jetant les pierres derrière lui sans
+regarder où. Il retourne le visage vers la lumière. L'homme a les yeux ouverts et les dents serrées.
+
+Kassym fait un bruit de gorge, court, comme quelqu'un qui prend un coup dans le ventre. Il reste la
+bouche ouverte et respire par à-coups.
+
+Il essuie la poussière du visage avec sa manche. Sa main tremble, et il repasse deux fois au même
+endroit. Puis il lui ferme les yeux, et il garde la main sur son front.
+
+**PETRENKO** *(doucement)* — *« Tu le connais ? »*
+
+**KASSYM** *(sans lever la tête)* — *« Mon père. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+**MJ** — Derrière le corps, la corde continue dans les pierres. Elle ne part pas vers le fond : elle
+monte.
+
+**GUSEV·** — *« Je regarde où elle va. »*
+
+**MJ** — *(le joueur de Gusev· allume sa frontale et lève la tête.)* Au-dessus des éboulis, la
+galerie devient un puits qui part droit vers le haut, bourré de pierres. Dans la paroi, il y a un
+piton planté, puis un deuxième plus haut. La corde monte entre les pierres et tu la perds.
+
+Voronin touche la pierre où elle s'enfonce. Deux autres glissent au-dessus. Elles tiennent de
+travers.
+
+**MJ** — *(Gusev· éteint.)* Kassym repose la main de son père. Il se relève, et il reprend la corde.
+
+---
+
+## Branche B2 — le 8 mai, branche A : la corde, l'heure de plus
+
+**MJ** — Kassym tire sur la corde, doucement. Une pierre descend du puits et roule à ses pieds.
+
+**GUSEV·** — *« Ça va tomber. »*
+
+**VORONIN** — *« Une heure. Pas plus. Personne sous le puits : on tire les pierres par le côté. »*
+
+**MJ** — Vous reprenez la chaîne, de biais cette fois. Il faut attraper chaque pierre par en
+dessous, la faire glisser, et retirer les mains avant que celle du dessus ne prenne sa place.
+Krasnov· a l'œil pour ça : il montre du doigt celle qu'on peut prendre et celle qu'on laisse.
+
+Le gravier tombe en pluie sur la lampe de Kassym. Il la pousse de côté et continue.
+
+Puis, entre deux pierres, au-dessus de vos têtes, il y a une main. Elle pend, ouverte. La corde passe
+juste à côté.
+
+Kassym tend le bras et la touche, du bout des doigts. Il la tient un moment sans tirer.
+
+**MJ** — Vous dégagez autour. C'est un homme, pris en travers dans le puits, la corde nouée à la
+taille comme l'autre. Il est plus maigre, et plus vieux.
+
+**VORONIN** — *« On le descend. Krasnov·, tu tiens le haut. »*
+
+**MJ** — Krasnov· cale l'épaule sous les pierres pendant que Voronin et Kassym tirent le corps par les
+jambes. Il vient d'un coup.
+
+Et tout ce qui le tenait vient avec lui.
+
+Le puits se vide d'un bloc dans un grondement, et la poussière avale la lumière. Vous reculez sans
+voir.
+
+*(Krasnov· était dessous : une pierre sur l'avant-bras. d4 dégâts : 3. Il passe de 10 à 7 PV.)*
+
+**MJ** — Quand la poussière retombe, la lampe de Kassym brûle encore, couchée sur le flanc. Krasnov·
+est assis contre la paroi et se tient le bras. La manche est déchirée, et la peau ouverte en dessous,
+sur la largeur de la main. Il peut bouger les doigts.
+
+Le puits est plein jusqu'en haut. Les pitons sont dessous.
+
+Le corps est à vos pieds, à côté de l'autre.
+
+---
+
+**MJ** — Kassym redresse sa lampe. Il couche le deuxième homme sur le dos, à côté du premier, et il
+défait la corde qui les reliait. Il s'y reprend à trois fois pour le nœud.
+
+Il leur croise les mains sur la poitrine, l'un puis l'autre. Il essuie leurs visages avec sa manche,
+lentement, et sa main ne tremble plus.
+
+Puis il reste à genoux, les bras le long du corps.
+
+**PETRENKO** — *« Lui aussi, tu le connais ? »*
+
+**MJ** — Kassym fait oui de la tête.
+
+*(le MJ s'arrête.)*
+
+**VORONIN** — *« On ne peut pas les porter dans ces boyaux. »* *(un temps)* *« On les reprendra en
+revenant. »*
+
+**MJ** — Kassym se relève. Il enlève son manteau et le pose sur les deux visages. Il sort le bonnet
+de Dmitri de la poche et le garde à la main.
+
+Il prend sa lampe et repart par le boyau, en chemise.
+
+---
+
+## Branche B2 — le 8 mai, branche A : le survivant
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d10 : 6. Gusev· d10 : 9. Krasnov· d8 : 6. Voronin d6 : 6. Rien ne s'annonce.)*
+
+**MJ** — Vous suivez la lampe de Kassym dans le boyau. Il marche en chemise, et vous voyez son dos
+trembler de froid.
+
+Le boyau tourne, et une voix arrive.
+
+C'est un homme. Il parle bas, à quelqu'un, et les mots se mélangent. Il s'arrête, comme pour écouter
+une réponse, puis il reprend.
+
+Kassym s'est figé.
+
+**VORONIN** — *« Lumière devant. Doucement. »*
+
+**MJ** — La lampe de Kassym avance, et elle trouve le bord d'un trou dans le sol, large comme une
+table. Les parois brillent d'humidité. La lumière les suit sur trois mètres, et en dessous c'est
+noir.
+
+La voix vient de là.
+
+**VORONIN** *(penché au bord)* — *« Qui est là ? »*
+
+**MJ** — La voix s'arrête net.
+
+**AKIM** *(d'en bas)* — *« Ici ! Ici, on est là ! »* *(plus bas, à quelqu'un)* *« Vassia, tu
+entends ? Ils sont venus. »* *(fort)* *« Akim Korolyoff ! Équipe Tarasov ! J'ai la jambe cassée. Ma
+femme est avec moi, elle est mal. Il faut la sortir d'abord. »*
+
+---
+
+**VORONIN** — *« Je descends. Corde. »*
+
+**MJ** — Vous déroulez un rouleau du magasin. Voronin le noue à sa taille, Gusev· et Petrenko le
+tiennent derrière, Krasnov· en appui de son bras valide.
+
+*(le joueur de Voronin allume sa frontale.)*
+
+**MJ** — Tu passes le bord. Tes bottes glissent sur la paroi comme sur du savon, et c'est la corde
+qui te porte. Tu descends par à-coups.
+
+Ta lumière trouve d'abord un visage, en bas, levé vers toi. Il plisse les yeux et se protège avec la
+main, comme devant un soleil.
+
+Un homme est assis contre la paroi, une jambe tendue devant lui, tournée dans le mauvais sens
+au-dessous du genou. Sur ses autres genoux, il tient la tête d'une femme.
+
+Tu touches le fond.
+
+**AKIM** — *« Merci, camarade. Merci. »* *(à la femme)* *« Tu vois, je te l'avais dit. »*
+
+**MJ** — La femme a les yeux fermés et le visage gris. Tu poses la main sur son cou. Il est froid
+comme la pierre, et dur.
+
+**AKIM** — *« Elle d'abord. Elle a froid, elle ne mange plus depuis des jours. »*
+
+---
+
+**VORONIN** — *« Akim. Ta femme est morte. »*
+
+**MJ** — Akim te regarde. Puis il regarde sa femme.
+
+Il se tait. Il ne bouge plus, la main posée sur ses cheveux, les yeux ouverts sur rien. Tu attends.
+Il respire. C'est tout.
+
+*(Voronin attend. Le MJ ne relance pas.)*
+
+**MJ** — Ça dure. En haut, Gusev· demande si ça va. Tu entends ta propre respiration.
+
+Puis Akim cligne des yeux.
+
+**AKIM** *(à la femme, tout doucement)* — *« Vassia. Le camarade est venu. On remonte. »* *(à toi)*
+*« Elle d'abord, hein ? Elle a froid. »*
+
+**VORONIN** — *« Elle d'abord. »*
+
+---
+
+**MJ** — Voronin passe la corde sous les bras de la femme et fait le nœud. En haut, on tire. Le corps
+monte raide, d'une pièce, et il cogne deux fois la paroi.
+
+Petrenko et Kassym l'attrapent au bord. Elle est légère.
+
+Kassym la regarde une fois et la couche à l'écart.
+
+**MJ** — La corde redescend. Voronin attache Akim. En haut, on tire, et Akim hurle dès que sa jambe
+quitte le sol. Il hurle jusqu'au bord, puis il se tait d'un coup.
+
+Il est à plat ventre sur la roche, le visage blanc. Il cherche des yeux.
+
+**AKIM** — *« Où est-elle ? »*
+
+**MJ** — Kassym lui montre de la main. Akim rampe sur les coudes jusqu'à elle, en traînant sa
+jambe, et il lui prend la main.
+
+**AKIM** — *« Voilà. »* *(il souffle)* *« Voilà. On est sortis. »*
+
+*(la corde redescend ; Voronin remonte. Il éteint sa frontale.)*
+
+---
+
+**PETRENKO** — *« Qu'est-ce qui s'est passé, camarade ? »*
+
+**AKIM** — *« La galerie est tombée. On était treize, au fond. On a creusé, on n'a pas pu. »* *(un
+temps)* *« Alors on s'est installés là où c'était large. On a soigné ceux qu'on pouvait. »*
+
+*« Puis l'eau a manqué. On est partis à quatre la chercher. »*
+
+*« Baris et Andreï ont trouvé un puits avec du vent dedans. Ils avaient les pitons et la corde : ils
+sont montés par là. Nous, on a continué, Vassia et moi. »* *(il serre la main de sa femme)* *« Elle
+est tombée là-dedans. Je suis descendu la chercher, sans corde. Je suis tombé aussi. »*
+
+**MJ** — Kassym s'est arrêté de bouger.
+
+**AKIM** *(il lève les yeux vers Kassym, il le reconnaît)* — *« Tu es le fils de Baris. »* *(il
+sourit)* *« Ton père est passé par le haut. Il est allé chercher de l'aide. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche A : le retour au campement
+
+**AKIM** *(il tient toujours la main de sa femme)* — *« On y va ? Il faut la mettre au chaud. »*
+
+**VORONIN** — *« On te ramène au campement, on te porte. Elle, on revient la chercher. »*
+
+**MJ** — Akim ne lâche pas la main. Il se met à ramper en tirant le bras de sa femme, et le corps
+glisse d'un pouce sur la roche. Sa jambe traîne derrière lui. Il serre les dents et recommence.
+
+*(le MJ s'arrête.)*
+
+**MJ** — Kassym donne sa lampe à Petrenko. Il s'accroupit, passe les bras de Vassilisa autour de son
+cou, et la charge sur son dos. Elle ne plie pas. Il se relève en deux fois.
+
+**AKIM** — *« Merci, petit. Doucement avec elle. »*
+
+---
+
+**MJ** — Vous couchez Akim sur le dos, la corde passée sous les bras, et vous le tirez par les
+épaules. Dans les boyaux où il faut ramper, il passe en premier et vous le poussez. Il mord sa
+manche pour ne pas crier, et il crie quand même.
+
+Devant le manteau étendu sur les deux corps, Kassym ralentit. La main de Vassilisa pend par-dessus
+son épaule. Il ne s'arrête pas.
+
+Le chemin dure plus longtemps qu'à l'aller.
+
+**MJ** — Le boyau s'élargit. L'odeur de cendre revient. Torche, tout le monde.
+
+*(Petrenko d10 : 3. Gusev· d10 : 8. Krasnov· d8 : 1, il pose un d6 à la place. Voronin d6 : 1, il
+pose un d4 à la place. Rien ne s'annonce.)*
+
+---
+
+**MJ** — Petrenko pose la lampe entre les deux couchages. Vous allongez Akim sur les couvertures.
+Kassym dépose Vassilisa à côté de lui, sur le dos, et il tire un manteau sur elle jusqu'au menton.
+
+Akim se tourne vers elle et remonte le manteau d'un doigt.
+
+**AKIM** — *« Voilà. Tu vois. »*
+
+**GUSEV·** — *« Quelle heure ? »*
+
+**MJ** — Voronin, ta montre marque sept heures dix.
+
+**VORONIN** — *« Dix minutes, et on prend l'autre galerie. »*
+
+**MJ** — Akim s'est redressé sur un coude.
+
+**AKIM** — *« L'autre galerie ? »* *(poli, presque gêné)* *« Camarades, je ne veux pas vous
+commander. Mais elle ne tiendra pas jusque-là. Il lui faut un médecin, ce soir. »* *(il vous regarde
+l'un après l'autre, et il sourit)* *« Voilà ce qu'on va faire. Vous êtes fatigués : vous restez avec
+elle, vous la gardez au chaud. Moi, je connais le chemin. Je remonte, et je vous ramène le médecin
+du dispensaire. »*
+
+**MJ** — Il se met sur les mains et sur son genou valide. Sa jambe cassée traîne. Il avance d'un pas
+vers la galerie des traces, celle par où vous êtes descendus ce matin. Il souffle, et il en fait un
+deuxième.
+
+**AKIM** — *« Ne vous dérangez pas. Restez avec elle. »*
+
+---
+
+**MJ** — Kassym a repris sa lampe. Il marche jusqu'à la bouche de la galerie de droite, celle où
+entre la traînée, et il s'arrête là, sa lampe à la main, tourné vers le noir.
+
+*(le MJ prend la lampe du milieu et la pose au bout de la table, loin des joueurs.)*
+
+**MJ** — Autour de vous, c'est presque noir. Vous ne voyez plus vos visages. Vous entendez Akim
+avancer d'un pas, puis d'un autre, vers la sortie.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, l'escorte
+
+**VORONIN** *(il allume sa frontale et va jusqu'à Kassym)* — *« Un de nous le remonte. Les autres
+l'attendent ici, avec toi. Ensuite, on y va ensemble. »*
+
+**MJ** — Kassym ne se retourne pas. Sa lampe éclaire les premiers mètres de la galerie de droite et
+la traînée qui s'y enfonce. Il serre le bonnet de Dmitri dans sa main libre.
+
+*(le MJ s'arrête.)*
+
+**MJ** — Il revient vers les couchages et pose sa lampe entre eux, là où elle était.
+
+*(le MJ ramène la lampe au centre de la table. Le joueur de Voronin éteint sa frontale.)*
+
+**MJ** — Kassym s'assoit face à la galerie de droite, les coudes sur les genoux.
+
+---
+
+**GUSEV·** — *« Je le monte. »*
+
+**MJ** — Akim s'est arrêté au troisième pas. Il se retourne sur les coudes.
+
+**AKIM** — *« Merci, camarade. »* *(vers les couchages)* *« Vassia. Je reviens avec le médecin. Ils
+restent avec toi. »*
+
+**MJ** — Gusev·, tu le prends sur ton dos. Il passe les bras autour de ton cou. Il est plus lourd que
+tu ne pensais, et sa jambe cogne ta hanche à chaque pas.
+
+*(le joueur de Gusev· allume sa frontale.)*
+
+**MJ** — Ta lumière, et derrière toi celle du campement qui rétrécit. Puis le virage, et il n'y a
+plus que la tienne.
+
+---
+
+**MJ** — Torche, Gusev·.
+
+*(Gusev· d10 : 4. Rien ne s'annonce.)*
+
+**MJ** — La galerie des traces remonte en pente douce. Elle est basse, et tu marches courbé, Akim sur
+le dos. Tous les cent pas, tu le poses contre la paroi et tu souffles.
+
+Il te parle. Il te dit que Vassia sucre son thé à faire tenir la cuillère debout, qu'elle chante
+faux, qu'elle le sait et qu'elle s'en moque. Il te demande si tu es marié.
+
+**GUSEV·** — *« Non. »*
+
+**AKIM** — *« Il faudra. »*
+
+**MJ** — Ta lumière trouve la lanterne de mineur couchée au carrefour, puis la pioche debout contre
+la paroi. Puis, loin devant, une lueur jaune qui bouge, et des voix, et des coups de masse sur du
+bois.
+
+Le trou du front. De l'autre côté, trois hommes boisent sous deux lanternes. L'un d'eux te voit et
+lâche sa masse.
+
+**LE MINEUR** — *« Bon Dieu. »* *(par-dessus son épaule)* *« Civière ! »*
+
+---
+
+**MJ** — Ils passent Akim par le trou à quatre mains. Il serre les dents quand sa jambe accroche les
+pierres.
+
+**AKIM** *(couché sur la civière, à toi)* — *« Elle est au chaud, hein ? Dites-lui que je ne serai
+pas long. »*
+
+**MJ** — Deux hommes l'emportent. Le troisième, le plus vieux, reste devant toi.
+
+**LE MINEUR** — *« Il y en a d'autres, en bas ? »*
+
+**GUSEV·** — *« Des morts. Et on continue. »*
+
+**MJ** — Il regarde ta frontale, puis le trou.
+
+**LE MINEUR** — *« Tarasov a dit qu'on n'envoie personne. »* *(un temps)* *« Prends ça. »*
+
+**MJ** — Il te tend sa gourde de fer-blanc. Elle est pleine.
+
+---
+
+**MJ** — Au campement, Petrenko et Krasnov· se sont allongés sur les couvertures. Kassym n'a pas
+bougé. Il tourne le bonnet de Dmitri entre ses doigts.
+
+**VORONIN** — *« Je regarde ma montre. »*
+
+**MJ** — Elle est arrêtée. Les aiguilles marquent huit heures moins vingt, et la trotteuse ne bouge
+plus.
+
+Tu l'as remontée ce matin.
+
+**VORONIN** — *« Je la remonte. »*
+
+**MJ** — Elle repart. Elle tourne. Depuis quand, tu ne sais pas.
+
+---
+
+**MJ** — Torche, Gusev·.
+
+*(Gusev· d10 : 4. Rien ne s'annonce.)*
+
+**MJ** — Tu redescends seul. La galerie, ta lumière, tes pas. La gourde frappe ta hanche à la place
+de la jambe d'Akim.
+
+Puis, devant, au fond, une lueur jaune, petite, qui ne bouge pas.
+
+**MJ** — Kassym est debout quand tu entres dans la lumière. Il regarde derrière toi, puis il te
+regarde.
+
+*(le joueur de Gusev· éteint sa frontale.)*
+
+**MJ** — Il reprend sa lampe.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la peinture
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d10 : 4. Gusev· d10 : 1, il pose un d8 à la place. Krasnov· d6 : 6. Voronin d4 : 4. Rien
+ne s'annonce.)*
+
+**MJ** — Kassym entre le premier dans la galerie de droite, sa lampe tenue bas. Vous le suivez en
+file. La traînée court devant ses pieds, au milieu du sol, sans un écart.
+
+La galerie descend. Plus vous avancez, plus la bande s'élargit, et plus elle est sombre.
+
+Puis l'odeur change. Ce n'est plus la cendre ni la pierre mouillée. C'est une odeur que vous ne
+connaissez pas, un peu sucrée.
+
+Kassym s'arrête. Devant lui, la traînée s'élargit en une flaque de deux pas. Elle est noire au
+milieu et brille sur les bords.
+
+**VORONIN** — *« Personne ne marche dedans. »*
+
+**MJ** — Au bord de la lumière, contre la paroi, il y a une barre à mine couchée. Elle est sombre
+jusqu'à la moitié.
+
+**KRASNOV·** — *« Je m'accroupis à côté, sans la toucher. »*
+
+**MJ** — Le sang a séché sur le fer en croûte épaisse. Au bout, il est étalé en traînées fines,
+serrées, qui vont toutes dans le même sens.
+
+---
+
+**GUSEV·** — *« Je lève ma frontale sur la paroi, au-dessus de la barre. »*
+
+*(le joueur de Gusev· allume sa frontale.)*
+
+**MJ** — La roche est plate à cet endroit, sur deux mètres de large, et lisse comme une table.
+Dessus, il y a des traits sombres : du sang séché.
+
+Ce ne sont ni des lettres ni des figures. Ce sont des lignes qui se croisent, des courbes qui
+reviennent sur elles-mêmes. Tu en suis une, et elle passe derrière une autre.
+
+Derrière. Sur une pierre plate.
+
+Le dessin s'enfonce. La pierre, non. À la limite de ta lumière, une courbe a bougé. Tu la regardes,
+et elle ne bouge plus.
+
+**GUSEV·** — *« Je baisse la lumière. »*
+
+*(le joueur de Gusev· éteint sa frontale.)*
+
+**PETRENKO** — *« Qui a fait ça ? »*
+
+**MJ** — Kassym ne regarde pas la paroi. Il regarde la flaque.
+
+---
+
+**KRASNOV·** — *« Moi, je l'étudie. Je veux comprendre comment c'est fait. Je la recopie dans mon
+carnet. »*
+
+**MJ** — C'est un jet de Santé mentale.
+
+*(le joueur de Krasnov· allume sa frontale. Krasnov· SM d8 : 4. Il garde son d8.)*
+
+**MJ** — Sur ton papier, les lignes que tu recopies sont à plat. Sur la paroi, l'une passe derrière
+l'autre.
+
+Tu comptes les angles d'une figure. Il y en a un de trop. Tu recomptes : encore un de trop.
+
+Ta page est pleine. La copie est fausse, et tu ne sais pas dire en quoi.
+
+Tu relèves les yeux. La galerie n'a plus d'épaisseur. Les parois, le sol, la lampe de Kassym : tout
+est à plat, comme peint.
+
+*(le MJ s'arrête.)*
+
+**KRASNOV·** — *« Je ferme le carnet et je reviens à la lampe. »*
+
+**MJ** — Au premier pas, le sol arrive trop tôt sous ton pied. Tu restes debout.
+
+*(le joueur de Krasnov· éteint sa frontale.)*
+
+---
+
+**MJ** — Kassym lève sa lampe. De l'autre côté de la flaque, la traînée repart, plus étroite, dans la
+même direction. Elle descend.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la corniche
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d10 : 8. Gusev· d8 : 4. Krasnov· d6 : 3. Voronin d4 : 2. Le joueur de Voronin retire sa
+frontale de devant lui. Rien ne s'annonce.)*
+
+**MJ** — La traînée descend encore. La galerie fait un coude. L'air change de l'autre côté : il est
+plus froid, et il monte d'en bas, avec une odeur de viande froide.
+
+Kassym ralentit. Sa lampe, tenue bas, trouve une forme couchée en travers du chemin, là où finit la
+traînée.
+
+C'est un homme. Ou ça l'a été.
+
+Il est à plat, comme un sac vide. Ses bras se plient là où il n'y a pas de coude. Sa peau est grise,
+piquée, comme rongée, et par plaques elle est couverte de cette matière sombre qui tient en paquet.
+Il n'a pas de plaie. Le sang lui est sorti par les oreilles, par le nez, par les yeux, par la bouche,
+et sous les ongles.
+
+C'est un jet de Santé mentale, tout le monde.
+
+*(Petrenko SM d8 : 3. Gusev· SM d6 : 3. Krasnov· SM d8 : 3. Voronin SM d10 : 9. Tous tiennent.)*
+
+**MJ** — Kassym fait un pas en arrière. Sa main cherche la paroi.
+
+**KASSYM** *(tout bas)* — *« Tolia. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+**VORONIN** — *« On ne le touche pas. Kassym, la lumière plus loin. »*
+
+**MJ** — Kassym enjambe le corps sans le regarder et lève sa lampe. Deux pas plus loin, le sol
+s'arrête.
+
+Devant vous, c'est noir, sans fond et sans plafond. Sur la gauche, le long de la paroi, une corniche
+part dans le noir. Elle a la largeur d'une main posée à plat, et la paroi au-dessus est lisse, comme
+usée.
+
+Le bruit est différent ici. Vos voix ne reviennent pas.
+
+**VORONIN** — *« Frontales. Un par un, en prenant le temps. »*
+
+*(les joueurs de Petrenko, Gusev· et Krasnov· allument leur frontale.)*
+
+**VORONIN** — *« J'allume la mienne. »*
+
+**MJ** — La flamme crachote, rapetisse, et s'éteint. Le réservoir est vide.
+
+*(le MJ s'arrête.)*
+
+---
+
+**VORONIN** — *« Je passe juste devant Kassym, dans sa lumière. Gusev·, en premier. Tu prends la
+corde. »*
+
+**MJ** — Gusev·, tu poses le pied sur la corniche, le dos à la paroi. Ta frontale éclaire la largeur
+d'une main de roche, puis le vide. Tu avances en glissant un pied, puis l'autre.
+
+Ça tient.
+
+**MJ** — De l'autre côté, après huit mètres, la corniche s'élargit en un palier. Il y a un bloc où
+passer la corde.
+
+**GUSEV·** — *« Je l'attache. »*
+
+---
+
+**MJ** — Krasnov·, la corniche est devant toi. Pour tes yeux, elle est à plat sur le noir, comme
+dessinée. Tu ne vois pas où est le bord.
+
+*(le MJ s'arrête.)*
+
+**KRASNOV·** — *« Je m'encorde. Petrenko derrière moi tient l'autre bout. »*
+
+**MJ** — Sauvegarde de Dextérité. Désavantage pour l'équilibre, avantage parce que tu es encordé : ça
+s'annule, un seul dé.
+
+*(Krasnov· d20 : 18. Ratée.)*
+
+**MJ** — Au quatrième pas, ton pied ne trouve rien. Tu bascules.
+
+La corde se tend d'un coup sous tes bras. Tu cognes la paroi de l'épaule, et tu pends.
+
+Ta frontale pend avec toi, tournée vers le bas.
+
+Six mètres plus bas, sur les cailloux, il y a un homme en morceaux. Un bras est à part. Une jambe est
+à part, plus loin. Il a encore son casque de mineur, et pas de lampe.
+
+**GUSEV·** *(de l'autre côté)* — *« Je tire ! Petrenko, tiens ! »*
+
+**MJ** — Ils te remontent par à-coups. Ta main trouve le bord de la corniche.
+
+*(le MJ s'arrête.)*
+
+**KRASNOV·** — *« Je me hisse, et je finis à genoux. »*
+
+**MJ** — À genoux, la paroi contre l'épaule, tu avances. Le palier arrive sous tes mains.
+
+---
+
+**MJ** — Petrenko passe, la frontale devant les pieds. Puis Voronin, et Kassym juste derrière lui, la
+lampe tendue à bout de bras au-dessus de son épaule. La lumière vient de derrière. Voronin marche
+dans son ombre.
+
+Ils arrivent.
+
+*(les joueurs éteignent leur frontale.)*
+
+**MJ** — Kassym pose sa lampe sur le palier. Sur le sol de la galerie qui continue, il n'y a plus de
+traînée, plus de sang, rien. Seulement la poussière, et vos traces.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la porte
+
+*(rejouée : le texte d'origine, chaque image suivie de sa version en clair, à donner quand un PJ
+regarde de plus près.)*
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d10 : 1, il pose un d8 à la place. Gusev· d8 : 2, il pose un d6 à la place. Krasnov·
+d6 : 5. Rien ne s'annonce.)*
+
+**MJ** — La galerie remonte un peu, puis elle s'ouvre. Vos pas sonnent autrement : il y a de la
+place autour de vous.
+*(en clair : une salle plus grande que les galeries d'avant.)*
+
+Kassym avance de trois pas et s'arrête. Sa lampe, tenue bas, éclaire trois blocs couchés sur le
+sol, gris, plats comme des pierres tombales. Sur le dessus, il y a des traits gravés.
+*(en clair : trois morceaux de pierre d'un mètre environ chacun, posés à plat.)*
+
+La flamme de sa lampe se couche d'un côté. Un air froid vient de plus loin, du noir.
+*(en clair : un courant d'air froid, qui vient d'une ouverture.)*
+
+---
+
+**PETRENKO** — *« Je lève ma frontale sur les murs. »*
+
+*(le joueur de Petrenko allume sa frontale.)*
+
+**MJ** — Le mur de gauche est plat. Il n'est pas lisse comme à la corniche : il est plat par éclats,
+des éclats réguliers, côte à côte, comme des coups donnés un par un.
+*(en clair : quelqu'un a aplani le mur en tapant dessus avec une pierre ; on voit la marque de
+chaque coup.)*
+
+Dessus, il y a des taches de couleur, de l'ocre et du noir, presque effacées. Ce sont des lignes qui
+se croisent, des cercles, des points en rangées. Tu balaies plus loin : le mur suivant est taillé
+pareil, et peint pareil.
+*(en clair : des peintures de grotte très anciennes, rouge-brun et noires, qui ne représentent ni
+animal ni personne : des formes.)*
+
+**PETRENKO** — *« Quelqu'un a taillé ça à la main. »*
+
+**KRASNOV·** — *« Je m'approche de la peinture, de l'ocre. Je gratte du bout de l'ongle. »*
+
+**MJ** — Rien ne vient. La couleur est dans la pierre, comme si la pierre avait poussé autour.
+*(en clair : la couleur ne part pas, elle fait partie de la roche.)*
+
+*(le joueur de Petrenko éteint sa frontale.)*
+
+---
+
+**GUSEV·** — *« Les blocs, au sol. Je regarde comment ils sont tombés. »*
+
+*(le joueur de Gusev· allume sa frontale.)*
+
+**MJ** — Les trois blocs se suivent, l'un au bout de l'autre, et leurs cassures sont fraîches,
+claires, sans poussière. Mis bout à bout, ils feraient une dalle haute comme deux hommes.
+*(en clair : c'est une seule grande dalle, cassée en trois, et depuis peu.)*
+
+Ta lumière suit la direction où ils sont couchés. Au bout, dans la paroi, il y a un passage noir, à
+peu près de la même largeur. Au sol, devant, une rainure est creusée dans la roche, droite, de la
+longueur de la dalle.
+*(en clair : une fente droite creusée dans le sol devant le passage, comme le socle d'une pierre
+tombale.)*
+
+L'air froid sort de là.
+
+**GUSEV·** — *« Elle était debout dans la rainure. Elle fermait le passage. »*
+
+**VORONIN** — *« Et elle est tombée quand ? »*
+
+**GUSEV·** — *« Les cassures sont propres. Récemment. »*
+
+*(le joueur de Gusev· éteint sa frontale.)*
+
+---
+
+**KRASNOV·** — *« Je compare les gravures avec mon carnet. Je pose le carnet ouvert sur la
+pierre. »*
+
+*(le joueur de Krasnov· allume sa frontale.)*
+
+**MJ** — Sous ta lumière, les gravures sont profondes, faites à coups de pierre. Des lignes qui se
+croisent. Une courbe qui revient sur elle-même. Une ligne qui devrait passer derrière une autre.
+
+Sur la pierre, elle ne passe derrière rien. Sur ta page non plus.
+
+Ce sont les mêmes croisements que sur ton papier, au même endroit.
+*(en clair : sur la peinture en sang, une ligne passait derrière une autre, comme en profondeur ; ta
+copie, elle, était restée plate. La gravure aussi : les mêmes formes, plates comme ta copie.)*
+
+*(le MJ s'arrête.)*
+
+**KRASNOV·** — *« Ils ont essayé de dessiner la même chose que nous. »* *(un temps)* *« Et après, ils
+ont fermé. »*
+
+*(le joueur de Krasnov· éteint sa frontale.)*
+
+---
+
+**MJ** — Kassym est allé jusqu'au passage. Il pose la main à plat sur la rainure. Puis il regarde
+dans le noir, d'où sort l'air froid, la lampe levée.
+
+Sa lumière trouve trois galeries qui partent dans trois directions.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : le conduit
+
+*(le passage du tissu rejoué : la flamme écrasée vers le bas, et « un morceau de veste » au lieu de
+« toile matelassée ».)*
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d8 : 6. Gusev· d6 : 3. Krasnov· d6 : 4. Rien ne s'annonce.)*
+
+**MJ** — Kassym attend à l'entrée du passage, la lampe levée sur les trois galeries.
+
+**PETRENKO** — *« Celle du milieu. L'air vient de là. »*
+
+**MJ** — La galerie du milieu tourne, se divise, et la branche de gauche finit sur la roche. Vous
+revenez. Celle de droite finit sur la roche. Vous revenez aux trois galeries, vous prenez celle de
+gauche. Elle descend, remonte, et finit sur la roche.
+
+Vos jambes sont lourdes. La gourde de Gusev· ne fait plus de bruit quand elle cogne : elle est
+presque vide.
+
+Dans le dernier cul-de-sac, Kassym s'assoit sur ses talons et pose la lampe par terre, contre le
+mur.
+
+Derrière le verre, la flamme ne monte pas droit. Elle s'écrase vers le bas, comme si on soufflait
+dessus d'en haut.
+
+---
+
+**PETRENKO** — *« Regardez la flamme. »*
+
+**MJ** — Elle tremble, toujours écrasée vers le bas.
+
+**PETRENKO** — *« L'air tombe. Il vient d'en haut. »*
+
+**MJ** — La lampe, posée par terre, éclaire le pied du mur. Contre la roche, il y a un morceau de
+tissu.
+
+**KRASNOV·** — *« Je le ramasse. »*
+
+**MJ** — C'est un morceau de veste, grise, rembourrée, comme les vôtres. Il est déchiré, et raide de
+terre.
+
+Kassym le regarde dans ta main. Il ne le touche pas.
+
+---
+
+**GUSEV·** — *« Quelqu'un est passé ici, et l'air vient d'en haut. Je remonte ma frontale le long du
+mur. »*
+
+*(le joueur de Gusev· allume sa frontale.)*
+
+**MJ** — La roche monte, brute, avec des bosses et des creux. À quatre mètres, ta lumière trouve un
+cercle noir dans la paroi.
+
+C'est un trou rond, à peu près de la largeur de tes épaules. Le bord est net, comme tracé au compas.
+
+**PETRENKO** — *« Il faut monter. »*
+
+**MJ** — Sous le cercle, la roche a des prises. Quatre mètres, ça se grimpe.
+
+Krasnov·, depuis la peinture, le sol arrive toujours trop tôt sous ton pied.
+
+**GUSEV·** — *« Je monte le premier, avec la corde. En haut, je me cale dans le trou et je
+tiens. »*
+
+**MJ** — Tu montes. Tes mains arrivent au bord du cercle.
+
+Dedans, c'est un tube. Les parois sont parfaitement rondes. Sous tes doigts, elles ne sont pas
+lisses : elles grattent un peu, comme du papier de verre très fin. Tu cales ton dos et tes pieds, la
+corde autour de toi.
+
+*(le joueur de Gusev· éteint sa frontale.)*
+
+---
+
+**KRASNOV·** — *« Je m'encorde et je monte. »*
+
+**MJ** — Sauvegarde de Dextérité. Désavantage pour l'équilibre, la corde l'annule : un seul dé.
+
+*(Krasnov· d20 : 20. Ratée.)*
+
+**MJ** — À mi-hauteur, ta main cherche la prise que tu as vue. Elle n'est pas là. Tu pars en
+arrière.
+
+La corde se tend sous tes bras, et tu pends contre la roche.
+
+Gusev·, la corde te tire d'un coup vers le bord. Le tube te retient.
+
+**GUSEV·** — *« Je tiens. Remonte. »*
+
+**KRASNOV·** — *« Je remonte. Doucement. »*
+
+**MJ** — Cette fois, la prise est là. Tu arrives au bord, et Gusev· t'attrape par la veste.
+
+---
+
+**KRASNOV·** — *« J'allume ma frontale et je regarde la paroi du tube de près. »*
+
+*(le joueur de Krasnov· allume sa frontale.)*
+
+**MJ** — Ce qui gratte sous les doigts, ce sont des traits. Gravés, plus fins qu'un cheveu, serrés,
+sur tout le tube, aussi loin que porte ta lumière.
+
+Des lignes qui se croisent, des courbes qui reviennent sur elles-mêmes. Les lignes de ton carnet, en
+tout petit, partout.
+
+**KRASNOV·** — *« Je veux savoir comment c'est fait. »*
+
+**MJ** — Jet d'Intelligence.
+
+**KRASNOV·** — *« J'utilise Érudit. »*
+
+**MJ** — Réussi. Pas une trace d'outil, pas un joint, pas une couche de roche coupée. Les traits ont
+tous la même profondeur, au début du tube comme au bout de ta lumière.
+
+Tu as vu des carottes de forage, des galeries de métro. Rien de ce que tu connais ne fait ça.
+
+**KRASNOV·** — *« Ce n'est pas l'eau. Et ce n'est pas nous. »*
+
+**MJ** — Dans le tube, le froid est plus fort qu'en bas. Ta respiration te revient, mais pas du bon
+côté.
+
+En bas, Kassym s'est relevé. Il lève la lampe vers vous.
+
+*(le MJ s'arrête.)*
+
+---
+
+*— branche B2 : elle s'arrête à l'entrée du conduit, Gusev· et Krasnov· dans le tube, les autres en bas avec Kassym, Érudit dépensé, la Torche à d8 · d6 · d6 ; prochaine scène, la strate 2 et le changement de bougie —*
+
+## Branche B2 — le 8 mai, branche B : la strate 2, les tubes (l'ouïe)
+
+**MJ** — En bas, Kassym attache la lampe au bout de la corde. Gusev·, tu la hisses. Elle monte en se
+balançant, et l'ombre de la paroi danse avec elle.
+
+Kassym grimpe ensuite, vite, sans corde, comme quelqu'un qui a passé sa vie dans les puits.
+
+**PETRENKO** — *« Je monte, Voronin derrière moi. J'allume pour lui. »*
+
+*(le joueur de Petrenko allume sa frontale.)*
+
+**MJ** — Les prises sont là où ta lumière les montre. Vous arrivez au bord du tube, l'un après
+l'autre.
+
+*(le joueur de Petrenko éteint sa frontale.)*
+
+---
+
+*(Changement de bougie. Le MJ souffle la lampe et allume la lumière de la pièce une minute. On
+s'étire, on boit. Puis il éteint, pose une bougie neuve dans la lampe et la rallume au milieu de la
+table.)*
+
+*(Krasnov· sort de la première strate : son désavantage aux sauvegardes de Dextérité tombe.)*
+
+---
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d8 : 3. Gusev· d6 : 1, il pose un d4 à la place. Krasnov· d6 : 3. Rien ne s'annonce.)*
+
+**MJ** — Le tube monte en pente douce sur une vingtaine de mètres. Vous avancez à quatre pattes
+derrière Kassym, puis il s'ouvre sur une galerie où l'on tient debout.
+
+Elle est ronde, comme le tube, et gravée pareil, partout. Il n'y a pas un caillou, pas un grain de
+poussière au sol.
+
+La lampe de Kassym ne porte plus aussi loin. Au bout de quelques mètres, sa lumière s'arrête, comme
+dans de l'eau trouble.
+
+---
+
+**MJ** — Un bruit monte. C'est un grondement sourd, qui ne vient ni de devant ni de derrière : il
+vient de dedans les murs.
+
+Il s'approche, puis s'éloigne. Il revient plus fort.
+
+**GUSEV·** — *« Je pose la main sur la paroi. »*
+
+**MJ** — Ça vibre sous ta paume, comme une machine derrière une cloison.
+
+Puis le bruit passe juste à côté de vous.
+
+*(le MJ lève la main. Le joueur de Petrenko commence une phrase : le MJ secoue la tête, et le joueur
+s'arrête. Dix secondes réelles, sans un mot à la table.)*
+
+**MJ** — Vous ne vous entendez plus. Les lèvres de Petrenko bougent, et rien n'en sort.
+
+*(le MJ baisse la main.)*
+
+**MJ** — Le grondement s'éloigne dans la roche. Le son revient, cotonneux, comme après une explosion
+au front.
+
+---
+
+**VORONIN** — *« Ça a duré combien de temps ? Lev, ta frontale sur ma montre. »*
+
+*(le joueur de Gusev· allume sa frontale.)*
+
+**MJ** — Voronin, ta montre marque onze heures vingt. La trotteuse tourne.
+
+Tu la regardes, et la petite aiguille saute. D'un coup. Elle marque quatre heures.
+
+*(le MJ s'arrête.)*
+
+*(le joueur de Gusev· éteint sa frontale.)*
+
+---
+
+**MJ** — Kassym n'a pas bougé pendant le bruit. Maintenant, il avance, la lampe levée, dans la
+galerie ronde.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la strate 2, le bassin
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d8 : 1, il pose un d6 à la place. Gusev· d4 : 4. Krasnov· d6 : 5. Rien ne s'annonce.)*
+
+**MJ** — La galerie ronde débouche dans une salle. Ce n'est plus du gravé : c'est de la roche
+naturelle, et le plafond est haut, hors de la lampe.
+
+Au milieu, il y a un grand bassin creusé dans la pierre, de la taille d'une salle de classe. Il est
+vide. Le fond brille, mouillé, et des flaques restent dans les creux.
+
+Sur le rebord, il y a une paire de bottes, l'une à côté de l'autre, et une veste grise pliée dessus.
+
+**KRASNOV·** — *« Quelqu'un les a posées pour entrer dans l'eau. »*
+
+---
+
+**MJ** — Une voix tombe d'en haut, dans le noir. Elle est cassée, et la salle la renvoie de partout.
+
+*« … Il y a quelqu'un ? Je vois une lumière. »*
+
+Kassym s'arrête net.
+
+**PETRENKO** — *« Je lève ma frontale, vers la voix. »*
+
+*(le joueur de Petrenko allume sa frontale.)*
+
+**MJ** — À quatre mètres au-dessus du bassin, ta lumière entre dans de l'eau. C'est un gros bloc
+d'eau, suspendu en l'air, qui ne tombe pas. Le dessous est lisse, et ses bords bougent un peu.
+
+Dedans, il y a des jambes, dans une salopette de toile, pieds nus. Elles pendent, immobiles. La
+silhouette monte vers le haut, hors de ta lumière.
+
+Les pieds battent une fois, puis pendent de nouveau.
+
+**PETRENKO** — *« Qui êtes-vous ? »*
+
+**AKSINIA** — *« Volkova. Aksinia Volkova. De la troisième. Je me tiens au plafond, je ne peux pas
+lâcher. »*
+
+**MJ** — La lampe de Kassym tremble dans sa main.
+
+**KASSYM** — *« Aksinia. C'est moi. Kassym. »*
+
+**AKSINIA** — *« Kassym ? »* *(un temps)* *« Si je lâche, je tombe. C'est trop haut. »*
+
+---
+
+**VORONIN** — *« Combien de temps elle tient encore ? »*
+
+**MJ** — Là-haut, elle gémit. Les jambes battent, cherchent à soulager les bras, et pendent de
+nouveau.
+
+**GUSEV·** — *« Krasnov·, la courte échelle. Je monte sur tes épaules, sous l'eau. Petrenko,
+Voronin, autour, les bras ouverts. »*
+
+**MJ** — Krasnov·, tu te cales sur tes jambes, et Gusev· monte sur tes épaules. Gusev·, tes mains
+levées arrivent à un mètre du dessous de l'eau. Le froid en descend.
+
+Si elle plonge et que personne ne la tient, ce sont quatre mètres sur la pierre.
+
+*(le MJ s'arrête.)*
+
+**PETRENKO** — *« Kassym. Dis-lui de plonger. On la tient. »*
+
+**KASSYM** — *« Aksinia. Plonge. Je suis en bas. »*
+
+**MJ** — Les jambes se raidissent. Puis la silhouette se retourne et descend dans l'eau, la tête la
+première, vers vos lumières. Ses mains sortent par le dessous, puis sa tête. L'eau se referme
+derrière elle sans une goutte.
+
+Gusev·, elle te tombe dans les bras. Krasnov· plie sous le poids, et vous vous retrouvez tous les
+trois assis sur la pierre mouillée, Petrenko et Voronin accrochés à vous.
+
+*(le joueur de Petrenko éteint sa frontale.)*
+
+---
+
+**MJ** — Kassym est déjà à genoux près d'elle. Il prend la veste sur le rebord et la lui pose sur
+les épaules. Elle tremble de partout. Sa blouse lui colle à la peau, et son foulard au crâne. Ses
+mains sont blanches et fripées, et le bout de ses doigts saigne, écorché par la roche.
+
+Kassym ne dit rien. Il la tient.
+
+**KRASNOV·** — *« Aksinia. Qu'est-ce qui s'est passé au campement ? »*
+
+**AKSINIA** — *« La bête est arrivée par la galerie. Le vieux Dorofei s'est tenu la poitrine, et il
+est tombé. Mort, comme ça. Anatoli… elle l'a pris. On a couru. »*
+
+*(un temps)*
+
+*« Sacha est tombé à la corniche. On n'a pas pu… »*
+
+**VORONIN** — *« Cette bête. Elle ressemblait à quoi ? »*
+
+**AKSINIA** — *« Elle n'avait pas de forme. Ça bougeait dedans, tout le temps, comme un sac plein de
+bêtes. Avec des morceaux durs, comme une carapace, qui changeaient de place. Et pas un bruit. »*
+
+**PETRENKO** — *« Et les autres ? »*
+
+**AKSINIA** — *« On s'est séparés. Moi, j'ai trouvé l'eau. Je voulais nager vers la sortie. Et la
+chose est venue au bord. Et après, j'étais en haut, avec l'eau. »*
+
+*(un temps)*
+
+*« J'ai lâché ma lanterne. Depuis ce matin, je suis là-haut. »*
+
+**PETRENKO** — *« Depuis ce matin ? »*
+
+**MJ** — Elle ferme les yeux contre l'épaule de Kassym.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la strate 2, les effets Mœbius (l'écho, le duplicata)
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d6 : 1, il pose un d4 à la place. Gusev· d4 : 3. Krasnov· d6 : 6. Rien ne s'annonce.)*
+
+**MJ** — Aksinia remet ses bottes. Kassym l'aide à se lever, et elle marche, son bras sur son
+épaule à lui.
+
+La galerie ronde repart de l'autre côté de la salle. Gravée, sans poussière, et la lampe ne porte
+toujours pas loin.
+
+Vous avancez lentement, au pas d'Aksinia.
+
+---
+
+**MJ** — Devant vous, dans le noir, au-delà de la lampe, une voix parle. C'est celle de Petrenko.
+
+*« Regardez la flamme. »*
+
+*(le MJ s'arrête.)*
+
+**PETRENKO** — *« Ce n'est pas moi. Je n'ai rien dit. »*
+
+**GUSEV·** — *« C'est ce que tu as dit dans le conduit. Mot pour mot. »*
+
+**KRASNOV·** — *« J'allume. Devant. »*
+
+*(le joueur de Krasnov· allume sa frontale.)*
+
+**MJ** — La galerie continue, ronde et vide. Il n'y a personne.
+
+**VORONIN** — *« Kassym. Ça arrive, ici ? Des voix ? »*
+
+**KASSYM** — *« Dans la mine, on entend des choses. »* *(un temps)* *« Pas ça. »*
+
+*(le joueur de Krasnov· éteint sa frontale.)*
+
+---
+
+**MJ** — Une vingtaine de mètres plus loin, la lampe de Kassym éclaire quelque chose au sol, au
+milieu de la galerie.
+
+Une lampe, éteinte. Une lampe de mineur à huile, en laiton.
+
+Kassym s'arrête. Il approche la sienne.
+
+Elles sont pareilles. Le même laiton cabossé, une bosse sur le flanc, au même endroit. L'anse tordue
+de la même façon. La même trace de suie qui monte sur le verre.
+
+**KASSYM** — *« C'est la mienne. »*
+
+**MJ** — Il tient la sienne en le disant.
+
+**GUSEV·** — *« Je la ramasse et je la secoue. »*
+
+**MJ** — Elle est lourde. Dedans, l'huile clapote : le réservoir est plein, jusqu'au bord.
+
+**KRASNOV·** — *« Kassym, secoue la tienne. »*
+
+**MJ** — Kassym secoue sa lampe. L'huile bouge à peine : elle est à moitié vide.
+
+*(un temps)*
+
+**VORONIN** — *« Je n'ai plus de lumière depuis la corniche. Je la prends. Je l'allume à celle de
+Kassym. »*
+
+**MJ** — La mèche prend du premier coup. Une petite flamme jaune, qui fume, comme les vôtres.
+
+*(le MJ tend un d8 au joueur de Voronin. Le joueur rallume sa frontale.)*
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la strate 2, les tubes (la vue)
+
+**MJ** — Torche, tout le monde.
+
+*(Petrenko d4 : 2. Son dé est épuisé, il le pose de côté sans un mot. Gusev· d4 : 4. Krasnov· d6 :
+1, il pose un d4 à la place. Voronin d8 : 1, il pose un d6 à la place.)*
+
+**MJ** — La galerie débouche dans une salle plus grande que celle du bassin. La lampe de Kassym
+n'en montre ni le plafond ni le fond.
+
+Droit devant, un éboulis monte le long de la paroi, jusqu'à une ouverture ronde, une dizaine de
+mètres plus haut. C'est le seul trou que la lampe trouve.
+
+**VORONIN** — *« On monte. Kassym devant, Aksinia derrière lui. Je ferme la marche. »*
+
+**MJ** — L'éboulis roule sous les bottes. Vous montez à quatre pattes, les mains sur les pierres.
+Aksinia s'arrête tous les trois pas, et Kassym l'attend.
+
+---
+
+**MJ** — Le grondement revient. Il est dans la paroi, à votre droite, et il avance à côté de vous,
+à votre hauteur.
+
+Il s'arrête. Il repart vers la gauche. Puis il monte, au-dessus de vous.
+
+**PETRENKO** — *« J'allume. Sur le mur. »*
+
+*(le joueur de Petrenko allume sa frontale.)*
+
+**MJ** — La flamme crachote, rapetisse, et s'éteint. Le réservoir est vide.
+
+*(le joueur de Petrenko éteint sa frontale pour de bon.)*
+
+**GUSEV·** — *« J'allume, moi. Au-dessus. »*
+
+**KRASNOV·** — *« Moi aussi. »*
+
+*(les joueurs de Gusev· et Krasnov· allument leur frontale.)*
+
+**MJ** — Dans la paroi, au-dessus de vous, un morceau de tuyau apparaît, d'un coup. Il est noir, en
+pierre, parfaitement rond, large comme un tonneau. Il fait un mètre.
+
+Puis un autre mètre apparaît au bout, d'un coup. Puis un autre.
+
+Il ne sort pas du mur : il apparaît en l'air, morceau par morceau.
+
+Il traverse la salle au-dessus de vous. Il tourne une fois, deux fois, à angle droit, puis il
+rejoint la paroi d'en face.
+
+*(un temps)*
+
+**MJ** — Puis le premier morceau disparaît, d'un coup. Puis le suivant. Morceau par morceau, comme
+il est venu.
+
+Là où il touchait le mur, la paroi est intacte. Il n'y a pas un trou, pas une fissure.
+
+Le grondement s'arrête, et le silence tombe d'un coup.
+
+*(le MJ s'arrête.)*
+
+---
+
+**VORONIN** — *« J'ai compté. Quarante secondes. »*
+
+**GUSEV·** — *« Le mur où il est entré. Je le regarde de près. »*
+
+**MJ** — Les gravures courent sans s'interrompre, comme partout. Comme si rien n'était passé.
+
+**KRASNOV·** — *« Kassym. Tu as déjà vu ça ? »*
+
+**KASSYM** — *« Non. »* *(un temps)* *« On monte. »*
+
+*(les joueurs de Gusev· et Krasnov· éteignent leur frontale.)*
+
+**MJ** — Kassym reprend la montée, Aksinia derrière lui. L'ouverture, en haut, est une galerie
+ronde, comme les autres.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la strate 2, la halte et le déphasage
+
+**MJ** — En haut de l'éboulis, la galerie ronde repart. Aksinia s'assoit sur la dernière pierre et
+ne se relève pas.
+
+**AKSINIA** — *« Je ne peux plus. »* *(un temps)* *« Kassym. Papa est où ? Et Andreï ? »*
+
+**MJ** — Kassym ne répond pas tout de suite.
+
+**KASSYM** — *« Sous les pierres. Tous les deux. »*
+
+**MJ** — Elle ne pleure pas. Elle le regarde.
+
+**AKSINIA** — *« Et Dmitri ? »*
+
+**KASSYM** — *« Il est sur la liste. »*
+
+**AKSINIA** — *« Il était avec nous quand on s'est séparés. Il est parti de l'autre côté. »*
+
+*(un temps)*
+
+---
+
+**GUSEV·** — *« La lampe de Petrenko est morte. La mienne ne va pas tarder. Si on continue, on
+remontera dans le noir. »*
+
+**KRASNOV·** — *« On est venus chercher des survivants. On en a une. On la remonte. »*
+
+**VORONIN** — *« Et le frère ? »*
+
+**PETRENKO** — *« Le frère, on ne sait même pas où il est. Elle non plus. »*
+
+**AKSINIA** — *« Kassym. On remonte, avec eux. Je t'en prie. »*
+
+**MJ** — Kassym se lève et reprend sa lampe.
+
+*(le MJ prend la lampe du milieu et la pose au bout de la table, loin des joueurs.)*
+
+**KASSYM** — *« Dmitri est en bas. »*
+
+**MJ** — Il fait trois pas dans la galerie, et il s'arrête. Il ne vous regarde pas. Vous êtes dans le
+noir, et la seule lumière est devant, avec lui.
+
+*(le MJ s'arrête.)*
+
+**AKSINIA** — *« Kassym… »*
+
+**VORONIN** — *« On ne le laisse pas seul. On le suit, et elle vient avec nous : on ne la laisse pas
+non plus. Mais quand la dernière frontale meurt, on remonte. Lui aussi, de force s'il le faut. »*
+
+**PETRENKO** — *« De force. Tu l'as vu ? »*
+
+**VORONIN** — *« On verra. »*
+
+**MJ** — Aksinia se relève en s'appuyant sur Krasnov·. Kassym entend vos pas derrière lui, et ne se
+retourne pas.
+
+*(le MJ ramène la lampe au centre de la table.)*
+
+---
+
+**MJ** — La galerie se resserre, et on n'y passe plus qu'un par un. Kassym devant avec sa lampe,
+Aksinia derrière lui, sa main sur son épaule. Après eux, dans quel ordre ?
+
+**VORONIN** — *« Petrenko, Gusev·, Krasnov·. Je ferme la marche. »*
+
+**MJ** — Vous marchez un moment. Il y a le bruit des bottes, et le souffle d'Aksinia.
+
+*(un temps)*
+
+**MJ** — Krasnov·, derrière toi, tu n'entends plus de pas.
+
+**KRASNOV·** — *« Je me retourne. J'allume. »*
+
+*(le joueur de Krasnov· allume sa frontale.)*
+
+**MJ** — Derrière toi, la galerie est ronde et vide, jusqu'au bout de ta lumière.
+
+**KRASNOV·** — *« Voronin ! »*
+
+**MJ** — Gusev·, la voix de Krasnov· te fait lever les yeux. Juste devant toi, entre toi et
+Petrenko, quelqu'un marche. C'est la veste de Voronin.
+
+**GUSEV·** — *« Voronin. Tu es devant moi. »*
+
+**VORONIN** — *« Je suis derrière Krasnov·. Depuis le début. »*
+
+**MJ** — Voronin, tu as devant toi le dos de Petrenko. Tu n'as rien senti. Tu as marché, c'est
+tout.
+
+*(un temps)*
+
+**PETRENKO** — *« Tout le monde s'arrête. On se compte. »*
+
+**MJ** — Kassym se retourne avec sa lampe. Vous êtes six, tout le monde est là. Voronin est là, deux
+places trop loin.
+
+**VORONIN** — *« Krasnov·, tu étais devant moi. Je voyais ton dos. »*
+
+**KRASNOV·** — *« Et moi, j'entendais tes pas. Jusqu'à maintenant. »*
+
+*(le joueur de Krasnov· éteint sa frontale.)*
+
+**KASSYM** — *« On avance. Et on se tient. »*
+
+**MJ** — Aksinia reprend son épaule.
+
+*(le MJ s'arrête.)*
+
+---
+
+## Branche B2 — le 8 mai, branche B : la strate 2, les tubes (le toucher, Anushka)
+
+**MJ** — Torche, tout le monde.
+
+*(Gusev· d4 : 4. Krasnov· d4 : 4. Voronin d6 : 4. Rien ne s'annonce.)*
+
+**MJ** — La galerie s'élargit d'un coup. Elle est ronde, toujours, mais trois fois plus haute qu'un
+homme. La lampe de Kassym n'en touche plus les bords.
+
+Ça sent le sang. Une odeur de fer, épaisse.
+
+Kassym baisse sa lampe vers le sol. C'est mouillé, et c'est rouge.
+
+**VORONIN** — *« Frontales. Devant. »*
+
+*(les joueurs de Gusev·, Krasnov· et Voronin allument leur frontale.)*
+
+**MJ** — Au milieu de la galerie, il y a des jambes. Des bottes de mine, un pantalon de toile, une
+ceinture.
+
+Au-dessus de la ceinture, il n'y a rien.
+
+La coupe est nette, comme au couteau, plus nette encore. Ce qui était dedans s'est répandu par
+terre, sur plusieurs mètres.
+
+*(le MJ s'arrête.)*
+
+---
+
+**PETRENKO** — *« Sur la liste, il en reste combien ? »*
+
+**MJ** — Kassym ne répond pas. C'est Aksinia qui le dit, tout bas.
+
+**AKSINIA** — *« Anushka. Et Dmitri. »*
+
+*(un temps)*
+
+**GUSEV·** — *« Je m'approche. Les bottes, la taille. »*
+
+**MJ** — Ce sont des bottes de mine, comme les vôtres, comme toutes. Le pantalon est le même que
+celui d'Aksinia. On ne peut même pas dire si c'est un homme ou une femme.
+
+**KASSYM** — *« Ce n'est pas lui. »*
+
+**AKSINIA** — *« Tu n'en sais rien. »*
+
+**KASSYM** — *« Ce n'est pas lui. »*
+
+**KRASNOV·** — *« Je regarde la coupe. De près. »*
+
+**MJ** — Krasnov·, tu t'accroupis. C'est lisse, d'un seul plan, la peau, la chair et l'os. Rien n'a
+été déchiré. La chose qui a coupé est passée à travers, comme dans de l'eau.
+
+**VORONIN** — *« Comme le tuyau. Il traversait les murs sans les abîmer. »*
+
+---
+
+**MJ** — Derrière vous, loin, le grondement monte. Il est dans la galerie, et il arrive vite.
+
+Vous avez cinq secondes.
+
+*(le MJ compte à voix haute, sans s'arrêter : « Cinq. Quatre. »)*
+
+**VORONIN** — *« Contre les murs ! Tout le monde ! »*
+
+*(« Trois. »)*
+
+**GUSEV·** — *« Je me jette contre la paroi. »*
+
+**KRASNOV·** — *« Moi aussi, à plat. »*
+
+**PETRENKO** — *« Je plaque Aksinia contre le mur. »*
+
+*(« Deux. »)*
+
+**MJ** — Kassym est déjà contre la paroi, de l'autre côté de sa sœur.
+
+*(« Un. »)*
+
+**MJ** — Le tuyau surgit derrière vous, à vingt mètres, à hauteur de poitrine. Il file dans la
+galerie, au milieu, d'un bout à l'autre, d'un seul trait, et passe devant vos visages.
+
+Gusev·, le bout de ta manche dépassait. Il n'y est plus : il est coupé net, au ras de ton poignet.
+
+Puis il disparaît, morceau par morceau, et le silence revient.
+
+*(le MJ s'arrête.)*
+
+---
+
+**GUSEV·** — *« Je regarde mon poignet. »*
+
+**MJ** — La peau est intacte. Il ne manque que le tissu, coupé droit, comme aux ciseaux.
+
+**AKSINIA** — *« C'est ça qui l'a coupé. Ça aurait pu être nous. »*
+
+**MJ** — Kassym se décolle de la paroi, et il passe à côté des jambes sans les regarder.
+
+**KASSYM** — *« On avance. »*
+
+*(les joueurs de Gusev·, Krasnov· et Voronin éteignent leur frontale.)*
+
+*(le MJ s'arrête.)*
+
+---
+
+### La strate 2, l'attaque (le double temporel)
+
+**MJ** — Torche, tout le monde.
+
+*(Gusev· d4 : 3. Krasnov· d4 : 4. Voronin d6 : 5. Rien ne s'annonce.)*
+
+**MJ** — La galerie ronde continue. Krasnov·, Aksinia s'appuie sur toi.
+
+Au pas suivant, ton pied part de côté, comme si le mur l'appelait. Tu te rattrapes à la paroi, et
+la paroi est sous tes pieds.
+
+**KRASNOV·** — *« Je… Le sol a tourné. »*
+
+**GUSEV·** — *« J'essaie. Je pose un pied sur le mur, puis l'autre. »*
+
+**MJ** — Ton corps suit. Te voilà debout sur la paroi, à l'horizontale. Pour toi, c'est le sol.
+Vous autres, vous le voyez planté sur le côté de la galerie.
+
+Ton ventre se retourne. Ton oreille proteste, comme sur un bateau.
+
+**VORONIN** — *« J'allume. Je veux voir ça. »*
+
+*(le joueur de Voronin allume sa frontale.)*
+
+**MJ** — Gusev· fait trois pas sur le mur, puis monte au plafond, la tête en bas pour vous, et il
+vous regarde d'en haut. Kassym a posé sa lampe, et elle reste où il l'a mise, sans glisser vers la
+paroi.
+
+**GUSEV·** — *« Ça tire de tous les côtés. Vers le mur le plus proche. »*
+
+---
+
+**MJ** — Dans un renfoncement, au ras du plafond, là où la lampe n'arrive pas, quelque chose
+bouge.
+
+Quelqu'un se laisse tomber. Une femme, maigre, en blouse et salopette de toile, un foulard sur la
+tête. Elle tient quelque chose de pointu à la main.
+
+C'est Aksinia.
+
+Elle traverse la lumière en deux pas, et elle plante sa pointe dans la gorge d'Aksinia, celle qui
+s'appuie sur Krasnov·.
+
+*(un temps)*
+
+**MJ** — Puis elle arrache sa pointe et se jette sur Krasnov·.
+
+C'est un Moment. Qu'est-ce que vous faites ?
+
+**KRASNOV·** — *« Je la repousse, de toutes mes forces. »*
+
+**VORONIN** — *« Je la ceinture par-derrière. Vivante ! »*
+
+**GUSEV·** — *« Je saute du mur et je lui attrape le bras armé. »*
+
+**PETRENKO** — *« Aksinia, la nôtre. Je presse sa gorge avec mes mains. »*
+
+*(son unique attaque, pour Krasnov·. Krasnov· Force 10, avec Désavantage : 8 et 10, réussi, 1
+dégât. Gusev· Force 9, avec Désavantage : 11 et 15, raté, il n'est pas visé. Voronin, Entraîné :
+réussi d'office, à mains nues pour la maîtriser, d4 : 3. Elle avait 4 points de vie : maîtrisée.)*
+
+**MJ** — Krasnov·, sa pointe passe à côté de ta joue. Tu la repousses des deux mains, et elle
+recule d'un pas.
+
+Gusev·, tu sautes du mur. La galerie te tire de côté, et tu manques son bras.
+
+Voronin, tu l'attrapes par-derrière. Tu la plaques au sol, ton genou sur son dos et son bras tordu.
+La pointe tombe et roule.
+
+Elle se débat comme une bête. Puis, d'un coup, elle ne bouge plus.
+
+---
+
+**MJ** — Petrenko, sous tes mains, c'est chaud. Ça coule entre tes doigts. Aksinia te regarde, et
+elle essaie de parler. Il ne sort que des bulles, rouges.
+
+Kassym est à genoux de l'autre côté. Il lui tient la tête.
+
+*(un temps)*
+
+**MJ** — Ça dure quelques secondes. Puis elle ne respire plus.
+
+Elle est là, morte, dans les bras de Kassym. Et elle est là, vivante, sous le genou de Voronin.
+C'est la même.
+
+C'est un jet de Santé mentale, tout le monde. Kassym aussi, avec Désavantage.
+
+*(Petrenko d8 : 2, il passe à d6. Gusev· d6 : 3, il tient. Krasnov· d8 : 2, il passe à d6.
+Voronin d10 : 7, il tient. Kassym d10 avec Désavantage : 8 et 8, il tient.)*
+
+*(le MJ s'arrête.)*
+
+---
+
+**VORONIN** — *« Je ne bouge pas. Krasnov·, la pointe. Ramasse-la. »*
+
+**KRASNOV·** — *« Je la ramasse, et je regarde. »*
+
+**MJ** — C'est un piton de mine. On l'a frotté contre de la pierre jusqu'à en faire une lame. Il
+est usé, noir, la pointe est brillante.
+
+**GUSEV·** — *« Les poches de la nôtre. Je regarde. »*
+
+**MJ** — Dans la poche de sa salopette, il y a un piton. Le même, mais neuf, pas encore aiguisé.
+
+**VORONIN** — *« Kassym. Regarde-la. Celle-là. »*
+
+**MJ** — Kassym pose doucement la tête de sa sœur sur la pierre. Il vient s'accroupir devant celle
+que Voronin tient au sol, et il approche sa lampe.
+
+Elle est plus maigre, les joues creuses, comme après plusieurs jours sans manger.
+
+Sur sa gorge, il y a une cicatrice, petite et blanche. Kassym se retourne vers l'autre et regarde
+sa gorge à elle, puis il revient à celle-ci. C'est au même endroit, exactement, sauf qu'ici c'est
+refermé.
+
+*(un temps)*
+
+**AKSINIA (B)** — *« Elle voulait me tuer. »*
+
+**MJ** — Puis elle ferme la bouche, et elle ne dit plus rien.
+
+**KRASNOV·** — *« La lampe. Celle qu'on a trouvée. La même, en double, et pleine. »*
+
+**PETRENKO** — *« Et elle, c'est la même, en double… »* *(un temps)* *« Laquelle est la vraie ? »*
+
+**MJ** — Kassym ne répond pas. Il regarde l'une, puis l'autre.
+
+*(le MJ s'arrête.)*
+
+---
+
+**GUSEV·** — *« Elle va recommencer. On lui attache les mains. La corde. »*
+
+**KASSYM** — *« C'est ma sœur. »*
+
+**GUSEV·** — *« Les deux sont ta sœur. Et l'une a tué l'autre. »*
+
+**VORONIN** — *« On l'attache. Kassym, c'est toi qui fais le nœud. »*
+
+**MJ** — Kassym prend la corde. Ses mains tremblent, et il fait le nœud quand même. Elle se laisse
+faire, les yeux ouverts, sans un mot.
+
+Ensuite, il va fermer les yeux de l'autre.
+
+*(le MJ s'arrête.)*
+
+---
+
+### Vers la troisième strate (l'entrée de la Grande Galerie)
+
+**MJ** — Kassym reste à genoux près du corps. Personne ne bouge.
+
+**PETRENKO** — *« On ne peut pas la laisser là, comme ça. »*
+
+**GUSEV·** — *« On ne peut pas la porter non plus. »*
+
+**MJ** — Kassym défait la veste qu'elle portait, sa veste à lui, celle du rebord. Il la remet sur
+elle, et il lui couvre le visage.
+
+**KASSYM** — *« Je reviendrai la chercher. »*
+
+*(un temps)*
+
+**GUSEV·** — *« Et celle-là ? On descend avec quelqu'un qui égorge ? »*
+
+**PETRENKO** — *« On la remonte. Elle, au moins, on peut la sauver. »*
+
+**MJ** — Aksinia, celle qui est attachée, regarde le mur. Elle ne réagit à rien.
+
+**KASSYM** — *« Dmitri est en bas. »*
+
+**VORONIN** — *« La limite tient. Tant qu'une frontale vit, on avance. Je tiens la corde. Elle
+marche devant moi. »*
+
+**PETRENKO** — *« Et si elle recommence ? »*
+
+**VORONIN** — *« Alors je serai juste derrière. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+**MJ** — Vous repartez. Kassym devant avec la lampe, puis Aksinia au bout de la corde, Voronin, et
+vous trois.
+
+La galerie s'élargit. Les murs s'écartent, encore, encore. Puis il n'y a plus de murs autour de
+vous : il y en a un seul, loin, tout autour.
+
+*(à la table, le MJ change la bougie. La lumière revient un instant, on souffle, puis on éteint.)*
+
+**MJ** — Torche, tout le monde.
+
+*(Gusev· d4 : 2, épuisé. Krasnov· d4 : 1, épuisé. Voronin d6 : 5, il tient. Rien ne s'annonce :
+les frontales sont éteintes.)*
+
+---
+
+**MJ** — Un tunnel de dix mètres de diamètre, qui sinue en courbes douces.
+
+La gravité est circulaire : elle vous attire vers toutes les parois à la fois. Marcher est facile.
+Savoir où vous êtes ne l'est plus.
+
+Et deux canaux en spirale courent le long des murs.
+
+**KRASNOV·** — *« C'est trop grand pour la lampe. J'allume. »*
+
+**MJ** — Ta flamme monte, crachote, et s'éteint. Elle ne se rallume pas.
+
+**GUSEV·** — *« J'allume la mienne. »*
+
+**MJ** — Pareil. Un éclat, puis plus rien.
+
+*(un temps)*
+
+**MJ** — Il reste la lampe de Kassym, et la frontale de Voronin.
+
+**VORONIN** — *« J'allume. Il faut voir. »*
+
+**MJ** — Ton faisceau balaie la paroi. Ce sont les motifs de tout à l'heure, mais immenses, faits
+de formes plus petites, et de plus petites encore. Et ils bougent. Pas toute la paroi : des
+morceaux, ici et là, et l'ensemble a l'air de glisser.
+
+Quand tu détournes la tête, l'endroit que tu éclairais reste clair un instant, puis s'éteint.
+
+**GUSEV·** — *« Les canaux. Je m'approche, je regarde. »*
+
+**MJ** — Deux rigoles d'une trentaine de centimètres, pleines d'une matière épaisse et sombre. Elle
+ne coule pas, alors que la rigole monte en spirale.
+
+**GUSEV·** — *« J'y mets le doigt. »*
+
+**MJ** — Un fourmillement te remonte dans le bras, jusqu'à la nuque, puis il passe. Ton doigt est
+noir. Tu frottes contre ta salopette, et ça ne part pas.
+
+*(le MJ note : Gusev·, touché.)*
+
+---
+
+**PETRENKO** — *« Voronin. Ta lampe. C'est la dernière. »*
+
+**VORONIN** — *« Elle vit. »*
+
+**PETRENKO** — *« Pour combien de temps ? On a dit : quand elle meurt, on remonte. Remonter d'ici,
+dans le noir, avec elle au bout d'une corde ? »*
+
+**KRASNOV·** — *« Le conduit est juste derrière nous. On le voit encore. »*
+
+**MJ** — Kassym s'est arrêté au milieu de la galerie. Il ne se retourne pas. Il lève sa lampe vers
+les tunnels qui s'ouvrent dans la paroi, plus loin.
+
+**KASSYM** — *« Dmitri ! »*
+
+**MJ** — Sa voix part dans la galerie. Rien ne revient.
+
+*(un temps)*
+
+**VORONIN** — *« On cherche un peu. On ne perd pas le conduit de vue. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+### La Grande Galerie, les rotations
+
+**MJ** — Kassym part vers le tunnel le plus proche, dans la paroi. Il appelle encore : *« Dmitri ! »*
+
+**VORONIN** — *« On le suit. Krasnov·, retourne-toi souvent. Garde le conduit en tête. »*
+
+**MJ** — Le tunnel est plus petit, deux mètres à peine. Il tourne doucement, toujours du même côté.
+
+Vous ressortez dans une grande galerie. La même : même largeur, mêmes rigoles, mêmes motifs. Vous
+ne savez pas si c'est celle d'où vous venez.
+
+**KRASNOV·** — *« On est revenus. »*
+
+**GUSEV·** — *« Ou c'en est une autre. »*
+
+**MJ** — Rien ne permet de le dire.
+
+*(le MJ s'arrête.)*
+
+---
+
+**PETRENKO** — *« Ça suffit. On fait demi-tour, maintenant, pendant qu'on sait encore où on
+est. »*
+
+**KRASNOV·** — *« On sait encore ? »*
+
+**MJ** — Kassym ne répond pas. Il regarde le tunnel suivant.
+
+**VORONIN** — *« Le conduit est par là. On ressort par où on est venus, et on cherche de ce côté.
+Kassym, avec nous. »*
+
+**KASSYM** — *« … D'accord. »*
+
+---
+
+**MJ** — Torche, Voronin.
+
+*(Voronin d6 : 3, il tient.)*
+
+**MJ** — Vous faites quelques pas.
+
+Sans un bruit, le sol se met à tourner sous vous, comme un tonneau qui roule. Vous tombez. Trois
+secondes.
+
+Quand ça s'arrête, vous êtes debout, le ventre retourné, et les rigoles ont changé de côté.
+
+Voronin, la corde t'a filé dans la main. Elle est molle.
+
+Aksinia est déjà debout. Elle se jette sur Krasnov·, sur la pointe qu'il porte à la ceinture.
+
+C'est un Moment. Qu'est-ce que vous faites ?
+
+**KRASNOV·** — *« Je la tiens à distance. »*
+
+**VORONIN** — *« Je tire la corde à moi. »*
+
+**GUSEV·** — *« Je lui attrape les bras. »*
+
+**PETRENKO** — *« Je lui saute dessus. Aux jambes. »*
+
+*(son attaque, pour Krasnov·, à mains nues et attachée : 1. Désavantage pour tous. Krasnov· Force
+10 : 7 et 19, raté, 10 → 9 PV. Voronin Force 14 : 11 et 19, raté. Gusev· Force 9 : 3 et 19, raté.
+Petrenko Force 12 : 10 et 12, réussi, à mains nues pour la maîtriser, d4 : 3 ; elle était à zéro :
+au sol.)*
+
+**MJ** — Krasnov·, elle te rentre dedans, tête la première, les deux poings liés contre ta bouche.
+Tu as le goût du sang, mais elle n'a pas la pointe.
+
+Voronin, tu tires, et la corde te brûle la paume. Gusev·, tu attrapes de l'air.
+
+Petrenko, tu la prends aux jambes. Elle tombe de tout son long, et tu restes couché sur elle.
+
+Elle ne crie pas. Elle respire fort, la joue contre la pierre. Puis plus rien.
+
+*(un temps)*
+
+---
+
+**GUSEV·** — *« Ça ne s'arrêtera pas. Elle recommencera à chaque fois. »*
+
+**MJ** — Kassym s'agenouille près d'elle. Il ne la touche pas. Il la regarde, juste.
+
+**KASSYM** — *« Aksinia. »*
+
+**MJ** — Elle ne le regarde pas.
+
+**VORONIN** — *« Je raccourcis la corde. Un mètre. Et je la garde enroulée au poignet. »*
+
+**PETRENKO** — *« Combien de temps on est là, en bas ? Voronin, ta montre. »*
+
+**MJ** — Voronin, tu regardes ta montre. La trotteuse tourne, puis elle s'arrête, et elle repart
+dans l'autre sens. Cinq secondes, peut-être six. Puis elle reprend à l'endroit, comme si de rien
+n'était.
+
+*(le joueur de Voronin choisit de ne rien dire.)*
+
+**VORONIN** — *« Je ne sais pas. Elle ne veut plus rien dire. »*
+
+---
+
+**KRASNOV·** — *« Le conduit. On repart. Il était par là. »*
+
+**MJ** — Voronin, tu lèves ta frontale. La paroi, des motifs qui glissent, deux rigoles, des
+ouvertures, ici, là, plus loin.
+
+**KRASNOV·** — *« Laquelle ? »*
+
+**MJ** — Personne ne répond.
+
+**GUSEV·** — *« Mon doigt. »*
+
+**MJ** — La tache noire a passé la jointure. Elle est sur ta main, maintenant, grande comme une
+pièce.
+
+*(le MJ s'arrête.)*
+
+---
+
+### La Grande Galerie, le barillet et Dmitri (la séparation)
+
+**MJ** — Torche, Voronin.
+
+*(Voronin d6 : 5, il tient.)*
+
+**MJ** — Vous marchez. Kassym devant, Aksinia au bout de sa corde courte, la frontale de Voronin
+derrière.
+
+Quelques mètres devant Kassym, sur la paroi, les motifs changent. Une ligne se dessine, nette, tout
+autour de la galerie, comme si on l'avait découpée. Dix mètres plus loin, une deuxième ligne.
+
+**GUSEV·** — *« Kassym. Stop. Personne ne passe ça. »*
+
+**MJ** — Kassym s'arrête au bord de la ligne.
+
+*(un temps)*
+
+**MJ** — Le morceau entre les deux lignes part de côté, d'un coup, comme un tiroir. Un autre
+morceau prend sa place. Le même, ou presque.
+
+Et dedans, il y a quelqu'un.
+
+---
+
+**MJ** — Un homme, ou ce qu'il en reste. Maigre à ne plus avoir de joues. Il sourit. Ses yeux
+brillent dans le noir, comme s'il y avait une lampe derrière. Sur son cou et ses mains, les veines
+sont noires et gonflées.
+
+Il voit Kassym. Son sourire s'agrandit.
+
+**DMITRI** — *« Kassym ! Tu es venu. Tu les entends, toi aussi ? Ils chantent, ils… »*
+
+**MJ** — Il s'arrête net, la bouche ouverte, au milieu du mot. Deux secondes. Trois. Puis il
+reprend comme si de rien n'était.
+
+**DMITRI** — *« … il fait froid, ici. Les anges. Ils sont par là, tout au bout. »*
+
+**MJ** — Kassym passe la ligne d'un pas, et il le serre contre lui. Dmitri se laisse faire. Il
+sourit, mais pas à vous.
+
+**KRASNOV·** — *« Sa bouche. »*
+
+**MJ** — Ses lèvres sont noires, et ses dents aussi. Du même noir que les rigoles.
+
+**GUSEV·** — *(il regarde sa main)* *« Il en a mangé. »*
+
+---
+
+**KASSYM** — *« Dmitri. On remonte. »*
+
+**DMITRI** — *« Remonter ? Mais ils sont en bas. Dieu est en bas, Kassym. »*
+
+**PETRENKO** — *« Il n'y a plus de "remonter". On a perdu le conduit. Il faut une sortie, et ce
+n'est pas lui qui la trouvera. »*
+
+**KASSYM** — *« Je ne pars pas sans lui. »*
+
+**MJ** — Sur la paroi, de part et d'autre de Kassym et de Dmitri, les lignes reviennent. Elles se
+creusent, lentement.
+
+**GUSEV·** — *« Ça recommence. Kassym, sors de là ! »*
+
+**MJ** — Kassym ne bouge pas. Dmitri non plus : il regarde les lignes avec un grand sourire.
+
+Vous avez quelques secondes. Qui est dedans, qui est dehors ?
+
+**KRASNOV·** — *« Je vais avec eux. Attendez-nous. Ici ! »*
+
+*(Voronin reste dehors, la corde d'Aksinia au poignet ; Petrenko et Gusev· aussi. La lampe de
+Kassym part avec lui, la frontale de Voronin reste.)*
+
+**MJ** — Le morceau part de côté. Kassym, Dmitri, Krasnov· et la lampe disparaissent avec lui. À
+leur place, un morceau de galerie vide.
+
+*(le MJ s'arrête.)*
+
+---
+
+*(côté ligne : Voronin, Petrenko, Gusev·, Aksinia.)*
+
+**PETRENKO** — *« Voilà. On y est. Et maintenant ? »*
+
+**VORONIN** — *« Il a dit : attendez ici. On attend. »*
+
+**PETRENKO** — *« Attendre quoi ? Qu'ils reviennent d'on ne sait où ? Il faut chercher une sortie,
+pendant qu'on a encore de la lumière. »*
+
+**VORONIN** — *« La lumière, c'est la mienne. Et je l'éteins. »*
+
+**MJ** — Voronin, tu éteins ta frontale. Le noir, complet.
+
+*(le joueur de Voronin éteint sa frontale.)*
+
+**GUSEV·** — *« … D'accord. On attend. »*
+
+*(on passe à l'autre groupe.)*
+
+---
+
+*(côté chambre : Krasnov·, Kassym, Dmitri.)*
+
+**MJ** — Krasnov·, le morceau s'arrête. La lampe de Kassym éclaire une grande galerie. La même :
+même largeur, mêmes rigoles, mêmes motifs.
+
+Mais les rigoles sont de l'autre côté. Comme avant la rotation.
+
+**KRASNOV·** — *« … Avant le tonneau. Elles étaient de ce côté-là, avant. »*
+
+**DMITRI** — *« Par là. Ils chantent plus fort, par là. »*
+
+**MJ** — Dmitri tire Kassym vers le fond de la galerie.
+
+**KRASNOV·** — *« Non. On reste dans le morceau. Les autres sont de l'autre côté des lignes.
+Kassym, cinq minutes. »*
+
+**KASSYM** — *« … Cinq minutes. »*
+
+**MJ** — Kassym tient Dmitri par le bras. Dmitri fredonne quelque chose sans air.
+
+*(un temps)*
+
+**MJ** — Les lignes reviennent.
+
+*(on passe à l'autre groupe.)*
+
+---
+
+*(côté ligne.)*
+
+**MJ** — Le noir. Vous entendez Aksinia respirer, tout près, et rien d'autre.
+
+Gusev·, ta main te fourmille. Ça monte et ça redescend.
+
+Le temps passe. Petrenko, tu t'endors assis, et tu te réveilles sans savoir combien de temps. Vous
+avez faim, une faim qui tord le ventre. La soif aussi.
+
+**PETRENKO** — *« Ça fait des heures. Voronin, des heures. »*
+
+**VORONIN** — *« Encore un peu. »*
+
+**MJ** — Puis, devant vous, une lumière, d'un coup. La lampe de Kassym. Le morceau est revenu, et
+ils sont dedans, tous les trois.
+
+---
+
+**KRASNOV·** — *« On est là. On a fait vite. »*
+
+**PETRENKO** — *« Vite ? Ça fait des heures qu'on attend dans le noir ! »*
+
+**KRASNOV·** — *« Cinq minutes. Je les ai comptées. »*
+
+*(un temps)*
+
+**GUSEV·** — *« Ma main. Rallume, Voronin. »*
+
+**MJ** — La tache noire a passé le poignet.
+
+Krasnov·, tu l'as vue il y a cinq minutes. Elle était grande comme une pièce.
+
+**KRASNOV·** — *« De l'autre côté, les rigoles étaient comme avant la rotation. »*
+
+**MJ** — Personne ne dit rien.
+
+**DMITRI** — *« Par là. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+### La rencontre, la première larve (l'appel de Dmitri)
+
+**MJ** — Torche, Voronin.
+
+*(Voronin d6 : 3, il tient.)*
+
+**MJ** — Vous suivez Dmitri. Il marche vite, la tête penchée, comme quelqu'un qui écoute. Kassym le
+tient par la manche. Derrière, Aksinia, au bout de sa corde, et Voronin.
+
+Aksinia ne quitte pas Dmitri des yeux.
+
+**AKSINIA (B)** — *« Dmitri. »*
+
+**MJ** — C'est la première fois qu'elle parle depuis « elle voulait me tuer ». Dmitri se retourne,
+et il lui sourit.
+
+**DMITRI** — *« Aksinia ! Tu les entends, toi aussi ? Tu les entendais déjà, avant, quand on… »*
+
+**MJ** — Il se fige au milieu du mot. Trois secondes. Puis il repart devant, comme si elle n'était
+pas là.
+
+**AKSINIA (B)** — *« Dmitri, reviens. »*
+
+**MJ** — Elle tire sur la corde, vers lui. Voronin, tu sens la corde se tendre.
+
+**VORONIN** — *« Je tiens. »*
+
+**PETRENKO** — *« Elle parle à son frère, et à nous, rien. »*
+
+**GUSEV·** — *« Elle nous prend pour l'ennemi. »*
+
+*(un temps)*
+
+---
+
+**MJ** — Voronin, au bord de ta lumière, là où elle s'arrête, quelque chose est là. Tu ne l'as pas
+vu arriver, et tu n'as rien entendu.
+
+**VORONIN** — *« Halte. Devant. »*
+
+**MJ** — Ça avance dans le faisceau. C'est plus grand que vous. Une masse de chair humide, qui se
+replie et se déplie sans arrêt, sans jamais garder la même forme. Par-dessus, des plaques dures,
+comme une carapace, qui glissent et se remettent en place. Aucun bruit.
+
+Aksinia s'est jetée au sol, à plat, contre la paroi.
+
+**AKSINIA (B)** — *(dans un souffle)* *« Ne bougez pas. Elle ne vous voit pas. »*
+
+**KRASNOV·** — *« Tu la connais ? »*
+
+**MJ** — Elle ne te répond pas. Elle ne regarde que la bête.
+
+**DMITRI** — *« … Oh. »*
+
+**MJ** — Dmitri lâche Kassym. Il tombe à genoux, les mains ouvertes, et il pleure de joie.
+
+**DMITRI** — *« Un ange. Il est venu. Il est enfin venu me chercher. »*
+
+**AKSINIA (B)** — *« Non. Dmitri, non. Pas lui ! »*
+
+*(un temps)*
+
+---
+
+**MJ** — La bête va droit sur lui. Un bras sort de la masse, long, mou, et il entre dans la bouche
+de Dmitri. Puis dans sa gorge.
+
+Dmitri se cabre. Il fait un bruit affreux, un gargouillis.
+
+Aksinia se jette vers lui. Voronin, la corde se tend d'un coup.
+
+**KASSYM** — *« NON ! »*
+
+**MJ** — Kassym se jette sur la bête et frappe avec sa lampe.
+
+C'est un Moment. Qu'est-ce que vous faites ?
+
+**VORONIN** — *« Je tiens la corde, et j'attrape Kassym de l'autre main. »*
+
+**PETRENKO** — *« Je ne bouge pas. »*
+
+**GUSEV·** — *« Je recule. »*
+
+**KRASNOV·** — *« Je regarde. Je ne touche à rien. »*
+
+*(la bête ne frappe pas, personne ne jette ; c'est Kassym qui a frappé : la version qui marque sans
+tuer.)*
+
+**MJ** — Vous décollez du sol, tous, d'un coup. Personne ne vous a touchés. Vous montez d'un mètre,
+et vous restez là, en l'air.
+
+Vous ne pouvez plus bouger. Ni un doigt, ni la tête. Vous respirez, et c'est tout.
+
+Aksinia aussi est en l'air, les bras tendus vers Dmitri, à un mètre de lui.
+
+En dessous de vous, Dmitri se débat. Dix secondes. Puis il ne bouge plus.
+
+*(un temps)*
+
+---
+
+**MJ** — La bête retire son bras. Puis elle vient vers vous. Gusev·, vers toi.
+
+**GUSEV·** — *« Je ne peux rien faire, de toute façon. »*
+
+**MJ** — Le bras se pose sur ta main, celle qui est noire. C'est froid, et ça pique. Il glisse
+jusqu'au poignet, puis revient. Quand il se retire, ta main est rouge, comme écorchée. La tache
+noire a disparu.
+
+Puis la bête s'en va. Elle passe à côté de vous sans vous regarder, et elle s'enfonce dans la
+galerie, de l'autre côté de la lumière.
+
+Vous restez en l'air, longtemps. Des minutes. Puis vos pieds touchent le sol, et vos jambes vous
+lâchent.
+
+*(le MJ s'arrête.)*
+
+---
+
+**MJ** — Kassym rampe jusqu'à son frère. Il le prend contre lui. Il ne dit rien.
+
+Aksinia est restée là où elle est tombée, à genoux, à un mètre d'eux. Elle ne tire plus sur la
+corde. Elle regarde Dmitri.
+
+**AKSINIA (B)** — *« Kassym. »*
+
+**MJ** — Kassym lève la tête. Il la regarde, longtemps.
+
+**AKSINIA (B)** — *« Ils viennent toujours. »*
+
+*(un temps)*
+
+**AKSINIA (B)** — *(plus bas, en vous regardant, vous)* *« Et eux, ils étaient avec elle. »*
+
+**GUSEV·** — *« Voronin, ne lâche pas cette corde. »*
+
+**PETRENKO** — *« Kassym, elle est malade. Ce n'est pas ta sœur qui parle. »*
+
+**KASSYM** — *« C'est ma sœur. »*
+
+**MJ** — Kassym pose Dmitri contre la paroi, et il lui ferme les yeux. Puis il vient s'asseoir près
+d'Aksinia, contre elle, épaule contre épaule. Il ne défait pas la corde. Elle se laisse faire.
+
+*(un temps)*
+
+---
+
+**VORONIN** — *« On ne peut pas rester. La bête est partie par là. Si elle va quelque part, il y a
+un bout. »*
+
+**PETRENKO** — *« Tu veux suivre ça ? »*
+
+**VORONIN** — *« Tu as mieux ? »*
+
+**MJ** — Personne n'a mieux.
+
+Kassym se relève, reprend sa lampe, et aide Aksinia à se lever. Il marche à côté d'elle. Il ne
+passe plus devant.
+
+*(le MJ s'arrête.)*
+
+---
+
+### Le Nexus, l'alerte (fin de l'acte 2)
+
+**MJ** — Torche, Voronin.
+
+*(Voronin d6 : 5, il tient.)*
+
+**MJ** — Vous suivez la bête de loin. Elle ne se retourne jamais.
+
+Un bruit, d'abord : un fourmillement, comme l'air avant l'orage. Et une lueur qui bat, d'un
+bleu-violet profond, au bout du tunnel.
+
+**AKSINIA (B)** — *« Non. »*
+
+**MJ** — Elle s'arrête net. Voronin, la corde se tend dans l'autre sens : elle tire en arrière.
+
+**AKSINIA (B)** — *« Pas là. Pas là. Pas là. »*
+
+**PETRENKO** — *« Elle a raison. Elle sait, elle. On fait demi-tour. »*
+
+**VORONIN** — *« Demi-tour vers où ? »*
+
+**MJ** — Kassym ne s'est pas arrêté. Il regarde la lueur.
+
+*(un temps)*
+
+**KRASNOV·** — *« On regarde. Seulement regarder. Après, on décide. »*
+
+**MJ** — Kassym prend la main d'Aksinia. Elle le laisse faire. Elle avance avec lui, à petits pas,
+les yeux fermés.
+
+---
+
+**MJ** — Cent mètres de plus. La lueur grandit à chaque pas, et le fourmillement aussi. Vous le
+sentez dans vos dents. Vos cheveux se dressent sur votre tête. Ça sent l'orage.
+
+Voronin, ta frontale ne sert plus à rien : sa lumière se perd dans le violet.
+
+*(un temps)*
+
+**MJ** — Et votre galerie s'arrête, ouverte sur le vide.
+
+*(un temps)*
+
+**MJ** — Devant vous s'ouvre un espace immense, plus grand qu'une cathédrale. Vous n'en voyez ni le
+fond ni le haut.
+
+Sur toutes les parois, il y a des trous ronds et noirs, comme le vôtre. Des centaines : au-dessus,
+en dessous, en face. C'est comme une ruche géante, et vous êtes au bord d'une des alvéoles.
+
+*(un temps)*
+
+**MJ** — De chaque paroi partent des veines de cristal. Certaines sont fines comme un bras,
+d'autres larges comme une route. Une lueur pâle coule dedans. Elles traversent le vide, et elles
+vont toutes vers le milieu.
+
+Au milieu, elles se rejoignent en un point de lumière blanche, trop vive pour qu'on la regarde.
+Elle bat lentement, comme un cœur.
+
+*(un temps)*
+
+**MJ** — À chaque battement, tout devient violet : la roche, vos mains, vos visages. Et à chaque
+battement, les parois ont l'air d'avancer vers vous, puis de reculer.
+
+À vos pieds, une veine part du bord de votre galerie vers le centre. Elle est large comme un
+chemin.
+
+*(un temps)*
+
+**MJ** — Kassym s'est arrêté au bord. Il ne bouge plus. Aksinia, à côté de lui, garde les yeux
+fermés. Ses lèvres remuent, mais vous n'entendez rien.
+
+**PETRENKO** — *(il crie)* *« On n'entend rien ! »*
+
+**MJ** — Il faut crier pour s'entendre. Et Petrenko, tes mots t'arrivent après, comme en retard.
+
+Vous le sentez tous, dans le ventre et derrière les yeux : votre corps ne tiendra pas longtemps
+ici.
+
+**KASSYM** — *(sans quitter la lumière des yeux)* *« C'est là qu'il voulait aller. »*
+
+**GUSEV·** — *(il crie)* *« On a vu. On s'en va. »*
+
+---
+
+**MJ** — Loin devant, vers le centre, des taches noires rampent sur les veines. Certaines montent,
+d'autres descendent. Près de vous, la veine est vide.
+
+**KRASNOV·** — *(il crie)* *« Je veux voir ce que c'est. Je m'avance sur la veine, pas loin. »*
+
+**VORONIN** — *« Krasnov·, non ! »*
+
+**MJ** — Krasnov·, tu poses le pied sur la veine. Elle est dure et lisse, et elle a l'air de bouger
+sous toi à chaque battement.
+
+Tu avances sur la veine. Dix mètres, vingt. Derrière toi, les autres crient, mais tu ne les
+entends plus.
+
+Plus loin sur ta veine, les taches grossissent. Ce sont des bêtes, comme celle de tout à l'heure.
+Des centaines, peut-être des milliers. Elles rampent sur les veines comme des fourmis sur une
+branche.
+
+*(un temps)*
+
+**MJ** — La plus proche est sur ta veine, à trente mètres devant toi. Elle s'arrête.
+
+Puis une autre, puis toutes. D'un coup, plus rien ne bouge sur les veines. Des milliers de bêtes,
+immobiles.
+
+Et le bruit s'arrête. Une seconde, c'est le silence complet.
+
+**AKSINIA (B)** — *(elle ouvre les yeux, et cette fois vous l'entendez)* *« Elles vous ont vus. »*
+
+**MJ** — Puis le bruit revient, et toutes les bêtes se remettent en mouvement, en même temps.
+
+Vers vous.
+
+*(le MJ s'arrête. Fin de l'acte 2.)*
+
+---
+
+*— branche B2 : elle s'arrête à la fin de l'acte 2, au bord du Nexus, la colonie en mouvement vers eux ; Krasnov· à vingt mètres du bord, sur la veine ; la Torche à — · — · — · d6 (Voronin), plus la lampe de Kassym ; Krasnov· 9 PV ; Santé mentale d6 · d6 · d6 · d10, Kassym d10 ; Aksinia B attachée, sa main dans celle de Kassym ; prochaine scène, l'acte 3, la fuite —*

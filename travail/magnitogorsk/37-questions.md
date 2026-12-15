@@ -5,6 +5,46 @@ répondre.
 
 ---
 
+## Répétition 1 — l'épilogue
+
+**« Mettre le procès-verbal de la battue en ressource, c'est préparer à l'imprimer ? »**
+Non. Trois niveaux, à ne pas confondre : un **encart** dit au meneur quoi faire *si un joueur y
+pense* ; une **ressource** est un levier que la préparation met sur la route des PJ (Igor l'offrirait
+de lui-même) ; un **accessoire** est un objet imprimé, posé sur la table. Retenu : l'encart seul. Le
+procès-verbal naît d'une idée de Petrenko, et rien ne doit le souffler. L'imprimer ne vaudrait que
+s'il était sûr d'arriver sur la table.
+*Source : `105`, « L'étau » ; `91`, « Les trois issues » ; `modele/MODELE-accessoires.md`.*
+
+**Les PJ peuvent-ils voir le Directeur ?** *(posée en affirmation : « la source indique que dans aucun
+cas les PJ pourraient le voir »)*
+Non, et la source le dit : au palais administratif, Piotr Aleksandrovich est « la seule personne
+travaillant dans ce bâtiment » à qui ils auront affaire. Ils ne le voient pas à l'épilogue non plus.
+*Source : scénario, « Le palais administratif du Directeur » ; `25`, la signature du Directeur.*
+
+## Répétition 1 — l'acte 3
+
+**« Comment faire sentir vraiment le danger aux PJ ? Quelle mécanique peut les mettre réellement en
+danger, et jusqu'à quel point ? Un PJ peut-il aller jusqu'à y perdre la vie ? »**
+Oui, mais par ses choix, pas par les dés. On meurt en restant sur place, en courant tout droit
+jusqu'au second Nexus, en affrontant une larve, en se sacrifiant, ou en suffoquant au passage par
+l'eau (deux tests ratés, le seul jet qui tue). Le danger se fait sentir par l'écart, en paliers que
+la table voit : chaque pause, chaque débat coupé, chaque jet raté rapproche la bête. Les paliers
+descendent jusqu'à 1, « leur destin semble scellé », jamais jusqu'à 0 : seuls les choix mortels y
+mènent. Une règle des deux échecs, où un jet raté tue, a été proposée puis retirée : elle allait
+contre la source.
+*Source : scénario, acte 3, « Enjeux et ambiance de l'acte », « Troisième strate » et « Première
+strate » ; `104`, « L'écart ».*
+
+**« Il me semble que les larves font fuir le groupe mais restent à distance juste pour les faire
+fuir. Le danger existe mais n'est pas extrême. Est-ce que j'ai bien lu ? »**
+À moitié. Hors de l'acte 3, les larves n'ont aucun intérêt à s'attaquer aux hommes. Mais au Nexus,
+les PJ deviennent une menace, et c'est une « effroyable chasse à l'homme » : la minute d'avance
+vient de leur course, pas d'une retenue des larves, et ils sont rattrapés s'ils s'arrêtent. Ce qui
+est vrai : l'auteur promet l'issue, au moment où leurs forces les quittent. Le danger est
+dramatique, pas aléatoire.
+*Source : scénario, présentation des larves amorphes ; acte 2, « L'alerte » ; acte 3, « Enjeux et
+ambiance de l'acte ».*
+
 ## Répétition 1 — l'acte 2
 
 **« Tu fais dire des choses à Petrenko qu'il ne sait pas, c'est le MJ qui dit ce que voit Petrenko

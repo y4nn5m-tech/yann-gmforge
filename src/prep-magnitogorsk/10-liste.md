@@ -137,19 +137,26 @@ c'est le seul document où la couleur porte du sens*\
 :::
 
 ::: {.warn lab="Questions ouvertes"}
-☐ **Ce qui tient l'acte 3**, puisque Kassym en PNJ ne peut pas porter la fuite\
+☑ ~~Ce qui tient l'acte 3~~ — *les PNJ (Aksinia, Kassym) et les paliers d'écart, dans `104`*\
 ☐ **Lesquelles des dix pistes peuvent tomber** sans casser l'épilogue\
 ☐ **Relever les caractéristiques** de Krasnov·, Gusev· et Volkov· sur les fiches, et recontrôler
-les dés de Torche, Bagou et Santé mentale — *planche dans `src/note-magnitogorsk/40-planche.md`*\
+les dés de Torche, Bagou et Santé mentale — *le Bagou de Petrenko, Krasnov· et Gusev· n'est relevé nulle part depuis l'acte 1* — *planche dans `src/note-magnitogorsk/40-planche.md`*\
 ☐ **Qui peut découvrir quoi** — chaque PJ a-t-il de quoi trouver ce que les autres ne peuvent pas ?
 *Gusev· est l'exception, c'est son métier*\
 ☑ ~~L'agression d'une larve~~ — *tranchée dans `103` : Kassym marque sans tuer, un PJ est
 projeté à 1 point de vie*\
 ☐ **Le sort d'Akim et de Dmitri** s'ils les remontent\
 ☐ **La cécité à la longue-vue** au Nexus — passagère ou définitive\
-☐ **La lumière quand les lampes meurent**, à la fin de la fuite — noir complet, ou on rallume.
-*Proposé : la lampe du milieu tient jusqu'au point d'eau et meurt pendant que le plus vaillant
-plonge ; les autres l'attendent dans le noir*\
+☑ ~~La toile, le dédale, la salle d'Escher, le gouffre, la secousse, le passage par l'eau, la
+lumière qui meurt~~, à l'acte 3 — *tranchés tels qu'ils ont été joués, dans `104`*\
+☐ **La montre arrêtée au réveil**, à l'acte 3 — un dérèglement de trop ? *`50` en prévoit trois,
+et le premier est justement « elle s'est arrêtée » ; mais `50` dit aussi qu'une montre à remontage
+tient un jour et demi : arrêtée au bout de cinq jours, c'est l'ordinaire. Joué : arrêtée*\
+☐ **« Vous avez dormi presque une journée »**, phrase de filet de `50` (« Le calendrier du
+dispensaire ») — elle contredit les huit heures de sommeil jouées au réveil. *Proposé : « Vous avez
+dormi toute la nuit, camarades. »*\
+☐ **« Des poissons comme on en pêche dans l'Oural »**, au point d'eau — le MJ peut-il le dire, ou
+décrit-il les poissons et laisse-t-il un PJ conclure ? *Joué : la phrase de la source, dite*\
 ☐ **Le dîner chez Igor** — la seule porte gratuite vers Berezki\
 ☐ **Ce qu'Igor fait s'ils le confrontent** ouvertement avant la descente\
 ☐ **La rumeur sur Yelena** — la garder comme ce qui se dit dans son dos, ou la retirer\
@@ -164,8 +171,8 @@ charrette ; Orloff jamais sur place\
 si elle sort là, elle ne sert plus de filet ensuite\
 ☐ **La cinquième ligne du carnet de Gordeeva** (« Train du 6 mai — câble, 2 bobines ») — l'ajouter
 ou non aux disparitions\
-☐ **La promesse de Gusev· à Nikiforov** — à trancher à l'épilogue\
-☐ **Maxim part le 9**, et les PJ l'ignorent — quand et comment ils l'apprennent\
+☑ **La promesse de Gusev· à Nikiforov** — elle se tient dans la rubrique IV : `105`, « La délibération »\
+☑ **Maxim part le 9**, et les PJ l'ignorent — s'il n'est pas au rapport, jamais : `105`, « La délibération »\
 ☐ **Les paliers d'Orloff** — les lieux disent « jamais un mot contre Zykov et Nikiforov », les sources
 les lui font donner comme suspects au palier 2\
 ☐ **Le convoi du 3 mai** — contradiction dans les disparitions\

@@ -12,11 +12,23 @@ réserver une bonne heure.**
 
 | | |
 |---|---|
-| **Le rapport se rend en main propre** au responsable de la Guépéou, **dans deux jours** | |
-| **Il faut sept jours pour aller à Moscou** | |
+| **Le rapport se rend en main propre** au responsable de la Guépéou, **à Moscou, le 17 mai** | |
+| **Il faut sept jours pour aller à Moscou** | le train du 13 au soir y arrive le 20 : **trois jours de retard** (`50`, « Le calendrier ») |
 | **Ils ne peuvent pas se dérober** sans prendre des risques considérables | |
 
 **Et c'est pire si certains sont blessés, morts, ou devenus fous.**
+
+> **Si un joueur y pense** (né en répétition, et ça ne se souffle pas) : **Igor signe un
+> procès-verbal de la battue** — les dates, les hommes, l'avis de l'ingénieur, le cachet de la
+> section — **et donne copie de son télégramme du 10.** Il signe parce que ça le couvre aussi. Le
+> retard devient un accident en service attesté par la police locale ; il reste les trois jours
+> d'après la battue à expliquer. C'est « s'en servir » (`91`, « Les trois issues »).
+
+**Celui qui reçoit le rapport n'a pas de nom** (tranché en répétition) : un homme derrière une
+table nue, qui lit la date et range le rapport.
+
+**Le Directeur ne se voit pas**, à l'épilogue pas plus qu'avant : au palais administratif, la source
+ne leur donne que Piotr Aleksandrovich.
 
 > **Les cinq jours volés ne coûtent pas du temps d'enquête : ils coûtent le délai.** C'est
 > maintenant que la mécanique du temps rend son verdict, et **il n'y a rien à faire contre.**
@@ -82,6 +94,10 @@ enrichissent.**
 
 > **C'est la contrainte qui mord.** S'ils ont perdu quelqu'un sous terre, il faut une version. **S'ils
 > remontent avec un homme qui s'est arraché la peau des bras, il faut une version.**
+
+**Et s'ils remontent Aksinia Volkova**, il en faut une aussi : elle est **sur la liste des morts du
+3 mai**, et Nesteroff doit déclarer son retour. **C'est un témoin que le rapport doit expliquer**, au
+même titre qu'une blessure — *« une morte qui revient, ça s'écrit quelque part »*.
 
 ### Les deux apartés à préparer
 
@@ -158,6 +174,15 @@ que ça va dans le rapport ? »**, parce que les cases sont là, vides, depuis l
 
 ### À la table, pendant l'heure finale
 
+**Quand, dans la fiction** (tranché en répétition) : **le dernier soir du train, la veille de
+Moscou.** Le rapport se rend en main propre à l'arrivée.
+
+> **Le MJ donne ce que les personnages savent, et ne suggère rien d'autre.** Ce qu'ils savent :
+> le surnaturel discrédite celui qui l'écrit — dit en aparté à Petrenko au premier coup de stylo,
+> puis à Gusev au sien. Le reste, jamais : ni un dossier oublié, ni le piège des accidents, ni la
+> rubrique suivante, ni un coupable. **Ce qui manque au rapport, c'est Moscou qui le verra.**
+> Révéler la vérité reste un choix ouvert : l'aparté dit ce qu'il coûte, il ne l'interdit pas.
+
 **Un seul scribe : Petrenko.** Les autres discutent, il écrit — **et c'est lui qui dira *« je ne peux
 pas écrire ça »***, ce qui vaut mieux que si le MJ le dit.
 
@@ -176,6 +201,11 @@ faits ? »* n'a de sens que s'il existe un rapport collectif à contredire.
 
 **C'est donc du papier à en-tête réglé**, ce que toute administration fournit : l'en-tête du
 service, le mot `РАПОРТ`, trois champs d'identification, et douze lignes vides.
+
+> **Les deux questions** (tranché en répétition), ouvertes, et rien d'autre :
+> *« Le rapport que vous avez signé, il rend compte des faits ? »* puis *« Qu'est-ce que la
+> direction doit savoir, et qui n'y est pas ? »* Avant elles, le même savoir qu'à Petrenko : ce qui
+> s'écrit dans un rapport, et ce qui discrédite celui qui le signe.
 
 > **Le guidage est oral, pas imprimé.** Tu poses les questions en aparté, il écrit. **Une feuille
 > sans case est plus lourde à remplir que trois rubriques qui disent quoi répondre** — et c'est
@@ -228,6 +258,11 @@ sanctionnés jusqu'à l'emprisonnement.
 > **Et désigner la famille de Kassym est la solution la plus sûre.** C'est écrit comme tel dans la
 > source, et c'est le choix le plus cruel du scénario : **des morts qu'ils ont eux-mêmes retrouvés
 > un par un, sous terre.**
+
+> **Igor en faits sans conclusion** (tranché en répétition) : le dossier amputé, l'enquêteur muté,
+> écrits dans « Concours et obstacles » sans le désigner. **Moscou conclut à leur place** : il est
+> déjà dans le collimateur, et il tombe sans qu'ils l'aient écrit. C'est souvent ce qui reste quand
+> ils lui doivent quelque chose — un procès-verbal signé, par exemple.
 
 ### Et Pavel Tkachenko, à part
 
@@ -282,12 +317,28 @@ séjour.
 >
 > **Ou arrêtés.**
 
+> **Ce sur quoi le MJ tranche, dans l'ordre** (tranché en répétition) : **qui ils ont désigné**
+> (de vrais coupables, des morts, Igor, personne) ; **ce qu'écrit Gusev** (le même sort, ou non) ;
+> **comment le retard est couvert** (un procès-verbal, rien) ; **si un point faible se trouve** —
+> une contre-enquête ne cherche que si le rapport lui en donne une raison. Le reste ne pèse pas :
+> trois accidents à côté de deux sabotages établis ne referment pas le piège.
+>
+> **Ce qui n'est pas au rapport, Moscou n'en parle pas** : Maxim, Tkachenko, un dossier laissé de
+> côté. **Les condamnés restent hors champ** — « les mis en cause » ; si un joueur demande pour
+> Larissa : travaux forcés.
+>
+> **La promesse de Gusev à Nikiforov** (« celui qui parle le premier est un témoin ») se tient, ou
+> non, dans la rubrique IV : témoin, ou mis en cause.
+
 ---
 
 ## L'enfant
 
 **Kassym, s'il a survécu, est le dernier survivant de la famille Volkoff.** Traumatisé, seul, dans
 une situation précaire, dans une ville qui ne l'est pas moins.
+
+> **Sauf si Aksinia remonte avec lui** (né en répétition). Il n'est plus seul : **ce sont les deux
+> enfants Volkoff**, et la décision porte sur les deux — dont une que les registres disent morte.
 
 | Qui peut quoi | |
 |---|---|

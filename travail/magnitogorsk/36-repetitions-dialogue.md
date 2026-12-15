@@ -8001,4 +8001,1231 @@ Vers vous.
 
 ---
 
-*— branche B2 : elle s'arrête à la fin de l'acte 2, au bord du Nexus, la colonie en mouvement vers eux ; Krasnov· à vingt mètres du bord, sur la veine ; la Torche à — · — · — · d6 (Voronin), plus la lampe de Kassym ; Krasnov· 9 PV ; Santé mentale d6 · d6 · d6 · d10, Kassym d10 ; Aksinia B attachée, sa main dans celle de Kassym ; prochaine scène, l'acte 3, la fuite —*
+### Acte 3 — la Grande Galerie en alerte
+
+**MJ** — *(à la table, hors du jeu)* Une règle pour tout l'acte : tant que vous ne dites pas le
+contraire, vous continuez de courir.
+
+**KRASNOV·** — *« Je reviens ! »*
+
+**MJ** — Krasnov·, tu fais demi-tour sur la veine. Elle bouge sous toi à chaque battement. Vingt
+mètres. Voronin te tend la main depuis la bouche de la galerie.
+
+**VORONIN** — *« Attrape ! »*
+
+**MJ** — Tu es sur la roche.
+
+Kassym coupe la corde aux poignets d'Aksinia, d'un coup de couteau. Elle ne regarde personne. Elle
+part la première, en courant.
+
+**KASSYM** — *« Courez ! »*
+
+*(écart : 4)*
+
+**MJ** — Vous courez. Derrière vous, la lueur violette baisse. Il ne reste que la frontale de
+Voronin et la lampe de Kassym, qui se balance au bout de son bras.
+
+Vous retrouvez la Grande Galerie. Elle a changé. Les motifs sur les parois filent, dans un sens et
+dans l'autre, comme des vagues.
+
+*(un temps)*
+
+**MJ** — Et la substance sort des rigoles. Elle monte, comme une toile. Le tunnel est coupé en deux.
+De l'autre côté de la toile, vous ne voyez plus rien.
+
+**PETRENKO** — *« Elles nous suivent ? »*
+
+**MJ** — Voronin, tu te retournes. Au bout de ta lumière, une forme. Pas de bruit. Elle est là.
+
+---
+
+**MJ** — Vous courez. Contre la paroi, sous la lampe de Kassym qui passe, une veste. Dmitri.
+
+Kassym s'arrête.
+
+**PETRENKO** — *« Kassym ! Non ! »* *(il l'attrape par le bras)*
+
+**MJ** — Kassym ne bouge pas. Il regarde son frère.
+
+*(écart : 4 → 3, la halte)*
+
+**MJ** — Voronin, derrière : la forme est entrée dans ta lumière. Une masse sombre qui change de
+forme sans arrêt, comme de la chair qui se replie. Elle avance sans un bruit.
+
+**VORONIN** — *« Elle est là ! Trente mètres ! »*
+
+**MJ** — Aksinia revient. Elle prend la main de Kassym et tire, sans un mot. Il la suit.
+
+---
+
+**VORONIN** — *(en courant)* *« Le conduit est tout droit ! »*
+
+**PETRENKO** — *« On l'a perdu depuis des heures ! »*
+
+**GUSEV·** — *« Il y a des petits tunnels sur les côtés… »*
+
+**MJ** — Une bulle. Elle sort de la paroi devant vous : une boule de pierre, grande comme une
+charrette, qui traverse la galerie sans un bruit. Elle passe à deux mètres d'Aksinia, entre dans la
+toile, puis dans la paroi d'en face. Plus rien.
+
+*(écart : 3 → 2, le débat coupé)*
+
+**MJ** — Un fourmillement dans le dos, comme quand on a touché la substance. Kassym, la flamme de ta
+lampe se couche vers l'arrière.
+
+---
+
+**MJ** — Vous courez longtemps. Vos jambes brûlent. Vous avez le goût du sang dans la bouche.
+
+Le fourmillement ne vous quitte pas. Ni plus fort, ni moins fort.
+
+**VORONIN** — *« On ne la sème pas. »*
+
+*(un temps)*
+
+**MJ** — Et devant vous, très loin, un bruit que vous connaissez. Un fourmillement, comme l'air
+avant l'orage. Puis une lueur violette, au bout de la galerie.
+
+**KRASNOV·** — *« Il y en a un autre, devant ! »*
+
+**AKSINIA (B)** — *(elle crie, pour la première fois vers eux)* *« Pas par là ! »*
+
+**MJ** — Sur votre droite, de l'autre côté de la toile, un trou noir dans la paroi. Un petit tunnel
+rond. C'est le seul.
+
+Aksinia passe à travers la toile, tête baissée. Kassym la suit.
+
+**GUSEV·** — *« Là ! »* *(il traverse)*
+
+**KRASNOV·** — *(il traverse)*
+
+**VORONIN** — *(il traverse)*
+
+*(Petrenko hésite devant la toile. Écart : 2 → 1.)*
+
+**MJ** — Petrenko, tu es le dernier. Ton corps est tiré en arrière, comme si le sol penchait d'un
+coup vers ce qui vient. Tes bottes glissent sur la roche.
+
+**VORONIN** — *(de l'autre côté, il crie)* *« Petrenko ! »*
+
+**PETRENKO** — *(il se jette dans la toile)*
+
+**MJ** — La toile est froide et épaisse, comme un rideau d'eau. Le fourmillement remonte dans tes
+bras, ton cou, jusque dans tes dents. Tu tombes de l'autre côté, sur les genoux. Voronin te prend
+par le col et te jette dans le tunnel.
+
+Sur vos mains, vos visages, vos vêtements : des taches noires. Gusev·, sur ta main à vif, la tache
+est revenue.
+
+*(écart : 1 → 2, ils quittent la Grande Galerie)*
+
+**MJ** — Vous rampez dans le petit tunnel, l'un après l'autre. Derrière vous, le fourmillement
+baisse. Un peu.
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — le dédale, la rencontre et le labyrinthe
+
+**MJ** — Le tunnel rond descend un peu, puis remonte. Vous courez pliés en deux. La flamme de
+Kassym frotte presque le plafond.
+
+Une fourche. Trois trous : à gauche, en face, à droite.
+
+**VORONIN** — *« En face ! »*
+
+*(écart : 2 → 3, la horde se divise)*
+
+**MJ** — Derrière vous, le fourmillement baisse. Il est là. Mais plus loin.
+
+**KRASNOV·** — *(en soufflant)* *« Elles se séparent. À chaque fourche, elles se séparent. »*
+
+---
+
+**MJ** — Le tunnel s'ouvre sur une salle ronde, grande comme une église de village. Les motifs des
+parois bougent lentement. Une rigole fait le tour de la salle. De l'autre côté, un trou noir : la
+sortie.
+
+Au milieu, une bête. Penchée sur la rigole.
+
+*(un temps)*
+
+**MJ** — Elle s'arrête. Elle se tourne vers vous. Elle n'a pas de visage, mais vous savez qu'elle
+vous regarde.
+
+**AKSINIA (B)** — *(dans un souffle)* *« Le long du mur. Ne vous arrêtez pas. »*
+
+**MJ** — Kassym, ton couteau est dans ta main. Tu le lèves à moitié.
+
+Aksinia pose sa main sur la tienne et l'abaisse. Elle ne te regarde pas. Elle part le long de la
+paroi.
+
+**MJ** — Sauvegarde de Dextérité, tout le monde. Gusev·, Avantage : *Prudent*.
+
+*(Petrenko 18 sur 13, raté. Voronin 2 sur 14, réussi. Krasnov· 13 sur 9, raté. Gusev· 2 et 4 sur
+11, réussi.)*
+
+**MJ** — Voronin, Gusev·, vous passez, le dos contre la pierre, derrière Aksinia et Kassym. La bête
+tourne avec vous, lentement.
+
+Petrenko, Krasnov·, vous êtes plus lents. La bête glisse vers vous sans un bruit, et elle passe à
+travers vous. Le froid d'abord. Puis une crampe dans tout le corps à la fois. Vous ne pouvez plus
+bouger. Une seconde. Deux. Trois.
+
+*(écart : 3 → 2)*
+
+**MJ** — Vos jambes reviennent. La bête est derrière vous, de nouveau penchée sur la rigole, comme
+si vous n'aviez jamais existé.
+
+Et dans le tunnel d'où vous venez, le fourmillement est revenu. Plus près.
+
+**VORONIN** — *(depuis la sortie)* *« Venez ! Venez ! »*
+
+---
+
+**MJ** — Après la salle, ce ne sont plus des tunnels, ce sont des trous. À hauteur de genou,
+d'épaule. Ils se croisent tous les trois ou quatre mètres. Vous rampez. Ils se ressemblent tous.
+
+**PETRENKO** — *« On tourne en rond. On est déjà passés là ! »*
+
+**KRASNOV·** — *« Non, ça c'est un autre… Je ne sais pas. »*
+
+**MJ** — Gusev·, tu es devant, derrière Aksinia. La flamme de Kassym, derrière toi, se couche
+toujours dans le même sens. Mais maintenant, elle penche vers l'avant.
+
+**GUSEV·** — *« La flamme ! L'air vient de quelque part. On suit l'air. »*
+
+**MJ** — Sauvegarde de Sagesse, Gusev·.
+
+*(Gusev· 9 sur 13, réussi.)*
+
+**MJ** — À chaque croisement, tu regardes la flamme et tu choisis le trou où elle penche. Puis le
+suivant. Personne ne se perd. Petrenko, le dernier, tient la botte de Krasnov·.
+
+*(écart : 2 → 3, une autre fourche)*
+
+**MJ** — Le fourmillement baisse. Le trou s'élargit. Vous pouvez vous remettre debout.
+
+Kassym s'arrête contre la paroi, les mains sur les genoux. Aksinia, à côté de lui, respire si vite
+qu'elle siffle.
+
+**KASSYM** — *(sans relever la tête)* *« On peut s'arrêter ? Une minute ? »*
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — la halte, puis la vision (la salle d'Escher)
+
+**PETRENKO** — *« Une minute. »*
+
+**VORONIN** — *« Je compte. »* *(à voix basse)* *« Un. Deux. Trois… »*
+
+**MJ** — Vous vous laissez glisser contre la paroi. Kassym a les yeux fermés. Aksinia regarde le
+tunnel d'où vous venez, sans cligner.
+
+**VORONIN** — *« … trente-huit. Trente-neuf… »*
+
+*(écart : 3 → 2, la halte)*
+
+**MJ** — Le fourmillement. Il revient, dans le dos, dans les dents.
+
+Aksinia se lève sans un mot.
+
+**VORONIN** — *« On repart. »*
+
+---
+
+**MJ** — Le tunnel s'ouvre sur une salle, et vous vous arrêtez sans le vouloir.
+
+*(un temps)*
+
+**MJ** — Le sol devant vous monte. Il devient un mur, puis un plafond, puis il revient sous vos
+pieds. La sortie est en face de vous. Et la même sortie est au-dessus de votre tête, à l'envers.
+
+*(un temps)*
+
+**MJ** — Et la salle bouge. Lentement. Un angle se creuse, un autre se ferme.
+
+**AKSINIA (B)** — *(elle ferme les yeux, et pose la main sur les yeux de Kassym)*
+
+**MJ** — Quelque chose entre en vous. Dans votre tête. Dans votre peau. Votre peau durcit sur vos
+bras, comme une carapace.
+
+Et vous voyez. Pas seulement devant. Derrière, au-dessus, en dessous, tout à la fois, comme si vous
+aviez des yeux tout autour de la tête.
+
+**MJ** — Santé mentale, tout le monde.
+
+**GUSEV·** — *« Cartésien. »*
+
+**MJ** — Gusev·, ta tête se met à compter. Les angles, les pas, la sortie. Rien ne tombe juste. Tu
+le sais. Tu restes toi.
+
+*(Petrenko d6 : 3, il tient. Krasnov· d6 : 1, il descend à d4. Voronin d10 : 7, il tient. Gusev· :
+Cartésien.)*
+
+**MJ** — Puis plus rien, d'un coup. La salle est une salle. Vos bras sont des bras.
+
+Krasnov·, tu es à genoux. Un éclat de roche dans la main. Tu te grattes la nuque avec. Fort. Tu
+cherches tes yeux, ceux de derrière. Il y a du sang sur ton col.
+
+**PETRENKO** — *« Krasnov ! Arrête ! »*
+
+**MJ** — Il ne t'entend pas.
+
+**VORONIN** — *(il s'agenouille et lui prend le poignet)* *« Sergei. Regarde-moi. Tu as deux yeux.
+Ils sont là. Regarde-moi. »*
+
+**MJ** — Test de Bagou, Voronin.
+
+*(Voronin d6 : 6, il tient.)*
+
+**MJ** — Krasnov· te regarde. Il lâche l'éclat. Ses mains tremblent.
+
+*(écart : 2 → 1, la vision)*
+
+**MJ** — Petrenko, tu es le dernier, encore. Ton corps est tiré en arrière, comme sur une pente.
+
+**PETRENKO** — *« Debout ! Maintenant ! »*
+
+**MJ** — Voronin soulève Krasnov· par le bras. Vous passez la sortie, celle d'en face, pas celle du
+plafond.
+
+*(écart : 1 → 2, une fourche)*
+
+**MJ** — Une fourche. Vous prenez à gauche. Derrière vous, la pente lâche Petrenko.
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — le gouffre
+
+**MJ** — Vous courez. La lampe de Kassym devant, la frontale de Voronin derrière.
+
+Kassym s'arrête net. Aksinia lui rentre dans le dos.
+
+*(un temps)*
+
+**MJ** — Le tunnel est coupé. Une fente le traverse d'un mur à l'autre, deux ou trois mètres de
+large. De l'autre côté, le tunnel continue.
+
+En dessous, c'est noir. La lumière ne trouve pas le fond.
+
+**VORONIN** — *(il lance un caillou)*
+
+**MJ** — Vous attendez le bruit. Il ne vient pas.
+
+**PETRENKO** — *« On fait demi-tour. On trouve un autre chemin. »*
+
+**GUSEV·** — *« Demi-tour, c'est vers elles. »*
+
+**MJ** — Le fourmillement, dans le dos. Il n'a pas bougé. Il ne baisse pas non plus.
+
+Kassym recule de quatre pas. Il ne demande rien à personne. Il court, il saute.
+
+Il passe. Il roule de l'autre côté, la lampe serrée contre lui. La flamme tient.
+
+Il se relève et tend les bras.
+
+**KASSYM** — *« Aksinia. »*
+
+**MJ** — Aksinia regarde le noir. Puis son frère. Elle recule, elle court, elle saute. Kassym
+l'attrape par les poignets.
+
+**MJ** — À vous. Sauvegarde de Dextérité ou de Force, au choix.
+
+*(Gusev· Dextérité 5 sur 11, réussi. Petrenko Dextérité 10 sur 13, réussi. Krasnov· Force 2 sur
+10, réussi.)*
+
+**MJ** — Gusev·, tu passes. Petrenko, tu passes, une botte au bord ; Kassym te tire par la manche.
+
+Krasnov·, tu ne cours presque pas. Tu te jettes, de toutes tes forces, et tu tombes à plat ventre de
+l'autre côté. Ta nuque saigne de nouveau.
+
+**MJ** — Voronin, tu es le dernier. Derrière toi, le fourmillement.
+
+*(Voronin Dextérité 16 sur 14, raté.)*
+
+**MJ** — Tu sautes. Pas assez. Ta poitrine frappe le bord. Tes mains trouvent la roche, tes jambes
+sont dans le vide.
+
+*(écart : 2 → 1)*
+
+**MJ** — Et ton corps est tiré en arrière, vers le noir. Comme une pente. Tes doigts glissent.
+
+Ta frontale pend au bout de sa sangle et se balance au-dessus du vide. Elle éclaire les parois de
+la fente, qui descendent, encore et encore. Sans fond.
+
+**VORONIN** — *« Tirez ! »*
+
+**MJ** — Petrenko, tu es le plus près. Sauvegarde de Force.
+
+*(Petrenko Force 1 sur 12, réussi.)*
+
+**MJ** — Tu attrapes son ceinturon à deux mains. Gusev· te prend par la taille. Vous tirez. Voronin
+remonte, un genou, puis l'autre. Vous tombez tous les trois en arrière, sur la roche.
+
+**VORONIN** — *(sur le dos, il souffle)* *« … Merci. »*
+
+**MJ** — Personne ne répond. Vous êtes déjà debout.
+
+*(écart : 1 → 2, une fourche)*
+
+**MJ** — Vous courez. Une fourche : à droite. Le fourmillement baisse.
+
+Et les parois changent. Plus de roche gravée. De la roche brute, des angles, des fissures, de l'eau
+qui suinte. Des parois normales.
+
+**KRASNOV·** — *« On remonte. On est sortis de chez elles. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — la secousse, à la jonction
+
+**MJ** — Vous courez dans la roche brute. Il fait plus froid. L'eau suinte des parois et coule dans
+votre col.
+
+*(un temps)*
+
+**MJ** — Un coup sourd, très loin au-dessus de vous. Vous le sentez dans les pieds avant de
+l'entendre.
+
+**VORONIN** — *« Une charge. Le chantier. »*
+
+**MJ** — Puis le sol tremble. Une poussière tombe du plafond. Des cailloux. Puis le plafond.
+
+**MJ** — Sauvegarde de Dextérité, tout le monde. Gusev·, Avantage : *Prudent*.
+
+*(Petrenko 15 sur 13, raté. Voronin 11 sur 14, réussi. Krasnov· 7 sur 9, réussi. Gusev· 7 et 9 sur
+11, réussi.)*
+
+**MJ** — Voronin, Krasnov·, Gusev·, vous vous jetez en avant. Kassym tire Aksinia contre la paroi.
+Les blocs tombent derrière vous, autour de vous.
+
+Petrenko, tu es le dernier. Un bloc dans le dos. Un autre sur les jambes. Tu es à plat ventre, et
+tes jambes ne bougent plus.
+
+*(Petrenko : 4 PV, il passe à 6. Écart : 2 → 1.)*
+
+**MJ** — La poussière retombe. La lampe de Kassym éclaire une montagne de pierres. Petrenko en sort
+jusqu'à la taille.
+
+Derrière lui, le tunnel est à moitié bouché. Seulement à moitié : en haut, un passage. Assez large
+pour une bête.
+
+Et le fourmillement est là. Tout près.
+
+**PETRENKO** — *« Mes jambes ! Je ne sens plus mes jambes ! »*
+
+**VORONIN** — *(il se jette sur le plus gros bloc)* *« Gusev·, avec moi ! »*
+
+**MJ** — Sauvegarde de Force, Voronin.
+
+*(Voronin 16 sur 14, raté.)*
+
+**MJ** — Le bloc bouge d'un doigt. Il retombe. Petrenko crie.
+
+**MJ** — Gusev·.
+
+*(Gusev· 10 sur 9, raté.)*
+
+**MJ** — Tu pousses de toutes tes forces. Il ne bouge pas.
+
+Petrenko, ton corps est tiré en arrière, vers le passage en haut des pierres. Les blocs sur tes
+jambes glissent avec toi. Un centimètre.
+
+**PETRENKO** — *(il s'accroche à la roche devant lui)* *« Ne me laissez pas ! »*
+
+**MJ** — Voronin, Krasnov· vient à côté de toi. À deux. Sauvegarde de Force, avec Avantage.
+
+*(Voronin 15 et 18 sur 14, raté.)*
+
+**MJ** — Kassym pose sa lampe par terre. Il passe entre vous et glisse le bras sous le bloc, à côté
+de vos mains. Aksinia se met à genoux, les deux mains à plat sur la pierre.
+
+**KASSYM** — *« Ensemble. Maintenant. »*
+
+**MJ** — Le bloc bascule. Petrenko, tu tires tes jambes. Elles viennent. Lourdes, pleines de
+fourmis. Mais elles bougent.
+
+Voronin te met debout et passe ton bras sur ses épaules.
+
+**VORONIN** — *« Tu marches. Tu ne réfléchis pas, tu marches. »*
+
+**MJ** — Vous partez. Derrière vous, sur la montagne de pierres, quelque chose passe par le trou du
+haut. Sans un bruit.
+
+Vous ne vous retournez pas.
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — la première strate (la lumière qui meurt, le point d'eau)
+
+**MJ** — *(il baisse la voix)* Vous marchez. Vous ne courez plus. Vous n'y arrivez plus.
+
+Petrenko, ton bras sur l'épaule de Voronin ; chaque pas cogne dans ton dos. Krasnov·, le sang de ta
+nuque a séché, ton col colle. Vous avez faim. Vous avez soif. Vous n'avez rien mangé depuis que
+vous êtes descendus.
+
+*(un temps)*
+
+**MJ** — Voronin, ta frontale jaunit. Elle tremble. Elle revient. Elle jaunit encore.
+
+*(le MJ éteint la frontale de Voronin sur la table)*
+
+**MJ** — Elle s'éteint.
+
+Il ne reste que la lampe de Kassym. Une flamme grande comme un ongle.
+
+**VORONIN** — *(il tapote la frontale, une fois, deux fois, puis la laisse pendre)*
+
+---
+
+**MJ** — Vous marchez. Une caverne. Une autre. Une autre encore. De la roche, de l'eau qui goutte,
+vos pas. Tout est pareil. Vous ne savez pas depuis combien de temps.
+
+*(un temps)*
+
+**MJ** — Le fourmillement, derrière. Il ne part jamais tout à fait.
+
+Aksinia marche contre Kassym. Dans le noir, elle a pris sa main libre.
+
+*(un temps, long)*
+
+---
+
+**MJ** — Un cul-de-sac. La caverne s'arrête sur de l'eau. Noire. Immobile. Pas d'autre sortie.
+
+Kassym lève la lampe au-dessus de l'eau. Sous la surface, quelque chose bouge. Un poisson. Deux.
+Gris, le dos tacheté.
+
+**MJ** — Des poissons comme on en pêche dans l'Oural.
+
+*(un temps)*
+
+**KRASNOV·** — *« Des poissons de rivière… Ils viennent de quelque part. L'eau va au fleuve. »*
+
+**VORONIN** — *« J'y vais. »* *(il pose Petrenko contre la paroi)*
+
+**PETRENKO** — *« Tu ne sais pas où ça va ! »*
+
+**VORONIN** — *« Si je ne reviens pas, ça ne va nulle part. »*
+
+**MJ** — Voronin, tu enlèves ta vareuse. Tu prends l'air trois fois. Tu plonges. L'eau se referme
+sans un bruit.
+
+*(un temps)*
+
+---
+
+**MJ** — Vous attendez. Gusev·, tu comptes dans ta tête. Tu perds le compte.
+
+La flamme de Kassym baisse. Elle devient bleue à la base.
+
+**KASSYM** — *(très bas)* *« Non. Non. Non. »*
+
+*(le MJ souffle la bougie)*
+
+**MJ** — Le noir. Complet. Vous ne voyez plus vos mains.
+
+*(un temps, long. Le MJ ne dit rien.)*
+
+**MJ** — Le fourmillement. Il monte. Dans le dos. Dans les dents. Dans le crâne.
+
+Gusev·, quelque chose de froid se pose sur ta joue. C'est froid. Ça brûle un peu. Ça glisse vers ta
+main, là où il y a la tache.
+
+Krasnov·, sur ta nuque. Petrenko, sur ta jambe. Kassym, Aksinia, vous aussi. Chacun la sienne. Une
+bête contre lui, dans le noir.
+
+**AKSINIA (B)** — *(dans le noir, très calme)* *« Ne bougez pas. »*
+
+---
+
+**MJ** — Voronin. Deux minutes sous l'eau, dans le noir, une main sur la roche. Puis l'air. Tu sors
+la tête dans une galerie où il y a du courant. Ça sent la vase et le fleuve. C'est une sortie.
+
+Tu reprends ton souffle. Tu replonges. Tu reviens.
+
+Tu sors la tête dans le cul-de-sac. Le noir. Tu entends les autres respirer. Ils ne bougent pas. Et
+autour d'eux, un bruit que tu ne connais pas : un glissement mouillé, lent, partout à la fois.
+
+**VORONIN** — *« C'est une sortie ! L'eau va au fleuve ! »*
+
+**MJ** — Qu'est-ce que vous faites ?
+
+**PETRENKO** — *« L'eau. Tout le monde à l'eau. »*
+
+*(le MJ s'arrête.)*
+
+---
+
+### Acte 3 — le passage par l'eau, la sortie, le réveil (fin de l'acte 3)
+
+**MJ** — Le noir. Le glissement autour de vous. Le froid contre vos taches.
+
+**VORONIN** — *(dans l'eau, à voix basse)* *« Une main sur la roche, à gauche. Vous suivez la roche.
+Deux minutes. Vous ne lâchez pas. »*
+
+**MJ** — Krasnov·, tu entres dans l'eau. Glacée. Elle te coupe le souffle. La bête sur ta nuque ne
+te suit pas. Elle reste au bord.
+
+**KASSYM** — *« Aksinia. Avec moi. Tu me tiens la ceinture. »*
+
+**MJ** — Aksinia entre dans l'eau sans un mot. Sa main serre la ceinture de Kassym.
+
+**GUSEV·** — *« Petrenko. Ton bras sur mon épaule. Tu prends ton air quand je te le dis. »*
+
+**PETRENKO** — *« … Je te suis. »*
+
+**MJ** — Vous prenez l'air. Vous plongez.
+
+---
+
+**MJ** — Sous l'eau, plus rien. Ni haut, ni bas, ni lumière. La roche sous la main gauche. Le froid.
+Vos poumons.
+
+Voronin, devant, tu connais le chemin. Mais là où le tunnel se resserre, la roche te prend aux
+épaules. Tu es trop large.
+
+**MJ** — Sauvegarde de Constitution, Voronin.
+
+*(Voronin 1 sur 12, réussi.)*
+
+**MJ** — Tu vides tes poumons. Tu tournes les épaules, une, puis l'autre. Tu passes. Ta poitrine
+racle la pierre.
+
+Gusev·, Petrenko pèse sur ton épaule. Il ne nage pas : il se laisse tirer. Au même passage, à deux
+de front, ça ne passe pas.
+
+**MJ** — Sauvegarde de Constitution, Gusev·.
+
+*(Gusev· 2 sur 10, réussi.)*
+
+**MJ** — Tu le pousses devant toi. Tu le passes dans le trou, comme un sac. Puis toi. Tu n'as plus
+d'air. Tes poumons brûlent.
+
+*(un temps)*
+
+**MJ** — Et puis le courant. Il vous prend tous, vous tire vers le haut, et l'eau devient moins
+noire.
+
+---
+
+**MJ** — L'air. Vous sortez la tête l'un après l'autre, en toussant.
+
+Il fait nuit. Des étoiles. De l'eau jusqu'à la poitrine. Un courant large, lent, qui vous pousse de
+côté. Plus loin, une rive de gravier. Ça sent la vase.
+
+**VORONIN** — *(il crache de l'eau)* *« Un fleuve. On est dans un fleuve. »*
+
+**MJ** — Le courant vous pousse vers la rive.
+
+*(un temps)*
+
+**MJ** — Vous comptez. Voronin. Krasnov·. Gusev·. Petrenko, qui crache de l'eau sur le gravier.
+Kassym. Aksinia, toujours accrochée à sa ceinture.
+
+Six.
+
+**KASSYM** — *(il se met à pleurer, sans bruit)*
+
+**MJ** — Derrière vous, l'eau est noire et lisse. Rien ne sort.
+
+---
+
+**MJ** — Vous marchez le long de l'eau, dans le noir, vers où vous pensez que se trouve la ville.
+Vous ne la trouvez pas. Vous marchez encore.
+
+Le ciel pâlit. Et au lever du jour : des cheminées. De la fumée. Des grues.
+
+**MJ** — Des ouvriers de l'équipe du matin vous voient arriver. Ils courent vers vous. L'un d'eux
+crie quelque chose que vous ne comprenez pas.
+
+Puis plus rien.
+
+*(un temps, long)*
+
+---
+
+**MJ** — Un plafond blanc, avec une fissure. Une odeur de phénol. Un lit en fer, une couverture grise
+qui gratte. D'autres lits. Quelqu'un tousse plus loin.
+
+Le dispensaire.
+
+**VORONIN** — *(il cherche sa montre)* *« Quelle heure… »*
+
+**MJ** — Ta montre est arrêtée.
+
+*(un temps)*
+
+**PETRENKO** — *« Il faut le rapport. On a combien de temps ? Quel jour on est ? »*
+
+**MJ** — Au mur, au-dessus de la porte, un calendrier. De ceux dont on arrache une feuille par jour.
+
+Sur la feuille : **13 mai**.
+
+*(le MJ se tait.)*
+
+**KRASNOV·** — *(lentement)* *« On est descendus le huit… »*
+
+*(le MJ ne confirme pas. Fin de l'acte 3.)*
+
+---
+
+### Épilogue — le dispensaire, le 13 mai
+
+*(L'épilogue n'a pas d'aide : il est mené depuis la préparation, `105`, `50` et `25`.)*
+
+**MJ** — *(après le silence du calendrier)* La feuille ne bouge pas. Quelqu'un tousse, plus loin.
+Une infirmière passe entre les lits avec un seau et ne vous regarde pas.
+
+**PETRENKO** — *« Le huit. Neuf, dix, onze, douze, treize. »* *(un temps)* *« Cinq jours. »*
+
+**GUSEV·** — *« Le train du dix est parti. »*
+
+**VORONIN** — *(il se redresse sur un coude, grimace)* *« Le rapport est attendu le dix-sept. Sept
+jours de train. »*
+
+*(personne ne fait le calcul à voix haute.)*
+
+**MJ** — Par la fenêtre, une lumière d'après-midi, jaune de poussière. Vos vêtements ne sont pas là.
+On vous a mis des chemises de toile grise. Sur la chaise au pied de chaque lit, vos bottes, encore
+mouillées.
+
+Dans le couloir, un homme passe vite, une fiche à la main. Mal rasé, une blouse tachée aux manches.
+Vous le reconnaissez : Nesteroff.
+
+**GUSEV·** — *(il se lève, pieds nus, et le suit dans le couloir)* *« Docteur. »*
+
+**NESTEROFF** — *(sans s'arrêter, en écrivant)* *« Vous tenez debout, c'est déjà ça. Recouchez-vous. »*
+
+**GUSEV·** — *« Quand est-ce qu'on nous a amenés ? »*
+
+**NESTEROFF** — *« Ce matin, à six heures. Des ouvriers de la relève. Six, trempés, dont un qui ne
+voulait lâcher la ceinture de personne. »* *(il s'arrête devant une cuvette et se lave les mains)*
+*« Vous avez dormi huit heures. Ce n'est pas assez. »*
+
+**GUSEV·** — *« On nous cherchait ? »*
+
+**NESTEROFF** — *« La milice a fait une battue deux jours à la mine. Puis plus. »* *(il s'essuie les
+mains)* *« Le camarade Pavlenko veut être prévenu quand vous ouvrirez les yeux. On l'a fait
+prévenir. »*
+
+**MJ** — Il repart. Tu le suis jusqu'à la salle des femmes. Il s'arrête à la porte.
+
+Dans un lit près de la fenêtre, Aksinia, assise, les genoux sous le menton. Elle regarde la porte.
+Sur une chaise à côté, Kassym, endormi, la tête contre le montant du lit. Il lui tient encore le
+poignet.
+
+**NESTEROFF** — *(à voix basse)* *« Elle ne m'a pas dit son nom. Le garçon, si. Volkova. »* *(un
+temps)* *« Elle est sur la liste du trois mai. Celle des hommes restés derrière l'éboulement. »*
+
+**MJ** — Il te regarde, pour la première fois.
+
+**NESTEROFF** — *« Je dois la déclarer. Une morte qui revient, ça s'écrit quelque part. Comment, ça
+ne me regarde pas. »* *(il remet sa fiche sous le bras)* *« Ce sera votre affaire. »*
+
+**MJ** — Il s'en va. Aksinia n'a pas quitté la porte des yeux.
+
+---
+
+**MJ** — Gusev· revient dans la salle des hommes. Petrenko est assis au bord du lit. Krasnov· se
+touche la nuque : un pansement, sec. Il ne se rappelle pas qui l'a posé.
+
+**GUSEV·** — *(il s'assoit)* *« Pavlenko est prévenu. Il y a eu une battue. Et Aksinia est sur la
+liste des morts. Nesteroff doit la déclarer. »*
+
+**KRASNOV·** — *« Le prochain train ? »*
+
+**MJ** — Personne ici ne le sait. L'infirmière au seau repasse.
+
+**VORONIN** — *« Camarade. Le train de Moscou ? »*
+
+**L'INFIRMIÈRE** — *« Ce soir. Neuf heures. »* *(elle s'en va)*
+
+**MJ** — Il est un peu plus de deux heures.
+
+*(une halte : le groupe débat.)*
+
+**PETRENKO** — *« Mes pages sont sous mon matelas, au baraquement. Si on part ce soir, on passe les
+prendre. »*
+
+**GUSEV·** — *« Et Larissa Kazakova est toujours dans la cellule de Pavlenko. Si on part sans rien
+signer, c'est lui qui écrit ce qu'elle a fait. »*
+
+**VORONIN** — *« Si on reste un jour, on arrive le vingt et un. Si on part ce soir, le vingt. Trois
+jours de retard ou quatre. »*
+
+**KRASNOV·** — *« Et ce qu'on a vu en bas, il faut l'écrire où ? »*
+
+**MJ** — Personne ne répond tout de suite. Dans le couloir, une voix d'homme demande quelque chose à
+l'infirmière. Des bottes. Elles s'approchent.
+
+**PETRENKO** — *« On part ce soir. On écrit dans le train. Sept jours, c'est assez pour écrire. »*
+
+**VORONIN** — *« Ce soir. »*
+
+**MJ** — Les bottes s'arrêtent à la porte de la salle.
+
+*(Embranchement : rester un jour de plus, pour Yelena, Larissa et Igor, coûte un jour de retard en
+plus et donne de la matière. La maquette joue le départ ce soir.)*
+
+---
+
+### Épilogue — Igor, au dispensaire
+
+**MJ** — Deux heures et quart. Igor Pavlenko est dans l'encadrement de la porte, casquette à la
+main. Derrière lui, un agent reste dans le couloir. Igor entre seul et referme la porte derrière
+lui.
+
+**IGOR** — *« Camarades. »* *(il fait deux pas, s'arrête au pied du lit de Voronin)* *« Vous êtes
+vivants. »*
+
+**MJ** — Il a l'air surpris. Puis il se reprend.
+
+**IGOR** — *« On vous a cherchés. Deux jours à la mine, avec mes hommes et ceux de Tarasov. Le
+troisième jour, l'ingénieur a dit que la galerie n'était plus sûre. J'ai arrêté. »* *(un temps)*
+*« J'ai dû prévenir Moscou. Le dix. C'était mon devoir. »*
+
+**VORONIN** — *« Prévenir de quoi ? »*
+
+**IGOR** — *« Que la commission était portée disparue lors d'un effondrement. Recherches en cours. »*
+*(très vite)* *« Je n'ai rien écrit d'autre. Rien sur votre travail. Je ne savais pas ce que vous
+faisiez en bas. »*
+
+**MJ** — Personne ne lui avait demandé ce qu'il avait écrit d'autre.
+
+**GUSEV·** — *« Vous avez bien fait. »*
+
+**IGOR** — *(soulagé, trop)* *« N'est-ce pas ? »*
+
+*(une halte : les PJ se regardent.)*
+
+**PETRENKO** — *« Camarade Pavlenko. Ce télégramme, vous en avez la copie ? »*
+
+**IGOR** — *« Au bureau. Bien sûr. »*
+
+**PETRENKO** — *« Il nous la faut. Et un procès-verbal de la battue : les dates, les hommes, l'avis de
+l'ingénieur. Signé de vous. »*
+
+**MJ** — Igor regarde Petrenko.
+
+**IGOR** — *« Avec le cachet de la section. »* *(il hoche la tête)* *« Ce soir ? »*
+
+**VORONIN** — *« Avant neuf heures. Nous prenons le train de Moscou. »*
+
+**IGOR** — *« Ce soir. »* *(un temps)* *« Déjà. »*
+
+**MJ** — Il tourne sa casquette entre ses doigts.
+
+**GUSEV·** — *« Et Larissa Kazakova ? »*
+
+**IGOR** — *« Toujours chez nous. Elle a signé ses aveux le neuf. J'ai instruit moi-même. Sabotage de
+voie, avec préméditation. »* *(il devance)* *« Dans les règles. Tout. »*
+
+**GUSEV·** — *« La copie aussi. »*
+
+**IGOR** — *« La copie aussi. »*
+
+**MJ** — Il se tourne vers la porte, la main sur la poignée. Il ne l'ouvre pas.
+
+**IGOR** — *(du ton le plus léger qu'il sait faire)* *« Votre rapport… il dira que nous vous avons
+cherchés ? Que la section a fait ce qu'il fallait ? »* *(et, sans attendre)* *« Votre chambre est
+sous scellés, c'était la procédure. Je les fais lever tout de suite. Vous trouverez vos affaires
+comme vous les avez laissées. Inventoriées. »*
+
+**PETRENKO** — *(à mi-voix)* *« Inventoriées. »*
+
+**MJ** — Igor sort. Dans le couloir, il dit quelque chose à l'agent, plus bas que nécessaire. Les
+bottes s'éloignent.
+
+*(Embranchement : un PJ pouvait répondre à sa question. La maquette la laisse sans réponse : Gusev· a
+déjà dit « vous avez bien fait », et Igor repart sans savoir ce qui sera écrit.)*
+
+**KRASNOV·** — *« Il a peur. »*
+
+**GUSEV·** — *« Il a toujours eu peur. Maintenant il signe. »*
+
+---
+
+### Épilogue — le baraquement, la salle des femmes, le réfectoire, la gare
+
+**MJ** — Cinq heures. On vous a rendu vos vêtements, lavés, raides, qui sentent encore la vase. Vous
+traversez la ville à pied jusqu'au baraquement.
+
+Devant votre porte, une bande de papier collée en travers, avec un cachet violet. Elle est déchirée
+en deux, proprement. Sur la table, une feuille tapée à la machine : *Inventaire des effets
+personnels de la commission.* Quatre sacs, quatre colonnes.
+
+**PETRENKO** — *(il lit à mi-voix)* *« Rasoir. Deux chemises. Une gamelle. Un imprimé de rapport,
+vierge, forme douze-S. »*
+
+**MJ** — Le formulaire est sur la table, posé sur le sac de Voronin. On l'a sorti, regardé, remis.
+
+**PETRENKO** — *(il soulève son matelas)*
+
+**MJ** — Les deux feuilles pliées en quatre sont là, dans la paille, comme il les a laissées.
+
+**PETRENKO** — *« Ils ont compté nos chemises. Ils n'ont pas soulevé un matelas. »*
+
+**VORONIN** — *(il prend le formulaire et le tend à Petrenko)* *« C'est ton métier. »*
+
+**MJ** — Petrenko le prend sans rien dire.
+
+---
+
+**MJ** — Six heures. Avant le réfectoire, Voronin repasse par le dispensaire.
+
+*(Embranchement : partir sans revoir Kassym, ou passer. La maquette fait passer Voronin, seul.)*
+
+**MJ** — Dans la salle des femmes, Kassym est réveillé, assis au bord du lit d'Aksinia. Il se lève
+quand il te voit, et il attend.
+
+**VORONIN** — *« Nous partons ce soir. Pour Moscou. »*
+
+**KASSYM** — *« Oui, camarade capitaine. »*
+
+**MJ** — Il ne demande rien d'autre.
+
+**VORONIN** — *« Ta sœur ? »*
+
+**KASSYM** — *« Le docteur dit qu'elle peut marcher. Demain, on rentre à la yourte. »*
+
+**MJ** — Aksinia te regarde. Elle n'a pas bougé depuis cet après-midi.
+
+**AKSINIA** — *« Vous allez écrire sur nous. »*
+
+**VORONIN** — *(un temps)* *« Oui. »*
+
+**MJ** — Elle hoche la tête, une fois, et elle regarde de nouveau la porte.
+
+*(Voronin ressort. Personne n'a parlé de ce que deviendra Kassym.)*
+
+---
+
+**MJ** — Six heures et demie. Le réfectoire collectif, la queue, la vapeur de la soupe. Au guichet,
+la même femme que les autres jours. Vous tendez vos cartes de repas.
+
+Elle prend celle de Gusev·, la regarde, la retourne, et la repousse du doigt sur le comptoir.
+
+**GUSEV·** — *(il reprend la carte et la lit)* *« Valable du trois au dix mai. »*
+
+**MJ** — La femme lève le menton vers le mur derrière elle, sans un mot. À côté du passe-plat, une
+affiche écrite à la main : *Repas pour les personnes de passage*, et un prix en dessous.
+
+**KRASNOV·** — *(il sort des roubles)* *« Quatre. »*
+
+**MJ** — Elle compte les billets et pose quatre bols sur le comptoir.
+
+**LA FEMME DU GUICHET** — *« Suivant. »*
+
+---
+
+**MJ** — Huit heures et demie. La gare. Le train de Moscou est à quai, la locomotive souffle. Vous
+avez vos sacs ; Petrenko a le formulaire contre sa poitrine, sous la veste.
+
+À neuf heures moins le quart, un agent arrive en courant le long du quai, une enveloppe kraft à la
+main. C'est celui du wagon, celui du sept.
+
+**L'AGENT** — *« De la part du camarade Pavlenko. »*
+
+**MJ** — Dans l'enveloppe, trois papiers, au cachet violet de la section : la copie du télégramme du
+10 ; un procès-verbal de battue, deux pages, signé Pavlenko ; la copie des aveux de Larissa
+Kazakova, sept lignes, et son nom.
+
+**L'AGENT** — *(il hésite, puis plus bas)* *« Le camarade Pavlenko demande… si vous avez besoin
+d'autre chose. »*
+
+**GUSEV·** — *« Non. »*
+
+**MJ** — Le chef de gare siffle. Vous montez. Le train s'ébranle. Par la fenêtre, les cheminées, la
+fumée rouge des hauts-fourneaux dans la nuit, puis plus rien.
+
+Sept jours.
+
+---
+
+### Épilogue — le train, la veille de Moscou : le rapport, rubriques I et II
+
+**MJ** — Six jours de train. Les plaines, les gares, le thé de la samovariste. Le soir du 19 mai,
+le dernier avant Moscou, vous êtes tous les quatre dans le compartiment. Petrenko a posé le
+formulaire sur la tablette, le stylo à côté.
+
+En haut de la page, la ligne tapée à la machine, celle que personne n'a relue depuis le 26 avril.
+
+**PETRENKO** — *(il lit)* *« I. Objet de la mission. Enquêter sur des incidents récents
+susceptibles d'être liés à des actes de sabotage. »*
+
+**MJ** — *(à Petrenko, à part, une main sur l'épaule du joueur)* — Tu as rempli des centaines de
+ces formulaires. Tu sais ce qui s'écrit dans un rapport de mission, et ce qui ne s'y écrit jamais.
+Ce que vous avez vu sous la mine, personne à Moscou ne le croira, et celui qui l'aura signé ne sera
+plus cru sur rien.
+
+**PETRENKO** — *« Rubrique deux. Les faits examinés, et une conclusion pour chacun. Une ligne. On
+commence par le noyé. »*
+
+**KRASNOV·** — *« Le noyé, c'est la même chose que la machine et que le robinet. On l'a vue. »*
+
+**PETRENKO** — *(il ne bouge pas le stylo)* *« Je ne peux pas écrire ça. »*
+
+**VORONIN** — *« Alors qu'est-ce qu'on écrit ? »*
+
+**PETRENKO** — *« Noyade accidentelle. Le dossier est classé depuis le 1er mai. On est d'accord avec
+le tampon. »*
+
+**MJ** — Il écrit.
+
+**PETRENKO** — *« La machine. »*
+
+**KRASNOV·** — *« Rupture de conduite. Ça, je peux le signer : c'est vrai. »*
+
+**GUSEV·** — *(qui n'avait rien dit)* *« Et l'eau du secteur 4 ? »*
+
+**KRASNOV·** — *« Conduite contaminée. Robinet déposé le 4 mai. »*
+
+**MJ** — Petrenko écrit les deux lignes. Puis il relève les yeux vers la ligne tapée à la machine,
+tout en haut.
+
+**PETRENKO** — *« Trois accidents. Moscou nous a envoyés pour des sabotages. Si on écrit des
+accidents partout, on écrit que Moscou s'est trompé. »*
+
+*(Embranchement : la table voit le piège des incidents sans rapport, ou non. La maquette le fait voir
+par Petrenko, qui lit le rappel de saisine. Le MJ ne le relève jamais.)*
+
+**VORONIN** — *« Nous en avons un, de sabotage. Avec des aveux. »*
+
+**PETRENKO** — *(il sort l'enveloppe d'Igor et pose la copie sur la tablette)* *« Les sabotages de
+voie. Larissa Kazakova. Aveux signés le 9 mai. »*
+
+**KRASNOV·** — *« Elle n'a blessé personne. »*
+
+**GUSEV·** — *« Ses aveux sont signés depuis dix jours. Si on ne l'écrit pas, Pavlenko l'a déjà
+écrit. »*
+
+**MJ** — Krasnov· ne répond pas. Petrenko écrit le nom.
+
+**PETRENKO** — *« Ça fait quatre dossiers. Les entrepôts, on les ajoute ? »*
+
+**GUSEV·** — *« Oui. Nikiforov a parlé le premier. C'est un témoin. »*
+
+**PETRENKO** — *« Détournements de matériel aux entrepôts, par convois. Témoin : Nikiforov. Mis en
+cause : Zykov, Cheskov, et… »*
+
+**VORONIN** — *« Celui du café, à la gare. »*
+
+**PETRENKO** — *« Je n'ai pas de nom. »*
+
+**MJ** — Il laisse un blanc au bout de la ligne.
+
+**LE JOUEUR DE KASSYM** — *(à la table)* — Et la mine ? Vous allez écrire quoi sur les hommes qui
+sont restés en bas ?
+
+**MJ** — *(rien)*
+
+---
+
+### Épilogue — le train, la veille de Moscou : le rapport, rubriques IV à VI
+
+**VORONIN** — *(au joueur de Kassym, puis à la table)* *« Les hommes restés en bas sont sur la liste
+du 3 mai. Morts dans l'effondrement. On n'y touche pas. »*
+
+**GUSEV·** — *« Ce serait le plus simple. Des ouvriers qui sabotent leur propre puits, et qui en
+meurent. Personne ne viendra les défendre. »*
+
+**MJ** — Un temps. Le train passe un aiguillage, et les verres tintent sur la tablette.
+
+**VORONIN** — *« Il en reste deux vivants. Un garçon qui nous a guidés sept jours, et sa sœur. Tu
+veux qu'on écrive qu'ils sont les enfants d'une famille de saboteurs ? »*
+
+**GUSEV·** — *« Je dis que c'est le plus simple. Je n'ai pas dit qu'on le ferait. »*
+
+*(Embranchement : désigner les ouvriers morts, la solution la plus sûre et la plus cruelle. La
+maquette la fait proposer par Gusev·, et refuser par Voronin.)*
+
+**PETRENKO** — *« Rubrique quatre. Personnes concernées. »* *(il écrit en dictant)* *« Kazakova,
+Larissa, auteur. Nikiforov, Anton, témoin. Zykov, Kirill, et Cheskov, Viktor, mis en cause. Gordeeva,
+Margarita, procès-verbal de saisie. »*
+
+**GUSEV·** — *« Nikiforov, témoin. C'est ce que je lui ai promis. »*
+
+**PETRENKO** — *« Et Aksinia Volkova ? »*
+
+**KRASNOV·** — *« Elle est sur la liste des morts, et elle est au dispensaire. Nesteroff l'a déclarée.
+Si on ne l'écrit pas, quelqu'un d'autre le fera. »*
+
+**PETRENKO** — *(il écrit)* *« Volkova, Aksinia, ouvrière, portée morte le 3 mai, retrouvée vivante
+par la commission. Korolyoff, Akim, même chose. »*
+
+**MJ** — Il souffle sur l'encre.
+
+**PETRENKO** — *« Cinq. Mesures prises. »*
+
+**KRASNOV·** — *« Le robinet déposé. Les caisses saisies. Et on propose de fermer les galeries
+effondrées. »*
+
+**VORONIN** — *« Fermer quoi ? »*
+
+**KRASNOV·** — *« Le puits. Une grille, un panneau. Personne ne redescend. »*
+
+**MJ** — Petrenko écrit. Puis il tourne la feuille. Au verso, la rubrique six, en deux cases :
+*Concours et obstacles rencontrés auprès des services locaux.* *Incidents survenus en cours de
+mission.*
+
+**PETRENKO** — *(il relit la première case à voix haute, puis)* *« Ça, c'est Pavlenko. »*
+
+**MJ** — Personne ne parle.
+
+**GUSEV·** — *« Le dossier des entrepôts amputé aux archives. Belousoff muté aux mines. On a de
+quoi. »*
+
+**PETRENKO** — *« Et il a signé notre procès-verbal. Si on le charge, sa signature ne vaut plus rien.
+Et nos cinq jours non plus. »*
+
+**VORONIN** — *« Alors on écrit ce qu'on a vu, et on ne conclut pas. »*
+
+**PETRENKO** — *(il écrit)* *« Concours : battue de deux jours, procès-verbal joint. Obstacles :
+pièces manquantes au dossier 1932-03 ; l'enquêteur chargé du dossier muté aux mines. »*
+
+**GUSEV·** — *« Moscou conclura. »*
+
+**PETRENKO** — *« Incidents. »* *(un temps)* *« Visite du puits effondré dans le cadre de l'enquête.
+Nouvel effondrement, le 8 mai. Commission bloquée sous terre jusqu'au 13. Blessures légères. »*
+
+**MJ** — Il pose le stylo. Il reste la rubrique sept, les pièces jointes, et la huit : les
+signatures.
+
+---
+
+### Épilogue — les pièces jointes, Moscou, l'aparté de Gusev·
+
+**PETRENKO** — *« Sept. Pièces jointes. »*
+
+**MJ** — Il pose sur la tablette, l'un après l'autre : le procès-verbal de saisie des caisses, signé
+de Gordeeva sous son nom ; l'enveloppe d'Igor, le télégramme, le procès-verbal de battue, les aveux
+de Larissa ; et ses deux feuilles pliées en quatre, celles du matelas : la nuit du convoi, la saisie,
+les noms.
+
+**VORONIN** — *« Celles-là aussi ? »*
+
+**PETRENKO** — *« Elles sont datées du 8 au matin. Elles disent qu'on avait fini avant de
+descendre. »*
+
+**MJ** — Il les numérote, de un à cinq, et les reporte sur la rubrique. Puis il retourne le
+formulaire et le pousse au milieu de la tablette.
+
+**PETRENKO** — *« Huit. »*
+
+**MJ** — Quatre signatures. Celle de Petrenko en dernier, sous les trois autres, et la date : *le 19
+mai 1932*.
+
+---
+
+**MJ** — Le 20 mai, au matin. Moscou. La gare, la foule, les porteurs. Un homme en manteau gris vous
+attend au bout du quai. Il ne se présente pas.
+
+Une voiture, puis un bureau au troisième étage. Un homme derrière une table nue prend le formulaire
+des mains de Voronin. Il lit la date en haut, puis la date en bas.
+
+**L'HOMME DU BUREAU** — *« Le 20. »*
+
+**MJ** — C'est tout ce qu'il dit sur le sujet. Il range le rapport dans une chemise et la ferme.
+
+**L'HOMME DU BUREAU** — *« Des chambres vous attendent. On vous fera appeler. »*
+
+---
+
+**MJ** — Un hôtel, près du centre. Quatre chambres sur le même couloir. Dans le hall, deux hommes
+lisent le même journal depuis une heure. Au bout du couloir, une chaise, et un homme assis dessus.
+
+*(Le MJ se lève et sort de la pièce avec le joueur de Gusev·. Les trois autres et le joueur de
+Kassym restent seuls.)*
+
+**MJ** — *(à Gusev·, seul)* — On frappe à ta porte, le premier soir. On te remet une feuille à
+en-tête, réglée, le mot *Rapport* en haut, trois champs pour ton nom, ton grade et ton service, et
+douze lignes vides. Tu sais ce qui s'écrit dans un rapport, toi aussi, et ce qui discrédite celui
+qui le signe.
+
+Le rapport que vous avez signé hier, il rend compte des faits ?
+
+**GUSEV·** — *« Il dit ce qu'on peut prouver. »*
+
+**MJ** — Qu'est-ce que la direction doit savoir, et qui n'y est pas ?
+
+**GUSEV·** — *(il écrit, longtemps, puis lit à voix basse)* *« Le rapport collectif est exact sur
+les faits établis. Le chef de section Pavlenko : négligent, craintif. Rien qui fasse penser à une
+trahison. »*
+
+**MJ** — Il plie la feuille et la rend à l'homme du couloir.
+
+*(Embranchement : soutenir leur version, révéler le surnaturel, ou dire qu'ils ont menti. La maquette
+le fait soutenir la même version, et ajouter une ligne sur Igor.)*
+
+*(Le MJ et le joueur de Gusev· reviennent. Personne ne demande ce qui s'est dit.)*
+
+---
+
+### Épilogue — l'attente, la lettre de Voronin, le verdict
+
+**MJ** — Trois jours à l'hôtel. On vous monte les repas. Dans le hall, les deux hommes ont changé de
+journal. Personne ne vous interdit de sortir, et personne ne sort.
+
+Le deuxième jour, Voronin descend à la réception et demande du papier à lettres.
+
+*(Embranchement : l'enfant. Personne ne le provoque. La maquette fait écrire Voronin, parce que le
+joueur y a pensé au dispensaire.)*
+
+**VORONIN** — *(il écrit, puis relit à voix haute pour Krasnov·)* *« Au commandant du régiment de la
+garnison de Tcheliabinsk. Je recommande à votre attention Kassym Volkoff, seize ans, de Magnitogorsk,
+qui a servi de guide à la commission pendant sept jours sans faillir. »*
+
+**KRASNOV·** — *« Et sa sœur ? »*
+
+**VORONIN** — *« Je n'ai personne pour elle. »*
+
+**KRASNOV·** — *(un temps)* *« Moi, j'ai un cousin à Leningrad, à l'usine textile. Ils prennent des
+ouvrières. »*
+
+**MJ** — Il prend une deuxième feuille.
+
+---
+
+**MJ** — Le 23 mai, à neuf heures, on frappe aux quatre portes en même temps. Le même bureau, au
+troisième étage, le même homme. Sur la table, la chemise est ouverte : votre formulaire, et à côté
+une feuille réglée, pliée.
+
+Il ne vous fait pas asseoir.
+
+**L'HOMME DU BUREAU** — *« Les sabotages de voie sont établis. Les détournements aux entrepôts aussi.
+Les mis en cause ont été arrêtés hier. »* *(un temps)* *« Le chef de section Pavlenko est relevé de
+ses fonctions. »*
+
+**MJ** — Il ne dit pas pourquoi. Il tourne une page.
+
+**L'HOMME DU BUREAU** — *« Votre retard est expliqué par la section locale. La commission a rempli sa
+mission. »*
+
+**MJ** — Il se tourne vers Petrenko.
+
+**L'HOMME DU BUREAU** — *« Camarade Petrenko. Votre rapport est le plus propre que j'aie lu ce mois-ci.
+Le service aurait l'usage d'un homme qui sait ce qu'on écrit. Réfléchissez-y. »*
+
+**PETRENKO** — *« Oui, camarade. »*
+
+**MJ** — Il referme la chemise. Vous êtes libres.
+
+Dans l'escalier, Gusev· descend le dernier.
+
+*(À la table : le formulaire rempli au milieu, et à côté la feuille de Gusev·, pliée, que personne
+d'autre n'a lue.)*
+
+---
+
+*— fin de la branche B2 : le 23 mai, à Moscou ; la commission est félicitée, Pavlenko relevé, Petrenko sollicité par le service ; Voronin écrit pour Kassym, Krasnov· pour Aksinia —*

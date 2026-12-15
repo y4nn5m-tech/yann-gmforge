@@ -491,7 +491,8 @@ retrouver et à voir ce que les créneaux ont réellement coûté.
 | **Jour 3 — 5 mai** | **le dispensaire** (2e passage, récolte) : l'autopsie, les douze, l'autopsie de Zina, **le corps du pêcheur** · puis **le bloc 27** : les ingénieurs, Maxim | **le site de la machine** : les grilles, le sifflement, **les éclaboussures sur les poutres** · fin de journée chez Faddei | **la nuit de veille** : Larissa prise au hangar, conduite au poste |
 | **Jour 4 — 6 mai** | deux heures de repos · **les archives** : le registre d'entrée, le dossier amputé · **Pavlenko**, puis **Yelena dans la cour** | **les mines** : le camion de la relève, la guérite, **Oleg Belousoff** et la page qui n'existe plus, la descente | le soir du 6 · **la nuit du convoi** : le quai ouest, le déchargement, Nikiforov écarte les caisses, **la charrette de Cheskov jusqu'au réduit**, retour à trois heures et demie |
 | **Jour 5 — 7 mai** | **les entrepôts** : Gordeeva et son carnet (cinquième ligne), les affectations · **Zykov et Nikiforov séparés**, la contradiction · **Nikiforov avoue** : « celui du café, à la gare » | **deux branches** : **A**, la gare (Orloff, paliers 1 et 2, Cheskov lâché) · **B**, Pavlenko (réticent, « demain ») · **B2**, l'agent réquisitionné et **le réduit saisi plein** | A : Zykov prévient Orloff · B : le réduit est vidé dans la nuit · B2 : **la galerie rouverte**, la matière sur le pantalon d'un sauveteur, **Kassym demande** |
-| **Jour 6 — 8 mai** | B : le wagon vide, balayé, avec un vieux cadenas · B2 : **la bascule** — le calendrier dit en clair, le magasin du puits, les charges signées, Tarasov, **le front crevé** · **l'acte 2** : la galerie des traces, **le campement**, la fourche, **branche A** : l'errance, **la corde**, Baris, puis Andreï et l'éboulement, **le survivant** : Akim, Vassilisa remontée la première, **le retour au campement** : Akim veut un médecin, **l'escorte** : Gusev· le remonte au front et revient, les autres attendent avec Kassym, la montre s'arrête · **branche B** : **la peinture**, Krasnov· l'étudie et la recopie, **la corniche** : Anatoli, la frontale de Voronin morte, Krasnov· encordé tombe et voit Sacha, **la porte** : la stèle tombée, la copie comparée, « ils ont fermé », **le conduit** : les culs-de-sac, la flamme écrasée et le morceau de veste, Krasnov· encordé tombe et pend, *Érudit* : « ni l'eau ni nous » · **la strate 2** : la lampe hissée, le changement de bougie, **les tubes, l'ouïe** : la surdité jouée à la table, la montre saute de plusieurs heures, **le bassin** : les bottes au rebord, les jambes dans l'eau, Aksinia se nomme, la courte échelle, « depuis ce matin », **l'écho** : « Regardez la flamme » dans la voix de Petrenko, **le duplicata** : la lampe de Kassym en double, pleine, Voronin la prend et retrouve une lumière, **les tubes, la vue** : l'éboulis, la frontale de Petrenko morte, le tuyau par segments au-dessus d'eux, **la halte** : Aksinia apprend son père et Andreï, demande Dmitri, supplie de remonter ; Kassym part devant, le groupe suit avec une limite (la dernière frontale), **le déphasage** : Voronin deux places trop loin, **les tubes, le toucher** : le corps sans haut, « Anushka ou Dmitri », Kassym nie, le compte de cinq, la manche de Gusev· coupée, **l'attaque** : la gravité circulaire, Aksinia B tombe du plafond, A égorgée, B maîtrisée par Voronin, les deux pitons, la cicatrice, « elle voulait me tuer », « laquelle est la vraie ? », Kassym fait le nœud, **vers la troisième strate** : la veste sur le visage, le débat sur B, le changement de bougie, les deux frontales mortes à l'allumage, la Grande Galerie, le doigt de Gusev· dans la rigole, « Dmitri ! », « on ne perd pas le conduit de vue », **les rotations** : le petit tunnel qui ramène à une galerie identique, Petrenko veut le demi-tour, le tonneau, B récidive et Petrenko la remet au sol, la trotteuse recule (Voronin se tait), le conduit perdu, la tache de Gusev· grandit, **le barillet** : la ligne, Dmitri dans la chambre qui se branche, la bouche noire, « je ne pars pas sans lui », la séparation (Krasnov· part avec Kassym et Dmitri), des heures dans le noir contre cinq minutes, les rigoles comme avant la rotation, **la rencontre** : Aksinia appelle Dmitri, la bête à la limite de la lumière, « ne bougez pas », « un ange », Kassym frappe, tous figés en l'air, Dmitri mort, la main de Gusev· nettoyée, « Kassym », Kassym assis contre elle, ils suivent la bête, **le Nexus** : Aksinia refuse puis avance les yeux fermés, la ruche, le cœur qui bat, « c'est là qu'il voulait aller », Krasnov· vingt mètres sur la veine, les larves, la colonie s'arrête, une seconde de silence, « elles vous ont vus », **fin de l'acte 2** | — | — |
+| **Jour 6 — 8 mai** | B : le wagon vide, balayé, avec un vieux cadenas · B2 : **la bascule** — le calendrier dit en clair, le magasin du puits, les charges signées, Tarasov, **le front crevé** · **l'acte 2** : la galerie des traces, **le campement**, la fourche, **branche A** : l'errance, **la corde**, Baris, puis Andreï et l'éboulement, **le survivant** : Akim, Vassilisa remontée la première, **le retour au campement** : Akim veut un médecin, **l'escorte** : Gusev· le remonte au front et revient, les autres attendent avec Kassym, la montre s'arrête · **branche B** : **la peinture**, Krasnov· l'étudie et la recopie, **la corniche** : Anatoli, la frontale de Voronin morte, Krasnov· encordé tombe et voit Sacha, **la porte** : la stèle tombée, la copie comparée, « ils ont fermé », **le conduit** : les culs-de-sac, la flamme écrasée et le morceau de veste, Krasnov· encordé tombe et pend, *Érudit* : « ni l'eau ni nous » · **la strate 2** : la lampe hissée, le changement de bougie, **les tubes, l'ouïe** : la surdité jouée à la table, la montre saute de plusieurs heures, **le bassin** : les bottes au rebord, les jambes dans l'eau, Aksinia se nomme, la courte échelle, « depuis ce matin », **l'écho** : « Regardez la flamme » dans la voix de Petrenko, **le duplicata** : la lampe de Kassym en double, pleine, Voronin la prend et retrouve une lumière, **les tubes, la vue** : l'éboulis, la frontale de Petrenko morte, le tuyau par segments au-dessus d'eux, **la halte** : Aksinia apprend son père et Andreï, demande Dmitri, supplie de remonter ; Kassym part devant, le groupe suit avec une limite (la dernière frontale), **le déphasage** : Voronin deux places trop loin, **les tubes, le toucher** : le corps sans haut, « Anushka ou Dmitri », Kassym nie, le compte de cinq, la manche de Gusev· coupée, **l'attaque** : la gravité circulaire, Aksinia B tombe du plafond, A égorgée, B maîtrisée par Voronin, les deux pitons, la cicatrice, « elle voulait me tuer », « laquelle est la vraie ? », Kassym fait le nœud, **vers la troisième strate** : la veste sur le visage, le débat sur B, le changement de bougie, les deux frontales mortes à l'allumage, la Grande Galerie, le doigt de Gusev· dans la rigole, « Dmitri ! », « on ne perd pas le conduit de vue », **les rotations** : le petit tunnel qui ramène à une galerie identique, Petrenko veut le demi-tour, le tonneau, B récidive et Petrenko la remet au sol, la trotteuse recule (Voronin se tait), le conduit perdu, la tache de Gusev· grandit, **le barillet** : la ligne, Dmitri dans la chambre qui se branche, la bouche noire, « je ne pars pas sans lui », la séparation (Krasnov· part avec Kassym et Dmitri), des heures dans le noir contre cinq minutes, les rigoles comme avant la rotation, **la rencontre** : Aksinia appelle Dmitri, la bête à la limite de la lumière, « ne bougez pas », « un ange », Kassym frappe, tous figés en l'air, Dmitri mort, la main de Gusev· nettoyée, « Kassym », Kassym assis contre elle, ils suivent la bête, **le Nexus** : Aksinia refuse puis avance les yeux fermés, la ruche, le cœur qui bat, « c'est là qu'il voulait aller », Krasnov· vingt mètres sur la veine, les larves, la colonie s'arrête, une seconde de silence, « elles vous ont vus », **fin de l'acte 2** · **l'acte 3, la Grande Galerie en alerte** : Krasnov· revient de la veine, Kassym coupe la corde, la toile, la halte devant Dmitri et le débat coûtent chacun un palier, la bulle, le second Nexus, « pas par là ! », le seul tunnel derrière la toile, Petrenko tiré en arrière au palier 1, tous tachés, **le dédale** : la horde se divise, la salle ronde et la bête, Aksinia abaisse le couteau de Kassym, Petrenko et Krasnov· traversés, le labyrinthe à plat ventre, Gusev· suit la flamme, « on peut s'arrêter ? », **la halte** : Voronin compte, à quarante le fourmillement revient, **la salle d'Escher** : Aksinia ferme les yeux de Kassym, *Cartésien* pour Gusev·, Krasnov· à d4 se gratte la nuque à l'éclat de roche, Voronin le calme au Bagou, Petrenko tiré en arrière, **le gouffre** : le caillou sans bruit, « demi-tour, c'est vers elles », Kassym saute le premier et rattrape Aksinia, Voronin rate et pend au bord, Petrenko le remonte par le ceinturon, les parois redeviennent naturelles, **la secousse** : la charge du chantier, Petrenko coincé sous les blocs (6 PV), trois essais de Force ratés, Kassym et Aksinia sous le bloc, Voronin le soutient, quelque chose passe par le trou du haut, **la première strate** : la frontale de Voronin éteinte, l'errance, le cul-de-sac et les poissons de l'Oural, Voronin plonge, la bougie soufflée, le noir complet, une bête contre chacun sur sa tache, « ne bougez pas », Voronin revient, « l'eau, tout le monde à l'eau », **le passage par l'eau** : les bêtes restent au bord, Voronin passe l'étroit, Gusev· y pousse Petrenko, **la sortie** : « un fleuve », six, Kassym pleure, la ville au lever du jour, les ouvriers, **le réveil** : la montre arrêtée, le calendrier au 13 mai, « on est descendus le huit… », **fin de l'acte 3** | — | — |
+| **Épilogue — 13 mai** | — | B2 : **le dispensaire** : « cinq jours », Gusev· suit Nesteroff dans le couloir, la battue, Pavlenko prévenu, **Aksinia sur la liste du 3 mai**, le train de neuf heures, la halte (les pages sous le matelas, Larissa, trois jours ou quatre), **départ décidé pour ce soir**, des bottes à la porte · **Igor** : la battue, le télégramme du 10, « vous avez bien fait », **Petrenko demande le procès-verbal de la battue**, les aveux de Larissa instruits par Igor, la question sur le rapport sans réponse, les scellés levés · **la soirée** : l'inventaire, les pages sous le matelas, **Voronin donne le formulaire à Petrenko**, Kassym et Aksinia (« Vous allez écrire sur nous »), la carte refusée et l'affiche, l'enveloppe d'Igor à la gare, départ à neuf heures · **le rapport, 19 mai au soir dans le train** : l'aparté de Petrenko, « je ne peux pas écrire ça », trois accidents puis **le piège vu par Petrenko**, Larissa écrite, les entrepôts avec un blanc, le Komsomol et le déserteur absents, la question du joueur de Kassym · **IV à VI** : les ouvriers morts proposés par Gusev·, refusés par Voronin, **Nikiforov témoin**, Aksinia et Akim rescapés, le puits à fermer, **Igor en faits sans conclusion** (le procès-verbal les lie), « nouvel effondrement » · **Moscou, 20 mai** : cinq pièces jointes dont **les pages du 8 mai**, quatre signatures, « Le 20 », l'hôtel surveillé, **l'aparté de Gusev·** : même version, et une ligne sur Igor, « négligent, craintif, rien qui fasse penser à une trahison » · **le verdict, 23 mai** : la lettre de Voronin pour Kassym, le cousin de Krasnov· pour Aksinia, **félicités**, Pavlenko relevé, **Petrenko sollicité par le service**, la feuille de Gusev· pliée à côté du formulaire | — |
 
 > **Le décompte des créneaux n'a pas été tenu, et il faut le savoir avant de s'appuyer là-dessus.**
 > L'après-midi du jour 2 a porté le dispensaire **et** le secteur 4 **et** le laboratoire ; la journée du
@@ -711,6 +712,116 @@ par les formes.
 **Récidives** : un geste imposé à un PJ (le bras de Gusev· au Nexus, « tu le poses contre la paroi »
 à l'escorte) ; un PJ qui décrit le monde (les taches annoncées par Krasnov·) ; « Personne ne
 répond », trois fois — on décrit ce qui est.
+
+---
+
+### Le bilan de l'acte 3 — branche B2
+
+**Le fil.** Le 8 mai, du bord du Nexus au dispensaire, et le réveil au 13 mai. La Grande Galerie en
+alerte, jouée deux fois : Krasnov· revient de la veine, Kassym coupe la corde d'Aksinia, la toile se
+forme, la halte devant le corps de Dmitri, le débat que la bulle coupe, le second Nexus, puis le
+seul tunnel derrière la toile. Le dédale : la horde se divise, Petrenko et Krasnov· traversés par une
+bête, Gusev· sort du labyrinthe en suivant la flamme, la halte d'une minute, la salle d'Escher
+(Krasnov· à d4 se gratte la nuque, Voronin le calme), le gouffre (Voronin pendu au bord, remonté par
+Petrenko), la secousse (Petrenko coincé, dégagé par Kassym et Aksinia). La première strate : la
+frontale meurt, puis la bougie ; les bêtes arrivent dans le noir, chacune sur la tache de son PJ ; ils
+plongent, et ils sont six à sortir dans le fleuve. À la fin : Petrenko 6 PV, Krasnov· 9 PV ; Santé
+mentale Petrenko d6, Gusev· d6 (*Cartésien* dépensé), Krasnov· d4, Voronin d10, Kassym d10 ;
+Aksinia B vivante.
+
+**Le compte** : un seul jet d'horreur, à la salle d'Escher, celui du budget (« le dernier »).
+Vingt-sept jets en tout, dont sept pour aider. L'écart est tombé à 1 quatre fois, dont trois sur
+Petrenko, jamais plus bas. Deux conclusions : **l'image du palier 1 s'use** (« le dernier, tiré en
+arrière », quatre fois) et se varie ; **l'écart oscillait trop mécaniquement** de 1 à 3, parce qu'on
+regagnait un palier à chaque fourche — on n'en regagne plus qu'à une fourche sur deux.
+
+**Descendu en préparation** : `104` (la promesse de l'issue et les cinq façons de mourir, les
+paliers, puis ce que le jeu a fixé dans chaque événement : la rencontre, le labyrinthe, la vision, le
+gouffre, la secousse, le point d'eau, le passage par l'eau, la sortie). Les points à trancher des
+sept scènes, validés sans réponse, sont tenus pour tranchés tels qu'ils ont été joués.
+
+**Resté ouvert**, dans la page de suivi : la montre arrêtée au réveil (un dérèglement de trop, ou la
+montre qu'on n'a pas remontée ?) et « des poissons comme on en pêche dans l'Oural » dans la bouche du
+MJ.
+
+**L'aide** : l'acte 3 n'en a pas. Les « à reporter » des sept scènes sont son cahier des charges,
+avec ceux de l'acte 2 ; les deux aides se feront ensemble, en une passe, plus tard. Ce que celle de
+l'acte 3 aura en propre : la table des paliers et la règle à annoncer, en tête de chaque unité. La
+note ne change pas : la règle des dés qui ne tuent pas se lit au moment de mener, donc dans l'aide.
+
+### Les règles dégagées dans l'acte 3
+
+**Les dés ne tuent pas, les décisions si.** L'auteur promet l'issue au moment où *« leur destin
+semble scellé »*. On meurt en restant, en courant tout droit, en affrontant, en se sacrifiant ; le
+seul jet qui tue est le second échec de suffocation.
+
+**Une menace qui ne coûte rien cesse de faire peur.** Chaque pause, chaque débat coupé, chaque jet
+raté coûte un palier d'écart, dit dans la même réplique par ce que les PJ perçoivent, jamais par un
+chiffre. Faute : la première prise de la Grande Galerie.
+
+**Un jet raté coûte au groupe, pas au joueur** : le groupe attend le plus lent. Un palier par
+événement, sinon quatre jets vident l'écart.
+
+**Le plancher appelle une sortie.** À 1, un essai raté ne coûte plus rien : au troisième, les PNJ s'y
+mettent, et ça passe.
+
+**Le MJ ne nomme pas ce que les PJ ne peuvent pas reconnaître.** Il décrit, un PJ conclut : c'est le
+pendant de la règle de l'acte 2, où un PJ ne décrivait pas le monde avant le MJ. Faute : « le lit de
+l'Oural ».
+
+**Les PNJ portent la fuite**, ce qui confirme l'acte 2 : Aksinia abaisse le couteau, ferme les yeux
+de Kassym, dit « ne bougez pas » ; Kassym saute le premier et soulève le bloc. C'est la réponse à
+« ce qui tient l'acte 3 », avec les paliers.
+
+### Le bilan de l'épilogue — branche B2
+
+**Le fil.** Le 13 mai : le dispensaire, « cinq jours », Aksinia sur la liste des morts ; Igor
+*tenu*, la battue, le télégramme, et le procès-verbal que Petrenko a l'idée de demander ; le soir,
+les scellés, les pages sous le matelas, le formulaire donné à Petrenko, Kassym et Aksinia, la carte
+refusée et l'affiche, l'enveloppe d'Igor sur le quai, le départ. Le 19, dans le train, le rapport :
+trois accidents, le piège vu par Petrenko, Larissa, les entrepôts avec un blanc, les ouvriers morts
+épargnés, Nikiforov témoin, les rescapés, Igor en faits sans conclusion, « nouvel effondrement », les
+pages du 8 mai jointes. Du 20 au 23 à Moscou : « Le 20 », l'hôtel, l'aparté de Gusev· (même version,
+une ligne sur Igor), les lettres pour Kassym et pour Aksinia, le verdict : **félicités**, Pavlenko
+relevé, Petrenko sollicité par le service.
+
+**Le compte** : aucun jet de dés de tout l'épilogue, et c'est voulu. Personne ne meurt, personne
+n'est arrêté. Le seul risque restant est le registre du magasin, que personne n'ouvre.
+
+**Les fautes de conduite** : Piotr Aleksandrovich attribué à `25` au lieu de la source ; le « tarif
+des gens de passage » raconté au lieu d'être montré (corrigé par l'affiche) ; « d'une main qui
+tremble », une interprétation (retirée) ; « Ce n'est pas une question », un commentaire (coupé) ; la
+première version de l'aparté de Petrenko, qui suggérait quoi écrire (réduite au savoir du
+personnage).
+
+**Descendu en préparation** : `50` (les aveux de Larissa instruits par Igor, Aksinia apprise après
+le départ, l'affiche à deux roubles) ; `105` (le procès-verbal « si un joueur y pense », le Directeur
+qu'on ne voit pas, le destinataire sans nom, le moment de la rédaction et le silence du MJ, Igor en
+faits et Moscou qui conclut, les deux questions de l'aparté de Gusev, l'ordre du verdict, ce que
+Moscou ne dit pas, Larissa hors champ, la promesse à Nikiforov).
+
+**Resté ouvert**, dans la page de suivi : la montre arrêtée, les poissons de l'Oural, le Bagou non
+relevé, et la phrase de filet de `50`, « presque une journée ».
+
+**L'aide** : l'épilogue n'en a pas, ni les actes 2 et 3. Les « à reporter » de chaque scène sont son
+cahier des charges, avec deux tableaux à créer : pour la rubrique II, par branche, *dossier / ce
+qu'ils savent / ce que la préparation en dit* ; pour le verdict, par stratégie, *ce qu'ils ont écrit
+/ ce que Moscou en fait*.
+
+### Les règles dégagées dans l'épilogue
+
+**Pendant le rapport, le MJ donne ce que les personnages savent, et ne suggère rien d'autre.** Le
+savoir du métier passe en aparté, à Petrenko puis à Gusev·. Ni dossier rappelé, ni piège signalé, ni
+coupable proposé : ce qui manque au rapport, c'est Moscou qui le verra.
+
+**Le temps volé se rend en objets, pas en phrases** : le calendrier, la carte refusée, l'affiche,
+« Le 20 ». Le MJ montre, puis il se tait.
+
+**Un dilemme né d'une idée des joueurs vaut mieux qu'un dilemme posé par le MJ.** Le procès-verbal de
+la battue couvre leur retard, et c'est lui qui rend Igor impossible à accuser.
+
+**Le verdict se tranche dans un ordre** : qui ils désignent, ce qu'écrit Gusev·, ce qui couvre le
+retard, si un point faible se trouve. Le reste ne pèse pas.
 
 ---
 
@@ -2619,3 +2730,347 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 > un geste imposé à Gusev· pour montrer le temps ; les taches nommées par un PJ avant que le MJ les
 > décrive ; un « rebord » jamais décrit ; trois pas qui suffisaient à voir des larves au loin.
 
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, la Grande Galerie en alerte
+
+> **La règle se dit une fois, hors du jeu** : « Tant que vous ne dites pas le contraire, vous
+> continuez de courir. »
+
+> **Le départ, sans jet** : celui qui est sur la veine revient ; Kassym coupe la corde, Aksinia
+> part la première et ne gêne plus personne.
+
+> **L'écart se montre en paliers, jamais en chiffres** : 4, une forme au bout de la lumière ; 3,
+> elle est dans la lumière ; 2, le fourmillement dans le dos, la flamme couchée vers l'arrière ; 1,
+> le dernier de la file tiré en arrière.
+
+> **Une pause se paie tout de suite** : le palier perdu se décrit dans la même réplique. La halte
+> devant Dmitri, le débat que la bulle coupe : un palier chacun.
+
+> **Le palier 1, c'est « le destin semble scellé »**, l'image de l'auteur. On ne descend plus bas
+> que par un choix mortel. Quitter la Grande Galerie fait regagner un palier.
+
+> **Les dés ne tuent pas, les décisions si** : rester, courir tout droit, affronter, se sacrifier
+> — et la suffocation, le seul jet qui tue. L'auteur promet l'issue.
+
+> **Courir tout droit, en trois temps** : ils fatiguent sans la semer, on le dit ; le second
+> Nexus ; un seul tunnel secondaire, de l'autre côté de la toile.
+
+> **Faute de conduite, rejouée** : la première prise ne faisait rien payer — la halte, le débat,
+> la traversée ne coûtaient rien, et la forme restait à la même distance. Une menace qui ne bouge
+> pas cesse de faire peur. Une règle des deux échecs, où un jet raté tue, a été proposée puis
+> retirée : elle allait contre la source.
+
+> **Aide, à reporter** : la règle à annoncer en tête ; le départ ; les deux changements de la
+> galerie en deux lignes à dire ; la table des paliers en tête de chaque unité de l'acte 3 ; les
+> événements qui coupent un débat ; les trois temps du tout droit.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, le dédale (la rencontre, le labyrinthe)
+
+> **À chaque fourche, la horde se divise** : un palier regagné, dit par le fourmillement qui
+> baisse.
+
+> **La rencontre** : la bête se tourne vers eux, sans visage ; on esquive le long du mur. **Qui
+> rate est traversé** — le froid, une crampe, figé trois secondes, aucun dégât — et la poursuite se
+> rapproche.
+
+> **Un jet raté coûte un palier au groupe**, pas un par joueur : le groupe attend le plus lent.
+
+> **Aksinia connaît la bête** : elle abaisse le couteau de Kassym. La dernière fois qu'il a frappé,
+> Dmitri est mort.
+
+> **Le labyrinthe** : des trous à hauteur de genou, tous pareils. **Qui suit l'air ne se perd
+> pas** : la flamme penche vers la sortie. Une Sauvegarde de Sagesse, pour celui qui guide.
+
+> **La respiration ne se dit pas** : on ne les rattrape que s'ils s'arrêtent dix minutes. Kassym
+> demande une minute ; aux joueurs de décider.
+
+> **Aide, à reporter** : les quatre événements du dédale, chacun avec son jet et ce que coûte
+> l'échec ; les dix minutes, en note à ne pas dire.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, la halte et la salle d'Escher
+
+> **La halte se paie** : Voronin compte, et à quarante le fourmillement revient. On ne dit jamais
+> « dix minutes ».
+
+> **La salle d'Escher en trois temps** : le sol qui devient mur puis plafond ; la sortie en double,
+> à l'envers ; la salle qui bouge.
+
+> **La vision se dit dans le corps** : la peau qui durcit, des yeux tout autour de la tête. Un seul
+> jet de Santé mentale, puis le retour brutal.
+
+> **Qui rate se blesse lui-même** : un éclat de roche sur la nuque, pour chercher les yeux de
+> derrière. **Un Bagou d'un PJ resté sain le calme** : réussi, un palier ; raté, deux.
+
+> **Aksinia ferme les yeux, et ceux de Kassym** : elle sait.
+
+> ***Cartésien* se dit dans la fiction** : la tête compte, rien ne tombe juste, et c'est ce qui
+> sauve.
+
+> **Aide, à reporter** : les trois temps de la salle ; la vision en deux phrases ; le retour et les
+> deux gestes de l'échec ; le Bagou et son coût en paliers ; *Cartésien* gardé pour cette salle.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, le gouffre
+
+> **Le gouffre se montre par le caillou** : on attend le bruit, il ne vient pas.
+
+> **Le demi-tour est le piège de la source**, et un PJ le dit : « Demi-tour, c'est vers elles. »
+
+> **Kassym saute le premier et rattrape sa sœur** — sans jet : seuls les joueurs jettent.
+
+> **Dextérité ou Force, au choix.** Qui rate s'accroche au bord : un palier perdu, et la pente le
+> tire vers le noir. **Un PJ déjà passé le remonte** par une Sauvegarde de Force ; s'il rate, un
+> autre essaie, un palier de plus. Les dés ne tuent pas.
+
+> **La frontale au-dessus du vide** montre la profondeur sans la nommer.
+
+> **Les parois redeviennent naturelles** : la surface approche, la secousse peut venir.
+
+> **Aide, à reporter** : le caillou ; le demi-tour et ses deux larves ; le jet au choix ; l'échec
+> accroché au bord ; l'aide par la Force.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, la secousse
+
+> **La secousse s'annonce par les pieds** : un coup sourd, la poussière, les cailloux, le plafond.
+> Un militaire peut nommer la charge.
+
+> **Esquive en Dextérité.** Qui rate est coincé, 1d4 PV, sans fracture : le groupe est déjà en
+> mauvais état, « pas la peine de tirer sur une ambulance ».
+
+> **Dégager en Force.** Chaque essai raté le fait glisser vers l'arrière. **Au troisième essai raté,
+> l'écart déjà à 1, les PNJ s'y mettent, et ça passe** : sans ça, le plancher de l'écart ferait
+> jeter à l'infini. Les dés ne tuent pas.
+
+> **L'effondrement ne bouche pas le conduit** : un passage en haut des pierres, et ce qui y passe,
+> que personne ne regarde.
+
+> **Kassym pose sa lampe pour aider** : la lumière du milieu reste par terre pendant le dégagement.
+
+> **Aide, à reporter** : l'annonce par les pieds ; l'esquive et ses dégâts ; le dégagement en
+> Force ; la règle des trois essais ; « ne bouche pas le conduit », à montrer.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, la première strate (la lumière, le point d'eau)
+
+> **La strate se dit sans un jet**, voix plus basse : la faim, la soif, le dos, le col qui colle.
+
+> **La lumière meurt sur la table**, dans l'ordre : la frontale éteinte en vrai, puis la bougie
+> soufflée en vrai — pendant que le plus vaillant plonge. Puis le silence : le MJ ne dit rien tant
+> que le noir n'a pas duré.
+
+> **L'errance, c'est la répétition** : « une autre, une autre encore ». Jamais de durée.
+
+> **Les poissons se disent par ce qu'on voit** — gris, le dos tacheté ; un PJ en tire la
+> conclusion, le plus vaillant plonge.
+
+> **Les larves arrivent dans le noir, par le toucher** : froid, une brûlure légère. **Chaque bête va
+> à la tache de son PJ** — les taches de la toile servent ici.
+
+> **Celui qui revient ne voit rien** : il entend le glissement, il annonce la sortie. Puis la
+> question, et on se tait. Affronter, c'est mourir ; esquiver, des heures d'errance ; plonger, le
+> bon choix.
+
+> **Aksinia dit « ne bougez pas »** : elle connaît la bête, et c'est un dernier avertissement contre
+> « affronter ».
+
+> **Aide, à reporter** : les phrases à dire, peu de lignes ; les deux gestes de table en
+> didascalies ; le point d'eau ; le noir et le toucher ; la question ; les trois réponses.
+
+### Jour 6 — le 8 mai · Branche B2 — l'acte 3, le passage par l'eau, la sortie, le réveil
+
+> **Sous l'eau, c'est le plus vaillant qui dit le chemin** : la main à gauche, deux minutes, ne pas
+> lâcher.
+
+> **Les bêtes restent au bord** : elles ne suivent pas dans l'eau. Le soulagement avant la noyade.
+
+> **L'étroit** : un test pour le corpulent, un pour qui aide un blessé — joué en Constitution, pour
+> le souffle. Échec : il suffoque ; deuxième échec : la mort. Le seul jet de l'acte qui tue.
+
+> **Le MJ ne nomme pas un lieu que les PJ ne peuvent pas reconnaître** : il décrit — l'eau, le
+> courant, le gravier, la vase — et un PJ conclut, « un fleuve ».
+
+> **La sortie se compte à voix haute** : six. Kassym pleure, sans bruit.
+
+> **La ville n'arrive qu'au lever du jour**, quoi qu'ils fassent. Les ouvriers, puis le noir.
+
+> **Le réveil** : la salle d'abord ; le calendrier quand quelqu'un demande le jour ; puis le
+> silence. Ne rien confirmer : un joueur recompte.
+
+> **Faute de conduite, rejouée** : « vous êtes dans le lit de l'Oural », dit par le MJ — les PJ ne
+> peuvent pas le savoir. Même question, ouverte, pour les « poissons comme on en pêche dans
+> l'Oural » du point d'eau, qui est la phrase de la source.
+
+> **Aide, à reporter** : les consignes sous l'eau ; les deux tests et leur échec ; le compte ; le
+> lever du jour ; le réveil en trois temps.
+
+### Épilogue — le 13 mai · Branche B2 — le dispensaire
+
+> **Personne ne leur annonce rien** (`50`). Le temps passé se compte par les PJ, et Nesteroff ne
+> donne que des faits : l'heure d'arrivée, la battue, le nom. Il ne dit jamais « cinq jours ».
+
+> **Nesteroff marche.** On le suit, ou on n'a rien (`25`). Gusev· pieds nus dans le couloir, c'est la
+> bonne manière, et elle rapporte.
+
+> **Aksinia est une morte qui revient.** Ce n'est pas une émotion, c'est une case du rapport.
+> Nesteroff le dit, et il ne dit rien d'autre.
+
+> **Ne jamais laisser entendre que c'est fichu** (`50`). Trois ou quatre jours de retard, c'est un
+> fait à expliquer, pas une sentence. Le MJ ne commente ni le calcul ni l'heure.
+
+> **La carte de repas** attend le premier repas hors du dispensaire : au buffet de la gare, ce soir,
+> l'agent la refuse.
+
+> **Aide, à reporter** : en tête d'unité, le compte du délai (le 17, le 20), ce qu'Igor a fait, et
+> « ne jamais laisser entendre que c'est fichu » ; Nesteroff qui marche ; Aksinia déclarée.
+
+### Épilogue — le 13 mai · Branche B2 — Igor, au dispensaire
+
+> **Igor revient *tenu*.** Cinq jours de disparition sous sa responsabilité, un télégramme qui dit
+> « effondrement » : il se justifie, devance les reproches, et donne d'avance (`91`, « Les deux
+> états »). Les chemises grises n'y changent rien, le quiproquo tient.
+
+> **Le télégramme se dit par lui** (`50`). C'est sa défense, pas une information qu'il livre.
+
+> **Le procès-verbal de la battue est l'idée de Petrenko, pas un dispositif.** Il change le retard en
+> accident en service, attesté par la police locale, et Igor le signe parce qu'il le couvre aussi :
+> c'est « s'en servir » (`91`, « Les trois issues »). **Ne jamais souligner** ; si personne n'y pense,
+> le retard reste à expliquer.
+
+> **Larissa : des aveux signés, instruits par Igor seul.** Le mot qu'il a choisi est déjà écrit. Ce
+> que le rapport en dira reste leur choix : elle n'a blessé personne (`70`).
+
+> **Sa question sur le rapport, enchaînée sans attendre** (`40`). La laisser sans réponse est aussi
+> une réponse.
+
+> **Le Directeur ne se voit pas**, à aucun moment : au palais, la source ne donne que Piotr
+> Aleksandrovich (scénario, « Le palais administratif du Directeur »).
+
+> **Aide, à reporter** : Igor *tenu* et ce qu'il apporte (le télégramme, la battue, les scellés) ; le
+> procès-verbal, si un joueur le demande ; Larissa ; sa question.
+
+### Épilogue — le 13 mai · Branche B2 — le baraquement, le réfectoire, la gare
+
+> **Les scellés et l'inventaire disent que la police a fouillé, pas ce qu'elle cherchait.** La liste
+> n'en dit pas plus. Le formulaire vierge, « sorti, regardé, remis », est le seul détail qui
+> inquiète : il ne se commente pas.
+
+> **Les pages sous le matelas** (`50`, « Ce que la ville a fait pendant cinq jours ») : la fouille a
+> ouvert les sacs, pas la literie.
+
+> **Le formulaire passe de Voronin à Petrenko** (`105`, « Le formulaire ») : Voronin le reçoit,
+> Petrenko le réclame. Ici Voronin le donne ; la friction s'est résolue en jeu.
+
+> **L'enfant, sans le provoquer** (`105`). Voronin passe parce que le joueur le décide. Kassym ne
+> demande rien : il a demandé une fois (`60`). Aksinia parle du rapport, pas de son frère ; la
+> décision reste ouverte.
+
+> **La carte refusée, puis l'affiche** (`50`, « Le calendrier du dispensaire ») : la femme ne dit
+> rien, elle montre le mur. Le prix ne se dit que si on le demande.
+
+> **L'enveloppe d'Igor arrive au dernier moment**, et sa dernière question passe par son agent. Il
+> signe tout, et il a toujours peur.
+
+> **Aide, à reporter** : le baraquement (scellés, inventaire, matelas, formulaire) ; Kassym et
+> Aksinia, si un PJ passe ; la carte refusée et l'affiche ; l'enveloppe ; le départ ; l'ordre des
+> quatre temps de la soirée.
+
+### Épilogue — le 19 mai · Branche B2 — le rapport, rubriques I et II
+
+> **L'aparté de Petrenko se fait au premier coup de stylo** (`105`, « Les deux apartés »). Il donne
+> au joueur ce que sait son personnage : ce qui s'écrit dans un rapport, et que le surnaturel
+> discrédite celui qui le signe. Rien sur ce qu'il faut écrire. C'est Petrenko qui dit « je ne peux
+> pas écrire ça », pas le MJ (`105`, « À la table »).
+
+> **Le MJ ne suggère rien pendant l'heure du rapport** (`105`, « À la table ») : ni un dossier
+> oublié, ni le piège des accidents, ni la rubrique suivante, ni un coupable. Ce qui manque, Moscou
+> le verra.
+
+> **Le piège des incidents sans rapport** (`105`, « Les trois stratégies », 2) est sous leurs yeux
+> dans le rappel de saisine. Ici Petrenko le voit ; **le MJ ne le relève jamais.**
+
+> **Larissa est déjà écrite** : Igor a fait signer ses aveux le 9 (`50`). La livrer ne change rien à
+> son sort, mais achète la crédibilité du rapport (`80`, « Le dosage », A6).
+
+> **« Celui du café » n'a pas de nom en B2**, qui n'est pas allée à la gare : on ne leur prête pas
+> Orloff.
+
+> **Le joueur de Kassym parle en joueur** (`105`, « Le dispositif »). Le MJ ne répond pas à sa
+> question : elle est pour la table.
+
+> **Aide, à reporter** : le formulaire et le rappel de saisine lu à voix haute ; l'aparté de
+> Petrenko ; la règle du silence du MJ ; un tableau par branche « dossier / ce qu'ils savent / ce
+> que la préparation en dit », pour la rubrique II.
+
+### Épilogue — le 19 mai · Branche B2 — le rapport, rubriques IV à VI
+
+> **Les ouvriers morts sont la solution la plus sûre** (`105`, « Les trois stratégies », 3), et
+> c'est la famille de Kassym, dont le joueur est à la table. **Le MJ ne la propose pas, et ne la
+> retire pas.**
+
+> **La promesse de Gusev· à Nikiforov se tient dans la rubrique IV** : « témoin ».
+
+> **Aksinia et Akim, écrits comme des rescapés.** C'est vrai et c'est banal : une ligne a suffi à
+> expliquer la morte qui revient (`105`, « Ce qu'ils doivent expliquer en plus »).
+
+> **Igor : ni livré, ni couvert.** Le procès-verbal qu'il a signé est leur alibi ; l'accuser
+> l'affaiblit. Le dilemme vient de leur propre idée, pas du MJ. Moscou conclut à leur place
+> (`105`, « Les trois stratégies »).
+
+> **« Nouvel effondrement » est le point faible du rapport, et le MJ ne le signale pas.** Le 8 mai,
+> Tarasov les a vus partir avec des lampes en disant qu'il n'enverrait personne, et le magasinier a
+> fait signer à Voronin, avec le grade, quatre bâtons de dynamite, des détonateurs et de la mèche.
+> Aucun effondrement n'est noté ce jour-là. Une contre-enquête qui ouvre le registre du magasin
+> trouve une descente volontaire, avec des explosifs qui ne sont pas revenus. Le télégramme d'Igor
+> dit « effondrement » lui aussi : les deux versions tiennent ensemble, tant que personne ne lit le
+> registre.
+
+> **Aide, à reporter** : les ouvriers morts et la famille de Kassym ; la promesse de Gusev· ;
+> Aksinia en une ligne ; le dilemme d'Igor né du procès-verbal ; le registre du magasin, point
+> faible par branche.
+
+### Épilogue — le 20 mai · Branche B2 — les pièces jointes, Moscou, l'aparté de Gusev·
+
+> **Les pages du 8 mai sont une pièce, pas un souvenir.** Datées d'avant la descente, elles
+> montrent que l'enquête était close avant le puits. L'idée est de Petrenko ; elle ne se souffle
+> pas.
+
+> **La date se lit et ne se commente pas.** « Le 20 », le rapport rangé, et c'est tout : les trois
+> jours de retard sont devenus un objet, comme la carte de repas.
+
+> **Le destinataire n'a pas de nom** (`105`, « L'étau ») : l'homme du bureau suffit.
+
+> **L'aparté de Gusev·, le dernier des quatre** (`105`, « Le second formulaire ») : la feuille sans
+> case, le savoir donné comme à Petrenko, deux questions ouvertes, et il écrit seul pendant que les
+> autres attendent. Sa ligne sur Igor répond à la vraie question de Moscou : **il la connaît depuis
+> le départ** (`40`, « Quatrième temps — Gusev· »).
+
+> **Le MJ s'isole aussi pour réfléchir au dénouement** (`105`, « La délibération ») : le rapport,
+> le point faible du registre, la ligne de Gusev·.
+
+> **Aide, à reporter** : les pièces jointes selon la branche ; la remise et la date ; l'hôtel ;
+> l'aparté de Gusev· et ses deux questions.
+
+### Épilogue — le 23 mai · Branche B2 — l'attente, la lettre, le verdict
+
+> **Le verdict découle de leurs choix, pas d'une note du MJ** (`105`, « La délibération ») : deux
+> vrais coupables, avec aveux et témoin ; Igor décrit, conclu par Moscou ; le retard couvert par le
+> procès-verbal ; Gusev· qui confirme, donc le même sort.
+
+> **Les trois accidents ne sont pas relevés.** Le noyé et la machine étaient classés par la section,
+> et deux sabotages établis suffisent à dire que Moscou avait raison. Le piège ne se referme que sur
+> un rapport fait uniquement d'accidents.
+
+> **Le registre du magasin n'a pas été ouvert** : personne n'avait de raison de chercher. Il reste
+> vrai pour une autre branche.
+
+> **La proposition de rejoindre les rangs va à celui qui a tenu le stylo.**
+
+> **L'enfant n'est jamais nommé par le MJ.** La lettre vient du joueur, et la sœur trouve une place
+> parce qu'un autre PJ a un cousin. Ça ne coûte rien à personne (`105`, « L'enfant »).
+
+> **Larissa reste hors champ** : « les mis en cause ». Si un joueur demande : travaux forcés.
+
+> **Maxim n'est jamais su** : ce qui n'est pas au rapport, Moscou n'en parle pas.
+
+> **La dernière image** : deux papiers sur la table, un public et un secret (`105`, « Le second
+> formulaire »).
+
+> **Aide, à reporter** : l'attente ; la lettre, si un PJ y pense ; le verdict et l'ordre où le MJ
+> le tranche ; la proposition ; Larissa si on demande ; la dernière image.

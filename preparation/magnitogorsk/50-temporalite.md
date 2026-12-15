@@ -507,26 +507,41 @@ Laisser le silence après. Ne pas commenter, ne pas confirmer. Qu'un joueur reco
 rien annoncé :
 
 - une infirmière, en passant : *« Vous avez dormi presque une journée, camarades. »*
-- un autre patient : *« Le train de Moscou est passé avant-hier. »*
+- un autre patient, qui les a vus arriver : *« On vous a cherchés à la mine. Deux jours. »*
 - leur propre barbe, leur faim, l'état de leurs vêtements.
 
 > **Et la carte de repas, qui est l'outil le plus net des trois.** Elle porte *« valable du 3 au 10
 > mai 1932 »*. Au premier repas d'après, ils la tendent, l'agent la regarde, et **il la refuse**.
 >
-> **Le temps volé devient un objet qu'on leur rend.** Ne rien expliquer : il la repousse du doigt
-> et appelle le suivant.
+> **Le temps volé devient un objet qu'on leur rend.** Ne rien expliquer : il la repousse du doigt.
+>
+> **Puis il montre le mur**, sans un mot : une affiche écrite à la main, *Repas pour les personnes
+> de passage*, et un prix — **deux roubles**, à ne dire que si on le demande. Ils mangent en payant,
+> et il appelle le suivant.
 
 ### Ce que la ville a fait pendant cinq jours
 
 Ils ont disparu cinq jours. Le monde n'a pas attendu. **Préparer ça plutôt qu'un révélateur** : où
 qu'ils aillent ensuite, les conséquences diront la date d'elles-mêmes.
 
-- **Igor a dû réagir.** Quatre envoyés de Moscou disparus dans une mine, sous sa responsabilité. Il a
-  fait quelque chose — un rapport, un télégramme, une battue. Décider quoi, et ce que ça lui coûte.
-- **Leurs affaires.** Cinq jours d'absence : leur logement a-t-il été laissé intact ?
+- **Igor a dû réagir.** Quatre envoyés de Moscou disparus dans une mine, sous sa responsabilité.
+  **Tranché en répétition** : une battue de deux jours à la mine, puis plus rien ; et le 10, **un
+  télégramme à Moscou** — *« commission portée disparue lors d'un effondrement, recherches en
+  cours »*. Moscou sait donc déjà, et sa question *« où étiez-vous ? »* est prête. Il a demandé à
+  être prévenu de leur réveil. Le télégramme se dit par lui, pas par le MJ.
+- **Leurs affaires.** **Tranché** : la chambre est sous scellés de la milice et les sacs ont été
+  inventoriés. **Les pages de Petrenko sont toujours sous le matelas** — on a fouillé les sacs, pas
+  la literie.
+- **Larissa Kazakova.** **Tranché** : Igor a instruit seul, comme il l'avait fait pour Orloff le 6.
+  Aveux signés le 9, *« sabotage de voie, avec préméditation »*. Le mot est écrit ; le rapport peut
+  le contredire, et elle reste défendable : elle n'a blessé personne (`70`).
+- **Aksinia Volkova, si elle remonte.** Nesteroff déclare son retour. **Igor l'apprend après leur
+  départ** : leur rapport parlera d'elle avant le sien, ou pas du tout.
 - **Kassym.** Il devait les retrouver chaque matin. Qu'a-t-il fait pendant cinq jours ?
 - **Le train du 10 mai au soir est parti sans eux.** C'est la conséquence la plus dure, et la plus
   simple à poser : il n'y a plus de départ qui tienne l'échéance.
+- **Le train de Moscou part tous les soirs, à neuf heures.** Celui du 13 les met à Moscou le 20 :
+  trois jours de retard. Un jour de plus sur place en coûte un de plus.
 
 ## Ce que le retard coûte vraiment
 

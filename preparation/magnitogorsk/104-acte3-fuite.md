@@ -9,6 +9,18 @@ changement de séance.
 
 ## Le principe de jeu — cinématique et QTE
 
+**L'auteur promet l'issue** : *« leur course devrait leur permettre d'atteindre une issue au moment
+où leurs dernières forces commencent à les quitter et que leur destin semble scellé. »* **Le danger
+est réel, mais ce sont les décisions qui tuent, pas les dés.**
+
+| On meurt | |
+|---|---|
+| **en restant** | se cacher, attendre : la colonie arrive |
+| **en courant tout droit** | jusqu'au second Nexus |
+| **en affrontant** | une larve, à tout moment |
+| **en se sacrifiant** | si le joueur le propose |
+| **en suffoquant** | au passage par l'eau, deux tests ratés : le seul jet qui tue |
+
 **Des descriptions entrecoutées de très courtes phases d'action** : le temps d'un ou deux jets, ou
 d'une décision prise en quelques secondes.
 
@@ -51,6 +63,27 @@ bulle, un barillet, une rotation des rigoles. **Ne jamais attendre.**
 > **Toute pause, tout incident, tout ralentissement réduit l'écart.** Les joueurs doivent comprendre
 > vite **qu'il est dans leur intérêt de semer leurs poursuivants dans un environnement qui leur sera
 > moins favorable** — c'est-à-dire : **quitter la Grande Galerie.**
+
+**Il se montre en paliers, et il ne se dit jamais en chiffres.** On part de 4.
+
+| Palier | À dire |
+|---|---|
+| 4 | une forme, au bout de la lumière |
+| 3 | elle est dans la lumière |
+| 2 | un fourmillement dans le dos, la flamme couchée vers l'arrière |
+| 1 | le dernier de la file est tiré en arrière, comme sur une pente |
+
+**Le palier 1 se varie**, sinon il s'use : le dernier glisse en arrière ; la flamme se couche ; sa
+lampe s'éteint une seconde ; une bête est dans la lumière, juste derrière lui.
+
+**On perd un palier** à chaque pause, chaque débat coupé et chaque jet raté — **un par événement, pas
+un par joueur** : le groupe attend le plus lent. Le coût se dit dans la même réplique. **On en regagne
+un** en quittant la Grande Galerie, où la horde se divise pour la première fois, puis à **une fourche
+sur deux** : à chaque fourche, l'écart oscille trop mécaniquement. **Les paliers s'arrêtent à 1** :
+seuls les choix mortels mènent plus loin.
+
+> **Le plancher appelle une sortie.** À 1, un essai raté ne coûte plus rien : **au troisième essai
+> raté, les PNJ s'y mettent, et ça passe.**
 
 ### S'ils se cachent ou attendent
 
@@ -98,6 +131,10 @@ secondaires.
 | **La vision** | voir ci-dessous | **santé mentale** |
 | **Le gouffre** | deux ou trois mètres, **franchissable en sautant seulement** | **dextérité ou force** |
 
+- **Rater l'esquive, c'est être traversé** : le froid, une crampe, figé trois secondes, aucun dégât.
+- **Le labyrinthe** se joue en **Sauvegarde de Sagesse de celui qui guide** — la Torche ne se teste
+  plus. La flamme penche vers l'air qui vient : c'est elle qu'on suit.
+
 ### La vision — le dernier jet d'horreur
 
 **Une salle à l'architecture digne d'une œuvre de M. C. Escher.** Un espace non euclidien en
@@ -117,6 +154,10 @@ perpétuelle mutation.
 >
 > **Et pendant ces minutes, l'écart se réduit.**
 
+- **Les calmer** : un jet de Bagou. **Un palier s'il réussit, deux s'il rate.**
+- **L'éclat de roche ne coûte pas de points de vie** : la scène est une horreur, pas une blessure.
+- **Kassym ne jette pas** : Aksinia ferme les yeux et pose la main sur ceux de Kassym.
+
 ### Le gouffre — et le piège du demi-tour
 
 **S'ils décident de rebrousser chemin plutôt que de sauter**, ils aperçoivent **deux larves dans le
@@ -125,6 +166,10 @@ tunnel** au bout de quelques minutes, avant d'avoir trouvé une autre issue.
 **Le tunnel est étroit.** Ils doivent les esquiver, ou revenir au gouffre.
 
 > **Un personnage ayant déjà traversé peut aider un camarade.**
+
+- **Rater le saut, c'est rester accroché au bord.** Celui qui a traversé le remonte en **Force** ;
+  chaque essai raté coûte un palier. **On ne tombe jamais.**
+- **Les larves franchissent-elles le gouffre ?** Les PJ ne le savent pas, et on le leur dit ainsi.
 
 ---
 
@@ -136,9 +181,10 @@ qu'ils traversent.**
 
 | | |
 |---|---|
-| **Jet d'esquive** | pour s'en sortir sans trop de dégâts |
-| **Qui échoue** | **coincé sous des blocs**, que les camarades retirent par un **jet de force** |
-| **Les blessures** | contusions, **éventuellement une fracture** selon l'état du groupe — *« ce n'est pas la peine de tirer sur une ambulance »* |
+| **Jet d'esquive** | pour s'en sortir sans trop de dégâts — Sauvegarde de Dextérité ; *Prudent* donne l'Avantage |
+| **Qui esquive** | rien |
+| **Qui échoue** | **coincé sous des blocs**, que les camarades retirent par un **jet de force** — au troisième essai raté, les PNJ s'y mettent |
+| **Les blessures** | **1d4 points de vie, pas de fracture** — *« ce n'est pas la peine de tirer sur une ambulance »* |
 
 > **L'effondrement ne bouche pas le conduit.** Les larves ne sont pas gênées.
 
@@ -164,10 +210,15 @@ infini.**
 poissons — du genre qu'on pêche dans l'Oural.**
 
 **Le plus vaillant en déduit que le conduit est peut-être relié au fleuve, et plonge en éclaireur.**
+**Sans test**, même s'il est corpulent : l'issue étroite se teste au passage par l'eau.
+
+> **La lumière meurt ici.** La lampe du milieu tient jusqu'au point d'eau ; **la bougie se souffle sur
+> la table pendant que le plus vaillant plonge**, et les autres l'attendent dans le noir complet.
 
 > **Il revient après deux longues minutes** : c'est bien une issue vers la surface.
 >
-> **Et il retrouve ses camarades aux prises avec une larve par survivant.**
+> **Et il retrouve ses camarades aux prises avec une larve par survivant** — chacune sur la tache
+> que la toile a laissée sur son PJ.
 
 > **C'est ici qu'on arrête la description et qu'on demande ce qu'ils font.** La seule vraie décision
 > de toute la strate, et elle tombe à bout de forces.
@@ -187,6 +238,9 @@ poissons — du genre qu'on pêche dans l'Oural.**
 - **pour les personnages les plus corpulents** — *Mikhaïl parmi les prétirés* ;
 - **pour qui aide un blessé.**
 
+**En Sauvegarde de Constitution.** Le blessé est celui qu'on soutient : **c'est celui qui le soutient
+qui fait le test**, et il le passe dans le trou devant lui.
+
 > **En cas d'échec, ils commencent à suffoquer.** Un deuxième test peut les sortir de cette
 > situation mortelle.
 
@@ -203,12 +257,15 @@ débouche directement dans le lit de l'Oural.**
 | **Ils ne sont plus poursuivis** | **une fois la surface atteinte, les larves s'arrêtent** |
 | **Quoi qu'ils fassent** | **ils ne trouveront la ville qu'au lever du jour** |
 
+> **Le MJ décrit, il ne nomme pas le fleuve** : les étoiles, l'eau à la poitrine, un courant large
+> et lent, une rive de gravier, la vase. **Un PJ conclut.**
+
 **Leur état fait qu'ils sont rapidement secourus par des ouvriers, et menés au dispensaire — où ils
 perdent connaissance.**
 
 > **Après quelques heures de repos, ils reviennent à eux.**
 >
-> **Et c'est là que le calendrier du dispensaire est au mur** — `50-temporalite.md`. **Ils sont
+> **Et c'est là que le calendrier du dispensaire est au mur, au 13 mai** — `50-temporalite.md`. **Ils sont
 > déjà en retard pour rendre leur rapport.**
 
 **→ Épilogue.**

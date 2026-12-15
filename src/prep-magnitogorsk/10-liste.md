@@ -28,7 +28,7 @@ décès du noyé et des signatures datées du lendemain du briefing
 jour, **huit créneaux pour dix pistes**. Les trajets en ville sont gratuits ; seuls les mines et
 Berezki se paient
 
-☐ **Le matériel de l'acte 2** — casquette, frontales, lampe tempête à bougie. *Dispositif dans
+☑ ~~Le matériel de l'acte 2~~ — casquette, frontales, lampe tempête à bougie : en stock. *Dispositif dans
 `100-acte2-cadrage.md`, quantités dans la liste de courses plus bas*
 
 ☑ ~~Travailler le dossier sur les sabotages~~ — deux chemins au lieu d'un : la flagrance, ou le
@@ -66,7 +66,8 @@ la réponse, et la source ne connaît ni le couloir ni la halle. Le robinet se m
 ☑ ~~Les cartes de repas~~ — six cartons, le nom à écrire\
 ☑ ~~L'organigramme du secteur transport~~ — neuf personnes, **ce qui les distingue est où on les trouve**, plus la chaîne du registre en schéma. *Pour le MJ seul*\
 ☑ ~~Le rapport de mission~~ — **remis au départ** et rempli à la fin\
-☑ ~~Le rapport particulier de Gusev·~~ — du papier à en-tête, pas un formulaire
+☑ ~~Le rapport particulier de Gusev·~~ — du papier à en-tête, pas un formulaire\
+☐ **Le fond de la carte du Parti** — `carte-parti.py` imprime son propre fond bleu-gris (24 octobre), alors que tout s'imprime sur fond blanc et que le papier porte la teinte (25 octobre). Retirer le fond, ou le garder et le dire
 :::
 
 ::: {.mj lab="Aides MJ de l'acte 2 — à lire dans le noir"}
@@ -83,57 +84,91 @@ règle par la constante `CORPS` en tête de `scripts/aides-acte2.py`
 :::
 
 ::: {.jeu lab="Liste de courses"}
-*Tous les documents s'impriment **sur fond blanc** : c'est le papier qui porte la teinte.
-`python3 scripts/papiers.py` sort le détail, document par document — chaque script déclare le sien.
-**La Brother plafonne à 163 g**, fente manuelle comprise, et son recto-verso automatique à 105.*
+*Relevée le 15 décembre. **Chaque ligne dit d'où elle vient** : un script (sa déclaration de papier,
+que `python3 scripts/papiers.py` relit), une fiche, ou cette page elle-même. **Vérifié** : lu dans la
+source citée. **Supposé** : connaissance générale, à confirmer. Les quantités comptent une marge
+d'une ou deux feuilles pour les ratés. La Brother plafonne à 163 g, son recto-verso automatique à
+105.*
 
-**Papier — 24 feuilles, dont 10 à se procurer**
+**À acheter — en grande surface de bureau**
 
-☑ ~~Jauni 160 g~~ — **en stock, 14 feuilles utiles.** Les sept dossiers (8 f.), les deux
-dépositions de Faddei, l'autopsie, le tableau des affectations, le carnet Gordeeva, la feuille du
-temps. *À passer feuille à feuille : à trois grammes du plafond, le bac en prend deux*\
-☐ **Blanc ordinaire, 80 à 100 g — 4 feuilles** — l'ordre de mission, le dossier Gusev·, les deux
-formulaires de l'épilogue. *Pas de jauni : ces papiers-là ont neuf jours*\
-☐ **Bleu-gris clair, 120 à 160 g — une vingtaine de feuilles**\
-*Cinq utiles : les trois cartes du Parti, le livret militaire de Voronin·, le certificat de
-Petrenko. Le reste couvre les essais — papier jamais imprimé ici.*\
-☐ **Blanc ordinaire 80 g — 3 feuilles** pour les cinq aides de l'acte 2, deux A5 par feuille.
-*Plus l'organigramme du transport et les images d'époque. Le blanc est le bon choix : elles se
-lisent à la bougie*\
-☒ ~~Brun clair / chamois~~ — **ne pas acheter.** Une seule feuille utile, la couverture du billet
-de Kassym : une chute de kraft, un contrecollage, ou le jauni
+☐ **Dix chemises cartonnées kraft ou gris-beige, ~250 g**, sans rabat ni élastique — huit en service,
+deux de rab · *vérifié : `rapports-police.py`*\
+☐ **Enveloppes C5 kraft (162 × 229)**, le plus petit paquet — une par PJ au départ, dont l'enveloppe
+marron de Voronin·, une ou deux pour le rapport · *source : cette page, 13 et 24 octobre, aucun
+script*\
+☐ **Un stylo à encre bleu-noir** — les ratures d'Igor, les mentions manuscrites, les chemises ·
+*source : cette page, 24 octobre*\
+☐ **Papier photo mat 160 g — 8 feuilles** (6 et 2 de marge) — seize photographies, trois par
+feuille : **deux places libres**, de quoi loger la photo de Gusev· si elle se fait · *vérifié :
+`planches-photos.py`*\
+☐ **Plastification** — les fiches et les cartes de repas · *source : cette page, 13 et 24 octobre.
+Supposé : beaucoup de magasins plastifient sur place, ce qui évite pochettes et machine — à
+demander*
 
-**Enveloppes et rangement**
+**À acheter — en papeterie beaux-arts, à la feuille** · *supposé : la grande surface vend le bristol
+de couleur par paquets de 50 ou 100, teinte non garantie*
 
-☐ **Enveloppes C5 kraft (162 × 229), un paquet de 25** — *et non du C4 : l'A4 se plie en deux, et
-le pli est un atout. Une par PJ au départ, une ou deux à la fin pour le rapport*\
-☐ **Une enveloppe-pochette à ficelle et rondelles**, ou une chemise kraft à rabats — *pour la liasse
-des sept dossiers. **Une seule** : le tri entre dossiers clos et ouverts appartient aux joueurs*
+☐ **Bristol crème 250 g — 2 feuilles** (1 et 1 de marge) — la carte du Parti de Petrenko · *vérifié :
+`carte-parti.py`.* **Plus 4 feuilles si les objets à décider se font** (plus bas)\
+☐ **Bristol vert pâle 250 g — 2 feuilles** — les cartes de repas. La teinte dit la catégorie ·
+*vérifié : `cartes-repas.py`*\
+☐ **Bristol blanc 250 g — 4 feuilles** — les cinq chevalets, trois feuilles · *vérifié :
+`chevalets-magnitogorsk.py`*\
+☐ **Papier crème 160 g, A3 — 2 feuilles** — le plan du combinat · *vérifié : `plan-site.py`*\
+☐ **Une enveloppe-pochette à ficelle et rondelles**, ou une chemise kraft à rabats — la liasse des
+dossiers, une seule · *source : cette page, 24 octobre. Supposé : article d'archivage, plus sûr en
+papeterie traditionnelle*
 
-**Papeterie**
+**À faire imprimer** — les quatre papiers ci-dessus passent au-delà de 163 g ou en A3 · *supposé :
+toutes les reprographies n'acceptent pas le papier du client — appeler avant*
 
-☐ **Un carnet à couverture rigide, petit format** — le carnet de Faddei se recopie à la main,
-il ne s'imprime pas\
-☐ **Un stylo à encre bleu-noir** — les ratures d'Igor portées après impression, et les mentions
-manuscrites\
-☐ **Pochettes de plastification A4** — les fiches de personnage, les cartes de repas
+**À décider avant d'acheter** — *cinq objets que les fiches ou la préparation donnent aux
+personnages, et qu'aucun script ne fabrique encore. Rien ne les a retirés : ils attendent une
+décision.*
 
-**Acte 2**
+☐ **Les cartes du Parti de Krasnov, Voronin· et Gusev·** — Krasnov au masculin seul, Svetlana n'est
+pas du Parti · *vérifié : `carte-parti.py` sait faire Krasnov et Voronin· (24 octobre), pas Gusev· ;
+la fiche de Gusev· et celle de Voronina portent une carte du Parti (`30`, `10`).* Papier : **+3
+bristol crème**\
+☐ **Le livret militaire de Voronin·** — le Tokarev numéroté, les promotions datées · *vérifié : la
+fiche (« papiers militaires », `10`), `travail/…/15-iconographie-papiers.md` § 2, et il a servi en
+répétition le 8 mai, au magasin du puits.* Papier : intérieur sur le **blanc 120 g du stock** ;
+couverture **rouge** — *supposé : une feuille de papier rouge épais, 160 à 250 g, à acheter*\
+☐ **Le certificat de fin d'études de Petrenko** — une liste de règlements validés · *vérifié :
+`travail/…/15-iconographie-papiers.md` § 4.* Papier : **blanc 120 g du stock**\
+☐ **Le billet du Komsomol de Kassym** — rempli par le secrétaire, sa signature seule de sa main ·
+*vérifié : `travail/…/15-iconographie-papiers.md` § 3.* Papier : **+1 bristol crème**\
+☐ **La photo de Natacha, ou de Vladimir, que porte Gusev·** · *vérifié : la fiche (`10`, « Les
+personnes qui comptent »).* Papier : **les deux places libres du papier photo**
 
-☑ ~~Une lampe tempête à bougie~~ — *vérifier qu'elle prend des bougies du commerce*\
-☐ **Une lampe frontale par joueur**\
-☐ **Des bougies de rechange** — *une par strate, et le changement de bougie est l'entracte*\
-☑ ~~Une casquette~~
+**En stock** — *ce que tu as dit avoir le 15 décembre*
 
-**Imprimerie — six feuilles, et c'est tout**
+☑ ~~Papier jauni 160 g~~ — **21 feuilles utiles**, à compter avant de partir · *vérifié : sept
+dossiers (8 f.) et deux dépositions (`rapports-police.py`), six feuilles de pièces de procédure
+(`pieces-de-dossier.py`), l'autopsie, les affectations, le carnet Gordeeva, le calendrier, la feuille
+de Nesteroff*\
+☑ ~~Papier blanc 120 g~~ — les quatre ordres de détachement, la note de l'officier traitant, le
+rapport particulier de Gusev· · *vérifié : `ordres-mission.py`, `dossier-gusev.py`,
+`formulaires-rapport.py`, qui déclarent du 100 g. Supposé : le 120 g passe aussi, sous le plafond de
+163 — essayer une feuille*\
+☑ ~~Papier blanc 80 g ordinaire~~ — **le rapport de mission**, en recto-verso automatique, que le
+120 g dépasse ; les cinq aides de l'acte 2 ; l'organigramme et le plan du secteur transport ·
+*vérifié : `formulaires-rapport.py` (« du 80 g ordinaire convient aussi »), `aides-acte2.py`,
+`organigramme-transport.py`, `plan-secteur-transport.py`*\
+☑ ~~Le carnet de Faddei~~ — couverture rigide, petit format\
+☑ ~~Dés, colle, ciseaux, cutter, règle~~\
+☑ ~~La lampe tempête, une frontale par joueur et une de rechange, les piles, les allumettes, la
+casquette~~\
+☑ ~~Les bougies~~ — six : une par strate, une pour la fuite, une pour le test, une de rechange ·
+*vérifié : `100`, « Les quatre précautions », et `104`*
 
-*Ce que la Brother ne peut pas sortir : au-delà de 163 g, ou en A3.*
+**À ne pas acheter**
 
-☐ **Le plan A3 du site**, un exemplaire — *sur leur crème : le jauni du stock n'existe pas en A3*\
-☐ **Les cartes de repas** — bristol **vert pâle** 250 g, une feuille. *La teinte dit la catégorie,
-c'est le seul document où la couleur porte du sens*\
-☐ **La carte du Parti** — bristol crème 250 g, une feuille\
-☐ **Les cinq chevalets** — bristol blanc 250 g, trois feuilles
+☒ ~~Bleu-gris clair~~ — *vérifié : la ligne date du 24 octobre ; le 25, `carte-parti.py` déclare
+du bristol crème, et plus aucun script ne demande de bleu-gris*\
+☒ ~~Brun clair / chamois~~ — une seule feuille utile, la couverture du billet de Kassym : une chute
+de kraft, un contrecollage, ou le jauni
 :::
 
 ::: {.warn lab="Questions ouvertes"}

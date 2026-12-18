@@ -3,8 +3,9 @@
 carte-parti.py — le партбилет, modèle 1926.
 
     python3 scripts/carte-parti.py                 # Petrenko
-    python3 scripts/carte-parti.py krasnov         # Krasnov (masculin seul : Svetlana n'est pas du Parti)
-    python3 scripts/carte-parti.py voronin         # Voronin·
+    python3 scripts/carte-parti.py krasnov         # Krasnoff
+    python3 scripts/carte-parti.py voronin         # Voronin
+    python3 scripts/carte-parti.py guseff          # Guseff
 
 Produit out/carte-parti-<nom>.pdf : une page A4 portant la couverture
 et la double page intérieure, à découper et plier.
@@ -29,6 +30,13 @@ est une pièce à charge toute prête.
 de Moscou le 26 avril : la cotisation de mai se paiera au retour, si
 retour il y a.
 
+**Deux cartes seulement : Petrenko et Guseff** (17 décembre), les deux
+fiches qui la portent. Krasnoff et Voronin sont membres du Parti, mais
+leur fiche ne la donne pas ; le script sait encore les faire.
+
+**Pas de fond imprimé** (17 décembre) : le papier ivoire porte la
+teinte. Seul le guilloché s'imprime, comme sur le billet.
+
 Le taux de cotisation retenu — 2 % du salaire — est une estimation
 d'ordre de grandeur, pas une valeur sourcée.
 
@@ -48,7 +56,11 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "La carte du Parti de Petrenko",
-     "papier": "bristol crème", "grammage": "250 g", "ou": "imprimerie",
+     "papier": "Mi-Teintes ivoire", "grammage": "160 g", "ou": "maison", "stock": True,
+     "format": "A4", "feuilles": 1,
+     "note": "à découper et plier · la couverture se colle dos à dos"},
+    {"doc": "La carte du Parti de Guseff",
+     "papier": "Mi-Teintes ivoire", "grammage": "160 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
      "note": "à découper et plier · la couverture se colle dos à dos"},
 ]
@@ -60,11 +72,13 @@ PAPIER = [
 PORTEURS = {
     # clé        n°         nom            prénom + patronyme     né    entré  organisation
     "petrenko": ("0624817", "ПЕТРЕНКО", "Борислав Петрович", "1906", "1926",
-                 "Краснопресненский РК<br>ВКП(б) гор. Москвы", "Б. Петренко", 285),
+                 "Петроградский РК ВКП(б)<br>гор. Ленинграда", "Б. Петренко", 285),
     "krasnov": ("0318402", "КРАСНОВ", "Сергей Ильич", "1889", "1924",
                 "Выборгский РК ВКП(б)<br>гор. Ленинграда", "С. Краснов", 410),
     "voronin": ("0547193", "ВОРОНИН", "Михаил Андреевич", "1896", "1919",
                 "Политотдел гарнизона<br>гор. Москвы", "М. Воронин", 330),
+    "guseff": ("0591264", "ГУСЕВ", "Алексей Павлович", "1902", "1922",
+               "Бауманский РК ВКП(б)<br>гор. Москвы", "А. Гусев", 345),
 }
 
 CLE = next((a for a in sys.argv[1:] if not a.startswith("-")), "petrenko")
@@ -75,8 +89,14 @@ NUM, NOM, PRENOM, NE, ENTRE, ORG, SIGNE, SALAIRE = PORTEURS[CLE]
 MOIS = ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь",
         "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"]
 
+# Chacun sa cellule, donc son secrétaire : ils ne se connaissent pas.
+SECRETAIRE = {"petrenko": "Соколов", "krasnov": "Лаптев",
+              "voronin": "Зуев", "guseff": "Ильин"}[CLE]
+RAIKOM = {"petrenko": "Матвеев", "krasnov": "Осипов",
+          "voronin": "Чернов", "guseff": "Попов"}[CLE]
+
 # Quatre mois payés, puis plus rien : ils sont partis le 26 avril.
-SECRETAIRES = ["Ильин", "Ильин", "Ильин", "Ильин"]
+SECRETAIRES = [SECRETAIRE] * 4
 
 
 def cotisation(salaire):
@@ -109,14 +129,14 @@ body {{ font-family: PT, serif; color: #23272e; }}
 .consigne {{ font-size: 7.4pt; color: #7a736a; font-style: italic; text-align: center;
              margin-bottom: 5mm; line-height: 1.5; }}
 
-/* ── le papier : bleu-gris très pâle, guilloché ─────────────── */
-.feuillet {{ position: relative; background: #e8eaec; border: .6px solid #a9aeb4;
+/* ── le papier : sa teinte est celle du papier, seul le guilloché s'imprime ── */
+.feuillet {{ position: relative; border: .6px solid #a9aeb4;
              overflow: hidden; }}
 .guilloche {{ position: absolute; inset: 0; opacity: .5; }}
 .contenu {{ position: relative; padding: 6mm 7mm; }}
 
 /* ── la couverture ──────────────────────────────────────────── */
-.couv {{ width: 74mm; height: 108mm; background: #e8eaec; margin-bottom: 7mm; }}
+.couv {{ width: 74mm; height: 108mm; margin-bottom: 7mm; }}
 .couv .contenu {{ height: 100%; box-sizing: border-box; padding: 4mm; }}
 .cadre {{ height: 100%; box-sizing: border-box;
           border: 2.4px solid #2c3138; padding: 7mm 5mm;
@@ -232,7 +252,7 @@ ou se garde séparée.
 
     <div class="signes">
       <div><span class="plume">{ecrire(SIGNE, graine=406, encre=True, amplitude=1.5)}</span>личная подпись</div>
-      <div><span class="plume">{ecrire("Ильин", graine=407, encre=True, amplitude=1.5)}</span>Секретарь Райкома</div>
+      <div><span class="plume">{ecrire(RAIKOM, graine=407, encre=True, amplitude=1.5)}</span>Секретарь Райкома</div>
     </div>
   </div></div>
 

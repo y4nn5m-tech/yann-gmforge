@@ -548,7 +548,7 @@ qu'ils aillent ensuite, les conséquences diront la date d'elles-mêmes.
 **Le retard est une difficulté à justifier dans le rapport. Ce n'est pas une sentence.**
 
 Le verdict est **félicités ou arrêtés** — et ce qui décide n'est pas la date de remise, c'est **le
-contenu du rapport**, et surtout le choix de Gusev·, dont la crédibilité est supérieure à celle des
+contenu du rapport**, et surtout le choix de Guseff, dont la crédibilité est supérieure à celle des
 autres.
 
 > **Le retard est un fait embarrassant de plus à expliquer**, au même titre que quatre morts

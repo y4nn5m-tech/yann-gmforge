@@ -63,7 +63,7 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "Les cartes de repas",
-     "papier": "bristol vert pâle", "grammage": "250 g", "ou": "imprimerie",
+     "papier": "Mi-Teintes vert pâle", "grammage": "160 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
      "note": "six cartons à découper · **la teinte dit la catégorie**, c'est le seul document où la couleur porte du sens"},
 ]

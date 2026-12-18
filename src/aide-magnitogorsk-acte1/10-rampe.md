@@ -230,7 +230,7 @@ la table.
 - Un service parmi cent.
 - Troisième étage : linoléum, odeur de cire et de papier.
 - Des portes identiques, des plaques émaillées. 312, 313, 314…
-- Une dactylo, sans lever les yeux : [« Camarade Guseva. On vous attend. Bureau 320. »]{.q}
+- Une dactylo, sans lever les yeux : [« Camarade Guseff. On vous attend. Bureau 320. »]{.q}
 - **Main au joueur.** Sa routine ici, avec qui il travaille.
 - Depuis quand il pousse ce papier.
 - Tout ce qu'il invente devient sa couverture.
@@ -316,7 +316,7 @@ Mikhaïl porte un secret que le groupe n'a pas.
 - [« Trois civils vous accompagneront. Vous êtes leur supérieur hiérarchique. »]{.q}
 - Petrenko, bureaucrate, Leningrad.
 - Krasnoff, génie mécanique, Leningrad.
-- Guseva, Bureau de la Logistique Industrielle, Moscou.
+- Guseff, Bureau de la Logistique Industrielle, Moscou.
 :::
 
 ::: {.mj lab="Ce que Tikhonoff ajoute, et qui n'est écrit nulle part (A4)"}
@@ -398,6 +398,12 @@ donner la parole — attendre qu'elle vienne.
 - Et c'est la première fois que les deux civils entendent leur destination.
 :::
 
+::: {.obj lab="L'enveloppe de Mikhaïl"}
+Dedans : la liste des noms et le **rapport de mission** en blanc, *des sabotages* tapé en tête. Il
+l'ouvre quand il veut ; Borislav le réclamera peut-être. Personne ne le réclame : ne pas pousser.
+Une fois sorti, **le formulaire reste sur la table jusqu'à la fin.**
+:::
+
 ::: {.mj lab="Qui sait quoi, à cette seconde précise"}
 **Borislav et Sergei** : rien. Ni la destination, ni le motif, ni qui sont les autres. **Mikhaïl** :
 la destination, le motif officiel, les trois noms — et le vrai motif, de Tikhonoff (A4). **Alekseï** :
@@ -411,7 +417,7 @@ croient être arrêtés ; Mikhaïl ne sait pas qu'ils l'ont été.
 - Manteau gris cintré, valise de cuir, porte-documents en main.
 - Un sourire poli, presque mondain.
 - Il entre seul, comme un voyageur.
-- [« Camarades. Bonsoir. Aleksei Guseva, Bureau de la Logistique Industrielle. »]{.q}
+- [« Camarades. Bonsoir. Aleksei Guseff, Bureau de la Logistique Industrielle. »]{.q}
 - Il range sa valise avec soin, croise les jambes, le porte-documents sur les genoux.
 - Ni escorte, ni uniforme, ni visage défait.
 - Rien ne semble le troubler.

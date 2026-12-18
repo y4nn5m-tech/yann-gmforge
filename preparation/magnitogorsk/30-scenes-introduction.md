@@ -7,16 +7,7 @@ qu'il décide**.
 Les scènes se jouent devant toute la table. Les autres joueurs regardent : c'est pendant les scènes
 des autres qu'ils apprennent l'époque, et c'est voulu.
 
-Le genre se choisissant à la table, les répliques qui nomment le personnage sont données dans les
-deux versions. Partout ailleurs, seuls les accords changent.
-
-**Règle de table : les personnages féminins se jouent exactement comme les masculins.** Aucun PNJ ne
-réagit différemment, aucune remarque d'époque, aucun obstacle en plus. Rien n'est écrit là-dessus et
-rien ne doit l'être.
-
-Ça ne supprime pas les variantes qui suivent : Krasnova et Voronina ne sont pas des versions
-féminines de Krasnoff et Voronin, ce sont des personnages que l'auteur a écrits différemment —
-d'autres études, un autre métier, un autre équipement.
+On joue les quatre prétirés masculins : les versions féminines de l'auteur ne servent pas.
 
 ## Les quatre apartés
 
@@ -24,15 +15,15 @@ d'autres études, un autre métier, un autre équipement.
 main, et toujours le même rituel : le joueur sort avec toi, ou les autres sortent — mais c'est
 pareil pour les quatre.
 
-C'est ce qui permet de donner sa mission à Gusev· sans que la table remarque qu'il s'est passé
+C'est ce qui permet de donner sa mission à Guseff sans que la table remarque qu'il s'est passé
 quelque chose de particulier avec lui.
 
 | Personnage | Ce qu'on lui dit à part | D'où ça vient |
 |---|---|---|
 | Petrenko | Il a déposé sa candidature à la Guépéou. Cette mission est le test. | de l'auteur |
-| Krasnov· | La mission est un test de fidélité, et son association savante en dépend. | de l'auteur |
-| Voronin· | La vraie mission, dite de vive voix, absente des ordres écrits. | de l'auteur |
-| Gusev· | Sa vraie mission : surveiller les trois autres, écrire un second rapport. | de l'auteur |
+| Krasnoff | La mission est un test de fidélité, et son association savante en dépend. | de l'auteur |
+| Voronin | La vraie mission, dite de vive voix, absente des ordres écrits. | de l'auteur |
+| Guseff | Sa vraie mission : surveiller les trois autres, écrire un second rapport. | de l'auteur |
 
 Les quatre ont la même forme : **une chose que le personnage sait, qu'il ne peut pas dire, et qui ne
 l'oblige à rien.** Aucun ne pèse plus que les autres.
@@ -45,16 +36,16 @@ La seule version qui ne coûte rien : **les trois autres ont quelque chose à fa
 temps** — remplir leur fiche, choisir ce qu'ils emportent, lire leur paragraphe de background.
 Le distribuer **avant** de sortir, pas après.
 
-**Trois sur quatre sont des transmissions, pas des scènes.** Petrenko, Krasnov· et Gusev· : tu
-énonces un fait de background, trente secondes, et il reste du silence. **Voronin· est
+**Trois sur quatre sont des transmissions, pas des scènes.** Petrenko, Krasnoff et Guseff : tu
+énonces un fait de background, trente secondes, et il reste du silence. **Voronin est
 l'exception** — Tikhonoff ferme la porte et le lui dit de vive voix, donc c'est une scène jouée.
 Si elle dure trois minutes quand les autres en durent une, la table verra qu'il se passe quelque
-chose de particulier **chez Voronin·** — ce qui est sans danger, puisque le camouflage ne protège
-que Gusev·. Mais tu auras trois joueurs qui attendent : **l'écourter**.
+chose de particulier **chez Voronin** — ce qui est sans danger, puisque le camouflage ne protège
+que Guseff. Mais tu auras trois joueurs qui attendent : **l'écourter**.
 
-**L'irrégularité de place ne se corrige pas.** L'aparté de Voronin· tombe au milieu de sa scène
-(il reste le paquetage et le départ), les trois autres en fin de scène. Gusev· est donc placé comme
-Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
+**L'irrégularité de place ne se corrige pas.** L'aparté de Voronin tombe au milieu de sa scène
+(il reste le paquetage et le départ), les trois autres en fin de scène. Guseff est donc placé comme
+Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 
 ---
 
@@ -126,7 +117,7 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 - Boue séchée sur les bottes — ils ont marché ailleurs avant.
 - Ils referment derrière eux. L'un reste près de la porte.
 - Le premier sort un document, ne le tend pas.
-- [« Camarade Borislav Petrenko ? »] — ou [« Camarade Bogdana Petrenko ? »]
+- [« Camarade Borislav Petrenko ? »]
 - Il ne laisse pas le temps de répondre.
 - [« Vous allez nous suivre. »]
 - L'autre regarde la pièce, sans se presser. Il soulève le couvercle de la casserole. Le repose.
@@ -204,7 +195,7 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 
 ---
 
-# 2. Krasnov· — la vérification administrative
+# 2. Krasnoff — la vérification administrative
 
 **Leningrad, milieu de matinée, 25 avril 1932.**
 
@@ -244,7 +235,7 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 - Costumes corrects. Inconnus. Ils ne retirent pas leur manteau.
 - Le directeur de l'institut entre **derrière** eux, pas devant.
 - Visage fermé. Il ne regarde pas son collègue.
-- [« Camarade Sergei Krasnoff ? »] — ou [« Camarade Svetlana Krasnova ? »]
+- [« Camarade Sergei Krasnoff ? »]
 - Les confrères lèvent la tête. Personne ne bouge.
 - [« Vous allez nous accompagner. Une vérification administrative. »]
 - Le mot « administrative » est dit sans ironie. Ils y croient peut-être.
@@ -329,7 +320,7 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 
 ## F — L'aparté
 
-> **Deux minutes, le joueur de Krasnov· seul. Même durée, même rituel que les trois autres.**
+> **Deux minutes, le joueur de Krasnoff seul. Même durée, même rituel que les trois autres.**
 >
 > **Cette mission est un test de fidélité, et il le sait.** Son background le dit : « il soupçonne
 > que la mission qui vient de lui être imposée ne soit qu'un test de fidélité dont pourrait dépendre
@@ -344,7 +335,7 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 
 > **Pourquoi ça tient comme aparté.** Il ne peut pas le dire aux autres sans avouer qu'il a peur. Et
 > ça lui donne une raison de surveiller ses camarades — ce qui le rapproche involontairement de
-> Gusev·, sans qu'il soit un agent.
+> Guseff, sans qu'il soit un agent.
 
 > **Ne rien lui demander d'en faire.** S'il ne s'en sert jamais, il ne se passe rien.
 
@@ -355,91 +346,9 @@ Petrenko et Krasnov·, et rien ne le distingue — c'est tout ce qu'on demande.
 > **Ce que la scène doit avoir produit :** un nom de confrère · ce qu'il a rangé ou pas · ce qu'il a
 > dit à son fils · et le livre, pris ou laissé.
 
-## Ce qui change avec Svetlana Krasnova
-
-La scène est la même d'un bout à l'autre : l'institut, les trois hommes, le directeur qui entre
-derrière eux, le couloir, la valise, le livre anglais, le train. **Ne rien dupliquer** — remplacer
-seulement ce qui suit.
-
-### Les répliques à remplacer
-
-| À l'institut | |
-|---|---|
-| [« Camarade Sergei Krasnoff ? »] | [« Camarade Svetlana Krasnova ? »] |
-| [« Faites ce qu'on vous demande, Sergei Pavlovitch. »] | [« Faites ce qu'on vous demande, Svetlana Pavlovna. »] |
-
-*Si on change ce patronyme, il se change aux deux
-endroits.*
-
-### Deux choses que l'auteur lui donne et que Sergei n'a pas
-
-**Elle n'est pas membre du Parti.** Sergei l'est. Quand le directeur dit « faites ce qu'on vous
-demande » sans lever les yeux, il n'y a personne derrière elle — pas de carte, pas de cellule, pas
-de camarades tenus de répondre d'elle. La même réplique, et elle tombe de plus haut.
-
-**Ses années à l'étranger sont déjà « source de méfiance ».** Son background le dit : elle « sent »
-que ses années passées en Europe sont un problème dans une URSS qui se referme. Elle n'a donc rien à
-cacher — **son dossier est public et il la désigne**. C'est exactement ce qui rend la scène
-insupportable : elle sait pourquoi on vient, et personne ne le dira.
-
-Conséquence sur le livre : le Fabre en édition anglaise n'est pas un secret chez elle, c'est une
-preuve de plus de ce qu'on lui reproche déjà. Le choix de le prendre ou de le laisser est plus dur,
-pas plus facile.
-
-### D — Chez elle, avec sa mère
-
-**Elle vit avec sa mère**, qui doit avoir dans les soixante-dix ans. Une femme née sous Alexandre II,
-qui a vu sa fille partir à l'ouest faute de pouvoir étudier ici, et revenir.
-
-Remplacer toute la section D par :
-
-- Troisième étage. On ne la laisse pas se servir de sa clé.
-- Sa mère ouvre. Petite, un châle, des lunettes qu'elle remonte.
-- Elle met trois secondes de trop à comprendre. Puis elle sourit aux trois hommes.
-- [« Entrez donc, messieurs. Il fait froid. »]
-- Le mot « messieurs ». Personne ne le relève. Tout le monde l'a entendu.
-- L'un des trois regarde ses chaussures.
-- [« Maman. Ce sont des camarades de l'administration. Ils m'accompagnent. »]
-- [« Tu pars ? Tu ne m'avais pas dit. »]
-- Elle va chercher du thé que personne ne boira.
-- Elle reste debout pendant que sa fille fait sa valise.
-
-> **Main au joueur — ce qu'elle dit à sa mère.** Même place que « ce qu'il répond à Misha » dans la
-> version masculine, et **le danger est inversé** : il ne s'agit pas de rassurer un enfant, il
-> s'agit d'empêcher une vieille femme de dire la phrase de trop. Elle en a déjà dit une.
->
-> Si le joueur ne la fait pas taire, en voici trois autres, à sortir une par une et jamais toutes :
->
-> - [« Elle était mieux là-bas, vous savez. En Belgique. Ils la respectaient. »]
-> - [« Son père aurait eu honte de voir ça. »]
-> - [« C'est pour les histoires de l'institut ? Elle m'en parlait encore hier. »]
->
-> Aucune n'est méchante. Aucune n'est fausse. Les trois sont des aveux.
-
-> **Ce qui reste derrière elle.** Chez Sergei, un agent reste « assister » Anya, et c'est une
-> menace. Ici, rien de tel : il n'y a rien à surveiller. La porte se ferme, et derrière elle il
-> reste une femme de soixante-dix ans, seule, pour trois semaines.
->
-> **Ne rien ajouter, ne rien proposer, ne rien commenter.** Le silence fait le travail.
-
-### L'aparté de Svetlana — plus solitaire
-
-L'auteur fait une différence que nous suivons : le background de Sergei parle de « son avenir **ainsi
-que celui de son groupe** » ; celui de Svetlana ne mentionne que **« son avenir »**.
-
-Elle n'est pas membre du Parti, son association est « bien établie » et non sur la sellette, et ce
-sont **ses années à l'étranger** qui pèsent. Personne ne dépend d'elle, et personne ne répond d'elle.
-
-> L'aparté devient donc : *cette mission est un test, et vous êtes seule à le passer.*
-
-### Ce que la scène doit avoir produit, version Svetlana
-
-Un nom de confrère · ce qu'elle a rangé ou pas · ce qu'elle a réussi ou non à empêcher sa mère de
-dire · le livre, pris ou laissé.
-
 ---
 
-# 3. Gusev· — le bureau 320
+# 3. Guseff — le bureau 320
 
 **Moscou, milieu de journée, 24 avril 1932.** Deux jours avant le départ.
 
@@ -465,7 +374,7 @@ dire · le livre, pris ou laissé.
 - Une machine à écrire, quelque part. Deux. Jamais en rythme.
 - Au mur, un tableau d'avancement des objectifs du plan, à jour.
 - Une dactylo, sans lever les yeux :
-  [« Camarade Guseff. On vous attend. Bureau 320. »] — ou [« Camarade Guseva. »]
+  [« Camarade Guseff. On vous attend. Bureau 320. »]
 
 > **Main au joueur — sa vie de bureau. Tu donnes, il prend.** Trois éléments de sa couverture, il
 > en adopte un — et **ce qu'il choisit devient ce qu'il racontera pendant trois semaines**.
@@ -556,7 +465,7 @@ il descend la chercher au deuxième et présente son ordre.
 - Il entrera dans le compartiment **en dernier**, quand les trois autres y seront déjà.
 
 > **Transporté, pas escorté — et c'est toute la différence.** Les trois autres ont été cueillis
-> sans préavis, par des hommes qui entrent ; Krasnov· n'a même pas eu le droit de se servir de sa
+> sans préavis, par des hommes qui entrent ; Krasnoff n'a même pas eu le droit de se servir de sa
 > clé. Lui est prévenu deux heures avant par un chauffeur qui attend en bas, il ferme sa porte, et
 > **il traverse le quai seul avec sa valise.**
 >
@@ -580,7 +489,7 @@ il descend la chercher au deuxième et présente son ordre.
 
 ## E — L'aparté
 
-> **Deux minutes, le joueur de Gusev· seul. Même durée, même rituel que les trois autres.**
+> **Deux minutes, le joueur de Guseff seul. Même durée, même rituel que les trois autres.**
 >
 > **Sa vraie mission.** Ne pas perturber l'enquête, y contribuer même — mais surtout **surveiller le
 > groupe et rédiger un second rapport**. Il doit consigner toute action ou parole montrant qu'un ou
@@ -606,7 +515,7 @@ il descend la chercher au deuxième et présente son ordre.
 
 ---
 
-# 4. Voronin· — le bureau de Tikhonoff
+# 4. Voronin — le bureau de Tikhonoff
 
 **Garnison de Reoutov, banlieue de Moscou, six heures trente, 25 avril 1932.**
 
@@ -615,7 +524,7 @@ il descend la chercher au deuxième et présente son ordre.
 > la fin.
 
 > **Pourquoi cette scène n'a pas la couleur des trois autres.** Petrenko est emmené la nuit,
-> Krasnov· est emmené devant témoins, Gusev· est convoqué par un service. Voronin· est le seul à
+> Krasnoff est emmené devant témoins, Guseff est convoqué par un service. Voronin est le seul à
 > être reçu **par quelqu'un qui le connaît**. C'est la seule scène chaleureuse des quatre, et c'est
 > ce qui rend la suite plus dure.
 
@@ -653,8 +562,8 @@ il descend la chercher au deuxième et présente son ordre.
 - [« C'est ce qu'on m'a dit de vous dire. »]
 - [« Trois civils vous accompagneront. Vous êtes leur supérieur hiérarchique. »]
 - Petrenko, bureaucrate, Leningrad.
-- Krasnov·, génie mécanique, Leningrad.
-- Gusev·, Bureau de la Logistique Industrielle, Moscou.
+- Krasnoff, génie mécanique, Leningrad.
+- Guseff, Bureau de la Logistique Industrielle, Moscou.
 
 > **Main au joueur — « pas mon idée ».** Tikhonoff le dit deux fois en trois phrases. S'il relève :
 >
@@ -670,12 +579,12 @@ il descend la chercher au deuxième et présente son ordre.
 >
 > Tikhonoff n'en sait rien et le dit : [« On ne m'a pas expliqué. »]
 >
-> **Ce qu'il faut laisser passer sans le souligner** : Voronin· est militaire, et on lui confie
+> **Ce qu'il faut laisser passer sans le souligner** : Voronin est militaire, et on lui confie
 > trois civils pour une enquête de police. Rien là-dedans n'est normal.
 
 ## C — L'aparté
 
-> **Deux minutes, le joueur de Voronin· seul. Même durée, même rituel que les trois autres.**
+> **Deux minutes, le joueur de Voronin seul. Même durée, même rituel que les trois autres.**
 >
 > Tikhonoff regarde la porte. Vérifie qu'elle est fermée.
 >
@@ -690,7 +599,7 @@ il descend la chercher au deuxième et présente son ordre.
 > **Ne pas dire au joueur quoi en faire.** Partager ou se taire est son premier choix de personnage.
 >
 > **Ne pas s'inquiéter non plus s'il se tait** : l'information arrivera de toute façon au groupe par
-> Igor lui-même — voir `40-igor-se-trahit.md`. Ce qui reste à Voronin·, c'est d'avoir su avant les
+> Igor lui-même — voir `40-igor-se-trahit.md`. Ce qui reste à Voronin, c'est d'avoir su avant les
 > autres.
 
 > **Main au joueur — sa réponse.** Après « et revenez », il y a un silence. Beaucoup de joueurs
@@ -728,93 +637,6 @@ il descend la chercher au deuxième et présente son ordre.
 
 ---
 
-## Ce qui change avec Maria Voronina
-
-**Ce n'est pas la même scène, et ce n'est pas qu'une affaire d'accords.** Voronina n'est pas
-militaire : gymnaste passée par un bataillon féminin pendant la guerre civile, revenue à sa carrière
-d'athlète dès 1921, puis instructrice. Elle n'a ni grade, ni garnison, ni supérieur militaire, ni
-arme, ni montre.
-
-### Ce qui disparaît
-
-| | Voronin | Voronina |
-|---|---|---|
-| Lieu de la scène | sa garnison, chez lui | **convoquée** — elle ne vit pas là |
-| Statut | capitaine de l'Armée Rouge | instructrice de culture physique |
-| Position dans le groupe | **leur supérieur hiérarchique** | aucune autorité |
-| Équipement | Tokarev TT 33 · montre de poche | tenue de gymnastique · médaille des Spartakiades 1928 |
-
-### Ce qu'on garde, et pourquoi
-
-**Tikhonoff est le seul PNJ qui ne veut rien au personnage**, et il a une raison parfaite de la
-connaître : **ils ont fait la guerre civile ensemble**. Son background
-dit qu'elle a rejoint l'Armée Rouge en 1917 avant de reprendre le sport en 1921. Tikhonoff était son
-officier.
-
-C'est même mieux que pour la version masculine : la confiance ne vient pas de la hiérarchie, elle
-vient d'avoir eu vingt ans au même endroit.
-
-### A — La convocation
-
-Remplacer la section A. Elle n'habite pas la garnison : on l'a fait venir.
-
-- Un mot reçu la veille. Pas une convocation officielle : une demande, signée d'un nom qu'elle
-  connaît.
-- Six heures trente. Cour pavée, drapeau qu'on hisse, trompette.
-- Elle est en civil, dans une cour d'hommes en uniforme. Personne ne la regarde deux fois.
-- Le planton, sans savoir quoi dire : [« Camarade Voronina ? Le commandant vous attend. »]
-
-> **Main au joueur — ce qu'elle fait de l'attente. Tu donnes, elle prend.** Elle est en avance, dans
-> une cour d'hommes en uniforme. Trois éléments, elle en adopte un.
->
-> - **Des conscrits qui s'échauffent mal**, et elle est instructrice depuis dix ans.
-> - **Une gamine de quinze ans qu'elle entraîne** et qui s'est blessée au dos le mois dernier.
-> - **La démonstration de mai à préparer**, et les quotas qu'on lui impose pour elle.
->
-> Son background dit qu'elle s'entretient physiquement tous les jours — **ce matin aussi**, avant de
-> venir.
-
-### B — Les répliques à remplacer
-
-| Voronin | Voronina |
-|---|---|
-| [« On vous détache, capitaine. Trois semaines. »] | [« On vous détache, Maria Sergueïevna. Trois semaines. »] |
-| [« Trois civils vous accompagneront. Vous êtes leur supérieur hiérarchique. »] | voir ci-dessous |
-
-**Remplacer la phrase d'autorité par celle-ci, qui est le cœur de la variante :**
-
-- [« Trois civils vous accompagneront. Vous n'avez aucune autorité sur eux. »]
-- Un temps.
-- [« On m'a demandé un nom. Quelqu'un de solide, originaire de l'Oural. J'ai donné le vôtre. »]
-- [« Je ne sais pas encore si j'ai eu raison. »]
-
-> **Ce que ça produit, et c'est meilleur que la version masculine.** Voronin reçoit une autorité
-> qu'il n'a pas demandée. Voronina apprend que **l'homme en qui elle a confiance l'a désignée** —
-> et qu'il n'en est pas fier. Elle part avec une dette et aucun pouvoir.
->
-> Son background garde la prétention à l'autorité : « elle suppose qu'elle a été choisie pour son
-> autorité naturelle, son expérience passée dans l'armée ». Elle croira donc commander. Rien ne
-> l'établit. **Ne pas le lui dire** : le laisser se heurter aux trois autres.
-
-### D — Le paquetage
-
-Remplacer les lignes de la section D qui portent l'uniforme, l'arme et la montre :
-
-- Une chambre en ville, pas un cantonnement.
-- La tenue de gymnastique, pliée, qu'elle prend sans réfléchir.
-- Pas d'arme. Elle sait s'en servir, elle n'en a pas tenu depuis dix ans.
-- La médaille des Spartakiades de Moscou, 1928, dans une poche intérieure.
-- Une carte de l'Oural. Magnitogorsk : loin.
-- Un tramway pour le centre. Personne ne lui cède sa place.
-
-> **La dernière ligne compte.** Dans la version masculine, l'uniforme d'officier dans le tramway est
-> « rare, respecté, craint ». Elle, personne ne la remarque. C'est exactement ce qu'elle sera à
-> Magnitogorsk, et il vaut mieux le poser maintenant.
-
-> **La montre — à reprendre avec la temporalité.** Elle ne l'a pas. Ce qu'on en fait est en suspens.
-
----
-
 # 5. Le compartiment — les quatre se rencontrent
 
 **Gare de Iaroslavski, Moscou, le 26 avril au soir.**
@@ -825,13 +647,13 @@ Remplacer les lignes de la section D qui portent l'uniforme, l'arme et la montre
 > Jouer chaque arrivée comme un temps distinct. Laisser le silence. **Ne jamais donner la parole —
 > attendre qu'elle vienne.**
 
-> **Le quiproquo qui porte toute la scène.** Les deux civils croient être arrêtés. Voronin· croit
-> escorter trois subordonnés. Gusev· sait tout et ne dit rien. Personne ne corrige personne, parce
+> **Le quiproquo qui porte toute la scène.** Les deux civils croient être arrêtés. Voronin croit
+> escorter trois subordonnés. Guseff sait tout et ne dit rien. Personne ne corrige personne, parce
 > que personne ne pose la question.
 
 ## Les heures qui manquent, et ce qu'on en fait
 
-Les scènes de Petrenko et de Krasnov· se passent le **25 à Leningrad**, le train part de Moscou le
+Les scènes de Petrenko et de Krasnoff se passent le **25 à Leningrad**, le train part de Moscou le
 **26 au soir**. Il leur manque une nuit et une journée. **Ça reste une ellipse** — il n'y a pas de
 scène à jouer là-dedans —, mais deux choses doivent être arrêtées, parce qu'elles se voient à
 l'arrivée.
@@ -849,8 +671,8 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 > explique qu'un homme à qui on n'a rien demandé pendant dix heures **parle plus facilement au
 > premier qui lui adresse la parole**. C'est exactement ce dont la scène a besoin.
 >
-> **Voronin· vient de Reoutov le jour même et n'a rien subi.** Il arrive frais, et ça se voit.
-> Gusev· a eu deux jours chez lui ; lui aussi arrive reposé, et **c'est le second écart qu'un
+> **Voronin vient de Reoutov le jour même et n'a rien subi.** Il arrive frais, et ça se voit.
+> Guseff a eu deux jours chez lui ; lui aussi arrive reposé, et **c'est le second écart qu'un
 > joueur attentif peut relever** — après la voiture qui l'a déposé sans que personne ne monte.
 
 ## A — Petrenko, le premier
@@ -868,7 +690,7 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 > **S'il relit le document de libre circulation** — et c'est probable —, le laisser arriver tout
 > seul à la question : *pourquoi les bottes dans l'escalier, si ce papier existe ?* Ne pas répondre.
 
-## B — Puis Krasnov·
+## B — Puis Krasnoff
 
 - Un agent l'accompagne, reste dans le couloir avec l'autre. Les deux ne se parlent pas.
 - Il ne verrouille pas : il monte la garde.
@@ -893,12 +715,18 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 - Une enveloppe scellée à la main.
 - Visage juvénile, autorité immédiate.
 
-> **Main au joueur de Voronin· — son entrée.** Il a la liste des noms, il sait qui sont les trois
+> **Main au joueur de Voronin — son entrée.** Il a la liste des noms, il sait qui sont les trois
 > autres, il connaît la destination. **Ne pas dire sa réplique à sa place.** Lui donner ce qu'il
 > sait et le laisser entrer.
 >
 > S'il sèche, une amorce et une seule : *« Vous vous présentez ? »* Pour mémoire, il peut dire son
 > grade, les identifier par leur nom, et annoncer Magnitogorsk.
+
+> **Main au joueur de Voronin — l'enveloppe.** Dedans, la liste des noms et le **rapport de
+> mission** en blanc, rappel de saisine tapé en tête : *des sabotages*. Il l'ouvre quand il veut.
+> Petrenko le réclamera peut-être : le rapport est son métier. Si personne ne le réclame, ne pas
+> pousser — la friction est un cadeau, pas une étape. Une fois sorti, **le formulaire reste sur la
+> table jusqu'à la fin** (`105`, « Le formulaire — remis au départ, rempli à la fin »).
 
 - Quoi qu'il dise, il les identifie sans hésiter. **Il en sait plus qu'eux.**
 - Et c'est la première fois que les deux civils entendent leur destination.
@@ -907,11 +735,11 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 > veille. Qu'est-ce que ça leur évoque ? Le grand chantier, les affiches, les actualités. **À deux
 > mille kilomètres de Leningrad.**
 >
-> Et la question qu'ils peuvent enfin poser à quelqu'un qui sait : *pourquoi nous ?* Voronin· n'a
+> Et la question qu'ils peuvent enfin poser à quelqu'un qui sait : *pourquoi nous ?* Voronin n'a
 > pas la réponse, et il le dira — il ne sait pas non plus pourquoi on lui a donné trois civils.
 
 > **Ce que l'uniforme change, et qu'il ne faut pas dire.** Pour les deux civils, un officier qui
-> « les accompagne » peut être une escorte ou un geôlier. Pour Voronin·, ce sont trois subordonnés.
+> « les accompagne » peut être une escorte ou un geôlier. Pour Voronin, ce sont trois subordonnés.
 > **Les trois lectures coexistent, personne ne tranche**, et c'est très bien.
 
 ## D — Une dernière fois : le fonctionnaire
@@ -922,7 +750,7 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 - Il range sa valise avec soin, croise les jambes, le porte-documents sur les genoux.
 - Ni escorte, ni uniforme, ni visage défait. Rien ne semble le troubler.
 
-> **Main au joueur de Gusev· — sa couverture, en public.** C'est la première fois qu'il la joue
+> **Main au joueur de Guseff — sa couverture, en public.** C'est la première fois qu'il la joue
 > devant les autres. **Ne pas la dire à sa place** : il a un nom, un bureau, une fonction, et il a
 > eu deux jours pour préparer son personnage.
 >
@@ -940,11 +768,11 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 | | Destination | Motif officiel | Vrai motif (A4) | Les trois autres |
 |---|---|---|---|---|
 | **Petrenko** | non | non | non | non |
-| **Krasnov·** | non | non | non | non |
-| **Voronin·** | oui | oui | **oui** | les noms |
-| **Gusev·** | oui | oui | **oui** | **tout, plus sa mission** |
+| **Krasnoff** | non | non | non | non |
+| **Voronin** | oui | oui | **oui** | les noms |
+| **Guseff** | oui | oui | **oui** | **tout, plus sa mission** |
 
-Gusev· croit voyager avec une équipe ordinaire. Les deux civils croient être arrêtés. Voronin· ne
+Guseff croit voyager avec une équipe ordinaire. Les deux civils croient être arrêtés. Voronin ne
 sait pas qu'ils l'ont été.
 
 ## F — Le passage de main
@@ -959,41 +787,6 @@ Le sifflet, puis on attend.
 Puis, aux joueurs :
 
 **« Vous avez une semaine de train devant vous. Qu'est-ce que vous faites du premier soir ? »**
-
----
-
-## Les variantes
-
-### Les noms, selon le genre choisi
-
-| Masculin | Féminin |
-|---|---|
-| [« Vous êtes Petrenko ? Krasnoff ? »] | [« Vous êtes Petrenko ? Krasnova ? »] |
-| [« Camarades. Bonsoir. Alekseï Guseff, Bureau de la Logistique Industrielle. »] | [« Camarades. Bonsoir. Alina Guseva, Bureau de la Logistique Industrielle. »] |
-
-### Si c'est Maria Voronina qui entre
-
-Elle n'a ni grade, ni uniforme, ni étui en bandoulière. **Toute la section C change de couleur** :
-l'autorité n'arrive plus par la porte, elle doit se prendre.
-
-- Manteau civil, bottes de marche, un sac de toile. Pas de valise.
-- Elle ouvre la porte sans frapper. C'est le seul geste d'autorité de la scène.
-- Elle se présente sans grade à donner, et c'est tout le problème.
-- Elle les identifie sans hésiter, elle aussi. **Elle en sait plus qu'eux, et ça ne se voit pas.**
-
-> **Ce que ça produit.** Les deux civils n'ont aucune idée de qui elle est ni de ce qu'elle fait là.
-> Avec le capitaine, le quiproquo est « escorte ou geôlier ». Avec elle, c'est « qui êtes-vous, au
-> juste ? » — et elle n'a aucun insigne à montrer.
->
-> Son background lui donne la prétention à l'autorité, pas les moyens. **Laisser le flottement.**
-
-### L'heure, s'il n'y a pas de montre
-
-La réplique « sept heures moins dix » vient de la montre de Voronin. Maria ne l'a pas.
-
-Remplacer par **l'horloge de la gare**, visible par la fenêtre, que n'importe qui peut regarder — ou
-simplement par le sifflet. L'heure exacte n'a aucune importance ici : elle n'en prendra qu'une fois
-sous terre, et seulement si la montre est en jeu.
 
 ---
 
@@ -1177,7 +970,7 @@ prend ses repas au wagon-restaurant, seul, et il revient.
 > Son seul rôle : que les joueurs **surveillent ce qu'ils disent devant lui**, et qu'ils en parlent
 > entre eux quand il sort. C'est l'entraînement du double langage, et c'est le thème de la campagne.
 >
-> Bonus : s'ils le soupçonnent, ils ne soupçonnent pas Gusev·.
+> Bonus : s'ils le soupçonnent, ils ne soupçonnent pas Guseff.
 
 ## Ce qui tombe, et quand
 
@@ -1284,8 +1077,8 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 - Deux cent soixante kilomètres en vingt heures. Aux arrêts, personne ne descend.
 
 > **Une seule ligne vaut d'être dite**, parce qu'elle prépare le quai : après huit jours de rail,
-> **ils ont tous la barbe poussée et les vêtements froissés.** Sauf Voronin, rasé de frais — et
-> Voronina, qui s'est entretenue tous les matins. Le soin qu'ils ont mis à leur tenue dans leur
+> **ils ont tous la barbe poussée et les vêtements froissés.** Sauf Voronin, rasé de frais.
+> Le soin qu'ils ont mis à leur tenue dans leur
 > scène d'introduction a disparu.
 
 ## B — L'air change
@@ -1421,13 +1214,13 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 
 - Au milieu du désordre, un garçon debout, une pancarte tenue à deux mains.
 - Seize ans. Bousculé par la foule, **il ne bouge pas de sa place**.
-- La pancarte : **un seul nom**, celui de Voronin·, avec le grade, écrit à la main en grandes
+- La pancarte : **un seul nom**, celui de Voronin, avec le grade, écrit à la main en grandes
   lettres et avec application.
 - **Le nom a été écorché et repris par-dessus**, soigneusement.
 
 > **Pourquoi un seul nom, et c'est un choix de conduite.** On a donné au Komsomol l'officier et
 > rien d'autre — c'est ce qu'une administration transmet à un garçon de seize ans qu'elle envoie
-> à la gare. Conséquence : **l'accueil local désigne Voronin· comme l'interlocuteur**, ce qui
+> à la gare. Conséquence : **l'accueil local désigne Voronin comme l'interlocuteur**, ce qui
 > confirme en public la prétention qu'il a énoncée dans le compartiment, alors qu'aucun des quatre
 > ordres ne nomme de chef (`scripts/ordres-mission.py`, `INSTR_OGPU`). Le quiproquo se durcit sans
 > qu'on ait rien dit, et il aura eu trois jours pour s'installer quand quelqu'un relira son papier.
@@ -1883,9 +1676,8 @@ phrases passent par **le Plan, les chiffres de production, la vigilance, les enn
 
 ### La vantardise de Berezki, au jour 1 — et rien de plus
 
-L'invitation chez lui reste fixée au **soir du jour 2 ou 3** (`25-lieux-et-presences.md`), quand il
-sent que l'enquête déborde des cinq dossiers. Au jour 1, il n'a encore aucune raison d'amadouer qui
-que ce soit.
+L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossier des disparitions**
+(`91-dossier-igor.md`). Au jour 1, il n'a encore aucune raison d'amadouer qui que ce soit.
 
 **Mais il ne peut pas s'empêcher de montrer ce qu'il a**, et une phrase suffit à planter le décor :
 
@@ -1923,7 +1715,7 @@ que ce soit.
 ## C — Il se trahit — les cinq répliques
 
 > **Le principe : un homme qui se défend d'une accusation que personne n'a portée dit tout.** C'est
-> ainsi que le groupe apprend la deuxième mission, sans que Voronin· ait à parler — voir
+> ainsi que le groupe apprend la deuxième mission, sans que Voronin ait à parler — voir
 > `40-igor-se-trahit.md`.
 >
 > À glisser dans le briefing, **une par une, espacées. Jamais toutes dans la même minute.**

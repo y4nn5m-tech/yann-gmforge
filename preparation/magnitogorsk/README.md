@@ -21,7 +21,7 @@ liste aucune option écartée : **il dit ce qui est joué.**
 | | |
 |---|---|
 | `00-index` | **par lieu, par PNJ, par jour, par dossier** : les sections à lire avant une scène |
-| `10-personnages` | les cinq PJ, ce qui change avec le genre, les objets qui servent |
+| `10-personnages` | les cinq PJ, ce que portent Voronin et Krasnoff, les objets qui servent |
 | `20-descriptions` | **dix-huit lieux en matière à piocher** — une idée par ligne, par palier |
 | `25-lieux-et-presences` | **dix-sept lieux** — qui s'y trouve, dans quelle posture, ce qu'il dit des autres |
 | `30-scenes-introduction` | les convocations, le train, l'arrivée, le briefing |
@@ -48,4 +48,4 @@ liste aucune option écartée : **il dit ce qui est joué.**
 | `sources/magnitogorsk-aides-ia/` | des aides non officielles — **générateurs de PNJ, paliers d'Orloff** |
 
 | `src/note-magnitogorsk/` · `src/aide-magnitogorsk-acte1/` | les documents déjà publiés |
-| `scripts/` | les accessoires : chevalets, rapports, dossier de Gusev |
+| `scripts/` | les accessoires : chevalets, rapports, dossier de Guseff |

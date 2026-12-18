@@ -13,7 +13,7 @@
 | **Mikhaïl Voronin**      | à remplir        | La vraie mission, reçue de vive voix. Les        |
 | militaire                |                  | explosifs. L'enveloppe marron                    |
 +--------------------------+------------------+--------------------------------------------------+
-| **Alekseï Guseva**       | à remplir        | Le contre-rapport de l'épilogue, et l'aparté     |
+| **Alekseï Guseff**       | à remplir        | Le contre-rapport de l'épilogue, et l'aparté     |
 | « ingénieur »            |                  | d'une fois par séance                            |
 +--------------------------+------------------+--------------------------------------------------+
 | **Kassym Volkoff**       | **PNJ — toi**    | Trois ans de mine, le tengrisme, sa sœur Aksinia |

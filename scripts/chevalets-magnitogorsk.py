@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-chevalets-magnitogorsk.py — les cinq prétirées en cartons nom + photo.
+chevalets-magnitogorsk.py — le chevalet d'Alekseï Guseff, carton nom + photo.
 
     python3 scripts/chevalets-magnitogorsk.py
 
-Produit out/chevalets-magnitogorsk-feminins.pdf : trois pages A4 paysage,
-deux cartons par page, le dernier seul. Découper sur le trait, poser sur
-le chevalet à la place du joueur.
+Produit out/chevalets-magnitogorsk.pdf : une page A4 paysage, un carton.
+Découper sur le trait, poser sur le chevalet en bois à la place du joueur.
 
-L'auteur a doublé chaque prétiré masculin d'une version féminine, pour
-que la table choisisse. Les chevalets masculins existaient déjà — trois
-PDF produits à la main depuis un HTML qui n'a pas été gardé. Ce script
-refait **le même carton**, mesuré dans ces PDF-là et non redessiné :
+On joue les quatre prétirés masculins (décision du 16 décembre). Leurs
+chevalets existent déjà — produits à la main depuis un HTML qui n'a pas
+été gardé — et un seul est faux : il porte « GUSEVA », la forme féminine,
+comme la source. Les noms sont arrêtés à Krasnoff, Volkoff, Guseff.
+Ce script refait **le même carton**, mesuré dans ces PDF-là et non
+redessiné, pour que le nouveau ne se distingue pas des trois autres :
 
     carton          300 × 527 px, filet 1 px noir, à x = 232 et 591, y = 133
     bandeau de nom  39 px, fond blanc, **filet 1 px compris** — pas en plus
@@ -43,10 +44,10 @@ from weasyprint import HTML  # noqa: E402  (après SOURCE_DATE_EPOCH)
 # Sur quoi ça s'imprime, et où. `python3 scripts/papiers.py` en fait la
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
-    {"doc": "Les cinq chevalets de prétirés",
-     "papier": "bristol blanc", "grammage": "250 g", "ou": "imprimerie",
-     "format": "A4", "feuilles": 3,
-     "note": "à l'italienne · à découper et plier, ils tiennent debout"},
+    {"doc": "Le chevalet de Guseff",
+     "papier": "papier photo mat laser", "grammage": "120 g", "ou": "maison", "stock": True,
+     "format": "A4", "feuilles": 1,
+     "note": "à l'italienne · à découper, posé sur un chevalet en bois"},
 ]
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -65,21 +66,14 @@ BANDEAU = 39               # px — hauteur du bandeau de nom
 COLONNES = (231, 590)      # px — bord extérieur du filet des deux cartons
 HAUT = 132                 # px — bord extérieur du filet, en haut
 
-# Une page du background par prétirée, et la photo en est la seule image.
-# Les pages impaires portent les versions masculines, déjà sur chevalet.
+# Une page du background par prétiré, et la photo en est la seule image.
+# Les pages impaires portent les versions masculines.
 #
 # Le cadrage ne se centre pas : la fenêtre est verticale et les photos sont
 # larges. La fraction dit où prendre la bande, 0 = tout à gauche, 1 = tout à
-# droite. Centrer Maria ramène la seconde gymnaste, Alina les hommes derrière
-# elle, et coupe Kira en deux. Maria n'est pas tout à fait à zéro : son visage
-# s'y collait au bord droit du carton, et 0,13 le recentre sans faire revenir
-# l'épaule de sa voisine.
-PRETIREES = [
-    ("BOGDANA PETRENKO", 2, 0.5),
-    ("SVETLANA KRASNOVA", 4, 0.5),
-    ("MARIA VORONINA", 6, 0.13),
-    ("ALINA GUSEVA", 8, 0.0),
-    ("KIRA VOLKOVA", 10, 0.0),
+# droite.
+PRETIRES = [
+    ("ALEKSEÏ GUSEFF", 7, 0.5),
 ]
 
 CSS = f"""
@@ -99,14 +93,14 @@ body {{ margin: 0; }}
 
 
 def portraits():
-    """Un PNG recadré par prétirée, au format de la fenêtre photo."""
+    """Un PNG recadré par prétiré, au format de la fenêtre photo."""
     if not BACKGROUND.is_file():
         sys.exit(f"source absente : {BACKGROUND}\n"
                  "Déposer le PDF du commerce dans sources/magnitogorsk-pretires/.")
     RECADRES.mkdir(parents=True, exist_ok=True)
     fenetre = CARTON[0] / (CARTON[1] - BANDEAU)
     faits = []
-    for nom, page, fraction in PRETIREES:
+    for nom, page, fraction in PRETIRES:
         brut = RECADRES / f"p{page:02d}"
         subprocess.run(["pdfimages", "-png", "-f", str(page), "-l", str(page),
                         str(BACKGROUND), str(brut)], check=True)
@@ -138,7 +132,7 @@ def main():
     html = ('<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">'
             f"<style>{CSS}</style></head><body>{''.join(pages)}</body></html>")
 
-    cible = OUT / "chevalets-magnitogorsk-feminins.pdf"
+    cible = OUT / "chevalets-magnitogorsk.pdf"
     doc = HTML(string=html, base_url=str(ASSETS)).render()
     doc.write_pdf(cible)
     print(f"· chevalets-magnitogorsk — {len(cartons)} cartons, {len(doc.pages)} page(s)")

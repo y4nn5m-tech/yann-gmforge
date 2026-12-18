@@ -81,7 +81,7 @@ conclusion** : il n'a pas fait le lien, et le carnet la note parmi vingt autres 
 Le moyeu limé · la lanière tranchée puis **regraissée pour masquer la coupe** · la section de rail ·
 l'axe scié au tiers.
 
-*Un test de Torche suffit. **Krasnov· les lit sans jet** — génie mécanique et transports.*
+*Un test de Torche suffit. **Krasnoff les lit sans jet** — génie mécanique et transports.*
 
 **Ce qu'ils en tirent** : c'est volontaire, les méthodes diffèrent, l'objectif est constant.
 
@@ -165,7 +165,7 @@ pour ça qu'on ne met personne là. *(Un gardien serait une porte de plus et un 
 **Le sabotage se fait au hangar, la nuit. L'effet se produit à la descente, en charge.** Un axe
 scié au tiers tient à vide et casse sous le poids ; un moyeu limé de même. C'est pour ça
 qu'**aucun convoi vide n'a jamais rien eu** — ce n'est pas un choix du saboteur, c'est de la
-mécanique, et Krasnov· le dit sans jet.
+mécanique, et Krasnoff le dit sans jet.
 
 > **Conséquence sur les heures, et elle compte pour le témoignage** : le convoi part vers six
 > heures à vide, charge vers sept, et **la casse survient en fin de matinée**, vers huit heures et
@@ -351,7 +351,7 @@ Faddei. Elle ne reviendra simplement plus au hangar.
 |---|---|
 | **sur le chemin, avant la porte** | une femme qui marche la nuit dans son secteur. Pas d'aveu : elle n'avoue que prise au travail. La nuit est brûlée et elle ne reviendra pas |
 | **dans le hangar, outil en main** | **la flagrance**. Elle avoue immédiatement, et le dossier bascule entier |
-| **à la sortie, le travail fait** | les mains noires et l'outil, mais le sabotage est **dans un wagonnet qu'il faut retrouver**. Krasnov· sait quoi chercher ; si personne n'y pense, ils ont une femme sale et pas de sabotage |
+| **à la sortie, le travail fait** | les mains noires et l'outil, mais le sabotage est **dans un wagonnet qu'il faut retrouver**. Krasnoff sait quoi chercher ; si personne n'y pense, ils ont une femme sale et pas de sabotage |
 
 ### Ce qu'elle dit
 

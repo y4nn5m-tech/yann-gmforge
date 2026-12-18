@@ -82,7 +82,7 @@ EQUIPE = {
         "Ordre n° 0863 / INST-L",
         F_KRA),
     "gusev": (
-        "GUSEVA, Alina" if F_GUS else "GUSEV, Alekseï",
+        "GUSEVA, Alina" if F_GUS else "GUSEFF, Alekseï",
         "Bureau de la Logistique Industrielle — Moscou",
         "Camarade,",
         "— remis au bureau 320 le 24 avril 1932 —",
@@ -123,7 +123,7 @@ transmission du rapport final à Moscou.</p>"""
 #  destinataires ont été convoqués par des hommes en manteau, et
 #  l'en-tête ne leur apprend rien qu'ils ne sachent déjà.
 #
-#  **Celui de Gusev· vient de sa couverture.** Rien n'y est secret,
+#  **Celui de Guseff vient de sa couverture.** Rien n'y est secret,
 #  personne n'y est nommé, et il ne parle ni d'enquête ni de sabotage :
 #  c'est un détachement de coordination logistique, et c'est tout ce que
 #  son directeur adjoint doit pouvoir y lire.
@@ -148,7 +148,7 @@ Magnitogorsk (district de Tcheliabinsk), dans le cadre d'une enquête portant su
 de <b>sabotage et de haute trahison</b>.</p>"""
 
 # **La couverture ne nomme pas la commission, et c'est ce qui la tient.** Un
-# ordre qui enverrait Gusev· « faire de la logistique » n'expliquerait pas
+# ordre qui enverrait Guseff « faire de la logistique » n'expliquerait pas
 # pourquoi il ne quitte pas trois enquêteurs pendant trois semaines. Un
 # détachement sur réquisition, lui, l'explique sans rien dire de l'enquête —
 # et Lévine, qui signe sans savoir à qui il prête un homme, est crédible.
@@ -257,7 +257,7 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "Les quatre ordres de détachement",
-     "papier": "papier blanc", "grammage": "100 g", "ou": "maison",
+     "papier": "papier blanc", "grammage": "120 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 4,
      "note": "un par personnage, remis dans sa scène d'ouverture · **pas de jauni** : "
              "délivrés le 24 avril, ils ont neuf jours"},
@@ -278,7 +278,7 @@ def document(cle):
              else "rejoindrez l'équipe")
     rang = list(EQUIPE).index(cle)
     entree = ENTREES[cle]
-    # **Celui de Gusev· ne vient pas de la même maison.** Son numéro le
+    # **Celui de Guseff ne vient pas de la même maison.** Son numéro le
     # dit — *0447 / L.I.*, Logistique Industrielle — et toute sa scène
     # repose là-dessus : Lévine, qui le lui fait signer, **ne sait
     # rien**. Un imprimé de la police politique estampillé SECRET dans

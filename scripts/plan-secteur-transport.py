@@ -66,7 +66,7 @@ F = (RACINE / "assets" / "fonts").as_uri()
 
 PAPIER = [
     {"doc": "Le plan du secteur transport",
-     "papier": "papier blanc", "grammage": "80 g", "ou": "maison",
+     "papier": "papier blanc", "grammage": "80 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
      "note": "**pour le meneur seul** · se redessine à main levée devant les joueurs"},
 ]

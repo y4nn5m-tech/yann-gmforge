@@ -9229,3 +9229,206 @@ d'autre n'a lue.)*
 ---
 
 *— fin de la branche B2 : le 23 mai, à Moscou ; la commission est félicitée, Pavlenko relevé, Petrenko sollicité par le service ; Voronin écrit pour Kassym, Krasnov· pour Aksinia —*
+
+---
+
+# Répétition indépendante — l'invitation d'Igor
+
+*(Greffée sur la répétition 1, jour 4, après « C'est un bon élément ». Ils ont ouvert le dossier des
+disparitions le matin, et Voronin a rappelé la menace : Igor est tenu. Maquette, menée depuis la
+préparation : l'aide n'a pas l'invitation.)*
+
+## Jour 4 — le 6 mai · L'invitation
+
+**MJ** — Il est midi passé. Igor vous raccompagne jusqu'à la porte, comme chaque fois. Mais aujourd'hui,
+il ne s'arrête pas sur le seuil. Il sort avec vous dans la cour, tête nue, et il tire la porte derrière
+lui.
+
+Dans la boue, il a l'air plus petit qu'à son bureau.
+
+**IGOR** — *« Vous mangez au réfectoire, je suppose. »*
+
+**MJ** — Il n'attend pas la réponse.
+
+**IGOR** — *« Ce soir, vous dînez chez moi. À Berezki. »*
+
+*« Vous verrez ce qu'on a bâti. Moscou doit voir ça. »*
+
+**MJ** — Il le dit comme on donne un ordre, et c'est Voronin qu'il regarde en le disant.
+
+**KRASNOFF** — *« Huit kilomètres, pour un dîner. »*
+
+**IGOR** — *« Vingt minutes. La route est goudronnée, camarade. La seule de toute la région. »*
+
+*« La voiture de la section vous prend devant votre baraquement. Sept heures. »*
+
+**GUSEV·** — *« Nous serons quatre. »*
+
+**IGOR** — *« Évidemment. La commission. »*
+
+**MJ** — Kassym est contre la palissade, à dix mètres, les mains dans les manches. Igor le voit en même
+temps que vous.
+
+**KRASNOFF** — *« Et notre guide ? »*
+
+**IGOR** — *« Il mangera chez les siens. Ils ont leurs habitudes, ceux-là. »*
+
+**MJ** — Il n'a pas baissé la voix. Kassym n'a pas bougé.
+
+**VORONIN** — *« Sept heures. »*
+
+**IGOR** — *« Sept heures. »*
+
+**MJ** — Il rentre. La porte reste ouverte derrière lui, et au bout de trois pas, vous entendez déjà sa
+voix dans la salle commune, aussi forte que ce matin.
+
+**GUSEV·** — *(bas, sans regarder la porte)* *« Ce matin, il nous faisait attendre une demi-heure. »*
+
+**MJ** — Personne ne répond. Petrenko a son carnet ouvert.
+
+**PETRENKO** — *« Classé le vingt-huit mars. Muté le premier avril. Quatre jours. »*
+
+*(L'après-midi se joue comme dans la répétition 1 : les mines. Le soir au réfectoire n'a pas lieu, et
+la nuit du convoi non plus.)*
+
+## Jour 4 — le 6 mai · Le dîner à Berezki
+
+**MJ** — Sept heures. La voiture est devant le baraquement à l'heure dite. C'est une Ford noire, couverte
+de boue jusqu'aux vitres, et l'agent au volant ne descend pas. Les hommes qui rentrent du chantier
+s'écartent pour la regarder.
+
+Vous montez à quatre, serrés à l'arrière. Vous avez encore la boue des mines sur les bottes, et Kassym
+n'est pas là.
+
+Pendant sept kilomètres, la piste vous jette d'une ornière dans l'autre, et l'agent ne ralentit pour
+aucune. Puis les roues cessent de cogner et le bruit change sous vous : c'est du goudron. Il dure cinq
+cents mètres, jusqu'à une barrière. Un soldat la lève en voyant la voiture, sans regarder qui est
+dedans.
+
+**MJ** — Vous descendez dans le silence, et c'est ce qui vous frappe d'abord, après trois jours de
+chantier : vous entendez vos propres pas sur le gravier. Toutes les fenêtres sont éclairées à
+l'électricité. Quelque part, quelqu'un parle allemand.
+
+Igor vous attend sur le pas de sa porte. Il a quitté l'uniforme pour une chemise blanche et un gilet,
+et il s'est rasé.
+
+**IGOR** — *« Entrez, camarades. Essuyez-vous bien, ici on a des planchers. »*
+
+**MJ** — Il fait chaud. Un poêle de faïence occupe le milieu de la pièce. La table est mise pour cinq,
+sous la lampe : il y a une vraie nappe, et des verres à pied. Une femme d'une quarantaine d'années sort
+de la cuisine avec un plat. Il ne vous la présente pas.
+
+**IGOR** — *« Asseyez-vous. »*
+
+**MJ** — Il y a du pain blanc, et du beurre à côté. Les sardines sont restées dans leur boîte, le
+couvercle roulé, sous une étiquette en lettres latines. Au milieu de la table, Igor a posé une bouteille
+de cognac, et il la tourne vers vous pour que vous lisiez l'étiquette avant qu'il serve.
+
+**IGOR** — *« Français. Ça, vous ne le trouvez pas à Moscou. »*
+
+**MJ** — Il remplit les verres et il lève le sien.
+
+**IGOR** — *« Au Plan. La fonte a dépassé l'objectif au premier trimestre. À Moscou, personne n'en
+parle. »*
+
+**KRASNOFF** — *« Il se trouve ici, ce cognac ? »*
+
+**IGOR** — *« À l'épicerie, en bas de la rue. Les Allemands le font venir. Ils font tout venir,
+ceux-là. »*
+
+**MJ** — Petrenko regarde l'étiquette un temps de plus que les autres, et il ne demande rien.
+
+*(Embranchement : Petrenko demande le prix, un des gestes qui usent le quiproquo. Joué : il se tait.)*
+
+**IGOR** — *« On les surveille, remarquez. C'est pour ça que la section voulait un homme ici. Il faut
+quelqu'un qui ait l'œil. »*
+
+**MJ** — En disant « un homme ici », il montre la pièce d'un geste large : la lampe, le poêle, la nappe.
+
+**MJ** — Huit heures et demie. La bouteille a baissé d'un tiers, et Igor s'est mis à parler de vous.
+
+**IGOR** — *(à Krasnoff)* *« Moscou… Ça doit vous changer, la steppe. »*
+
+**KRASNOFF** — *« On s'y fait. »*
+
+**IGOR** — *« Vous avez vu ce que c'est, ici. On fait ce qu'on peut avec ce qu'on a. »*
+
+**MJ** — En le disant, il regarde vos visages l'un après l'autre, pour voir qui hoche la tête. *(à
+Gusev·, sans jet)* Il te regarde en dernier, et moins longtemps que les autres.
+
+**IGOR** — *« Avec Kazakova, vous avez de quoi rentrer. Moscou voulait un coupable. Elle a signé. »*
+
+*« Vous pourriez être dans le train de dimanche. »*
+
+**VORONIN** — *« Le rapport n'est pas fini. »*
+
+**IGOR** — *« Bien sûr. Bien sûr. »*
+
+**MJ** — Il ressert, alors que personne n'a fini son verre.
+
+**IGOR** — *« Et qu'est-ce qu'il vous manque, pour le finir ? »*
+
+*(Embranchement : un PJ répond franchement, « les disparitions » ou « votre section ». Joué : Petrenko
+répond en bureaucrate.)*
+
+**PETRENKO** — *« Des pièces. Il manque toujours des pièces. »*
+
+**IGOR** — *« Alors vous me les demandez, et vous les avez dans la journée. »*
+
+*« La voiture aussi, elle est à vous tant que vous êtes là. Vous n'allez pas faire huit kilomètres à
+pied, comme des terrassiers. »*
+
+*« Et la partie sur la section, si vous voulez, je vous la rédige. Vous n'aurez qu'à la relire. »*
+
+**MJ** — Il le propose comme on rend un service, et il le croit.
+
+*(Embranchement : accepter la voiture, accepter qu'il rédige. Joué : ni oui ni non.)*
+
+**VORONIN** — *« Nous verrons. »*
+
+**MJ** — De l'autre côté de la rue, une maison plus grande que les autres a de la lumière à l'étage.
+
+**IGOR** — *« Celle-là, c'est la maison du Directeur. Il n'y dort jamais. »*
+
+**GUSEV·** — *« Où peut-on se laver les mains ? »*
+
+**IGOR** — *« Au fond. Il y a l'eau. Tirez fort sur le robinet, il est neuf. »*
+
+**MJ** — *(à Gusev· seul)* Le couloir est étroit. La salle d'eau est au fond, avec un vrai lavabo, et
+l'eau coule froide puis tiède. En revenant, tu passes devant une porte entrouverte sur un cellier. Les
+étagères montent jusqu'au plafond, et elles sont pleines : des conserves, des bouteilles, du sucre, du
+café. Par terre, deux colis en toile de jute, ficelés, n'ont pas été ouverts.
+
+*(Embranchement : Gusev· ouvre un colis, avec la femme dans la cuisine à deux mètres. Joué : il ne
+touche à rien.)*
+
+**MJ** — Quand tu te rassois, Igor parle de son père.
+
+**IGOR** — *« Cheminot, à Samara. Il a eu l'électricité la dernière année de sa vie. »*
+
+*(un temps)*
+
+*« Moi, j'ai travaillé pour l'avoir. Les autres attendent qu'on la leur apporte. »*
+
+**MJ** — La femme débarrasse sans un mot. Il ne la regarde pas.
+
+**MJ** — Dix heures. Igor vous raccompagne jusqu'à la voiture. Au dernier moment, il est rentré dans la
+maison, et il en ressort avec une bouteille encore cachetée, qu'il met dans les mains de Voronin.
+
+**IGOR** — *« Pour le train. Vous direz à Moscou qu'ici, on vit correctement. »*
+
+*(Embranchement : refuser. Joué : Voronin prend la bouteille et la passe à Petrenko sans la regarder.)*
+
+**MJ** — Sur le perron de la maison voisine, un homme fume dans le noir. Il regarde la voiture et il ne
+vous salue pas.
+
+Pendant le trajet du retour, personne ne parle. Gusev· a touché le bras de Petrenko et montré du menton
+la nuque de l'agent.
+
+Dix heures et demie, devant le baraquement. La voiture repart. Vous êtes seuls dans la boue.
+
+**PETRENKO** — *« Il faudrait savoir ce que gagne un chef de section. »*
+
+---
+
+*— fin de la répétition indépendante : le 6 mai à dix heures et demie du soir, devant le baraquement ; la bouteille est dans le sac de Petrenko —*

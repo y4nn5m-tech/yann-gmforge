@@ -37,7 +37,7 @@ pour ça.
 ## Le premier est sur la table depuis le jour 1
 
 **Ils l'ont depuis Moscou** : les documents officiels de la mission sont
-confiés au militaire, Voronin· le reçoit, Petrenko le réclame — le
+confiés au militaire, Voronin le reçoit, Petrenko le réclame — le
 rapport est son métier. Petite friction d'ouverture, gratuite, et en
 caractère pour les deux.
 
@@ -84,7 +84,7 @@ l'enregistrer. Et c'est Petrenko qui dira *« je ne peux pas écrire
 
 ## Le second n'est pas un formulaire, et il ne doit pas l'être
 
-**Une demi-page que Gusev· remplit seul**, pendant que le meneur s'isole
+**Une demi-page que Guseff remplit seul**, pendant que le meneur s'isole
 avec lui et que les autres attendent à côté. Deux papiers sur la table à
 la fin, un public et un secret : c'est la dernière image de la campagne.
 
@@ -105,7 +105,7 @@ générique d'un rapport d'agent à supérieur, qui n'annonce rien —, trois
 champs d'identification, et des lignes vides.
 
 > **Le guidage est oral, pas imprimé.** La décision se prend en aparté,
-> après les discussions ; le meneur pose les questions, Gusev· écrit. Une
+> après les discussions ; le meneur pose les questions, Guseff écrit. Une
 > feuille sans case est plus lourde à remplir que trois rubriques qui
 > disent quoi répondre.
 
@@ -133,13 +133,13 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "Le rapport de mission",
-     "papier": "papier blanc", "grammage": "100 g", "ou": "maison",
+     "papier": "papier blanc", "grammage": "80 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
-     "note": "**recto-verso, retournement bord long** · 100 g passe en duplex automatique, dont le plafond est à 105. Du 80 g ordinaire convient aussi — un imprimé administratif mince qui laisse deviner son verso n'a rien d'un défaut"},
-    {"doc": "Le rapport particulier de Gusev·",
-     "papier": "papier blanc", "grammage": "100 g", "ou": "maison",
+     "note": "**recto-verso, retournement bord long** · le duplex automatique plafonne à 105, et le stock est en 120 : c'est donc du 80 g ordinaire — un imprimé administratif mince qui laisse deviner son verso n'a rien d'un défaut"},
+    {"doc": "Le rapport particulier de Guseff",
+     "papier": "papier blanc", "grammage": "120 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
-     "note": "A5 à découper dans une A4 · même stock que le précédent"},
+     "note": "A5 à découper dans une A4"},
 ]
 
 T = "#1f2127"

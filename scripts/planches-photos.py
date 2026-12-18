@@ -58,12 +58,12 @@ ARCH = RACINE / "sources" / "magnitogorsk" / "Archive"
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "Les dix photographies de lieu",
-     "papier": "papier photo mat", "grammage": "160 g", "ou": "maison",
+     "papier": "papier photo mat laser", "grammage": "120 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 4,
      "note": "trois par feuille, à découper · **pas de bleu-gris** : il mangerait "
              "les hautes lumières, et toute la lisibilité tient dans le blanc"},
     {"doc": "Les six photographies de mine",
-     "papier": "papier photo mat", "grammage": "160 g", "ou": "maison",
+     "papier": "papier photo mat laser", "grammage": "120 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 2,
      "note": "pour la descente · **à n'imprimer qu'en connaissance de cause** : "
              "l'acte 2 vide la table"},
@@ -84,6 +84,10 @@ PHOTOS = [
     # — les deux détails —
     ("URSS 2.jpg", "Le journal mural — à punaiser dans la pièce", "lieu"),
     ("archives photos/img266.jpg", "Une brigade de choc devant un plan", "lieu"),
+    # — pas un lieu : la photo que porte Krasnoff, sur une place libre de
+    #   la quatrième feuille (18 décembre). Le tirage recadré et réchauffé
+    #   sort de photo-anya.py, qu'il faut lancer d'abord —
+    (RACINE / "out" / "photo-anya.jpg", "Krasnoff — Anya et Misha, la photo qu'il porte", "lieu"),
     # — la mine, pour la descente —
     ("archives photos/img174.jpg", "Deux piqueurs au front de taille", "mine"),
     ("archives photos/img179.jpg", "Une équipe alignée dans une galerie maçonnée", "mine"),
@@ -99,7 +103,7 @@ def case(entree):
     if entree is None:
         return '<div class="v"></div>'
     fichier, legende, _ = entree
-    chemin = ARCH / fichier
+    chemin = fichier if isinstance(fichier, Path) else ARCH / fichier
     if chemin.exists():
         img = f'<img src="{chemin.as_uri()}" alt="">'
     else:
@@ -170,6 +174,7 @@ section + section {{ break-before: page; }}
 
 cible = RACINE / "out" / "planches-photos.pdf"
 rendu.pdf(HTML, cible, RACINE)
-manquants = [f for f, _, _ in PHOTOS if not (ARCH / f).exists()]
+manquants = [str(f) for f, _, _ in PHOTOS
+             if not (f if isinstance(f, Path) else ARCH / f).exists()]
 print(f"· {cible.relative_to(RACINE)} — {len(PHOTOS)} images"
       + (f", {len(manquants)} introuvable(s) : {', '.join(manquants)}" if manquants else ""))

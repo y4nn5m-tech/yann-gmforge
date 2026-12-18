@@ -104,7 +104,7 @@ même titre qu'une blessure — *« une morte qui revient, ça s'écrit quelque 
 | | |
 |---|---|
 | **Borislav Petrenko** — *le bureaucrate* | **lui rappeler en aparté qu'il sait ce qui peut figurer dans un rapport et ce qu'il faut éviter d'y relater.** Il se doute que le surnaturel **les discréditerait totalement** |
-| **Alekseï Gusev** — *l'agent officieux* | **il a les mêmes connaissances** — et il peut décider de les garder pour **son propre rapport** |
+| **Alekseï Guseff** — *l'agent officieux* | **il a les mêmes connaissances** — et il peut décider de les garder pour **son propre rapport** |
 
 ---
 
@@ -179,7 +179,7 @@ Moscou.** Le rapport se rend en main propre à l'arrivée.
 
 > **Le MJ donne ce que les personnages savent, et ne suggère rien d'autre.** Ce qu'ils savent :
 > le surnaturel discrédite celui qui l'écrit — dit en aparté à Petrenko au premier coup de stylo,
-> puis à Gusev au sien. Le reste, jamais : ni un dossier oublié, ni le piège des accidents, ni la
+> puis à Guseff au sien. Le reste, jamais : ni un dossier oublié, ni le piège des accidents, ni la
 > rubrique suivante, ni un coupable. **Ce qui manque au rapport, c'est Moscou qui le verra.**
 > Révéler la vérité reste un choix ouvert : l'aparté dit ce qu'il coûte, il ne l'interdit pas.
 
@@ -189,7 +189,7 @@ pas écrire ça »***, ce qui vaut mieux que si le MJ le dit.
 > **Des champs courts, une ligne chacun.** Pas de page blanche, pas de silence collectif, pas
 > d'exercice de style. **La discussion reste orale ; l'écriture ne fait que l'enregistrer.**
 
-### Le second formulaire — celui de Gusev
+### Le second formulaire — celui de Guseff
 
 **Une demi-page, qu'il remplit seul pendant que tu t'isoles avec lui.**
 
@@ -280,7 +280,7 @@ l'Ouest.
 
 ---
 
-## Le rapport d'Alekseï Gusev — l'aparté qui décide de tout
+## Le rapport d'Alekseï Guseff — l'aparté qui décide de tout
 
 **Il rédige son propre rapport, et sa crédibilité est supérieure à celle des autres.**
 
@@ -305,7 +305,7 @@ séjour.
 
 **Ils ne sont pas libres de leurs mouvements.** Des agents traînent dans les couloirs et le hall.
 
-> **Pour retranscrire l'attente, t'isoler quelques minutes dans une pièce à l'écart.** Ça te sert à deux choses : **faire l'aparté avec Gusev**, et **réfléchir tranquillement
+> **Pour retranscrire l'attente, t'isoler quelques minutes dans une pièce à l'écart.** Ça te sert à deux choses : **faire l'aparté avec Guseff**, et **réfléchir tranquillement
 > au dénouement** en fonction de leurs choix.
 >
 > **C'est un bon dispositif de table** : les joueurs restent seuls à attendre, et ils ne savent pas
@@ -318,7 +318,7 @@ séjour.
 > **Ou arrêtés.**
 
 > **Ce sur quoi le MJ tranche, dans l'ordre** (tranché en répétition) : **qui ils ont désigné**
-> (de vrais coupables, des morts, Igor, personne) ; **ce qu'écrit Gusev** (le même sort, ou non) ;
+> (de vrais coupables, des morts, Igor, personne) ; **ce qu'écrit Guseff** (le même sort, ou non) ;
 > **comment le retard est couvert** (un procès-verbal, rien) ; **si un point faible se trouve** —
 > une contre-enquête ne cherche que si le rapport lui en donne une raison. Le reste ne pèse pas :
 > trois accidents à côté de deux sabotages établis ne referment pas le piège.
@@ -327,7 +327,7 @@ séjour.
 > côté. **Les condamnés restent hors champ** — « les mis en cause » ; si un joueur demande pour
 > Larissa : travaux forcés.
 >
-> **La promesse de Gusev à Nikiforov** (« celui qui parle le premier est un témoin ») se tient, ou
+> **La promesse de Guseff à Nikiforov** (« celui qui parle le premier est un témoin ») se tient, ou
 > non, dans la rubrique IV : témoin, ou mis en cause.
 
 ---
@@ -343,7 +343,7 @@ une situation précaire, dans une ville qui ne l'est pas moins.
 | Qui peut quoi | |
 |---|---|
 | **Mikhaïl Voronin** | son influence peut **le faire entrer dans l'Armée rouge** |
-| **Borislav Petrenko** et **Sergei Krasnov** | des relations à **Moscou ou Leningrad**, et un petit boulot |
+| **Borislav Petrenko** et **Sergei Krasnoff** | des relations à **Moscou ou Leningrad**, et un petit boulot |
 | **S'ils l'abandonnent** | **les mines, ou la pègre locale. Et sa vie ne sera pas très longue** |
 
 > **C'est la dernière décision de la campagne, et elle ne coûte rien à personne.** Un coup de

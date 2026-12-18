@@ -62,7 +62,7 @@ GENS = [
         {"q": "Comment le groupe apprend-il qu'il doit aussi juger Igor ?",
          "choix": ["Igor se trahit lui-même au briefing",
                    "Le Directeur le leur dit en les recevant",
-                   "Voronin· est obligé de partager son aparté",
+                   "Voronin est obligé de partager son aparté",
                    "Un employé de l'administration les prévient"],
          "bonne": 0,
          "pourquoi": "Il se défend d'une accusation que personne n'a portée. La plus lourde : "
@@ -72,7 +72,7 @@ GENS = [
         {"q": "Si personne ne tilte au briefing, quel filet est le plus sûr ?",
          "choix": ["Yelena Nikitina, dès qu'ils l'approchent",
                    "Igor qui revient à la charge le lendemain",
-                   "Gusev· qui laisse échapper une remarque",
+                   "Guseff qui laisse échapper une remarque",
                    "Kassym, qui a entendu une rumeur"],
          "bonne": 0,
          "pourquoi": "C'est le seul qui <b>ne dépend pas de l'intuition des joueurs</b> : "
@@ -1413,9 +1413,9 @@ SOCLE = [
      "questions": [
         {"q": "Comment le groupe apprend-il qu'il y a une seconde mission ?",
          "choix": ["Igor se défend d'une accusation que personne n'a portée",
-                   "Une lettre scellée remise par Voronin· à l'arrivée",
+                   "Une lettre scellée remise par Voronin à l'arrivée",
                    "Le Directeur les convoque le deuxième jour",
-                   "Gusev· finit par le leur dire"],
+                   "Guseff finit par le leur dire"],
          "bonne": 0,
          "pourquoi": "Cinq répliques au briefing, et la dernière <b>nomme le Directeur</b> "
                      "sans que personne l'ait évoqué. Aucune scène supplémentaire.",
@@ -1557,7 +1557,7 @@ ACTES = [
         {"q": "Qu'est-ce qui rend l'acte 3 facultatif ?",
          "choix": ["Un groupe qui remonte avant le point de non-retour ne le joue pas",
                    "Il ne se joue que si un PJ est mort dans l'acte 2",
-                   "Il dépend du choix de Gusev·",
+                   "Il dépend du choix de Guseff",
                    "Il remplace l'épilogue si le rapport n'est pas rendu"],
          "bonne": 0,
          "pourquoi": "Le point de non-retour <b>ne s'annonce pas</b> : il se constate quand "
@@ -1575,7 +1575,7 @@ ACTES = [
               "<i>(moralement douteux, et ça marche)</i>.",
               "<b>Un seul scribe : Petrenko.</b> Les autres discutent, il écrit — et c'est "
               "lui qui dira <i>« je ne peux pas écrire ça »</i>."],
-     "cache": ["<b>Gusev· rédige son propre rapport, et sa crédibilité est supérieure.</b> "
+     "cache": ["<b>Guseff rédige son propre rapport, et sa crédibilité est supérieure.</b> "
                "S'il soutient la même version, leur sort est commun. S'il prétend qu'ils ont "
                "menti et propose mieux, <b>il s'en sort avec les honneurs et ils sont "
                "condamnés</b>.",
@@ -1592,7 +1592,7 @@ ACTES = [
                      "que la mécanique du temps rend son verdict, et il n'y a rien à faire "
                      "contre.</b>",
          "ou": "105-epilogue-rapport.md"},
-        {"q": "Que se passe-t-il si Gusev· prétend que les autres ont menti ?",
+        {"q": "Que se passe-t-il si Guseff prétend que les autres ont menti ?",
          "choix": ["Il s'en sort avec les honneurs, et ils sont condamnés",
                    "Personne ne le croit : sa parole vaut la leur",
                    "Une contre-enquête vérifie les deux versions",
@@ -1897,42 +1897,40 @@ LIEUX = [
 #  6. Les PJ
 # ══════════════════════════════════════════════════════════════════
 #
-#  **Les dix fiches sont des copies carbone** : mêmes caractéristiques,
-#  mêmes dés, mêmes capacités au mot près. Seul l'accord change, et
-#  l'équipement de Voronin·. Le genre se choisit à la table.
+#  On joue les quatre prétirés masculins, décision du 16 décembre.
 
 PJ = [
     {"id": "aparte", "nom": "Les quatre apartés", "role": "deux minutes chacun, montre en main",
      "lieuLabel": "Le dispositif",
      "lieu": "<b>Chaque personnage a son aparté, et les quatre durent le même temps.</b> "
-             "C'est ce qui permet de donner sa mission à Gusev· <b>sans que la table "
+             "C'est ce qui permet de donner sa mission à Guseff <b>sans que la table "
              "remarque qu'il s'est passé quelque chose de particulier avec lui</b>.",
      "sait": ["<b>Petrenko</b> — il a déposé sa candidature à la Guépéou. Cette mission est "
               "le test.",
-              "<b>Krasnov·</b> — la mission est un test de fidélité, et son association "
+              "<b>Krasnoff</b> — la mission est un test de fidélité, et son association "
               "savante en dépend.",
-              "<b>Voronin·</b> — la vraie mission, dite de vive voix, absente des ordres "
+              "<b>Voronin</b> — la vraie mission, dite de vive voix, absente des ordres "
               "écrits.",
-              "<b>Gusev·</b> — surveiller les trois autres et écrire un second rapport."],
+              "<b>Guseff</b> — surveiller les trois autres et écrire un second rapport."],
      "cache": ["Les quatre ont la même forme : <b>une chose que le personnage sait, qu'il ne "
                "peut pas dire, et qui ne l'oblige à rien.</b> Aucun ne pèse plus que les "
                "autres."],
-     "piege": "Volkov· n'a pas d'aparté : le cinquième personnage est le komsomolets, et "
+     "piege": "Volkoff n'a pas d'aparté : le cinquième personnage est le komsomolets, et "
               "Kassym joue à côté de lui.",
      "questions": [
         {"q": "Pourquoi les quatre apartés durent-ils exactement le même temps ?",
-         "choix": ["Pour que celui de Gusev· ne se remarque pas",
+         "choix": ["Pour que celui de Guseff ne se remarque pas",
                    "Pour tenir le rythme de la séance d'introduction",
                    "Parce qu'ils contiennent la même quantité d'information",
                    "Pour que chaque joueur ait son moment seul avec le meneur"],
          "bonne": 0,
          "pourquoi": "Deux minutes, montre en main, et toujours le même rituel. <b>Si celui "
-                     "de Gusev· durait plus longtemps, la table le saurait.</b>",
+                     "de Guseff durait plus longtemps, la table le saurait.</b>",
          "ou": "30-scenes-introduction.md"}]},
 
     {"id": "petrenko", "nom": "Petrenko", "role": "bureaucrate — 10 PV (d8)",
      "lieuLabel": "Capacités",
-     "lieu": "Notes de frais · Jargon juridique · Méticuleux·se",
+     "lieu": "Notes de frais · Jargon juridique · Méticuleux",
      "sait": ["<b>Bureaucrate, pas ingénieur</b> : droit à l'Université d'État de Moscou, "
               "« un talent certain pour la compréhension et la mémorisation des "
               "réglementations ».",
@@ -1951,37 +1949,34 @@ PJ = [
                      "et c'est elle qui fait de lui le scribe de l'épilogue.",
          "ou": "10-personnages.md"}]},
 
-    {"id": "krasnov", "nom": "Krasnov·", "role": "scientifique — 10 PV (d8)",
+    {"id": "krasnov", "nom": "Krasnoff", "role": "scientifique — 10 PV (d8)",
      "lieuLabel": "Capacités",
-     "lieu": "Érudit·e · Déduction · Naturaliste",
+     "lieu": "Érudit · Déduction · Naturaliste",
      "sait": ["Porte les <i>Souvenirs entomologiques</i> de J.-H. Fabre, <b>édition "
               "anglaise</b>, 396 pages — <b>un livre étranger dans une valise qu'on peut "
               "fouiller</b>.",
-              "<b>L'anglais tient dans les deux cas</b>, quel que soit le genre choisi : "
-              "c'est ce qui permet de parler à Kelley."],
+              "<b>Il parle anglais</b> : c'est ce qui permet de parler à Kelley."],
      "questions": [
-        {"q": "Qu'est-ce qui rend le livre de Krasnov· dangereux ?",
+        {"q": "Qu'est-ce qui rend le livre de Krasnoff dangereux ?",
          "choix": ["C'est une édition anglaise, dans une valise qu'on peut fouiller",
                    "Il est dédicacé", "Il traite de biologie non soviétique",
                    "Il est interdit depuis 1930"],
          "bonne": 0,
-         "pourquoi": "<b>Un livre étranger</b> en 1932. Le Staline de Gusev· est dédicacé, "
+         "pourquoi": "<b>Un livre étranger</b> en 1932. Le Staline de Guseff est dédicacé, "
                      "ce qui est un autre genre de problème — et une autre question.",
          "ou": "10-personnages.md"}]},
 
-    {"id": "voronin", "nom": "Voronin·", "role": "militaire / gymnaste — 12 PV (d8)",
+    {"id": "voronin", "nom": "Voronin", "role": "militaire — 12 PV (d8)",
      "lieuLabel": "Capacités",
-     "lieu": "Entraîné·e · Athlète · Artiste (chant)",
+     "lieu": "Entraîné · Athlète · Artiste (chant)",
      "sait": ["FOR 14 · DEX 14 · INT 10 · CON 12 · SAG 9 · CHA 10",
               "<b>C'est lui qui reçoit les documents officiels de la mission</b> — l'ordre "
-              "de détachement, le formulaire de rapport. <b>Petrenko les réclame.</b>",
-              "<b>La médaille des Spartakiades</b>, si Voronina remplace la montre : c'est "
-              "la seule différence d'équipement entre les deux versions."],
+              "de détachement, le formulaire de rapport. <b>Petrenko les réclame.</b>"],
      "questions": [
         {"q": "Qui porte les documents officiels de la mission ?",
-         "choix": ["Voronin·, parce que c'est l'officier",
+         "choix": ["Voronin, parce que c'est l'officier",
                    "Petrenko, parce que le rapport est son métier",
-                   "Gusev·, parce qu'il est de la Guépéou",
+                   "Guseff, parce qu'il est de la Guépéou",
                    "Personne : ils sont remis à Igor à l'arrivée"],
          "bonne": 0,
          "pourquoi": "<b>Les documents officiels sont confiés au militaire.</b> Petrenko les "
@@ -1989,9 +1984,9 @@ PJ = [
                      "les deux.",
          "ou": "105-epilogue-rapport.md"}]},
 
-    {"id": "gusev", "nom": "Gusev·", "role": "agent·e officieux·se — 12 PV (d8)",
+    {"id": "gusev", "nom": "Guseff", "role": "agent officieux — 12 PV (d8)",
      "lieuLabel": "Capacités",
-     "lieu": "Prudent·e · Cartésien·ne · Inquisiteur·rice",
+     "lieu": "Prudent · Cartésien · Inquisiteur",
      "sait": ["Porte les <i>Fondations du Léninisme</i> de Staline, 164 pages, "
               "<b>dédicacé</b> — par qui, et ce que ça dit de ses relations, reste ouvert.",
               "<b>Sa mission : surveiller les trois autres et écrire un second rapport.</b> "
@@ -2001,7 +1996,7 @@ PJ = [
      "piege": "<b>C'est l'exception de la règle « chaque PJ trouve ce que les autres ne "
               "peuvent pas »</b> — c'est son métier, pas un privilège de joueur.",
      "questions": [
-        {"q": "Quelle est la vraie mission de Gusev· ?",
+        {"q": "Quelle est la vraie mission de Guseff ?",
          "choix": ["Surveiller les trois autres et écrire un second rapport",
                    "Vérifier la fidélité d'Igor Pavlenko",
                    "Rapporter directement au Directeur du combinat",
@@ -2011,7 +2006,7 @@ PJ = [
                      "table ne remarque rien</b>.",
          "ou": "30-scenes-introduction.md · 105-epilogue-rapport.md"}]},
 
-    {"id": "volkov", "nom": "Volkov·", "role": "komsomolets / komsomolka — 10 PV (d6)",
+    {"id": "volkov", "nom": "Volkoff", "role": "komsomolets — 10 PV (d6)",
      "lieuLabel": "Capacités",
      "lieu": "Crochetage — et c'est la seule, mais elle ouvre les portes fermées.",
      "sait": ["<b>Des outils de crochetage et une bobine de ficelle.</b> Le gamin du "
@@ -2020,11 +2015,11 @@ PJ = [
               "fragile de l'acte 2."],
      "questions": [
         {"q": "Lequel des cinq a le dé de vie le plus bas ?",
-         "choix": ["Volkov·, avec un d6", "Petrenko, avec un d6",
-                   "Krasnov·, avec un d6", "Ils ont tous un d8"],
+         "choix": ["Volkoff, avec un d6", "Petrenko, avec un d6",
+                   "Krasnoff, avec un d6", "Ils ont tous un d8"],
          "bonne": 0,
-         "pourquoi": "Volkov· — 10 PV, <b>mais un d6</b>. Petrenko et Krasnov· ont 10 PV "
-                     "avec un d8 ; Voronin· et Gusev· ont 12.",
+         "pourquoi": "Volkoff — 10 PV, <b>mais un d6</b>. Petrenko et Krasnoff ont 10 PV "
+                     "avec un d8 ; Voronin et Guseff ont 12.",
          "ou": "10-personnages.md"}]},
 ]
 
@@ -2040,9 +2035,9 @@ PJ = [
 TABLE = [
     {"id": "depart", "nom": "Au départ", "role": "avant même d'arriver",
      "lieuLabel": "Ce qui est déjà dans leurs mains",
-     "lieu": "<b>L'ordre de détachement</b> — remis à Voronin· à Moscou, le 24 avril. "
+     "lieu": "<b>L'ordre de détachement</b> — remis à Voronin à Moscou, le 24 avril. "
              "<b>Le formulaire de rapport</b> — même paquet, et il reste sur la table "
-             "jusqu'à la dernière heure. <b>Le dossier de Gusev·</b>, à son aparté.",
+             "jusqu'à la dernière heure. <b>Le dossier de Guseff</b>, à son aparté.",
      "sait": ["<b>Les cases vides du formulaire font le travail pendant six jours.</b> "
               "L'échéance est posée, pas annoncée, et chaque découverte pose d'elle-même la "
               "question « est-ce que ça va dans le rapport ? »",
@@ -2126,7 +2121,7 @@ TABLE = [
      "sait": ["<b>À l'acte 2, tous les accessoires quittent la table.</b> Rapports, plan, "
               "carnet, cartes de repas : illisibles dans le noir, et <b>ils sont tous de "
               "l'acte 1</b>. La descente est le moment où les documents disparaissent.",
-              "<b>Le rapport particulier de Gusev·</b> ne sort qu'à l'aparté final, pendant "
+              "<b>Le rapport particulier de Guseff</b> ne sort qu'à l'aparté final, pendant "
               "que les autres attendent à côté."],
      "questions": [
         {"q": "Que deviennent les accessoires pendant l'acte 2 ?",

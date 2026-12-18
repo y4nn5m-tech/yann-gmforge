@@ -45,7 +45,7 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
     {"doc": "L'organigramme du secteur transport",
-     "papier": "papier blanc", "grammage": "80 g", "ou": "maison",
+     "papier": "papier blanc", "grammage": "80 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
      "note": "**pour le meneur seul** · recto · ne se pose pas sur la table"},
 ]

@@ -44,12 +44,6 @@ import rendu  # noqa: E402
 
 F = (RACINE / "assets" / "fonts").as_uri()
 
-PAPIER = [
-    {"doc": "Le plan du Blue Ananas Burger",
-     "papier": "papier blanc", "grammage": "80 g", "ou": "maison",
-     "format": "A4", "feuilles": 1,
-     "note": "**pour le meneur seul** · se redessine à main levée devant les joueurs"},
-]
 
 HTML = f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><style>
 @font-face {{ font-family: PT; src: url({F}/PTSerif-Regular.ttf); }}

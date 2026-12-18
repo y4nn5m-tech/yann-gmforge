@@ -118,8 +118,9 @@ personne à tenir.
 > encore peur. Pas trois jours après — il aura commencé à agir au lieu de recevoir. **C'est le
 > dernier geste de l'Igor qui parle.**
 
-**Il n'invite que s'il est *tenu*.** Relâché, il n'en voit plus l'utilité, et la porte de Berezki se
-trouve alors par Kelley ou par les étrangers du bureau d'études — voir `25-lieux-et-presences.md`.
+**Il n'invite que s'il est *tenu*.** Relâché, il n'en voit plus l'utilité. **S'ils n'ouvrent jamais le
+dossier des disparitions, il n'invite pas non plus.** Dans les deux cas, la porte de Berezki se
+trouve par Kelley ou par les étrangers du bureau d'études — voir `25-lieux-et-presences.md`.
 
 > **Le danger de la scène est qu'il devienne sympathique. Il ne doit pas : il doit devenir réel.**
 > C'est ce qui rend l'épilogue coûteux — on ne livre pas de la même façon un dossier et un homme

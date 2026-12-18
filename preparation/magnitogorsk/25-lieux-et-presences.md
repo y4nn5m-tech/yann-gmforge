@@ -1043,8 +1043,8 @@ Moscou n'est pas une démarche anodine**, et une table prudente ne le fera jamai
 montrer sous son meilleur jour, pour les amadouer, et parce qu'il ne peut pas s'empêcher de montrer
 ce qu'il a.
 
-**Quand** : le soir du jour 2 ou 3, quand il commence à sentir que l'enquête ne se limite pas aux
-cinq dossiers qu'il leur a donnés.
+**Quand** : le soir du jour où ils ont ouvert le dossier des disparitions, et seulement s'il est
+*tenu* — `91-dossier-igor.md`, « L'invitation chez lui ».
 
 **Ce que ça change** :
 - **C'est une soirée, pas un créneau.** Le déplacement est offert, et le retour aussi.

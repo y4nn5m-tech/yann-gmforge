@@ -5,6 +5,25 @@ répondre.
 
 ---
 
+## Avant la séance 1 — les questions de l'acte 1
+
+**Quand Igor les invite-t-il à dîner ?** *(la page de suivi portait « Le dîner chez Igor » ; `25`,
+du 24 octobre, disait le soir du jour 2 ou 3, `91`, du 5 décembre, le soir du dossier des
+disparitions)*
+Le soir du jour où ils ont ouvert le dossier des disparitions, et seulement s'il est *tenu*. Pas
+avant, il n'a pas encore peur. S'ils ne l'ouvrent jamais, il n'invite pas : Berezki passe par Kelley
+ou les étrangers. Le jour ne s'écrit que dans `91` ; `25` et `30` y renvoient.
+*Source : `91`, « L'invitation chez lui ».*
+
+**« J'imaginais qu'Igor en profite pour creuser leur état d'esprit, ce qu'ils comptent vraiment faire,
+et même les mettre dans sa poche. »**
+Oui : il invite pour les amadouer, et parce qu'il a peur. Il sonde de biais (flatterie, plaintes,
+« vous repartez quand ? »), pousse au départ (Kazakova a signé), et offre comme on rend service — les
+pièces, la voiture, la rédaction de la partie sur la section, une bouteille. Jamais de front, jamais
+le mot « enquête » ; accepter n'use pas le quiproquo et ne coûte rien de mécanique.
+*Source : `91`, « L'invitation chez lui » ; `25`, « La porte d'entrée » ; répétition indépendante du
+dîner.*
+
 ## Répétition 1 — l'épilogue
 
 **« Mettre le procès-verbal de la battue en ressource, c'est préparer à l'imprimer ? »**
@@ -52,7 +71,7 @@ non ? »**
 *La règle : `modele/QUESTIONS-conduite.md`, « Décrire, et le rythme ».* Ici : l'inventaire du tas
 d'affaires au campement se dit par le meneur, objet par objet ; Petrenko annonce qu'il le fait, et
 il conclut sur le pain (« ils ne l'ont pas mangé »). Même chose pour la peau intacte de Dorofei,
-que Krasnov· ne peut pas annoncer.
+que Krasnoff ne peut pas annoncer.
 *Source : carnet, « Les règles dégagées à l'entrée de l'acte 2 ».*
 
 **« Il va falloir m'expliquer clairement et simplement le mécanisme de Torche, car je ne suis pas
@@ -72,7 +91,7 @@ lumière qui meurt ».*
 **« Les PJ choisissent les actions de leur personnage. »** — et *« tu recules d'un pas ne me gêne
 pas, mais il faut plutôt dire qu'une force invisible ou un sentiment très fort l'oblige à reculer »*.
 *La règle : `modele/QUESTIONS-conduite.md`, « Décrire, et le rythme ».* Ici : à la peinture, le
-meneur décrit ce que Krasnov· voit en recopiant, puis s'arrête ; Krasnov· revient à la lampe, et le
+meneur décrit ce que Krasnoff voit en recopiant, puis s'arrête ; Krasnoff revient à la lampe, et le
 sol arrive trop tôt sous son pied.
 *Source : carnet, « Les règles dégagées à l'entrée de l'acte 2 ».*
 
@@ -119,7 +138,7 @@ pieds vers le centre, large comme un chemin.
 Sur les veines : elles rampent à la surface. La lueur, elle, est dedans.
 *Source : `103`, « Les taches noires ».*
 
-**« Krasnov· peut marcher sur les veines s'il y a toutes les créatures qui fourmillent dessus ? »**
+**« Krasnoff peut marcher sur les veines s'il y a toutes les créatures qui fourmillent dessus ? »**
 Oui : elles sont loin, vers le centre, et près du bord la veine est vide. Pour les voir, il faut
 s'avancer de vingt mètres, et c'est ce qui les fait repérer.
 *Source : `103`, « Les taches noires » et « L'alerte ».*

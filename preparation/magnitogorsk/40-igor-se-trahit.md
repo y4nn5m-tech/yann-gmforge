@@ -62,7 +62,7 @@ et elle attend cette occasion depuis longtemps. Elle formule ce que personne n'a
 > **C'est le filet le plus sûr** : il ne dépend pas de l'intuition des joueurs, **seulement de leur
 > travail d'enquête.**
 
-### Quatrième temps, en dernier recours — Gusev·
+### Quatrième temps, en dernier recours — Guseff
 
 Il sait depuis Moscou, et un rapport incomplet ne sert pas ses intérêts non plus. Il peut « laisser
 échapper » une remarque. **À n'utiliser que si tout le reste a échoué : ça lui coûte une part de sa
@@ -70,7 +70,7 @@ couverture.**
 
 ---
 
-## Ce que Voronin· détient
+## Ce que Voronin détient
 
 Il ne détient plus l'information — elle arrive de toute façon. Il détient **le fait qu'il la savait
 depuis Moscou et qu'il ne l'a pas dite.**

@@ -493,6 +493,7 @@ retrouver et à voir ce que les créneaux ont réellement coûté.
 | **Jour 5 — 7 mai** | **les entrepôts** : Gordeeva et son carnet (cinquième ligne), les affectations · **Zykov et Nikiforov séparés**, la contradiction · **Nikiforov avoue** : « celui du café, à la gare » | **deux branches** : **A**, la gare (Orloff, paliers 1 et 2, Cheskov lâché) · **B**, Pavlenko (réticent, « demain ») · **B2**, l'agent réquisitionné et **le réduit saisi plein** | A : Zykov prévient Orloff · B : le réduit est vidé dans la nuit · B2 : **la galerie rouverte**, la matière sur le pantalon d'un sauveteur, **Kassym demande** |
 | **Jour 6 — 8 mai** | B : le wagon vide, balayé, avec un vieux cadenas · B2 : **la bascule** — le calendrier dit en clair, le magasin du puits, les charges signées, Tarasov, **le front crevé** · **l'acte 2** : la galerie des traces, **le campement**, la fourche, **branche A** : l'errance, **la corde**, Baris, puis Andreï et l'éboulement, **le survivant** : Akim, Vassilisa remontée la première, **le retour au campement** : Akim veut un médecin, **l'escorte** : Gusev· le remonte au front et revient, les autres attendent avec Kassym, la montre s'arrête · **branche B** : **la peinture**, Krasnov· l'étudie et la recopie, **la corniche** : Anatoli, la frontale de Voronin morte, Krasnov· encordé tombe et voit Sacha, **la porte** : la stèle tombée, la copie comparée, « ils ont fermé », **le conduit** : les culs-de-sac, la flamme écrasée et le morceau de veste, Krasnov· encordé tombe et pend, *Érudit* : « ni l'eau ni nous » · **la strate 2** : la lampe hissée, le changement de bougie, **les tubes, l'ouïe** : la surdité jouée à la table, la montre saute de plusieurs heures, **le bassin** : les bottes au rebord, les jambes dans l'eau, Aksinia se nomme, la courte échelle, « depuis ce matin », **l'écho** : « Regardez la flamme » dans la voix de Petrenko, **le duplicata** : la lampe de Kassym en double, pleine, Voronin la prend et retrouve une lumière, **les tubes, la vue** : l'éboulis, la frontale de Petrenko morte, le tuyau par segments au-dessus d'eux, **la halte** : Aksinia apprend son père et Andreï, demande Dmitri, supplie de remonter ; Kassym part devant, le groupe suit avec une limite (la dernière frontale), **le déphasage** : Voronin deux places trop loin, **les tubes, le toucher** : le corps sans haut, « Anushka ou Dmitri », Kassym nie, le compte de cinq, la manche de Gusev· coupée, **l'attaque** : la gravité circulaire, Aksinia B tombe du plafond, A égorgée, B maîtrisée par Voronin, les deux pitons, la cicatrice, « elle voulait me tuer », « laquelle est la vraie ? », Kassym fait le nœud, **vers la troisième strate** : la veste sur le visage, le débat sur B, le changement de bougie, les deux frontales mortes à l'allumage, la Grande Galerie, le doigt de Gusev· dans la rigole, « Dmitri ! », « on ne perd pas le conduit de vue », **les rotations** : le petit tunnel qui ramène à une galerie identique, Petrenko veut le demi-tour, le tonneau, B récidive et Petrenko la remet au sol, la trotteuse recule (Voronin se tait), le conduit perdu, la tache de Gusev· grandit, **le barillet** : la ligne, Dmitri dans la chambre qui se branche, la bouche noire, « je ne pars pas sans lui », la séparation (Krasnov· part avec Kassym et Dmitri), des heures dans le noir contre cinq minutes, les rigoles comme avant la rotation, **la rencontre** : Aksinia appelle Dmitri, la bête à la limite de la lumière, « ne bougez pas », « un ange », Kassym frappe, tous figés en l'air, Dmitri mort, la main de Gusev· nettoyée, « Kassym », Kassym assis contre elle, ils suivent la bête, **le Nexus** : Aksinia refuse puis avance les yeux fermés, la ruche, le cœur qui bat, « c'est là qu'il voulait aller », Krasnov· vingt mètres sur la veine, les larves, la colonie s'arrête, une seconde de silence, « elles vous ont vus », **fin de l'acte 2** · **l'acte 3, la Grande Galerie en alerte** : Krasnov· revient de la veine, Kassym coupe la corde, la toile, la halte devant Dmitri et le débat coûtent chacun un palier, la bulle, le second Nexus, « pas par là ! », le seul tunnel derrière la toile, Petrenko tiré en arrière au palier 1, tous tachés, **le dédale** : la horde se divise, la salle ronde et la bête, Aksinia abaisse le couteau de Kassym, Petrenko et Krasnov· traversés, le labyrinthe à plat ventre, Gusev· suit la flamme, « on peut s'arrêter ? », **la halte** : Voronin compte, à quarante le fourmillement revient, **la salle d'Escher** : Aksinia ferme les yeux de Kassym, *Cartésien* pour Gusev·, Krasnov· à d4 se gratte la nuque à l'éclat de roche, Voronin le calme au Bagou, Petrenko tiré en arrière, **le gouffre** : le caillou sans bruit, « demi-tour, c'est vers elles », Kassym saute le premier et rattrape Aksinia, Voronin rate et pend au bord, Petrenko le remonte par le ceinturon, les parois redeviennent naturelles, **la secousse** : la charge du chantier, Petrenko coincé sous les blocs (6 PV), trois essais de Force ratés, Kassym et Aksinia sous le bloc, Voronin le soutient, quelque chose passe par le trou du haut, **la première strate** : la frontale de Voronin éteinte, l'errance, le cul-de-sac et les poissons de l'Oural, Voronin plonge, la bougie soufflée, le noir complet, une bête contre chacun sur sa tache, « ne bougez pas », Voronin revient, « l'eau, tout le monde à l'eau », **le passage par l'eau** : les bêtes restent au bord, Voronin passe l'étroit, Gusev· y pousse Petrenko, **la sortie** : « un fleuve », six, Kassym pleure, la ville au lever du jour, les ouvriers, **le réveil** : la montre arrêtée, le calendrier au 13 mai, « on est descendus le huit… », **fin de l'acte 3** | — | — |
 | **Épilogue — 13 mai** | — | B2 : **le dispensaire** : « cinq jours », Gusev· suit Nesteroff dans le couloir, la battue, Pavlenko prévenu, **Aksinia sur la liste du 3 mai**, le train de neuf heures, la halte (les pages sous le matelas, Larissa, trois jours ou quatre), **départ décidé pour ce soir**, des bottes à la porte · **Igor** : la battue, le télégramme du 10, « vous avez bien fait », **Petrenko demande le procès-verbal de la battue**, les aveux de Larissa instruits par Igor, la question sur le rapport sans réponse, les scellés levés · **la soirée** : l'inventaire, les pages sous le matelas, **Voronin donne le formulaire à Petrenko**, Kassym et Aksinia (« Vous allez écrire sur nous »), la carte refusée et l'affiche, l'enveloppe d'Igor à la gare, départ à neuf heures · **le rapport, 19 mai au soir dans le train** : l'aparté de Petrenko, « je ne peux pas écrire ça », trois accidents puis **le piège vu par Petrenko**, Larissa écrite, les entrepôts avec un blanc, le Komsomol et le déserteur absents, la question du joueur de Kassym · **IV à VI** : les ouvriers morts proposés par Gusev·, refusés par Voronin, **Nikiforov témoin**, Aksinia et Akim rescapés, le puits à fermer, **Igor en faits sans conclusion** (le procès-verbal les lie), « nouvel effondrement » · **Moscou, 20 mai** : cinq pièces jointes dont **les pages du 8 mai**, quatre signatures, « Le 20 », l'hôtel surveillé, **l'aparté de Gusev·** : même version, et une ligne sur Igor, « négligent, craintif, rien qui fasse penser à une trahison » · **le verdict, 23 mai** : la lettre de Voronin pour Kassym, le cousin de Krasnov· pour Aksinia, **félicités**, Pavlenko relevé, **Petrenko sollicité par le service**, la feuille de Gusev· pliée à côté du formulaire | — |
+| **Indépendante — 6 mai** | — | **l'invitation** : Igor sort dans la cour et ferme la porte, « ce soir, chez moi », la voiture à sept heures, « il mangera chez les siens » · puis les mines, comme en répétition 1 | **le dîner à Berezki** : la Ford, le goudron des cinq cents derniers mètres, le silence, la nappe et le cognac français, sa femme jamais présentée, il sonde (« on fait ce qu'on peut »), pousse au départ (« le train de dimanche ») et offre (les pièces, la voiture, la rédaction de la partie sur la section), Gusev· voit le cellier et les deux colis, le père cheminot, **la bouteille pour le train**, le voisin sur son perron · *le soir au réfectoire et la nuit du convoi n'ont pas lieu* |
 
 > **Le décompte des créneaux n'a pas été tenu, et il faut le savoir avant de s'appuyer là-dessus.**
 > L'après-midi du jour 2 a porté le dispensaire **et** le secteur 4 **et** le laboratoire ; la journée du
@@ -3074,3 +3075,60 @@ scène dans 36 : c'est là qu'on retrouve ce qui a été dit juste avant.
 
 > **Aide, à reporter** : l'attente ; la lettre, si un PJ y pense ; le verdict et l'ordre où le MJ
 > le tranche ; la proposition ; Larissa si on demande ; la dernière image.
+
+### Répétition indépendante — Jour 4, le 6 mai · L'invitation
+
+> **Le geste qui lance l'invitation : il sort dans la cour et ferme la porte.** Le public change
+> avant la maison : dehors, il n'a plus d'agents à tenir (`91`, « Les deux états »).
+
+> **Ce soir, et une seule fois.** Refusée, il dit « Comme vous voudrez » et ne la refait jamais :
+> deux jours plus tard, il agit au lieu de recevoir (`91`, « L'invitation chez lui »).
+
+> **La phrase sur Kassym tombe sans commentaire.** Le MJ dit seulement qu'il n'a pas bougé.
+
+> **Ne jamais dire qu'il a peur.** Ce sont les joueurs qui comparent avec la demi-heure d'attente
+> du matin.
+
+> **Aide, à reporter** : l'invitation n'y est pas ; « Berezki, chez Igor » suppose qu'ils y vont
+> d'eux-mêmes. Le même encart « À dire » porte deux phrases du MJ seul : « Rien de tout cela ne
+> tient dans son salaire » (une conclusion) et « C'est Cheskov, le transporteur du réseau ».
+
+### Répétition indépendante — Jour 4, le 6 mai · Le dîner à Berezki
+
+> **Il est content de recevoir.** Ni inquiétant, ni méfiant (`25`, « La porte d'entrée »).
+
+> **La pièce à charge est sur la table, et il la sert lui-même.** On décrit ce qu'on voit, jamais ce
+> que ça coûte : c'est Petrenko qui pense au salaire, pas le MJ.
+
+> **Demander le prix use le quiproquo** (`91`, « Ce qui érode le quiproquo »). Il rit — « Vous
+> comptez comme un comptable, camarade » — et devient songeur : c'est un des deux gestes.
+
+> **Il sonde de biais, jamais de front.** Il flatte, il se plaint du manque de moyens, il demande
+> quand ils partent ; jamais « qu'allez-vous écrire sur moi », jamais le mot « enquête ».
+
+> **Il pousse vers la sortie** : Kazakova a signé, le train de dimanche. C'est la peur qui parle sous
+> l'hospitalité, et le MJ ne la souligne pas.
+
+> **Ses offres sont des services, à ses yeux** : les pièces, la voiture, la rédaction de la partie sur
+> la section, la bouteille. Même registre que le cognac : il ne comprend pas ce qu'il propose.
+> **Accepter n'use pas le quiproquo** — un vrai tchékiste accepterait aussi. **Refuser sèchement le
+> garde tenu.** Accepter n'a aucune conséquence mécanique : ce qui pèse, c'est la bouteille dans le
+> sac, au moment d'écrire.
+
+> **Le cellier est pour celui qui se lève.** Les faits, rien d'autre : les colis ne s'expliquent pas.
+
+> **Il devient réel, pas sympathique.** Le père cheminot, aussitôt suivi du mépris ; sa femme, jamais
+> présentée.
+
+> **Le voisin n'est qu'une présence.** On ne lui parle pas devant Igor : il faudra revenir.
+
+> **On ne parle pas devant l'agent au volant.** Aux joueurs d'y penser ; sinon, il entend, et Igor le
+> sait le lendemain.
+
+> **La phrase de rattrapage reste en réserve** : « Votre rapport… il parlera du travail de la
+> section ? » n'est pas dite. Sa peur passe par « vous repartez quand ? » et « qu'est-ce qu'il vous
+> manque ? ».
+
+> **Aide, à reporter** : le dîner, son déclenchement, son ton, ses trois buts, le cellier et le geste
+> du prix ; la route de « Berezki, le village des étrangers » — goudronnée sur les cinq cents
+> derniers mètres seulement (`20`), pas « une route asphaltée ».

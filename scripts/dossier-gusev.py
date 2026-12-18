@@ -2,15 +2,15 @@
 """
 dossier-gusev.py — la note de l'officier traitant.
 
-    python3 scripts/dossier-gusev.py              # Gusev, Alekseï
+    python3 scripts/dossier-gusev.py              # Guseff, Alekseï
     python3 scripts/dossier-gusev.py --feminin    # Guseva, Alina
 
 Produit out/dossier-gusev[-feminin].pdf : une page A4 dont on découpe
-la note, **à ne remettre qu'au joueur de Gusev·**, en aparté.
+la note, **à ne remettre qu'au joueur de Guseff**, en aparté.
 
 **L'ordre de mission n'est plus ici.** Ce script en portait un second,
 au même numéro 0447 / L.I. que celui de `ordres-mission.py`, et les deux
-avaient divergé : celui-ci envoyait Gusev· « aux fins de coordination
+avaient divergé : celui-ci envoyait Guseff « aux fins de coordination
 logistique », l'autre le met à la disposition d'une commission sur
 réquisition — ce qui est la seule version qui explique pourquoi il ne
 quitte pas trois enquêteurs pendant trois semaines. Deux papiers au même
@@ -38,8 +38,8 @@ import rendu  # noqa: E402
 
 F_GUS = "--feminin" in sys.argv
 
-nom = "GUSEVA, Alina" if F_GUS else "GUSEV, Alekseï"
-court = "Guseva" if F_GUS else "Gusev"
+nom = "GUSEVA, Alina" if F_GUS else "GUSEFF, Alekseï"
+court = "Guseva" if F_GUS else "Guseff"
 
 pet = "Petrenko"
 kra = "Krasnova" if "--krasnova" in sys.argv else "Krasnoff"
@@ -51,8 +51,8 @@ F = (RACINE / "assets" / "fonts").as_uri()
 # Sur quoi ça s'imprime, et où. `python3 scripts/papiers.py` en fait la
 # liste de courses — il lit cette constante sans exécuter le script.
 PAPIER = [
-    {"doc": "La note de l'officier traitant de Gusev·",
-     "papier": "papier blanc", "grammage": "100 g", "ou": "maison",
+    {"doc": "La note de l'officier traitant de Guseff",
+     "papier": "papier blanc", "grammage": "120 g", "ou": "maison", "stock": True,
      "format": "A4", "feuilles": 1,
      "note": "se découpe et se remet **en aparté** · **pas de jauni** · "
              "une seule des deux variantes s'imprime"},

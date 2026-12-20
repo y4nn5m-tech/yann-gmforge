@@ -102,11 +102,11 @@ elle pointe.*
 sur l'épreuve\
 ☑ ~~La copie de l'autopsie de Zina Krylova~~ — *celle qui manque au dossier du Komsomol et dort au dispensaire*\
 ☑ ~~Vérifier les signalements contre les photos retenues~~ — *trois passent sans retouche ; la quatrième ne collait pas, et le dossier du déserteur se passera de portrait* — `15-photographies.md`\
-☐ **Les quatre enveloppes d'attribution** — une C5 kraft par joueur, **son prénom dessus** ; dedans,
-la note d'affectation, la fiche, le background et les papiers du personnage (`30`, « 0. Avant la
-première scène », 20 décembre). La note : `notes-affectation.py`, **à imprimer**, quatre A6 sur
-une A4 de blanc 120 g, le prénom à écrire à la main. *Supposé : une pochette A5 plastifiée entre
-dans une C5 — à essayer avec une vraie avant de tout préparer*\
+☐ **Les quatre enveloppes d'attribution** — une C5 kraft par joueur, **son prénom et un en-tête
+officiel dessus** ; dedans, la fiche et le background, rien d'autre. Les objets du personnage se
+remettent au début de sa scène (`30`, « 0. Avant la première scène », 20 décembre). **Ouvert : le
+texte et la forme de l'en-tête.** *Supposé : une pochette A5 plastifiée entre dans une C5 — à
+essayer avec une vraie avant de tout préparer*\
 ☐ Le **carnet de Faddei**, à recopier à la main — `86-carnet-faddei.md`\
 ☐ Le **carnet d'écarts de Gordeeva**, à écrire à la main sur un **feuillet volant** (décidé le
 17 décembre, plus vrai qu'imprimé) — le modèle : `carnet-gordeeva.pdf`\
@@ -239,7 +239,7 @@ dossiers (8 f.) et deux dépositions (`rapports-police.py`), six feuilles de pi�
 (`pieces-de-dossier.py`), l'autopsie, les affectations, le calendrier, la feuille
 de Nesteroff*\
 ☑ ~~Papier blanc 120 g~~ — les quatre ordres de détachement, la note de l'officier traitant, le
-rapport particulier de Guseff, les quatre notes d'affectation (`notes-affectation.py`) · *vérifié : `ordres-mission.py`, `dossier-gusev.py`,
+rapport particulier de Guseff · *vérifié : `ordres-mission.py`, `dossier-gusev.py`,
 `formulaires-rapport.py`, qui déclarent du 120 g depuis le 16 décembre — c'est le stock, il n'y a pas
 de 100 g. Vérifié : la Brother a déjà imprimé du 160 g et des enveloppes, le 120 g passe*\
 ☑ ~~Papier blanc 80 g ordinaire~~ — **le rapport de mission**, en recto-verso automatique, que le
@@ -325,6 +325,6 @@ modèle : ils arrivent au Nexus avec une ou deux lampes, la conclusion tient*\
 ☑ ~~Torche dans l'aide de l'acte 1~~ — *« La bascule » corrigée : Kassym ne jette pas*\
 ☐ **Nettoyer `20-descriptions.md`** — des débris d'extraction en fin de ligne (« togorsk », « nnel
 uniquement », « 1/1 ») dans les lieux de surface ; ceux de l'acte 2 sont faits\
-☐ **Le sens d'une sauvegarde** — joué « d20 sous la caractéristique », comme The Black Hack ; à
-vérifier dans le livre, qui n'est qu'en photos
+☑ ~~Le sens d'une sauvegarde~~ — **d20 égal ou sous la caractéristique**, vérifié dans le livre le
+20 décembre (chapitre « Système de jeu »). Le livre est lisible en texte : `sources/cthulhu-hack/texte.txt`
 :::

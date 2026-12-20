@@ -51,33 +51,60 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 
 # 0. Avant la première scène
 
+## Le déroulé, pas à pas
+
+**Avant que les joueurs s'assoient**
+
+1. Dans ta pile, face cachée : les quatre enveloppes au prénom des joueurs, les quatre chevalets.
+2. Vérifier : Guseff au joueur prévenu, Krasnoff au plus jeune.
+3. À portée de main, hors de leur vue : les objets de chaque personnage (C), les quatre ordres de
+   détachement, les papiers de l'aparté de Guseff, l'enveloppe marron de Voronin, le plan A3, le
+   calendrier, les dossiers de police, les dés.
+
+**Tout le monde est assis**
+
+4. Le hors jeu, puis les règles (A).
+5. Le monde en 1932, lu posément, une minute et demie (B).
+6. Les enveloppes, sans un mot, chacune à son prénom (C).
+7. Ils ouvrent et découvrent leur personnage. Pas de temps de lecture : les backgrounds se lisent
+   pendant les apartés.
+8. Devant chacun, son chevalet, photo tournée vers la table. Pas de tour de table : les chevalets
+   donnent les noms, et les personnages se rencontrent au compartiment.
+
+Puis la scène de Petrenko.
+
 ## A — Ce qu'on dit hors jeu
 
 **Deux minutes, avant les enveloppes** : une fois ouvertes, plus personne n'écoute. Elles restent
-dans ta pile jusque-là. Cinq choses, et pas une de plus :
+dans ta pile jusque-là.
 
 - [« Cinq séances, de trois heures et demie à quatre heures. »]
-- [« Union soviétique, 1932. Personne ne crie, personne ne frappe : ici, ce qui fait peur, c'est
-  un formulaire. »]
-- [« Il n'y a pas un combat de toute la campagne. Celui qui cherche l'affrontement ne le trouvera
-  pas. »]
-- [« Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres lisent leur background.
-  Ce qui s'y dit vous appartient. »]
 - [« Si un sujet vous met mal à l'aise, faites-moi signe, et on coupe. »]
 
-**Les règles ne s'expliquent pas maintenant** : on les dit au premier dé.
+**Puis les règles**, vérifiées dans le livre (`sources/cthulhu-hack/`, chapitre « Système de jeu ») :
+
+- [« Vous lancez tous les dés. Moi, jamais. »]
+- [« Face à un danger : un d20, égal ou sous la caractéristique, c'est réussi. »]
+- [« Avantage : un d20 de plus, vous choisissez. Désavantage : un de plus, je choisis. »]
+- [« Torche pour chercher ou repérer. Bagou pour interroger, séduire ou contraindre. »]
+- [« L'indice, vous l'avez avant le jet. Sur 1 ou 2, le dé baisse d'un cran. Au d4, il s'épuise. »]
+- [« Santé mentale, pareil, face à l'horreur. Sur 1 ou 2, en plus, une crise passagère. »]
 
 Puis le monde, et seulement ensuite les enveloppes.
 
 ## B — Le monde en 1932 — à lire tel quel
 
-**Avant les enveloppes, juste après le hors jeu** : c'est le moment où ils écoutent. La dernière
-ligne attend que les enveloppes soient ouvertes.
+**Avant les enveloppes, juste après le hors jeu** : c'est le moment où ils écoutent.
 
 Un des deux ou trois textes de la campagne qui se lisent tel quel. **Le répéter à voix haute avant
-la séance** : une minute, posément.
+la séance** : une minute et demie, posément.
 
-> [« Union soviétique, fin avril 1932.
+> [« Le monde, en 1932. L'Amérique est à genoux, ruinée par la Grande Dépression ; elle se replie
+> sur elle-même. L'Allemagne n'a pas digéré Versailles, et Hitler y monte. En Italie, Mussolini
+> tient le pays. Le Japon vient d'envahir la Mandchourie. La France et l'Angleterre ont encore
+> leurs empires, mais plus d'argent.
+>
+> Et à l'est, l'Union soviétique, fin avril 1932.
 >
 > Voilà quatre ans que le premier plan quinquennal a été lancé. Partout, sur décision du Parti, des
 > villes-usines sortent de terre. Lénine est mort depuis huit ans. Trotski est en exil. Les vieux
@@ -92,10 +119,7 @@ la séance** : une minute, posément.
 > Alors, la nuit, dans les villes, des bottes montent un escalier, quelque part. Et personne ne
 > demande où est parti le voisin. »]
 
-Puis les enveloppes, **sans un mot** : chacun la sienne, à son prénom. Une fois ouvertes, la
-dernière ligne, et la scène de Petrenko commence :
-
-- [« Cette nuit-là, à Leningrad, l'escalier est celui de Borislav Petrenko. »]
+Puis les enveloppes, **sans un mot** : chacun la sienne, à son prénom.
 
 > **Pourquoi Chakhty maintenant.** « Sabotage » est le mot de leurs ordres, et celui qu'on leur
 > demandera de rapporter. Posé ici, personne n'aura à expliquer plus tard pourquoi mentir est le
@@ -116,31 +140,38 @@ début de la séance.
   curiosité et des déductions, pas des discours ni des décisions pour les autres : Petrenko écrit
   le rapport, Voronin commande.
 
-**L'enveloppe** : une C5 kraft, **le prénom du joueur** écrit dessus, pas celui du personnage. C'est
-le citoyen qu'on affecte, et elle ne se confond pas avec l'enveloppe marron de Voronin.
+**L'enveloppe** : une C5 kraft. **Dessus, le prénom du joueur** — pas celui du personnage : c'est
+le citoyen qu'on affecte — **et un en-tête officiel.** Elle ne se confond pas avec l'enveloppe
+marron de Voronin.
 
-| Joueur de | Dans l'enveloppe |
-|---|---|
-| tous | la note d'affectation · la fiche · le background |
-| Petrenko | + la carte du Parti · le certificat d'études |
-| Krasnoff | + la carte de Berlin · la photo d'Anya et Misha |
-| Voronin | + le livret militaire |
-| Guseff | + la carte du Parti · la photo de Natacha |
+**Dedans, la même chose pour les quatre : la fiche et le background.** Rien ne distingue celle de
+Guseff des autres.
 
 Les chevalets restent dans ta pile : ils se posent devant chacun une fois les enveloppes ouvertes.
 
-> **Ce qui n'y est pas, et se remet dans les scènes** : les quatre ordres de détachement — celui de
-> Petrenko retourne sa scène —, la note de l'officier traitant et le rapport particulier de Guseff
-> (à l'aparté), l'enveloppe marron de Voronin et le rapport de mission (au compartiment).
+**Les objets du personnage se remettent au début de sa scène**, de la main à la main : ce qu'il a
+sur lui.
 
-> **La carte de Berlin est dans l'enveloppe dès le départ** (décidé le 20 décembre). Krasnoff la
-> montre quand il veut : aux valises rouvertes devant Zinaïda, ou jamais.
+| Personnage | Au début de sa scène |
+|---|---|
+| Petrenko | la carte du Parti · le certificat d'études |
+| Krasnoff | la carte de Berlin · la photo d'Anya et Misha |
+| Voronin | le livret militaire |
+| Guseff | la carte du Parti · la photo de Natacha |
+
+> **Et plus tard dans les scènes** : les quatre ordres de détachement — celui de Petrenko retourne
+> sa scène —, la note de l'officier traitant et le rapport particulier de Guseff (à l'aparté),
+> l'enveloppe marron de Voronin et le rapport de mission (au compartiment).
 
 ---
 
 # 1. Petrenko — les bottes dans l'escalier
 
 **Leningrad, le soir du 25 avril 1932.**
+
+La première phrase, qui reprend les bottes du monde en 1932 :
+
+- [« Cette nuit-là, à Leningrad, l'escalier est celui de Borislav Petrenko. »]
 
 > **Objectif.** Lui faire poser sa vie avant qu'on la lui prenne. Retenir **un nom, un projet, une
 > chose à protéger** : tout le reste de la campagne s'y raccrochera. Une fois les bottes lancées, la
@@ -266,6 +297,11 @@ Les chevalets restent dans ta pile : ils se posent devant chacun une fois les en
 >   découvrira dans le train, devant les autres, qu'il n'a jamais été arrêté.
 
 ## F — L'aparté
+
+C'est le premier aparté de la séance : l'annoncer à la table avant de sortir avec lui.
+
+- [« Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres lisent leur background.
+  Ce qui s'y dit vous appartient. »]
 
 > **Deux minutes, le joueur de Petrenko seul.**
 >

@@ -1,17 +1,18 @@
 ::: {.unit}
 
-::: {.head}
-[À lire]{.use}
-
 ## Le monde en 1932
-:::
 
-::: {.obj lab="Avant les enveloppes, juste après le hors jeu"}
-C'est le moment où ils écoutent. **Une minute, posément** — répété à voix haute avant la séance.
+::: {.mj lab="À faire"}
+5. Lis le monde en 1932, posément. Une minute et demie.
 :::
 
 ::: {.dire lab="À lire tel quel"}
-« Union soviétique, fin avril 1932.
+« Le monde, en 1932. L'Amérique est à genoux, ruinée par la Grande Dépression ; elle se replie sur
+elle-même. L'Allemagne n'a pas digéré Versailles, et Hitler y monte. En Italie, Mussolini tient le
+pays. Le Japon vient d'envahir la Mandchourie. La France et l'Angleterre ont encore leurs empires,
+mais plus d'argent.
+
+Et à l'est, l'Union soviétique, fin avril 1932.
 
 Voilà quatre ans que le premier plan quinquennal a été lancé. Partout, sur décision du Parti, des
 villes-usines sortent de terre. Lénine est mort depuis huit ans. Trotski est en exil. Les vieux
@@ -27,17 +28,10 @@ Alors, la nuit, dans les villes, des bottes montent un escalier, quelque part. E
 demande où est parti le voisin. »
 :::
 
-::: {.obj lab="Puis les enveloppes, sans un mot"}
-Chacun la sienne, à son prénom. Les chevalets une fois qu'elles sont ouvertes. Puis :
-:::
-
-::: {.say}
-- [« Cette nuit-là, à Leningrad, l'escalier est celui de Borislav Petrenko. »]{.q}
-:::
-
-::: {.mj lab="Pourquoi Chakhty maintenant"}
-« Sabotage » est le mot de leurs ordres, et celui qu'on leur demandera de rapporter. Posé ici,
-personne n'aura à expliquer plus tard pourquoi mentir est le choix raisonnable.
+::: {.mj lab="À faire"}
+6. Donne les enveloppes, sans un mot, chacune à son prénom.
+7. Ils ouvrent et découvrent leur personnage. Pas de temps de lecture.
+8. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
 :::
 
 :::

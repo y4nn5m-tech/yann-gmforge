@@ -30,7 +30,7 @@ demande où est parti le voisin. »
 
 ::: {.mj lab="À faire"}
 6. Donne les enveloppes, sans un mot, chacune à son prénom.
-7. Ils ouvrent et découvrent leur personnage. Pas de temps de lecture.
+7. Ils ouvrent et lisent : la fiche, puis le background. Cinq minutes.
 8. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
 :::
 

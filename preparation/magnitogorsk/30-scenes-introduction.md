@@ -18,12 +18,12 @@ pareil pour les quatre.
 C'est ce qui permet de donner sa mission à Guseff sans que la table remarque qu'il s'est passé
 quelque chose de particulier avec lui.
 
-| Personnage | Ce qu'on lui dit à part | D'où ça vient |
-|---|---|---|
-| Petrenko | Il a déposé sa candidature à la Guépéou. Cette mission est le test. | de l'auteur |
-| Krasnoff | La mission est un test de fidélité, et son association savante en dépend. | de l'auteur |
-| Voronin | La vraie mission, dite de vive voix, absente des ordres écrits. | de l'auteur |
-| Guseff | Sa vraie mission : surveiller les trois autres, écrire un second rapport. | de l'auteur |
+| Personnage | Ce qu'on lui dit à part | Ce qu'il cache | D'où ça vient |
+|---|---|---|---|
+| Petrenko | Il a déposé sa candidature à la Guépéou. Cette mission est le test. | ses parents | de l'auteur |
+| Krasnoff | La mission est un test de fidélité, et son association savante en dépend. | Berlin | de l'auteur |
+| Voronin | La vraie mission, dite de vive voix, absente des ordres écrits. | le mépris de la Guépéou | de l'auteur |
+| Guseff | Sa vraie mission : surveiller les trois autres, écrire un second rapport. | sa mission | de l'auteur |
 
 Les quatre ont la même forme : **une chose que le personnage sait, qu'il ne peut pas dire, et qui ne
 l'oblige à rien.** Aucun ne pèse plus que les autres.
@@ -33,8 +33,7 @@ l'oblige à rien.** Aucun ne pèse plus que les autres.
 **C'est toi qui sors avec le joueur, pas l'inverse.** Faire sortir les trois autres coupe la table
 quatre fois dans la séance ; les laisser assis à se regarder pendant deux minutes la coupe aussi.
 La seule version qui ne coûte rien : **les trois autres ont quelque chose à faire pendant ce
-temps** — remplir leur fiche, choisir ce qu'ils emportent, lire leur paragraphe de background.
-Le distribuer **avant** de sortir, pas après.
+temps** — relire leur fiche et leur background, lus au début de la séance.
 
 **Trois sur quatre sont des transmissions, pas des scènes.** Petrenko, Krasnoff et Guseff : tu
 énonces un fait de background, trente secondes, et il reste du silence. **Voronin est
@@ -66,8 +65,7 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 4. Le hors jeu, puis les règles (A).
 5. Le monde en 1932, lu posément, une minute et demie (B).
 6. Les enveloppes, sans un mot, chacune à son prénom (C).
-7. Ils ouvrent et découvrent leur personnage. Pas de temps de lecture : les backgrounds se lisent
-   pendant les apartés.
+7. Ils ouvrent et lisent : la fiche, puis le background. Cinq minutes.
 8. Devant chacun, son chevalet, photo tournée vers la table. Pas de tour de table : les chevalets
    donnent les noms, et les personnages se rencontrent au compartiment.
 
@@ -169,9 +167,12 @@ sur lui.
 
 **Leningrad, le soir du 25 avril 1932.**
 
-La première phrase, qui reprend les bottes du monde en 1932 :
+**À faire : lui donner, de la main à la main, la carte du Parti et le certificat d'études.**
 
-- [« Cette nuit-là, à Leningrad, l'escalier est celui de Borislav Petrenko. »]
+La première phrase :
+
+- [« Le soir du 25 avril 1932, à Leningrad, dans un immeuble du cœur de la ville, au cinquième
+  étage, Borislav Petrenko est chez lui. »]
 
 > **Objectif.** Lui faire poser sa vie avant qu'on la lui prenne. Retenir **un nom, un projet, une
 > chose à protéger** : tout le reste de la campagne s'y raccrochera. Une fois les bottes lancées, la
@@ -179,7 +180,7 @@ La première phrase, qui reprend les bottes du monde en 1932 :
 
 ## A — Chez lui
 
-À dire, à piocher :
+À dire, dans l'ordre :
 
 - Une cuisine modeste. Lampe à pétrole, lumière jaune qui tremble.
 - Un repas déjà froid. Un verre de thé tiède, le sucre au fond.
@@ -300,10 +301,13 @@ La première phrase, qui reprend les bottes du monde en 1932 :
 
 C'est le premier aparté de la séance : l'annoncer à la table avant de sortir avec lui.
 
-- [« Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres lisent leur background.
-  Ce qui s'y dit vous appartient. »]
+- [« Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres relisent leur
+  personnage. Ce qui s'y dit vous appartient. »]
 
-> **Deux minutes, le joueur de Petrenko seul.**
+> **Deux minutes, le joueur de Petrenko seul.** À lui dire :
+>
+> [« Petrenko a déposé sa candidature à la Guépéou il y a trois mois. Il attend toujours la
+> réponse. Cette mission est très probablement le test, et il le sait. »]
 >
 > Il a déposé sa **candidature à la Guépéou** il y a trois mois. Il attend toujours la réponse.
 > Cette mission est très probablement le test — et il le sait.
@@ -313,6 +317,10 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 >
 > **Ne rien lui demander d'en faire.** Il a déjà une bonne raison de se taire : on n'avoue pas à
 > trois inconnus qu'on vient d'embarquer comme vous qu'on postule à la police politique.
+>
+> Puis, pour finir :
+>
+> - [« Il cache ses parents, des monarchistes fusillés : il ne fait jamais un pas de travers. »]
 
 > **Ce que la scène doit avoir produit, et qu'on vérifie avant de passer à la suivante :**
 > un nom qu'il tient à revoir · une chose qu'il a prise · une chose qu'il a laissée · et le fait
@@ -463,6 +471,10 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 > Guseff, sans qu'il soit un agent.
 
 > **Ne rien lui demander d'en faire.** S'il ne s'en sert jamais, il ne se passe rien.
+>
+> Puis, pour finir :
+>
+> - [« Il cache Berlin et son ami allemand : il ne parle jamais de ses voyages. »]
 
 > **Ce qui n'est pas dans l'aparté, et qui ne doit pas y être :** l'agent resté « assister » Anya.
 > Ça, il ne l'apprend pas — **il le comprend**, plus tard, dans le train, en repensant à la scène.
@@ -730,6 +742,10 @@ il descend la chercher au deuxième et présente son ordre.
 > **Main au joueur — sa réponse.** Après « et revenez », il y a un silence. Beaucoup de joueurs
 > diront quelque chose. Quoi qu'il dise, Tikhonoff ne répond pas : il hoche la tête et regarde par
 > la fenêtre. C'est la dernière fois qu'ils se voient.
+>
+> Puis, pour finir, et c'est toi qui le dis, pas Tikhonoff :
+>
+> - [« Il cache son mépris de la Guépéou : il reste correct avec tout le monde. »]
 
 ## D — Le cantonnement, puis le départ
 
@@ -1101,13 +1117,17 @@ prend ses repas au wagon-restaurant, seul, et il revient.
 
 Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 
-| Quand | Ce qui tombe | Qui le porte |
-|---|---|---|
-| **1er soir** | Qui êtes-vous ? | Pavel Ilitch |
-| **2e jour** | La vérité sur Magnitogorsk, et les valises rouvertes | Zinaïda Markovna |
-| **3e jour** | Un arrêt en gare de province — la femme et l'eau | personne, c'est une situation |
-| **5e jour** | Le titre de la *Pravda* | personne, c'est un objet |
-| **6e jour** | Le passage de l'Oural | personne, c'est un paysage |
+**Chaque jour joué met un personnage en difficulté, chacun son tour.** Un voyageur lui pose à voix
+haute la question qui touche ce qu'il cache, devant les trois autres et l'homme du compartiment 4.
+Tu provoques ; il répond comme il veut.
+
+| Quand | Ce qui tombe | Qui le porte | Qui est mis en difficulté |
+|---|---|---|---|
+| **1er soir** | Qui êtes-vous ? | Pavel Ilitch | Petrenko |
+| **2e jour** | La vérité sur Magnitogorsk, et les valises rouvertes | Zinaïda Markovna | Krasnoff |
+| **3e jour** | Un arrêt en gare de province — la femme et l'eau | personne, c'est une situation | personne |
+| **5e jour** | Le titre de la *Pravda* | personne, c'est un objet | Voronin |
+| **6e jour** | Le passage de l'Oural | personne, c'est un paysage | Guseff |
 
 ## Les quatre moments, en détail
 
@@ -1130,6 +1150,10 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 > **Ne jamais répondre à leur place.** Si le silence s'installe, c'est Pavel Ilitch qui le remplit —
 > jamais un PJ.
 
+> **Petrenko.** Une fois les réponses données, Pavel Ilitch se tourne vers lui :
+>
+> - [« Et vos parents, camarade ? Ils doivent être fiers. Ils font quoi ? »]
+
 ### 2e jour — les valises
 
 - Zinaïda Markovna, assise en face, qui n'a rien déballé.
@@ -1143,6 +1167,14 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 >
 > Ce que ça produit, sans que personne l'ait demandé : **ils se comparent.** Celui qui est parti
 > sous escorte avec trois affaires le voit. Celui qui a fait une valise tranquille aussi.
+
+> **Krasnoff.** Pendant qu'il rouvre sa valise :
+>
+> - [« La carte de Berlin glisse de ses papiers et tombe aux pieds de Pavel Ilitch. »]
+> - Pavel Ilitch la ramasse et la lit : [« Berlin ! Vous êtes allé à Berlin ? Et c'est qui, ce
+>   Werner ? »]
+>
+> L'objet qui tombe est la seule chose que tu imposes. Ensuite, il a la main.
 
 ### 3e jour — l'arrêt en gare de province
 
@@ -1172,6 +1204,11 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 > **Le poser sur la table et ne rien dire.** Ne pas demander qui le lit. Ne pas faire parler un PJ.
 > Si personne ne le relève, Pavel Ilitch le lit à voix haute, enthousiaste, et c'est pire.
 
+> **Voronin.** Que le titre ait été lu par un PJ ou par Pavel Ilitch, celui-ci se tourne vers
+> l'uniforme :
+>
+> - [« Heureusement que la Guépéou veille, hein, camarade capitaine ? »]
+
 ### 6e jour — le passage de l'Oural
 
 - Le train monte vers les contreforts. Bouleaux, puis pins.
@@ -1183,6 +1220,14 @@ Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 > **La réplique « On entre en Asie, camarades » était écrite pour un PJ. La donner à Zinaïda
 > Markovna**, qui l'a vue vingt fois et le dit sans y penser — ou à personne, et laisser la borne
 > passer en silence.
+
+> **Guseff.** Zinaïda Markovna, en rassemblant ses affaires :
+>
+> - [« La Logistique Industrielle ? C'est donc vous qui signez nos tableaux. Alors dites-moi : le
+>   ciment de mars, il est parti où ? »]
+>
+> S'il a pris les tableaux dans sa scène de bureau, elle tombe en plein dessus. Le ciment de mars
+> est inventé : un retard banal, qu'il ne peut pas connaître.
 
 ---
 

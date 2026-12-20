@@ -81,10 +81,12 @@ réfectoire, le dispensaire, la gare, l'usine, Berezki, les yourtes, les berges 
 le rapport de mission (`formulaire-rapport.pdf`) plié une fois. La fermer le jour même. Il l'ouvre
 dans le compartiment (`30`, « C — La porte coulisse : un uniforme », 17 décembre)
 
-☐ **L'aide des actes 2, 3 et de l'épilogue** — elle n'existe pas : le bilan de chaque acte la laisse
-à faire, depuis la préparation (skill `aide`)
+☐ **La nouvelle aide, `src/aide-magnitogorsk/`** — une seule pour la campagne, tirée de la
+préparation (skill `aide`). L'aide de l'acte 1 est la première passe : on y pioche, on n'y écrit
+plus. **Séance 1 : plan validé le 20 décembre**, quatorze unités de la couverture au briefing
+d'Igor, le train en une seule. Puis la suite de l'acte 1, les actes 2, 3 et l'épilogue
 
-☐ **Reporter dans l'aide de l'acte 1** — l'invitation et le dîner chez Igor ; la route de Berezki,
+☐ **Reporter dans la nouvelle aide**, à son unité — l'invitation et le dîner chez Igor ; la route de Berezki,
 goudronnée sur les cinq cents derniers mètres seulement ; et sortir de l'encart « À dire » de
 « Berezki, chez Igor » les deux phrases du MJ seul (le salaire, Cheskov)
 

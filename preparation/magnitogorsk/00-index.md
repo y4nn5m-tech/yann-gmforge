@@ -17,6 +17,11 @@ titre existe encore : un titre renommé casse le contrôle, pas l'index en silen
 - `25-lieux-et-presences` › « Comment on décrit, et combien »
 - `25-lieux-et-presences` › « Les gens ne sont pas là où on les attend »
 - `20-descriptions` › « Magnitogorsk — lieux et atmosphères » — la ville entre deux lieux
+- `30-scenes-introduction` › « 0. Avant la première scène » › « A — Ce qu'on dit hors jeu »
+- `30-scenes-introduction` › « 0. Avant la première scène » › « C — Qui joue qui : une enveloppe par joueur »
+- `30-scenes-introduction` › « Les quatre apartés » — ce que chacun sait à part
+- `90-creneaux` › « Le constat, et il est plus dur que prévu » — huit créneaux, treize demandés
+- `103-acte2-strate3` › « La rencontre — la première larve » — ce qu'il y a sous la montagne
 - les règles de Cthulhu Hack : le résumé est dans `modele/MODELE-systemes.md`, section « Cthulhu
   Hack » ; le livre est en photos dans `sources/cthulhu-hack/`, **pas encore indexé**
 
@@ -211,14 +216,23 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 
 ### Avant l'arrivée — les convocations et le train
 
+- les apartés : `30-scenes-introduction` › « Les quatre apartés »
+- Petrenko : `30-scenes-introduction` › « 1. Petrenko — les bottes dans l'escalier »
+- Krasnoff : `30-scenes-introduction` › « 2. Krasnoff — la vérification administrative »
+- Guseff : `30-scenes-introduction` › « 3. Guseff — le bureau 320 »
+- Voronin : `30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff »
 - `30-scenes-introduction` › « 5. Le compartiment — les quatre se rencontrent »
+- `30-scenes-introduction` › « 6. Les sept jours de train » › « L'intendance, pour couler le voyage sans l'écrire »
 - `30-scenes-introduction` › « 6. Les sept jours de train » › « Les trois voyageurs »
+- `30-scenes-introduction` › « 6. Les sept jours de train » › « Ce qui tombe, et quand »
+- `30-scenes-introduction` › « 6. Les sept jours de train » › « Les quatre moments, en détail »
+- `30-scenes-introduction` › « 6. Les sept jours de train » › « Si on ne joue aucune de ces scènes »
 
 ---
 
 ## Par jour
 
-- **Avant la première scène** : `30-scenes-introduction` › « 0. Avant la première scène » › « A — Ce qu'on dit hors jeu » · `30-scenes-introduction` › « 0. Avant la première scène » › « B — Qui joue qui : une enveloppe par joueur »
+- **Avant la première scène** : `30-scenes-introduction` › « 0. Avant la première scène » › « A — Ce qu'on dit hors jeu » · `30-scenes-introduction` › « 0. Avant la première scène » › « B — Le monde en 1932 — à lire tel quel » · `30-scenes-introduction` › « 0. Avant la première scène » › « C — Qui joue qui : une enveloppe par joueur »
 - **26 avril → 2 mai, le voyage** : `30-scenes-introduction` › « Les quatre apartés » · `30-scenes-introduction` › « 6. Les sept jours de train » › « Ce qui tombe, et quand »
 - **3 mai, jour 1** : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » · `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko » · `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines » › « L'effondrement — la chronologie, et elle est fixe » · `50-temporalite` › « Le calendrier » › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
 - **4 → 7 mai, les jours d'enquête** : `50-temporalite` › « Le calendrier » · `60-kassym` › « Les jours 2 à 5 — un moment par jour, et c'est la table qui le prend » · `60-kassym` › « Ce qu'il devient, au fil des sept jours » · `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »

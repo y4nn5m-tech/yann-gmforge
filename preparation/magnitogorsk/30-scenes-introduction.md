@@ -67,9 +67,41 @@ dans ta pile jusque-là. Cinq choses, et pas une de plus :
 
 **Les règles ne s'expliquent pas maintenant** : on les dit au premier dé.
 
-Puis les enveloppes, **sans un mot** : chacun la sienne, à son prénom.
+Puis le monde, et seulement ensuite les enveloppes.
 
-## B — Qui joue qui : une enveloppe par joueur
+## B — Le monde en 1932 — à lire tel quel
+
+**Avant les enveloppes, juste après le hors jeu** : c'est le moment où ils écoutent. La dernière
+ligne attend que les enveloppes soient ouvertes.
+
+Un des deux ou trois textes de la campagne qui se lisent tel quel. **Le répéter à voix haute avant
+la séance** : une minute, posément.
+
+> [« Union soviétique, fin avril 1932.
+>
+> Voilà quatre ans que le premier plan quinquennal a été lancé. Partout, sur décision du Parti, des
+> villes-usines sortent de terre. Lénine est mort depuis huit ans. Trotski est en exil. Les vieux
+> bolcheviks disparaissent, un à un. Dans les campagnes, on a collectivisé les terres — souvent au
+> fusil. À l'ouest, on a faim, et des trains entiers de paysans roulent vers l'est. Et pourtant,
+> tout un peuple y croit encore.
+>
+> En 1928, à Chakhty, des ingénieurs ont été jugés en public. Il y a eu des aveux, un complot
+> international, onze condamnations à mort. Depuis, le sabotage n'est plus une faute. C'est un
+> crime politique : l'article 58.
+>
+> Alors, la nuit, dans les villes, des bottes montent un escalier, quelque part. Et personne ne
+> demande où est parti le voisin. »]
+
+Puis les enveloppes, **sans un mot** : chacun la sienne, à son prénom. Une fois ouvertes, la
+dernière ligne, et la scène de Petrenko commence :
+
+- [« Cette nuit-là, à Leningrad, l'escalier est celui de Borislav Petrenko. »]
+
+> **Pourquoi Chakhty maintenant.** « Sabotage » est le mot de leurs ordres, et celui qu'on leur
+> demandera de rapporter. Posé ici, personne n'aura à expliquer plus tard pourquoi mentir est le
+> choix raisonnable.
+
+## C — Qui joue qui : une enveloppe par joueur
 
 **L'attribution est imposée, et c'est voulu** : le régime affecte les citoyens, il ne leur demande
 pas leur avis. Personne ne choisit son prétiré ; chacun le découvre en ouvrant son enveloppe, au

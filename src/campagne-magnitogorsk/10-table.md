@@ -4,21 +4,27 @@
 +--------------------------+------------------+--------------------------------------------------+
 | Prétiré                  | Joueur           | Ce qu'il porte, et que personne d'autre ne porte |
 +==========================+==================+==================================================+
-| **Borislav Petrenko**    | à remplir        | Le rapport final. C'est lui qui écrit, donc lui  |
+| **Borislav Petrenko**    | imposé           | Le rapport final. C'est lui qui écrit, donc lui  |
 | bureaucrate              |                  | qui décide ce que Moscou saura                   |
 +--------------------------+------------------+--------------------------------------------------+
-| **Sergei Krasnoff**      | à remplir        | Le conduit, et la seule lecture scientifique de  |
+| **Sergei Krasnoff**      | imposé           | Le conduit, et la seule lecture scientifique de  |
 | scientifique             |                  | ce qui se passe sous terre                       |
 +--------------------------+------------------+--------------------------------------------------+
-| **Mikhaïl Voronin**      | à remplir        | La vraie mission, reçue de vive voix. Les        |
+| **Mikhaïl Voronin**      | imposé           | La vraie mission, reçue de vive voix. Les        |
 | militaire                |                  | explosifs. L'enveloppe marron                    |
 +--------------------------+------------------+--------------------------------------------------+
-| **Alekseï Guseff**       | à remplir        | Le contre-rapport de l'épilogue, et l'aparté     |
+| **Alekseï Guseff**       | imposé           | Le contre-rapport de l'épilogue, et l'aparté     |
 | « ingénieur »            |                  | d'une fois par séance                            |
 +--------------------------+------------------+--------------------------------------------------+
 | **Kassym Volkoff**       | **PNJ — toi**    | Trois ans de mine, le tengrisme, sa sœur Aksinia |
 | komsomolets, 16 ans      |                  | sous terre. Le moteur des actes 2 et 3           |
 +--------------------------+------------------+--------------------------------------------------+
+:::
+
+::: {.obj lab="Personne ne choisit son prétiré"}
+Chacun le découvre au début de la séance 1, dans une enveloppe à son prénom : le régime affecte, il
+ne demande pas. **Le joueur de Guseff est prévenu en privé avant**, et accepte ; **le plus jeune
+reçoit Krasnoff** — préparation, « 0. Avant la première scène » (décidé le 20 décembre).
 :::
 
 ::: {.jeu lab="Ce que la composition règle d'elle-même"}

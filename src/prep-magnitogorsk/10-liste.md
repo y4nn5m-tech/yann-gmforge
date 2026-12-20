@@ -12,9 +12,13 @@ décembre). L'ancien portait « GUSEVA » — `chevalets-magnitogorsk.py` le ref
 seul, au carton des trois autres, sur papier photo mat · *noms arrêtés le 16 décembre : Krasnoff,
 Volkoff, Guseff. Les ordres de mission et la note de l'officier traitant disent désormais
 « GUSEFF » : à réimprimer s'ils l'étaient déjà*\
-☐ Mécanique de jeu et dilemme à la séquence d'introduction — *les quatre scènes et les quatre
-apartés sont écrits ; les fiches à distribuer ne le sont pas*\
+☑ ~~Mécanique de jeu et dilemme à la séquence d'introduction~~ — il ne restait que les fiches,
+plastifiées le 16 décembre. Chaque scène pose déjà son choix, et aucune n'aura de jet (décidé le
+20 décembre)\
 ☐ Roleplay entre chacun\
+☐ **Prévenir le joueur de Guseff**, en privé, avant la séance 1 — l'attribution est imposée, et il
+doit accepter le rôle le plus lourd en connaissance de cause (`30`, « 0. Avant la première scène »,
+décidé le 20 décembre). Le plus jeune reçoit Krasnoff\
 ☑ ~~Plastifier les fiches~~ — imprimées, coupées et plastifiées chez Bureau Vallée le 16 décembre
 (`fiches-magnitogorsk.py`, cinq A4 coupées en deux, moitiés dos à dos en pochette A5). Elles se
 marquent au feutre effaçable à l'eau\
@@ -96,6 +100,11 @@ elle pointe.*
 sur l'épreuve\
 ☑ ~~La copie de l'autopsie de Zina Krylova~~ — *celle qui manque au dossier du Komsomol et dort au dispensaire*\
 ☑ ~~Vérifier les signalements contre les photos retenues~~ — *trois passent sans retouche ; la quatrième ne collait pas, et le dossier du déserteur se passera de portrait* — `15-photographies.md`\
+☐ **Les quatre enveloppes d'attribution** — une C5 kraft par joueur, **son prénom dessus** ; dedans,
+la note d'affectation, la fiche, le background et les papiers du personnage (`30`, « 0. Avant la
+première scène », 20 décembre). La note : `notes-affectation.py`, **à imprimer**, quatre A6 sur
+une A4 de blanc 120 g, le prénom à écrire à la main. *Supposé : une pochette A5 plastifiée entre
+dans une C5 — à essayer avec une vraie avant de tout préparer*\
 ☐ Le **carnet de Faddei**, à recopier à la main — `86-carnet-faddei.md`\
 ☐ Le **carnet d'écarts de Gordeeva**, à écrire à la main sur un **feuillet volant** (décidé le
 17 décembre, plus vrai qu'imprimé) — le modèle : `carnet-gordeeva.pdf`\
@@ -142,8 +151,8 @@ d'une ou deux feuilles pour les ratés. La Brother plafonne à 163 g, son recto-
 sous-dossiers Elba kraft marron naturel, 250 g, lot de 50 · sans rabat ni élastique — huit en service,
 deux de rab · *vérifié : `rapports-police.py`*\
 ☑ ~~**Enveloppes C5 kraft (162 × 229)**~~ — **commandées le 16 décembre** : Clairefontaine kraft
-brun 120 g, gommées, lot de 20 ; n'en fermer aucune d'avance — une par PJ au départ, dont l'enveloppe
-marron de Voronin, une ou deux pour le rapport · *source : cette page, 13 et 24 octobre, aucun
+brun 120 g, gommées, lot de 20 ; n'en fermer aucune d'avance — les quatre d'attribution, au prénom du joueur
+(20 décembre), l'enveloppe marron de Voronin, une ou deux pour le rapport · *source : cette page, 13 et 24 octobre, aucun
 script*\
 ☐ **Un stylo à encre bleu-noir** — les ratures d'Igor, les mentions manuscrites, les chemises ·
 *source : cette page, 24 octobre*\
@@ -228,7 +237,7 @@ dossiers (8 f.) et deux dépositions (`rapports-police.py`), six feuilles de pi�
 (`pieces-de-dossier.py`), l'autopsie, les affectations, le calendrier, la feuille
 de Nesteroff*\
 ☑ ~~Papier blanc 120 g~~ — les quatre ordres de détachement, la note de l'officier traitant, le
-rapport particulier de Guseff · *vérifié : `ordres-mission.py`, `dossier-gusev.py`,
+rapport particulier de Guseff, les quatre notes d'affectation (`notes-affectation.py`) · *vérifié : `ordres-mission.py`, `dossier-gusev.py`,
 `formulaires-rapport.py`, qui déclarent du 120 g depuis le 16 décembre — c'est le stock, il n'y a pas
 de 100 g. Vérifié : la Brother a déjà imprimé du 160 g et des enveloppes, le 120 g passe*\
 ☑ ~~Papier blanc 80 g ordinaire~~ — **le rapport de mission**, en recto-verso automatique, que le

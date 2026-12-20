@@ -218,6 +218,7 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 
 ## Par jour
 
+- **Avant la première scène** : `30-scenes-introduction` › « 0. Avant la première scène » › « A — Ce qu'on dit hors jeu » · `30-scenes-introduction` › « 0. Avant la première scène » › « B — Qui joue qui : une enveloppe par joueur »
 - **26 avril → 2 mai, le voyage** : `30-scenes-introduction` › « Les quatre apartés » · `30-scenes-introduction` › « 6. Les sept jours de train » › « Ce qui tombe, et quand »
 - **3 mai, jour 1** : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » · `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko » · `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines » › « L'effondrement — la chronologie, et elle est fixe » · `50-temporalite` › « Le calendrier » › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
 - **4 → 7 mai, les jours d'enquête** : `50-temporalite` › « Le calendrier » · `60-kassym` › « Les jours 2 à 5 — un moment par jour, et c'est la table qui le prend » · `60-kassym` › « Ce qu'il devient, au fil des sept jours » · `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »

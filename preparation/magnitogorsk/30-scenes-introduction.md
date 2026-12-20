@@ -49,6 +49,63 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 
 ---
 
+# 0. Avant la première scène
+
+## A — Ce qu'on dit hors jeu
+
+**Deux minutes, avant les enveloppes** : une fois ouvertes, plus personne n'écoute. Elles restent
+dans ta pile jusque-là. Cinq choses, et pas une de plus :
+
+- [« Cinq séances, de trois heures et demie à quatre heures. »]
+- [« Union soviétique, 1932. Personne ne crie, personne ne frappe : ici, ce qui fait peur, c'est
+  un formulaire. »]
+- [« Il n'y a pas un combat de toute la campagne. Celui qui cherche l'affrontement ne le trouvera
+  pas. »]
+- [« Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres lisent leur background.
+  Ce qui s'y dit vous appartient. »]
+- [« Si un sujet vous met mal à l'aise, faites-moi signe, et on coupe. »]
+
+**Les règles ne s'expliquent pas maintenant** : on les dit au premier dé.
+
+Puis les enveloppes, **sans un mot** : chacun la sienne, à son prénom.
+
+## B — Qui joue qui : une enveloppe par joueur
+
+**L'attribution est imposée, et c'est voulu** : le régime affecte les citoyens, il ne leur demande
+pas leur avis. Personne ne choisit son prétiré ; chacun le découvre en ouvrant son enveloppe, au
+début de la séance.
+
+**Avant la séance :**
+
+- **le joueur de Guseff est prévenu en privé, et accepte.** Il ment en public dès le compartiment,
+  tient sa couverture cinq séances, a un aparté à chaque séance et écrit le contre-rapport. La
+  surprise reste entière pour les trois autres ;
+- **le joueur plus jeune, moins à l'aise en français, reçoit Krasnoff.** On attend de lui de la
+  curiosité et des déductions, pas des discours ni des décisions pour les autres : Petrenko écrit
+  le rapport, Voronin commande.
+
+**L'enveloppe** : une C5 kraft, **le prénom du joueur** écrit dessus, pas celui du personnage. C'est
+le citoyen qu'on affecte, et elle ne se confond pas avec l'enveloppe marron de Voronin.
+
+| Joueur de | Dans l'enveloppe |
+|---|---|
+| tous | la note d'affectation · la fiche · le background |
+| Petrenko | + la carte du Parti · le certificat d'études |
+| Krasnoff | + la carte de Berlin · la photo d'Anya et Misha |
+| Voronin | + le livret militaire |
+| Guseff | + la carte du Parti · la photo de Natacha |
+
+Les chevalets restent dans ta pile : ils se posent devant chacun une fois les enveloppes ouvertes.
+
+> **Ce qui n'y est pas, et se remet dans les scènes** : les quatre ordres de détachement — celui de
+> Petrenko retourne sa scène —, la note de l'officier traitant et le rapport particulier de Guseff
+> (à l'aparté), l'enveloppe marron de Voronin et le rapport de mission (au compartiment).
+
+> **La carte de Berlin est dans l'enveloppe dès le départ** (décidé le 20 décembre). Krasnoff la
+> montre quand il veut : aux valises rouvertes devant Zinaïda, ou jamais.
+
+---
+
 # 1. Petrenko — les bottes dans l'escalier
 
 **Leningrad, le soir du 25 avril 1932.**

@@ -118,6 +118,23 @@ personne à tenir.
 > encore peur. Pas trois jours après — il aura commencé à agir au lieu de recevoir. **C'est le
 > dernier geste de l'Igor qui parle.**
 
+**Comment il invite.** À midi, il sort avec eux dans la cour et ferme la porte derrière lui : dehors,
+il n'a plus d'agents à tenir. L'invitation vaut pour le soir même, et une seule fois. S'ils refusent,
+il dit [« Comme vous voudrez »] et ne la refait pas. Kassym n'est pas invité : [« Il mangera chez les
+siens. Ils ont leurs habitudes, ceux-là. »]
+
+**Ce qu'il cherche à table : trois choses, dans cet ordre, et jamais de front.**
+- **Sentir qui est de son côté.** Il flatte et il se plaint : [« On fait ce qu'on peut avec ce qu'on
+  a. »] Il regarde qui hoche la tête.
+- **Les pousser à rentrer.** [« Avec Kazakova, vous avez de quoi rentrer. Moscou voulait un
+  coupable. »] S'ils n'ont encore arrêté personne : [« Vous avez vu l'essentiel. »]
+- **Les mettre dans sa poche, comme on rend service.** Les pièces « dans la journée », la voiture
+  « tant que vous êtes là », la partie sur la section : [« Je vous la rédige. Vous n'aurez qu'à la
+  relire. »] Au départ, une bouteille cachetée : [« Pour le train. »]
+
+> Accepter n'use pas le quiproquo, et refuser sèchement le garde *tenu*. Ce qu'ils acceptent n'a
+> aucune conséquence mécanique. La phrase de rattrapage (`40`) ne se dit pas ici.
+
 **Il n'invite que s'il est *tenu*.** Relâché, il n'en voit plus l'utilité. **S'ils n'ouvrent jamais le
 dossier des disparitions, il n'invite pas non plus.** Dans les deux cas, la porte de Berezki se
 trouve par Kelley ou par les étrangers du bureau d'études — voir `25-lieux-et-presences.md`.

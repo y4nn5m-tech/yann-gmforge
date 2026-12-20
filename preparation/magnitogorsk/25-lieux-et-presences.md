@@ -1047,10 +1047,21 @@ ce qu'il a.
 *tenu* — `91-dossier-igor.md`, « L'invitation chez lui ».
 
 **Ce que ça change** :
-- **C'est une soirée, pas un créneau.** Le déplacement est offert, et le retour aussi.
+- **C'est une soirée, pas un créneau.** La voiture de la section, une Ford avec un agent au volant,
+  les prend à sept heures devant leur baraquement et les ramène vers dix heures et demie. On ne parle
+  pas devant l'agent.
 - **Il sert lui-même la pièce à charge.** Du cognac français, des conserves étrangères, une nappe de
-  tissu qu'on ne trouve pas en ville. **Il en est fier.**
-- **Ils sont chez lui.** Un PJ qui demande où sont les toilettes voit le reste de la maison.
+  tissu qu'on ne trouve pas en ville. **Il en est fier.** Le meneur décrit, et ne dit jamais ce que ça
+  coûte.
+- **Sa femme sert et ne s'assoit pas.** Il ne la présente pas. Ni la source ni la préparation ne lui
+  donnaient de famille : c'est elle qui rend l'épilogue coûteux.
+- **Ils sont chez lui.** Un PJ qui demande où se laver les mains voit le reste de la maison : un
+  cellier plein jusqu'au plafond (conserves, bouteilles, sucre, café) et deux colis en toile de jute,
+  ficelés, pas ouverts. Les faits, sans explication.
+- **Demander le prix du cognac use le quiproquo** (`91`, « Ce qui érode le quiproquo »). Il rit,
+  [« Vous comptez comme un comptable, camarade »], puis il devient songeur.
+- **En repartant, le voisin fume sur son perron.** Ce n'est qu'une présence : on ne lui parle pas
+  devant Igor.
 
 > **La scène se joue sur un seul registre : il ne comprend pas ce qu'il montre.** Ne pas le rendre
 > inquiétant, ne pas le faire se méfier. **Il est content de recevoir.**

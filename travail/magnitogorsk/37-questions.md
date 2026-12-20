@@ -5,6 +5,18 @@ répondre.
 
 ---
 
+## Hors campagne
+
+**« Est-ce que l'on pourrait imaginer que le meurtre au Komsomol soit un scénario one-shot ? »**
+Oui : c'est le dossier le plus détachable, sans Mythe ni lien avec la machine, avec un innocent, une
+horloge, une distribution fermée et une chaîne complète. Trois choses sont à remplacer : la raison de
+la présence des PJ (la bascule d'autorité suppose qu'ils viennent de Moscou), Igor qui signe (Pavlenko,
+qui a approuvé le rapport), et le volume — 2 à 3 créneaux ici, soit une demi-séance. Avdotya est un
+point de passage unique : il lui faut un doublon. Pensé comme préquel à la campagne, abandonné :
+trop tard.
+*Source : `89`, « La chaîne », « Les issues », « Ce que ça coûte en créneaux » ; scénario, « Le meurtre
+au Komsomol ».*
+
 ## Avant la séance 1 — les questions de l'acte 1
 
 **Quand Igor les invite-t-il à dîner ?** *(la page de suivi portait « Le dîner chez Igor » ; `25`,

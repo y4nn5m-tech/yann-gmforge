@@ -193,11 +193,14 @@ La première phrase :
 - Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 
 > **Main au joueur — sa soirée. Tu donnes, il prend.** Ne rien lui demander d'inventer : **poser
-> trois éléments**, il en adopte un et le joue.
+> trois éléments dans le décor**, deux sur la table, le troisième dans sa tête. Puis lui demander
+> ce qu'il fait de sa soirée : il en adopte un et le joue.
 >
-> - **Un dossier d'affectations de printemps**, rapporté du bureau, qu'il comptait finir ce soir.
-> - **Une lettre de l'institution d'accueil où il a grandi**, posée sur la table, pas encore ouverte.
-> - **Un collègue, Griboïedov**, muté la semaine dernière sans explication. Personne n'en parle.
+> - Sur la table : **un dossier d'affectations de printemps**, rapporté du bureau, qu'il comptait
+>   finir ce soir.
+> - **Une lettre de l'institution où il a grandi**, pas encore ouverte.
+> - Et il pense à **Griboïedov**, un collègue muté la semaine dernière sans explication. Personne
+>   n'en parle.
 >
 > Ce que la scène doit en retirer : **un nom, un projet, une chose à protéger.** Ne pas commenter,
 > ne pas relancer deux fois : on note, on garde. Ces trois éléments sont les tiens — **tu pourras
@@ -330,7 +333,15 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 
 # 2. Krasnoff — la vérification administrative
 
-**Leningrad, milieu de matinée, 25 avril 1932.**
+**Leningrad, milieu de matinée, 25 avril 1932.** L'Institut des ingénieurs des chemins de fer
+(LIIJT, son nom depuis décembre 1930 — encyclopédie de Saint-Pétersbourg, histoire de la PGUPS).
+
+La première phrase, qui marque le retour en arrière après la scène du soir :
+
+- [« Le même jour, le matin. À Leningrad, à l'Institut des ingénieurs des chemins de fer, Sergei
+  Krasnoff est à son bureau. »]
+
+**À faire : lui donner, de la main à la main, la carte de Berlin et la photo d'Anya et Misha.**
 
 > **Objectif.** La même chose que pour Petrenko, mais **en plein jour et devant témoins**. C'est
 > l'exact opposé de la scène précédente : politesse administrative, lumière du matin, personne
@@ -344,21 +355,27 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 
 ## A — L'institut
 
-À dire, à piocher :
+À dire, dans l'ordre :
 
-- Aile des sciences mécaniques. Trois confrères, en silence.
+- Un grand bâtiment du temps des tsars : escalier de pierre, plafonds hauts, couloirs froids. Au
+  mur, Lénine.
+- Une salle de la chaire de mécanique, quatre tables. Trois confrères, chacun à son travail, en
+  silence.
 - Plans déroulés : une locomotive, le plan d'un essieu.
 - Papier, encre, tabac froid.
 - Une règle à calcul, une tasse qui sert de presse-papier.
 - Une bouilloire siffle au couloir. Personne ne va la chercher.
 - Par la fenêtre, un ciel bas.
-- Le bureau est ouvert. Tout est sorti : c'est un matin de travail ordinaire.
+- Son bureau : une table de chêne usée. Dans un coin, ses flacons à insectes et sa pince.
 
-> **Main au joueur — son matin. Tu donnes, il prend.** Trois éléments sur la table, il en adopte un.
+> **Main au joueur — son matin. Tu donnes, il prend.** Trois éléments **sur son bureau** ; puis lui
+> demander sur quoi il travaille ce matin : il en adopte un.
 >
 > - **Le rapport sur les essieux des wagons de minerai**, à rendre vendredi, à moitié écrit.
-> - **Une communication à préparer pour l'association**, sur un sujet qui n'intéresse plus personne.
-> - **Un étudiant, Ossipov**, dont il a accepté de diriger le mémoire le mois dernier.
+> - **Une communication pour l'association**, sur un sujet qui n'intéresse plus personne.
+> - **Le mémoire d'Ossipov**, son étudiant, annoté au crayon.
+>
+> Le geste qui suit — ranger, fermer un cahier — porte sur eux.
 >
 > Noter **un nom de confrère** : il servira, et c'est lui qu'on retrouvera dans le couloir.
 
@@ -366,8 +383,8 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 
 - La porte s'ouvre sans qu'on ait frappé.
 - Costumes corrects. Inconnus. Ils ne retirent pas leur manteau.
-- Le directeur de l'institut entre **derrière** eux, pas devant.
-- Visage fermé. Il ne regarde pas son collègue.
+- Le directeur de l'institut entre **derrière** eux.
+- Visage fermé. Il ne regarde pas Krasnoff.
 - [« Camarade Sergei Krasnoff ? »]
 - Les confrères lèvent la tête. Personne ne bouge.
 - [« Vous allez nous accompagner. Une vérification administrative. »]
@@ -416,27 +433,24 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 - Troisième étage. On ne le laisse pas se servir de sa clé.
 - Anya ouvre. Tablier, cheveux relevés.
 - Elle comprend en une seconde. Elle ne dit rien.
-- [« Anya, ce sont des camarades de l'administration. Ils m'accompagnent. »]
-- Le mensonge ne tient pas. Personne n'y croit. On joue le jeu.
 - Misha, sept ans, pieds nus, se jette sur lui.
 - [« Papa ? Qui sont ces gens ? »]
 - L'un des trois détourne les yeux. Celui-là a des enfants.
 - Anya reste à la fenêtre pendant qu'il fait sa valise.
 
-> **Main au joueur — ce qu'il répond à Misha.** Sept ans. Il ne saura pas s'en tirer avec une
+> **Main au joueur — ce qu'il dit à Anya, puis ce qu'il répond à Misha.** Ce qu'il dit à Anya est
+> à lui : ne rien lui souffler. Misha a sept ans. Il ne saura pas s'en tirer avec une
 > formule. C'est le moment dur de la scène, et il ne faut ni l'écourter ni le commenter. Laisser le
 > silence après la réponse.
 
-> **Main au joueur — la valise.** Sa fiche donne : vêtements chauds · le livre · les flacons à
-> insectes · la pince · le carnet de croquis.
+> **Main au joueur — la valise.** Sa fiche donne : vêtements chauds · les flacons à insectes · la
+> pince · le carnet de croquis.
 >
 > Son background dit qu'il « ne s'encombre pas de chichis et favorise toujours la praticité et le
 > confort » — il fera une valise d'homme qui part en déplacement, pas d'homme qu'on emmène.
 >
-> **Le livre est le seul vrai choix, et il est de l'auteur.** C'est *Souvenirs entomologiques* de
-> J.-H. Fabre, **en édition anglaise**. Un ouvrage étranger, dans une valise, devant trois agents de
-> l'État, en 1932. Le prendre ou le laisser est une décision — et il ne faut surtout pas la
-> souligner. Si le joueur ne la voit pas, tant pis : on la lui rappellera dans le train.
+> **Le livre reste à Leningrad.** Le Fabre anglais est sur sa fiche, annoté « resté à
+> Leningrad » : ce n'est pas un choix de la scène (`10-personnages` › « Les objets qui servent »).
 
 > **Ce qui reste derrière lui.** Un agent restera « assister » Anya. **Ne pas le dire, ne pas le
 > montrer.** Le laisser comprendre plus tard, dans le train, quand il repensera à la scène. C'est ce
@@ -470,6 +484,11 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 > ça lui donne une raison de surveiller ses camarades — ce qui le rapproche involontairement de
 > Guseff, sans qu'il soit un agent.
 
+> À lui dire :
+>
+> - [« Krasnoff le sait : cette mission est un test de fidélité. Et ce qu'il fera à Magnitogorsk
+>   décidera du sort de son association, de collègues qui ne savent même pas qu'il est parti. »]
+>
 > **Ne rien lui demander d'en faire.** S'il ne s'en sert jamais, il ne se passe rien.
 >
 > Puis, pour finir :
@@ -481,7 +500,7 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 > Les deux ne vont pas ensemble : une chose qu'on lui dit et une chose qu'il devine.
 
 > **Ce que la scène doit avoir produit :** un nom de confrère · ce qu'il a rangé ou pas · ce qu'il a
-> dit à son fils · et le livre, pris ou laissé.
+> dit à son fils.
 
 ---
 

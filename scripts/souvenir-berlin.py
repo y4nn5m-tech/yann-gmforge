@@ -155,7 +155,7 @@ dehors</b>, coller l'intérieur. Sur le Mi-Teintes ivoire.</div>
   <div class="nr">Nr. <b>{NUMERO}</b></div>
 
   <div class="champ">für Herrn
-   <span class="val">{ecrire("Ing. S. I. Krassnow", graine=901, encre=True, amplitude=.8)}</span></div>
+   <span class="val">{ecrire("Ing. S. P. Krassnow", graine=901, encre=True, amplitude=.8)}</span></div>
   <div class="champ">aus
    <span class="val">{ecrire("Leningrad (U.d.S.S.R.)", graine=902, encre=True, amplitude=.8)}</span></div>
 

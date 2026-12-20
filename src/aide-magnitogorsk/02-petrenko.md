@@ -25,18 +25,20 @@
 :::
 
 ::: {.mj lab="À faire"}
-2. Pose-lui les trois choses de sa soirée. Il en prend une et la joue. Ne lui demande rien
-   d'inventer.
+2. Décris ce qu'il y a sur sa table, et ce à quoi il pense.
 :::
 
 ::: {.dire lab="À dire"}
-- Un dossier d'affectations de printemps, rapporté du bureau, qu'il comptait finir ce soir.
-- Une lettre de l'institution où il a grandi, sur la table, pas encore ouverte.
-- Un collègue, Griboïedov, muté la semaine dernière sans explication. Personne n'en parle.
+- Sur la table : un dossier d'affectations de printemps, rapporté du bureau, qu'il comptait finir
+  ce soir.
+- Une lettre de l'institution où il a grandi, pas encore ouverte.
+- Et il pense à Griboïedov, un collègue muté la semaine dernière sans explication. Personne n'en
+  parle.
 :::
 
 ::: {.mj lab="À faire"}
-3. Note un nom, un projet, une chose à protéger. Ne commente pas, ne relance pas deux fois.
+3. Demande-lui ce qu'il fait de sa soirée. Il prend l'une des trois et la joue.
+4. Note un nom, un projet, une chose à protéger. Ne commente pas, ne relance pas deux fois.
 :::
 
 ::: {.dire lab="À dire — dans cet ordre, sans accélérer"}
@@ -50,7 +52,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-4. Demande-lui la seule chose qu'il fait avant que la porte s'ouvre. Accorde-la. S'il range, cache
+5. Demande-lui la seule chose qu'il fait avant que la porte s'ouvre. Accorde-la. S'il range, cache
    ou brûle quelque chose : note quoi, sans commenter.
 :::
 
@@ -67,7 +69,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-5. Où, pourquoi, combien de temps : ils ne répondent pas. S'il insiste, l'un des deux, presque
+6. Où, pourquoi, combien de temps : ils ne répondent pas. S'il insiste, l'un des deux, presque
    gentiment :
 :::
 
@@ -76,9 +78,9 @@
 :::
 
 ::: {.mj lab="À faire"}
-6. Demande-lui ce qu'il emporte, dans l'ordre, et ce qu'il ajoute. Sa fiche : vêtements de ville,
+7. Demande-lui ce qu'il emporte, dans l'ordre, et ce qu'il ajoute. Sa fiche : vêtements de ville,
    réserve de tabac, carte du Parti, nécessaire d'écriture, le recueil.
-7. Note ce qu'il laisse, sans le signaler.
+8. Note ce qu'il laisse, sans le signaler.
 :::
 
 ::: {.dire lab="À dire — la voiture"}
@@ -100,10 +102,10 @@
 :::
 
 ::: {.mj lab="À faire"}
-8. S'il se tait, ne force rien.
-9. Pendant que l'agent s'installe dans le couloir, donne-lui son ordre de détachement, sans
+9. S'il se tait, ne force rien.
+10. Pendant que l'agent s'installe dans le couloir, donne-lui son ordre de détachement, sans
    commentaire. Il le lit ou le range : les deux vont.
-10. S'il le lit : laisse venir le soulagement, puis la colère. Ne réponds pas aux pourquoi.
+11. S'il le lit : laisse venir le soulagement, puis la colère. Ne réponds pas aux pourquoi.
 :::
 
 ::: {.dire lab="À dire — à la table"}
@@ -112,7 +114,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-11. Sors avec lui. Deux minutes, montre en main.
+12. Sors avec lui. Deux minutes, montre en main.
 :::
 
 ::: {.dire lab="À dire — à lui seul"}
@@ -122,8 +124,8 @@
 :::
 
 ::: {.mj lab="À faire"}
-12. Ne lui demande rien d'en faire. Rentrez.
-13. Avant Krasnoff, relis tes notes : un nom qu'il tient à revoir, ce qu'il a pris, ce qu'il a
+13. Ne lui demande rien d'en faire. Rentrez.
+14. Avant Krasnoff, relis tes notes : un nom qu'il tient à revoir, ce qu'il a pris, ce qu'il a
     laissé.
 :::
 

@@ -51,8 +51,10 @@ ORDRE = [
     "MODELE-accessoires.md",
 ]
 
-# Le retour d'expérience du dépôt : daté, nominatif, sans portée générale.
-EXCLUS = {"JOURNAL-passages.md", "README.md"}
+# Le retour d'expérience du dépôt : daté, nominatif, sans portée générale. Et
+# les questions de conduite : le métier de meneur à la table, pas la doctrine
+# pour fabriquer un document ; elles grossissent à l'usage, comme le journal.
+EXCLUS = {"JOURNAL-passages.md", "QUESTIONS-conduite.md", "README.md"}
 
 EN_TETE = """<!--
 Le modèle éditorial — {n} chapitres, concaténés dans l'ordre de chargement.

@@ -13,7 +13,7 @@ scène d'ouverture, et c'est le premier objet de la campagne.
                                  scène** : il n'est pas arrêté, il est
                                  convoqué — et personne ne le lui a dit
     ordre-mission-krasnov.pdf    remis à l'institut, en plein jour,
-                                 devant témoins
+                                 à l'écart, au pied des marches
     ordre-mission-gusev.pdf      n° 0447 / L.I., remis **devant toute la
                                  table** : tout le monde voit qu'il a des
                                  papiers, c'est banal. Sa vraie mission

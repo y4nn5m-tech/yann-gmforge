@@ -196,10 +196,10 @@ La première phrase :
 > trois éléments dans le décor**, deux sur la table, le troisième dans sa tête. Puis lui demander
 > ce qu'il fait de sa soirée : il en adopte un et le joue.
 >
-> - Sur la table : **un dossier d'affectations de printemps**, rapporté du bureau, qu'il comptait
+> - Sur la table : **un dossier d'affectations de printemps**, rapporté du bureau, que tu comptais
 >   finir ce soir.
-> - **Une lettre de l'institution où il a grandi**, pas encore ouverte.
-> - Et il pense à **Griboïedov**, un collègue muté la semaine dernière sans explication. Personne
+> - **Une lettre de l'institution où tu as grandi**, pas encore ouverte.
+> - Et tu penses à **Griboïedov**, un collègue muté la semaine dernière sans explication. Personne
 >   n'en parle.
 >
 > Ce que la scène doit en retirer : **un nom, un projet, une chose à protéger.** Ne pas commenter,
@@ -217,7 +217,7 @@ La première phrase :
 À dire, dans cet ordre, sans accélérer :
 
 - Des bottes dans l'escalier. Plusieurs étages plus bas.
-- Elles s'arrêtent. Une porte, ailleurs. Pas la sienne.
+- Elles s'arrêtent. Une porte, ailleurs. Pas la tienne.
 - Elles reprennent. Plus près.
 - Le bois de la cage d'escalier craque à la troisième marche depuis toujours. Elle craque.
 - Elles s'arrêtent. Tout près.
@@ -242,7 +242,7 @@ La première phrase :
 - Ils referment derrière eux. L'un reste près de la porte.
 - Le premier sort un document, ne le tend pas.
 - [« Camarade Borislav Petrenko ? »]
-- Il ne laisse pas le temps de répondre.
+- Il ne te laisse pas le temps de répondre.
 - [« Vous allez nous suivre. »]
 - L'autre regarde la pièce, sans se presser. Il soulève le couvercle de la casserole. Le repose.
 - [« Prenez vos affaires. »]
@@ -263,7 +263,7 @@ La première phrase :
 
 - En bas, une voiture. Phares ronds, moteur qui tourne depuis un moment — la vitre arrière est claire
   de buée fondue.
-- À l'arrière, encadré. Personne ne lui touche le bras : ce n'est pas nécessaire.
+- Tu es à l'arrière, encadré. Personne ne te touche le bras : ce n'est pas nécessaire.
 - Le chauffeur ne se retourne pas une seule fois. De dos, un cou rasé, un col d'uniforme.
 - Les quais de la Neva. Eau noire, et des plaques de glace qui descendent vers la mer, lentement.
 - Le pont. Les réverbères espacés, un sur deux allumé.
@@ -309,8 +309,8 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 
 > **Deux minutes, le joueur de Petrenko seul.** À lui dire :
 >
-> [« Petrenko a déposé sa candidature à la Guépéou il y a trois mois. Il attend toujours la
-> réponse. Cette mission est très probablement le test, et il le sait. »]
+> [« Tu as déposé ta candidature à la Guépéou il y a trois mois. Tu attends toujours la réponse.
+> Cette mission est très probablement le test, et tu le sais. »]
 >
 > Il a déposé sa **candidature à la Guépéou** il y a trois mois. Il attend toujours la réponse.
 > Cette mission est très probablement le test — et il le sait.
@@ -323,7 +323,7 @@ C'est le premier aparté de la séance : l'annoncer à la table avant de sortir 
 >
 > Puis, pour finir :
 >
-> - [« Il cache ses parents, des monarchistes fusillés : il ne fait jamais un pas de travers. »]
+> - [« Tu caches tes parents, des monarchistes fusillés : tu ne fais jamais un pas de travers. »]
 
 > **Ce que la scène doit avoir produit, et qu'on vérifie avant de passer à la suivante :**
 > un nom qu'il tient à revoir · une chose qu'il a prise · une chose qu'il a laissée · et le fait
@@ -366,14 +366,14 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Une règle à calcul, une tasse qui sert de presse-papier.
 - Une bouilloire siffle au couloir. Personne ne va la chercher.
 - Par la fenêtre, un ciel bas.
-- Son bureau : une table de chêne usée. Dans un coin, ses flacons à insectes et sa pince.
+- Ton bureau : une table de chêne usée. Dans un coin, tes flacons à insectes et ta pince.
 
 > **Main au joueur — son matin. Tu donnes, il prend.** Trois éléments **sur son bureau** ; puis lui
 > demander sur quoi il travaille ce matin : il en adopte un.
 >
 > - **Le rapport sur les essieux des wagons de minerai**, à rendre vendredi, à moitié écrit.
 > - **Une communication pour l'association**, sur un sujet qui n'intéresse plus personne.
-> - **Le mémoire d'Ossipov**, son étudiant, annoté au crayon.
+> - **Le mémoire d'Ossipov**, ton étudiant, annoté au crayon.
 >
 > Le geste qui suit — ranger, fermer un cahier — porte sur eux.
 >
@@ -384,7 +384,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - La porte s'ouvre sans qu'on ait frappé.
 - Costumes corrects. Inconnus. Ils ne retirent pas leur manteau.
 - Le directeur de l'institut entre **derrière** eux.
-- Visage fermé. Il ne regarde pas Krasnoff.
+- Visage fermé. Il ne te regarde pas.
 - [« Camarade Sergei Krasnoff ? »]
 - Les confrères lèvent la tête. Personne ne bouge.
 - [« Vous allez nous accompagner. Une vérification administrative. »]
@@ -412,12 +412,16 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 ## C — La traversée
 
-- Un long couloir, un parquet qui craque. Encadré des trois.
+- Un long couloir, un parquet qui craque. Tu es encadré des trois.
 - Une porte de classe entrouverte, un cours en train de se faire.
-- Un étudiant le voit passer. Détourne les yeux.
+- Un étudiant te voit passer. Détourne les yeux.
 - Une secrétaire figée dans le hall, un dossier à la main.
 - Le concierge tient la porte. Sans un mot, sans un regard.
 - Dehors, la lumière est franche. Une voiture, moteur arrêté cette fois.
+- Au pied des marches, à l'écart, le premier te tend un document plié :
+  [« Votre ordre de détachement. »]
+
+**À faire : lui donner son ordre de détachement. Il le lit ou le range : les deux vont.**
 
 > **Main au joueur — le couloir.** Quarante mètres, et tout l'institut regarde. Qu'est-ce qu'il
 > fait de ces quarante mètres ?
@@ -430,13 +434,13 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 ## D — Chez lui
 
-- Troisième étage. On ne le laisse pas se servir de sa clé.
+- Troisième étage. On ne te laisse pas te servir de ta clé.
 - Anya ouvre. Tablier, cheveux relevés.
 - Elle comprend en une seconde. Elle ne dit rien.
-- Misha, sept ans, pieds nus, se jette sur lui.
+- Misha, sept ans, pieds nus, se jette sur toi.
 - [« Papa ? Qui sont ces gens ? »]
 - L'un des trois détourne les yeux. Celui-là a des enfants.
-- Anya reste à la fenêtre pendant qu'il fait sa valise.
+- Anya reste à la fenêtre pendant que tu fais ta valise.
 
 > **Main au joueur — ce qu'il dit à Anya, puis ce qu'il répond à Misha.** Ce qu'il dit à Anya est
 > à lui : ne rien lui souffler. Misha a sept ans. Il ne saura pas s'en tirer avec une
@@ -459,11 +463,11 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 ## E — Le train de jour
 
 - Le pont Litéïny. La forteresse Pierre-et-Paul.
-- Place Vosstaniya, cette fois l'entrée principale, et il porte sa valise lui-même.
+- Place Vosstaniya, cette fois l'entrée principale. Tu portes ta valise.
 - Un hall plein, des vendeurs de pirojki. Quai n° 1.
 - Seconde classe, compartiment de quatre. Le sifflet.
 - Leningrad recule : les usines, la banlieue, les datchas fermées.
-- Personne ne l'a touché, personne ne l'a menacé, et il a tout perdu de vue en deux heures.
+- Personne ne t'a touché, personne ne t'a menacé, et tu as tout perdu de vue en deux heures.
 
 ## F — L'aparté
 
@@ -486,14 +490,14 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 > À lui dire :
 >
-> - [« Krasnoff le sait : cette mission est un test de fidélité. Et ce qu'il fera à Magnitogorsk
->   décidera du sort de son association, de collègues qui ne savent même pas qu'il est parti. »]
+> - [« Tu le sais : cette mission est un test de fidélité. Et ce que tu feras à Magnitogorsk
+>   décidera du sort de ton association, de collègues qui ne savent même pas que tu es parti. »]
 >
 > **Ne rien lui demander d'en faire.** S'il ne s'en sert jamais, il ne se passe rien.
 >
 > Puis, pour finir :
 >
-> - [« Il cache Berlin et son ami allemand : il ne parle jamais de ses voyages. »]
+> - [« Tu caches Berlin et ton ami allemand : tu ne parles jamais de tes voyages. »]
 
 > **Ce qui n'est pas dans l'aparté, et qui ne doit pas y être :** l'agent resté « assister » Anya.
 > Ça, il ne l'apprend pas — **il le comprend**, plus tard, dans le train, en repensant à la scène.
@@ -508,6 +512,8 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 **Moscou, milieu de journée, 24 avril 1932.** Deux jours avant le départ.
 
+**À faire : lui donner, de la main à la main, la carte du Parti et la photo de Natacha.**
+
 > **Objectif — que les autres joueurs s'ennuient un peu.** Sa scène doit être **la plus banale des
 > quatre** : une mutation administrative de plus. C'est ce contraste qui, dans le compartiment,
 > rendra son calme suspect.
@@ -520,39 +526,44 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 ## A — Kitaï-Gorod
 
-À dire, à piocher :
+À dire, dans l'ordre :
 
-- Un bâtiment néoclassique reconverti. Façade ocre, fenêtres hautes.
-- Bureau de la Logistique Industrielle. Un service parmi cent.
-- Troisième étage : linoléum, odeur de cire et de papier.
+- [« La veille, le 24 avril 1932, à Moscou. Alekseï Guseff arrive à son bureau. »]
+- Kitaï-Gorod. Un ancien immeuble de banque, colonnes et fronton. Façade ocre, fenêtres hautes.
+- Le Bureau de la Logistique Industrielle.
+- Troisième étage. Un couloir : linoléum, odeur de cire et de papier.
 - Des portes identiques, des plaques émaillées. 312, 313, 314…
 - Quelqu'un porte une pile de chemises cartonnées et s'excuse en passant.
-- Une machine à écrire, quelque part. Deux. Jamais en rythme.
+- Tu pousses la porte du 314. Une pièce, six tables. Une dactylo près de la porte.
+- Une machine à écrire, ici. Une autre, derrière la cloison. Jamais en rythme.
 - Au mur, un tableau d'avancement des objectifs du plan, à jour.
-- Une dactylo, sans lever les yeux :
-  [« Camarade Guseff. On vous attend. Bureau 320. »]
+- Tu t'assieds à ta table.
+- Sur ta table : les tableaux d'approvisionnement de trois chantiers. Tu les signes sans les lire.
+- Zoïa, une collègue, t'apporte ton thé. Elle parle beaucoup trop.
+- Dans ton tiroir, le double d'une demande de congé, déposée il y a un mois. Toujours sans réponse.
 
-> **Main au joueur — sa vie de bureau. Tu donnes, il prend.** Trois éléments de sa couverture, il
-> en adopte un — et **ce qu'il choisit devient ce qu'il racontera pendant trois semaines**.
+> **Main au joueur — sa vie de bureau. Tu donnes, il prend.** Les trois éléments de sa couverture
+> que tu viens de poser sur sa table, il en adopte un — et **ce qu'il choisit devient ce qu'il
+> racontera pendant trois semaines**. Lui demander laquelle des trois il prend.
 >
-> - **Les tableaux d'approvisionnement de trois chantiers**, qu'il signe sans les lire.
-> - **Une collègue, Zoïa**, qui lui apporte son thé et qui parle beaucoup trop.
-> - **Une demande de congé** déposée il y a un mois, toujours sans réponse.
->
-> Le noter mot pour mot : c'est ce qu'on lui opposera si quelqu'un vérifie. **Et c'est toi qui as
-> fourni le décor**, donc tu sais exactement ce qui tiendra et ce qui ne tiendra pas.
+> Noter son choix, et ce qu'il y ajoute : c'est ce qu'on lui opposera si quelqu'un vérifie. **Et
+> c'est toi qui as fourni le décor**, donc tu sais exactement ce qui tiendra et ce qui ne tiendra pas.
+
+- La dactylo, sans lever les yeux :
+  [« Camarade Guseff. On vous attend. Bureau 320. »]
+- Tu longes le couloir jusqu'au 320. Tu frappes. [« Entrez. »]
 
 ## B — Lévine, directeur adjoint
 
 - Deux fenêtres sur une cour grise.
-- La cinquantaine, lunettes cerclées, manchettes de lustrine.
-- Contre le mur, debout, un autre homme. Costume noir. On ne le présente pas.
-- Lévine feuillette le dossier sans le lire.
+- Lévine, le directeur adjoint, derrière son bureau. La cinquantaine, lunettes cerclées, des
+  protège-manches noirs sur les avant-bras.
+- Contre le mur, debout, un autre homme. Costume noir.
+- Lévine feuillette ton dossier sans le lire.
 - [« Vous êtes détaché. Magnitogorsk. Départ après-demain. Trois semaines, aller-retour compris. »]
 - [« Coordination logistique, comme d'habitude. Le complexe accuse des retards. »]
-- Un formulaire déjà rempli glisse sur le bureau. Un tampon. Un bruit sec.
+- Il fait glisser vers toi ton ordre de mission, déjà rempli. Il n'y a qu'à signer.
 - S'il pose une question : [« Vous verrez le reste sur place. »]
-- L'homme en noir ne l'a pas quitté des yeux une seule fois.
 
 > **Main au joueur — le formulaire.** Il est déjà rempli, il n'y a qu'à signer. Est-ce qu'il le lit
 > quand même ? Un fonctionnaire ordinaire signe sans lire. Un agent lit tout.
@@ -560,6 +571,14 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 > **C'est son premier test de couverture, et il est devant témoin.** Ne pas le signaler. Si le
 > joueur lit le formulaire ligne à ligne, l'homme en noir le remarque — et c'est à l'aparté qu'on
 > lui dira que ça a été noté.
+
+- Lévine tamponne. Un bruit sec. Il te rend ton ordre.
+
+**À faire : lui donner son ordre de mission, n° 0447 / L.I.**
+
+- Lévine : [« Passez au deuxième, au guichet des frais. Votre avance et votre billet de train vous
+  y attendent. »]
+- L'homme en noir ne t'a pas quitté des yeux une seule fois.
 
 > **Ce que Lévine ne sait pas.** Il croit signer une mutation ordinaire. Il n'est au courant de
 > rien, et c'est pour ça qu'il feuillette sans lire. Le seul qui sait, dans la pièce, est l'homme
@@ -570,13 +589,18 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 Un détachement de trois semaines ouvre droit à une avance de frais, et on ne la lui apporte pas :
 il descend la chercher au deuxième et présente son ordre.
 
-- Une porte avec un guichet découpé dedans, un banc en bois en face. Deux personnes attendent.
-- L'homme du guichet tourne l'ordre vers lui, suit la ligne du doigt, sort un barème cartonné.
+À dire, dans l'ordre :
+
+- Au deuxième, une porte avec un guichet découpé dedans, un banc en bois en face. Deux personnes
+  attendent.
+- Ton tour vient. Tu glisses ton ordre de mission par le guichet.
+- L'homme le tourne vers lui, suit la ligne du doigt, sort un barème cartonné.
 - [« Magnitogorsk. »] Il compare deux colonnes, recopie un chiffre.
 - [« Trois semaines. Zone 4. »] Il lève les yeux une seconde. [« Prime de déplacement — veinard. »]
-- Il compte les billets deux fois, pousse un bordereau à signer, et pendant qu'il signe :
-  [« …En cette saison, remarque. Couvre-toi bien. »]
-- Rien d'autre. Personne ne le raccompagne.
+- Il compte les roubles deux fois, pose ton billet de train par-dessus, et te pousse un bordereau à
+  signer.
+- Pendant que tu signes : [« …En cette saison, remarque. Couvre-toi bien. »]
+- Rien d'autre. Personne ne te raccompagne.
 
 > **Pourquoi le guichet et pas un collègue de couloir.** Les deux répliques sont de la note de
 > première passe et elles sont bonnes ; ce qui ne tenait pas, c'est qu'un collègue **sache**. Rien
@@ -589,6 +613,8 @@ il descend la chercher au deuxième et présente son ordre.
 > rien**, et c'est lui qui décide s'il le lui dit. C'est le premier mensonge qu'il choisit ;
 > le lui laisser.
 
+- Tu rentres chez toi. Tu as deux jours, seul.
+
 > **Main au joueur — la valise, et c'est le seul moment calme des quatre scènes.** Les trois autres
 > font leur valise sous surveillance, dans l'urgence, devant leur famille. Lui a **deux jours**,
 > seul, chez lui, et il sait exactement où il va et pourquoi.
@@ -598,7 +624,8 @@ il descend la chercher au deuxième et présente son ordre.
 > Deux objets méritent qu'on s'arrête, et les deux sont de l'auteur :
 >
 > - **Le livre.** *Fondations du Léninisme*, de Staline, 164 pages — **dédicacé**. Un exemplaire
->   signé. Lui demander s'il le prend, et pourquoi. Ne rien commenter.
+>   signé. Le poser sur son étagère : [« Sur ton étagère : *Fondations du Léninisme*, de Staline.
+>   164 pages. Dédicacé. »] Lui demander s'il le prend. Ne rien commenter.
 > - **La photo.** Natacha pour lui, Vladimir pour elle. Son background dit qu'il l'emporte « afin de
 >   pouvoir appuyer au besoin une improvisation au sujet de sa vie sentimentale ou de sa famille ».
 >   **Il choisit froidement un visage pour mentir avec.**
@@ -607,18 +634,21 @@ il descend la chercher au deuxième et présente son ordre.
 
 ## D — La gare de Iaroslavski
 
-- Deux jours plus tard, en fin d'après-midi, **on frappe à sa porte** : un homme en casquette de
-  service, dans le couloir, qui ne cherche pas à entrer. [« Camarade Gousseff ? La voiture est en
-  bas. »]
-- Il a le temps de prendre son manteau et sa valise, et **de fermer à clé lui-même**.
-- Une voiture de service, pas neuve. **Personne ne monte derrière avec lui.**
-- Elle le dépose devant l'entrée principale, dans le flot, et **elle repart**.
+À dire, dans l'ordre :
+
+- Deux jours plus tard, en fin d'après-midi, **on frappe à ta porte** : un homme en casquette de
+  service. [« Camarade Gousseff ? La voiture est en bas. »]
+- Tu as le temps de prendre ton manteau et ta valise, et **de fermer à clé**.
+- Une vieille voiture de service. **Personne ne monte derrière avec toi.**
+- Gare de Iaroslavski. Elle te dépose devant l'entrée principale, dans le flot, et **elle repart**.
 - Charpente de fer, haut-parleurs qui grésillent.
-- **Il présente son billet lui-même**, et on le laisse passer sans rien lui demander.
+- **Tu présentes ton billet**, et on te laisse passer sans rien te demander.
 - Un quai qui grouille : ballots, soldats en permission, une babouchka et ses pirojki.
-- Seconde classe, une couchette, une lampe à abat-jour.
-- **Il ne se presse pas.** Il regarde le quai avant de monter : qui attend, qui est encadré.
-- Il entrera dans le compartiment **en dernier**, quand les trois autres y seront déjà.
+
+> **Il ne se presse pas.** Il regarde le quai avant de monter : qui attend, qui est encadré. Il
+> entrera dans le compartiment **en dernier**, quand les trois autres y seront déjà. Puis :
+>
+> - Tu montes. Seconde classe, une couchette, une lampe à abat-jour.
 
 > **Transporté, pas escorté — et c'est toute la différence.** Les trois autres ont été cueillis
 > sans préavis, par des hommes qui entrent ; Krasnoff n'a même pas eu le droit de se servir de sa
@@ -631,10 +661,12 @@ il descend la chercher au deuxième et présente son ordre.
 > qu'on veut : un soupçon, pas une preuve.
 
 > **Ce qu'il voit du quai, s'il prend le temps de regarder** — et il le prendra. Les trois arrivées,
-> chacune lisible : celui qui porte sa valise entre deux civils aux mains libres · celui qui entre
-> par la grille latérale, plus âgé, la valise tenue à deux mains devant lui, et que trois hommes
-> lâchent au marchepied · le militaire qui arrive seul et à l'heure, que deux permissionnaires
-> saluent sans y penser.
+> chacune lisible :
+>
+> - [Un homme porte sa valise entre deux civils aux mains libres.]
+> - [Un autre, plus âgé, entre par la grille latérale, la valise tenue à deux mains devant lui. Trois
+>   hommes le lâchent au marchepied.]
+> - [Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent sans y penser.]
 >
 > **Décrire trois hommes, jamais dire qu'il les reconnaît.** Le meneur montre ce que n'importe qui
 > verrait d'un quai ; c'est le joueur qui sait.
@@ -646,6 +678,13 @@ il descend la chercher au deuxième et présente son ordre.
 ## E — L'aparté
 
 > **Deux minutes, le joueur de Guseff seul. Même durée, même rituel que les trois autres.**
+>
+> À lui dire :
+>
+> - [« Tu es un agent de la Guépéou. Ta vraie mission : surveiller les trois autres, et écrire un
+>   second rapport sur eux. »]
+> - [« Les trois ont été choisis parce qu'ils sont sous le coup d'une enquête de fiabilité. Et si
+>   Moscou est appelé, c'est que la police locale est incompétente. »]
 >
 > **Sa vraie mission.** Ne pas perturber l'enquête, y contribuer même — mais surtout **surveiller le
 > groupe et rédiger un second rapport**. Il doit consigner toute action ou parole montrant qu'un ou
@@ -660,14 +699,19 @@ il descend la chercher au deuxième et présente son ordre.
 >   projet depuis Moscou sans jamais aller sur place. Il a appris par cœur l'organisation du
 >   complexe.
 >
-> **Les documents.** L'ordre de mission n° 0447 / L.I. et le billet, remis **devant toute la
-> table** — tout le monde voit qu'il a des papiers, c'est banal. Puis, à part, la note pliée : sa
-> vraie mission et l'ordre de brûler le billet.
+> **Les documents.** L'ordre de mission n° 0447 / L.I. a été remis chez Lévine, **devant toute la
+> table** — tout le monde voit qu'il a des papiers, c'est banal. Puis, à part, la note pliée de
+> son chef : sa vraie mission et l'ordre de la brûler. Et la feuille à en-tête de son rapport
+> secret.
 >
 > **Ne rien lui demander d'en faire.** Tout est de l'auteur, et c'est déjà beaucoup.
+>
+> Puis, pour finir :
+>
+> - [« Tu caches ta mission : tu joues le fonctionnaire de la Logistique, rien de plus. »]
 
-> **Si le joueur a lu le formulaire ligne à ligne chez Lévine**, le lui dire maintenant : l'homme en
-> noir l'a noté. Un bon agent ne se fait pas remarquer par son chef non plus.
+> **Si le joueur a lu le formulaire ligne à ligne chez Lévine**, le lui dire maintenant :
+> [« L'homme en noir l'a remarqué. Un bon agent ne se fait pas remarquer, même par son chef. »]
 
 ---
 

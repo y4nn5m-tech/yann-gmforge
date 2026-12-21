@@ -666,7 +666,7 @@ il descend la chercher au deuxième et présente son ordre.
 > - [Un homme porte sa valise entre deux civils aux mains libres.]
 > - [Un autre, plus âgé, entre par la grille latérale, la valise tenue à deux mains devant lui. Trois
 >   hommes le lâchent au marchepied.]
-> - [Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent sans y penser.]
+> - [Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent.]
 >
 > **Décrire trois hommes, jamais dire qu'il les reconnaît.** Le meneur montre ce que n'importe qui
 > verrait d'un quai ; c'est le joueur qui sait.
@@ -719,6 +719,8 @@ il descend la chercher au deuxième et présente son ordre.
 
 **Garnison de Reoutov, banlieue de Moscou, six heures trente, 25 avril 1932.**
 
+**À faire : lui donner, de la main à la main, le livret militaire.**
+
 > **Objectif.** Lui donner **la seule relation de confiance de la campagne**, puis la vraie mission.
 > Tikhonoff est le seul PNJ qui ne lui veut rien. C'est ce qui donnera du poids à ce qu'il ajoute à
 > la fin.
@@ -730,40 +732,49 @@ il descend la chercher au deuxième et présente son ordre.
 
 ## A — La garnison, au réveil
 
-À dire, à piocher :
+À dire, dans l'ordre :
 
+- [« Le 25 avril 1932, au lever du jour. À la garnison de Reoutov, près de Moscou, le capitaine
+  Mikhaïl Voronin est au mess. »]
 - Cour pavée, un drapeau qu'on hisse, une trompette.
 - Il fait encore à moitié nuit. Le sol est gelé en surface, boueux dessous.
 - Le mess. Thé fort, pain noir, hareng salé.
-- Des conscrits qui s'alignent mal, un sous-officier qui gueule sans y croire.
-- Manœuvres, intendance, blagues sur les recrues.
+- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule sans y croire.
+- Autour de toi, on parle manœuvres, intendance. On blague sur les recrues.
 - Ça sent le cuir, le charbon, la soupe du matin.
-- Un planton : [« Camarade capitaine. Le commandant Tikhonoff vous attend. »]
+- En face de toi, Fiodorov, un sous-officier. Tu le couvres depuis une histoire de permission.
+- Au mur, l'avis de l'inspection du mois prochain. Rien n'est prêt.
+- Et tu dois encore ta partie de cartes perdue samedi.
 
-> **Main au joueur — sa vie ici. Tu donnes, il prend.** Trois éléments, il en adopte un.
->
-> - **Un sous-officier, Fiodorov**, qu'il couvre depuis une histoire de permission.
-> - **L'inspection du mois prochain**, pour laquelle rien n'est prêt.
-> - **Une partie de cartes perdue samedi**, et une dette qu'il doit encore rembourser.
+> **Main au joueur — sa vie ici. Tu donnes, il prend.** Les trois éléments que tu viens de poser
+> au mess, il en adopte un. Lui demander lequel.
 >
 > Noter **un nom** : c'est le seul endroit de la campagne où il a sa place, et il n'y reviendra
 > pas.
 
+- Un planton : [« Camarade capitaine. Le commandant Tikhonoff vous attend. »]
+
 ## B — Premier étage
 
+- Tu montes au premier. Tu frappes.
 - Bureau de bois massif, parquet ciré, carte des districts de l'Ouest.
-- Tikhonoff debout à la fenêtre. Cheveux gris, moustache courte.
-- Il ne se retourne pas tout de suite.
-- Un signe : asseyez-vous.
+- Tikhonoff, debout à la fenêtre. Cheveux gris, moustache courte.
+- Il ne se retourne pas tout de suite. Un signe : asseyez-vous. Tu t'assieds.
 - Puis le visage : fatigué, résigné.
 - [« On vous détache, capitaine. Trois semaines. Pas mon idée. »]
 - [« Pas celle de mon supérieur non plus. »]
 - [« Magnitogorsk. Une affaire de sabotages et de haute trahison. »]
 - [« C'est ce qu'on m'a dit de vous dire. »]
 - [« Trois civils vous accompagneront. Vous êtes leur supérieur hiérarchique. »]
-- Petrenko, bureaucrate, Leningrad.
-- Krasnoff, génie mécanique, Leningrad.
-- Guseff, Bureau de la Logistique Industrielle, Moscou.
+- Il lit sur un papier : [« Petrenko, bureaucrate, Leningrad. Krasnoff, génie mécanique,
+  Leningrad. Guseff, Bureau de la Logistique Industrielle, Moscou. »]
+- Il te tend le papier : [« Votre ordre de mission. Départ demain soir, gare de Iaroslavski. »]
+
+**À faire : lui donner son ordre de mission, n° 112 / DMM.**
+
+- Puis une enveloppe marron, scellée : [« Et ceci. À ouvrir dans le train. »]
+
+**À faire : garder l'enveloppe ; elle se donne au compartiment.**
 
 > **Main au joueur — « pas mon idée ».** Tikhonoff le dit deux fois en trois phrases. S'il relève :
 >
@@ -808,32 +819,41 @@ il descend la chercher au deuxième et présente son ordre.
 >
 > Puis, pour finir, et c'est toi qui le dis, pas Tikhonoff :
 >
-> - [« Il cache son mépris de la Guépéou : il reste correct avec tout le monde. »]
+> - [« Tu caches ton mépris de la Guépéou : tu restes correct avec tout le monde. »]
 
 ## D — Le cantonnement, puis le départ
 
-- Chambre spartiate.
-- Sur la table, la montre du grand-père, sur un mouchoir blanc.
-- Sac de campagne, pliage militaire.
-- Le Tokarev démonté, nettoyé, remonté. Les balles comptées.
+À dire, le lendemain, dans l'ordre :
+
+- Ta chambre au cantonnement. Spartiate.
+- Sur la table, la montre de ton grand-père, sur un mouchoir blanc.
+- Ton sac de campagne, pliage militaire.
 - Une carte de l'Oural. Magnitogorsk : loin.
-- La montre dans la poche intérieure, côté cœur.
-- Un tramway pour le centre. Banquettes de bois, vitres sales.
-- Un uniforme d'officier dans un tramway : c'est rare, c'est respecté, c'est craint.
-- Place des Trois-Gares.
-- Iaroslavski, façade rouge et blanche, presque un conte.
 
 > **Main au joueur — le paquetage.** Il est le seul des quatre à partir **préparé**, chez lui, sans
 > personne pour le presser. Lui faire dire l'ordre dans lequel il range, et ce qu'il emporte en plus
-> du nécessaire.
+> du nécessaire. Sa fiche : uniforme · Tokarev · papiers militaires · couteau · montre de poche.
 >
 > **Le Tokarev et la montre sont sur sa fiche, pas dans la scène.** Qu'il pense à les prendre ou
-> non lui appartient — mais ne pas le laisser oublier le Tokarev sans le lui faire remarquer une
-> fois : *« Vous laissez votre arme, camarade capitaine ? »*
+> non lui appartient. S'il les prend :
+>
+> - Le Tokarev démonté, nettoyé, remonté. Les balles comptées.
+> - La montre dans la poche intérieure, côté cœur.
 
 > **La montre ne mesure pas les cinq jours volés** — voir `50-temporalite.md`. Son rôle, le temps
 > qu'on reprenne la temporalité de la campagne. Pour l'instant, la poser sur le mouchoir blanc et
 > la ranger côté cœur suffit : c'est un geste, pas encore un dispositif.
+
+Le départ, dans l'ordre :
+
+- Un tramway pour le centre. Banquettes de bois, vitres sales.
+- Un uniforme d'officier dans un tramway : c'est rare, c'est respecté, c'est craint.
+- Place des Trois-Gares.
+- Iaroslavski. Une tour à toit pointu, des faïences de couleur : une gare de conte.
+- Sur le quai, tu arrives seul, à l'heure. Deux permissionnaires te saluent.
+
+**À faire : arrêter la scène sur le quai.** Son entrée dans le compartiment se joue dans la scène
+suivante.
 
 > **Ce que la scène doit avoir produit :** un nom à la garnison · ce qu'il a demandé à Tikhonoff et
 > ce qu'il n'a pas demandé · ce qu'il a répondu à « et revenez » · et la vraie mission, qu'il est

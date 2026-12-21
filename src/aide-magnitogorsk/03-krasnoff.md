@@ -112,8 +112,6 @@
 
 ::: {.mj lab="À faire"}
 11. Ne lui demande rien d'en faire. Rentrez.
-12. Avant Guseff, relis tes notes : un nom de confrère, ce qu'il a rangé ou pas, ce qu'il a dit à
-    son fils.
 :::
 
 :::

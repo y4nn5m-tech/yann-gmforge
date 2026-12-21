@@ -113,7 +113,7 @@
 - Un homme porte sa valise entre deux civils aux mains libres.
 - Un autre, plus âgé, entre par la grille latérale, la valise tenue à deux mains devant lui. Trois
   hommes le lâchent au marchepied.
-- Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent sans y penser.
+- Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent.
 :::
 
 ::: {.mj lab="À faire"}
@@ -142,7 +142,6 @@
 
 ::: {.mj lab="À faire"}
 11. Ne lui demande rien d'en faire. Rentrez.
-12. Avant Voronin, relis tes notes : son choix au bureau · signé ou lu · le livre, pris ou non.
 :::
 
 :::

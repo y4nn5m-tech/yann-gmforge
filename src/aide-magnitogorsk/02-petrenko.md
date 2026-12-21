@@ -118,8 +118,6 @@
 
 ::: {.mj lab="À faire"}
 12. Ne lui demande rien d'en faire. Rentrez.
-13. Avant Krasnoff, relis tes notes : un nom qu'il tient à revoir, ce qu'il a pris, ce qu'il a
-    laissé.
 :::
 
 :::

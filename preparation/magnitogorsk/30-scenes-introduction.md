@@ -865,6 +865,9 @@ suivante.
 
 **Gare de Iaroslavski, Moscou, le 26 avril au soir.**
 
+> **À partir d'ici, tous les joueurs sont à la table.** Chaque encart s'ouvre par « camarade » et le
+> nom du personnage à qui tu parles : le « tu » ne dit plus à qui il s'adresse.
+
 > **Objectif — que personne ne dise à voix haute qu'il a été emmené.** Le pacte du silence est le
 > moteur de la scène, et il tient tout seul : aucun des deux civils n'a envie d'être le premier.
 >
@@ -901,12 +904,17 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 
 ## A — Petrenko, le premier
 
-- Compartiment vide. Quatre couchettes, une table sous la fenêtre, une lampe à abat-jour.
+À dire, dans l'ordre :
+
+- [« Le 26 avril 1932, au soir. Gare de Iaroslavski, à Moscou. »]
+- Camarade Petrenko : le train de Leningrad, puis toute la journée dans une salle de service. Un
+  banc, une fenêtre haute, quelqu'un devant la porte. On t'a donné à manger une fois.
+- Puis on t'a conduit ici.
+- Un compartiment vide. Quatre couchettes, une table sous la fenêtre, une lampe à abat-jour.
 - Odeur de charbon, de drap propre, de métal froid.
-- Dehors, le quai. Des gens qui montent, personne pour lui.
-- L'agent est resté dans le couloir. Il ne regarde pas dedans. Il est là.
-- Aucune information. Une à deux heures d'attente, seul.
-- Épuisé : rien avalé, rien dormi depuis la veille.
+- Dehors, le quai. Des gens qui montent.
+- L'agent est resté dans le couloir, de dos.
+- Tu n'as presque rien mangé, rien dormi depuis la veille.
 
 > **Main au joueur — deux heures seul.** Il dort ? Il regarde le quai ? Il fouille le compartiment ?
 > Il relit son document ?
@@ -916,18 +924,22 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 
 ## B — Puis Krasnoff
 
-- Un agent l'accompagne, reste dans le couloir avec l'autre. Les deux ne se parlent pas.
-- Il ne verrouille pas : il monte la garde.
-- Veste de tweed, lunettes, le visage défait. Mieux mis, tout aussi éprouvé.
+À dire, dans l'ordre :
+
+- Un homme entre. Veste de tweed, lunettes, le visage défait.
 - Une valise faite vite, mais bien faite.
-- Il s'assied en face. Il dit bonsoir, ou il ne dit rien.
+- Un agent derrière lui. Il reste dans le couloir, à côté de l'autre. Les deux se taisent.
+- Camarade Krasnoff : une nuit et un jour dans une salle de service, toi aussi. Puis ici.
+
+**À faire : demander au joueur de Krasnoff ce qu'il fait — il s'assied en face, il dit bonsoir, ou
+rien.**
 
 > **Main aux deux — le premier contact.** On se parle ? Un signe de tête ? On se jauge à voix basse ?
 >
 > **Ce qu'aucun des deux ne dira** : qu'il a été emmené. Le premier qui l'avoue se désigne. Ils
 > peuvent parler du froid, du train, de Moscou, de tout sauf de ça.
 >
-> **Si ça patine** : une samovariste passe dans le couloir avec son chariot. **Qui paie ?** Un geste
+> **Si ça patine** : [une samovariste passe dans le couloir avec son chariot.] **Qui paie ?** Un geste
 > suffit à ouvrir vingt minutes de conversation — mais c'est un joueur qui le fait, pas toi.
 
 > **Pour toi seul.** Ils ont exactement le même problème et ils ne le savent pas. Laisser durer. Ça
@@ -935,9 +947,12 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 
 ## C — La porte coulisse : un uniforme
 
-- Un capitaine de l'Armée rouge. Étui en bandoulière, fermé. Bottes cirées.
+- Un capitaine de l'Armée rouge. Bottes cirées.
+- S'il a pris le Tokarev : un étui en bandoulière, fermé.
 - Une enveloppe scellée à la main.
 - Visage juvénile, autorité immédiate.
+
+**À faire : donner au joueur de Voronin l'enveloppe marron.**
 
 > **Main au joueur de Voronin — son entrée.** Il a la liste des noms, il sait qui sont les trois
 > autres, il connaît la destination. **Ne pas dire sa réplique à sa place.** Lui donner ce qu'il
@@ -952,15 +967,9 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 > pousser — la friction est un cadeau, pas une étape. Une fois sorti, **le formulaire reste sur la
 > table jusqu'à la fin** (`105`, « Le formulaire — remis au départ, rempli à la fin »).
 
-- Quoi qu'il dise, il les identifie sans hésiter. **Il en sait plus qu'eux.**
-- Et c'est la première fois que les deux civils entendent leur destination.
-
-> **Main aux joueurs — Magnitogorsk.** Le mot tombe, et personne ne leur a rien expliqué depuis la
-> veille. Qu'est-ce que ça leur évoque ? Le grand chantier, les affiches, les actualités. **À deux
-> mille kilomètres de Leningrad.**
->
-> Et la question qu'ils peuvent enfin poser à quelqu'un qui sait : *pourquoi nous ?* Voronin n'a
-> pas la réponse, et il le dira — il ne sait pas non plus pourquoi on lui a donné trois civils.
+> **Main aux joueurs — pourquoi nous ?** La question qu'ils peuvent poser à quelqu'un qui sait :
+> *pourquoi nous ?* Le joueur de Voronin n'en sait pas plus qu'eux — on ne lui a pas dit non plus
+> pourquoi on lui donnait trois civils.
 
 > **Ce que l'uniforme change, et qu'il ne faut pas dire.** Pour les deux civils, un officier qui
 > « les accompagne » peut être une escorte ou un geôlier. Pour Voronin, ce sont trois subordonnés.
@@ -968,11 +977,10 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 
 ## D — Une dernière fois : le fonctionnaire
 
+- Un homme seul, avec son billet. **Personne dans le couloir derrière lui.**
 - Manteau gris cintré, valise de cuir, porte-documents en main.
 - Un sourire poli, presque mondain.
-- **Il entre seul, comme un voyageur.** Personne dans le couloir pour lui.
 - Il range sa valise avec soin, croise les jambes, le porte-documents sur les genoux.
-- Ni escorte, ni uniforme, ni visage défait. Rien ne semble le troubler.
 
 > **Main au joueur de Guseff — sa couverture, en public.** C'est la première fois qu'il la joue
 > devant les autres. **Ne pas la dire à sa place** : il a un nom, un bureau, une fonction, et il a
@@ -987,21 +995,11 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 > **Ne pas le souligner.** Si un joueur le relève, c'est parfait et c'est à lui. S'il ne le relève
 > pas, ça resservira — il y a sept jours de train.
 
-## E — Qui sait quoi, à cette seconde précise
-
-| | Destination | Motif officiel | Vrai motif (A4) | Les trois autres |
-|---|---|---|---|---|
-| **Petrenko** | non | non | non | non |
-| **Krasnoff** | non | non | non | non |
-| **Voronin** | oui | oui | **oui** | les noms |
-| **Guseff** | oui | oui | **oui** | **tout, plus sa mission** |
-
-Guseff croit voyager avec une équipe ordinaire. Les deux civils croient être arrêtés. Voronin ne
-sait pas qu'ils l'ont été.
-
-## F — Le passage de main
+## E — Le passage de main
 
 Le sifflet, puis on attend.
+
+À dire, dans l'ordre :
 
 - **Sept heures moins dix.**
 - Le sifflet du chef de gare, des portes qui claquent, la vapeur.

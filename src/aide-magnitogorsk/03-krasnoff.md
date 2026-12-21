@@ -34,8 +34,8 @@
 
 ::: {.dire lab="À dire"}
 - La porte s'ouvre sans qu'on ait frappé.
-- Trois hommes. Costumes corrects. Ils ne retirent pas leur manteau.
-- Le directeur de l'institut entre derrière eux. Visage fermé. Il ne te regarde pas.
+- Trois hommes. Costumes corrects. Ils gardent leur manteau.
+- Le directeur de l'institut entre derrière eux. Visage fermé. Il regarde ailleurs.
 - « Camarade Sergei Krasnoff ? »
 - Les confrères lèvent la tête. Personne ne bouge.
 - « Vous allez nous accompagner. Une vérification administrative. »
@@ -76,9 +76,9 @@
 :::
 
 ::: {.dire lab="À dire — chez lui"}
-- Troisième étage. On ne te laisse pas te servir de ta clé.
+- Troisième étage. Un agent te prend la clé et ouvre.
 - Anya ouvre. Tablier, cheveux relevés.
-- Elle comprend en une seconde. Elle ne dit rien.
+- Elle voit les trois hommes. Elle se tait.
 - Misha, sept ans, pieds nus, se jette sur toi.
 - « Papa ? Qui sont ces gens ? »
 - L'un des trois détourne les yeux.

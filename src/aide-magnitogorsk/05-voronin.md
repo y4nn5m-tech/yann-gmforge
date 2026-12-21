@@ -12,7 +12,7 @@
 - Cour pavée, un drapeau qu'on hisse, une trompette.
 - Il fait encore à moitié nuit. Le sol est gelé en surface, boueux dessous.
 - Le mess. Thé fort, pain noir, hareng salé.
-- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule sans y croire.
+- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule.
 - Autour de toi, on parle manœuvres, intendance. On blague sur les recrues.
 - Ça sent le cuir, le charbon, la soupe du matin.
 - En face de toi, Fiodorov, un sous-officier. Tu le couvres depuis une histoire de permission.
@@ -30,7 +30,7 @@
 - Tu montes au premier. Tu frappes.
 - Bureau de bois massif, parquet ciré, carte des districts de l'Ouest.
 - Tikhonoff, debout à la fenêtre. Cheveux gris, moustache courte.
-- Il ne se retourne pas tout de suite. Un signe : asseyez-vous. Tu t'assieds.
+- Il reste un moment de dos. Un signe : asseyez-vous. Tu t'assieds.
 - Puis le visage : fatigué, résigné.
 - « On vous détache, capitaine. Trois semaines. Pas mon idée. »
 - « Pas celle de mon supérieur non plus. »

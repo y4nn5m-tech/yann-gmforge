@@ -206,6 +206,12 @@ le titre est le seul repère quand le MJ feuillette.
   faite lui-même : décrire la cravate desserrée suffit, c'est à lui de voir qu'elle détonne.
   **Aucune machine n'attrape celle-là** — ni par la longueur, ni par la syntaxe. C'est un point de
   relecture, et les trois exemples ci-dessus tenaient sur la même page.
+- **Une ligne dit ce qui se perçoit, et rien d'autre.** Ni une absence — « Il ne te regarde pas »
+  se dit « Il regarde ailleurs », « Ils ne retirent pas leur manteau » se dit « Ils gardent leur
+  manteau » —, ni une pensée prêtée à un PNJ : « un sous-officier qui gueule sans y croire »,
+  « elle comprend en une seconde ». Ce que les joueurs ne peuvent ni voir ni entendre part dans un
+  « À faire », ou disparaît. Restent permis : un « sans » qui se voit (« sans un mot »), ce que le
+  personnage sait de lui-même, et les apartés.
 - **Les répliques s'écrivent entre guillemets, prêtes à prononcer** (`.say .q`). Ne jamais décrire ce
   qu'un PNJ explique quand on peut écrire ce qu'il dit. Trois à cinq répliques valent mieux qu'un
   paragraphe de synthèse. Les scénarios en fournissent souvent d'excellentes : les recopier telles

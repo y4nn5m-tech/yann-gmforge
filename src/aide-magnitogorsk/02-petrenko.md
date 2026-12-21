@@ -54,9 +54,9 @@
 - Deux hommes. Manteaux longs, humides aux épaules.
 - Boue séchée sur les bottes.
 - Ils referment derrière eux. L'un reste près de la porte.
-- Le premier sort un document, ne le tend pas.
+- Le premier sort un document et le garde en main.
 - « Camarade Borislav Petrenko ? »
-- Il ne te laisse pas le temps de répondre. « Vous allez nous suivre. »
+- Il enchaîne : « Vous allez nous suivre. »
 - L'autre regarde la pièce. Il soulève le couvercle de la casserole. Le repose.
 - « Prenez vos affaires. »
 :::
@@ -78,8 +78,8 @@
 
 ::: {.dire lab="À dire — la voiture"}
 - En bas, une GAZ-A noire. Moteur qui tourne depuis un moment, vitre arrière embuée.
-- Tu es à l'arrière, encadré. Personne ne te touche le bras.
-- Le chauffeur ne se retourne pas une seule fois. Un cou rasé, un col d'uniforme.
+- Tu es à l'arrière, encadré.
+- Le chauffeur regarde la route. Un cou rasé, un col d'uniforme.
 - Les quais de la Neva. Eau noire, plaques de glace qui descendent vers la mer.
 - Le pont. Les réverbères, un sur deux allumé.
 - Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.

@@ -35,7 +35,7 @@
 - Lévine, le directeur adjoint, derrière son bureau. La cinquantaine, lunettes cerclées, des
   protège-manches noirs sur les avant-bras.
 - Contre le mur, debout, un autre homme. Costume noir.
-- Lévine feuillette ton dossier sans le lire.
+- Lévine feuillette ton dossier, vite.
 - « Vous êtes détaché. Magnitogorsk. Départ après-demain. Trois semaines, aller-retour compris. »
 - « Coordination logistique, comme d'habitude. Le complexe accuse des retards. »
 - Il fait glisser vers toi ton ordre de mission, déjà rempli. Il n'y a qu'à signer.
@@ -61,7 +61,7 @@
 ::: {.dire lab="À dire"}
 - Lévine : « Passez au deuxième, au guichet des frais. Votre avance et votre billet de train vous
   y attendent. »
-- L'homme en noir ne t'a pas quitté des yeux une seule fois.
+- L'homme en noir te regarde toujours.
 :::
 
 ::: {.dire lab="À dire — le guichet des frais, dans l'ordre"}

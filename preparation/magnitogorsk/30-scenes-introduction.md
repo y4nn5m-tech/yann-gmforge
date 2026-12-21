@@ -240,10 +240,9 @@ La première phrase :
 - Manteaux longs, humides aux épaules.
 - Boue séchée sur les bottes — ils ont marché ailleurs avant.
 - Ils referment derrière eux. L'un reste près de la porte.
-- Le premier sort un document, ne le tend pas.
+- Le premier sort un document et le garde en main.
 - [« Camarade Borislav Petrenko ? »]
-- Il ne te laisse pas le temps de répondre.
-- [« Vous allez nous suivre. »]
+- Il enchaîne : [« Vous allez nous suivre. »]
 - L'autre regarde la pièce, sans se presser. Il soulève le couvercle de la casserole. Le repose.
 - [« Prenez vos affaires. »]
 
@@ -263,8 +262,8 @@ La première phrase :
 
 - En bas, une voiture. Phares ronds, moteur qui tourne depuis un moment — la vitre arrière est claire
   de buée fondue.
-- Tu es à l'arrière, encadré. Personne ne te touche le bras : ce n'est pas nécessaire.
-- Le chauffeur ne se retourne pas une seule fois. De dos, un cou rasé, un col d'uniforme.
+- Tu es à l'arrière, encadré.
+- Le chauffeur regarde la route. De dos, un cou rasé, un col d'uniforme.
 - Les quais de la Neva. Eau noire, et des plaques de glace qui descendent vers la mer, lentement.
 - Le pont. Les réverbères espacés, un sur deux allumé.
 - Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
@@ -382,9 +381,9 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 ## B — Trois hommes en civil
 
 - La porte s'ouvre sans qu'on ait frappé.
-- Costumes corrects. Inconnus. Ils ne retirent pas leur manteau.
+- Costumes corrects. Inconnus. Ils gardent leur manteau.
 - Le directeur de l'institut entre **derrière** eux.
-- Visage fermé. Il ne te regarde pas.
+- Visage fermé. Il regarde ailleurs.
 - [« Camarade Sergei Krasnoff ? »]
 - Les confrères lèvent la tête. Personne ne bouge.
 - [« Vous allez nous accompagner. Une vérification administrative. »]
@@ -434,9 +433,9 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 ## D — Chez lui
 
-- Troisième étage. On ne te laisse pas te servir de ta clé.
+- Troisième étage. Un agent te prend la clé et ouvre.
 - Anya ouvre. Tablier, cheveux relevés.
-- Elle comprend en une seconde. Elle ne dit rien.
+- Elle voit les trois hommes. Elle se tait.
 - Misha, sept ans, pieds nus, se jette sur toi.
 - [« Papa ? Qui sont ces gens ? »]
 - L'un des trois détourne les yeux. Celui-là a des enfants.
@@ -559,7 +558,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Lévine, le directeur adjoint, derrière son bureau. La cinquantaine, lunettes cerclées, des
   protège-manches noirs sur les avant-bras.
 - Contre le mur, debout, un autre homme. Costume noir.
-- Lévine feuillette ton dossier sans le lire.
+- Lévine feuillette ton dossier, vite.
 - [« Vous êtes détaché. Magnitogorsk. Départ après-demain. Trois semaines, aller-retour compris. »]
 - [« Coordination logistique, comme d'habitude. Le complexe accuse des retards. »]
 - Il fait glisser vers toi ton ordre de mission, déjà rempli. Il n'y a qu'à signer.
@@ -578,7 +577,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 
 - Lévine : [« Passez au deuxième, au guichet des frais. Votre avance et votre billet de train vous
   y attendent. »]
-- L'homme en noir ne t'a pas quitté des yeux une seule fois.
+- L'homme en noir te regarde toujours.
 
 > **Ce que Lévine ne sait pas.** Il croit signer une mutation ordinaire. Il n'est au courant de
 > rien, et c'est pour ça qu'il feuillette sans lire. Le seul qui sait, dans la pièce, est l'homme
@@ -739,7 +738,7 @@ il descend la chercher au deuxième et présente son ordre.
 - Cour pavée, un drapeau qu'on hisse, une trompette.
 - Il fait encore à moitié nuit. Le sol est gelé en surface, boueux dessous.
 - Le mess. Thé fort, pain noir, hareng salé.
-- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule sans y croire.
+- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule.
 - Autour de toi, on parle manœuvres, intendance. On blague sur les recrues.
 - Ça sent le cuir, le charbon, la soupe du matin.
 - En face de toi, Fiodorov, un sous-officier. Tu le couvres depuis une histoire de permission.
@@ -759,7 +758,7 @@ il descend la chercher au deuxième et présente son ordre.
 - Tu montes au premier. Tu frappes.
 - Bureau de bois massif, parquet ciré, carte des districts de l'Ouest.
 - Tikhonoff, debout à la fenêtre. Cheveux gris, moustache courte.
-- Il ne se retourne pas tout de suite. Un signe : asseyez-vous. Tu t'assieds.
+- Il reste un moment de dos. Un signe : asseyez-vous. Tu t'assieds.
 - Puis le visage : fatigué, résigné.
 - [« On vous détache, capitaine. Trois semaines. Pas mon idée. »]
 - [« Pas celle de mon supérieur non plus. »]

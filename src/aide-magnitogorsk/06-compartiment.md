@@ -52,7 +52,7 @@
 :::
 
 ::: {.dire lab="À dire — la porte, une dernière fois"}
-- Un homme seul, avec son billet. Personne dans le couloir derrière lui.
+- Un homme seul, avec son billet. Derrière lui, le couloir est vide.
 - Manteau gris cintré, valise de cuir, porte-documents en main.
 - Un sourire poli, presque mondain.
 - Il range sa valise avec soin, croise les jambes, le porte-documents sur les genoux.

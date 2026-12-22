@@ -74,7 +74,6 @@
 - Il compte les roubles deux fois, pose ton billet de train par-dessus, et te pousse un bordereau à
   signer.
 - Pendant que tu signes : « …En cette saison, remarque. Couvre-toi bien. »
-- Rien d'autre. Personne ne te raccompagne.
 :::
 
 ::: {.mj lab="À faire"}
@@ -102,7 +101,7 @@
 - En fin d'après-midi, on frappe à ta porte. Un homme en casquette de service : « Camarade
   Gousseff ? La voiture est en bas. »
 - Tu as le temps de prendre ton manteau et ta valise, et de fermer à clé.
-- Une vieille voiture de service. Personne ne monte derrière avec toi.
+- Une vieille voiture de service. Tu es seul à l'arrière.
 - Gare de Iaroslavski. Elle te dépose devant l'entrée principale, dans le flot, et repart.
 - Charpente de fer, haut-parleurs qui grésillent.
 - Tu présentes ton billet. On te laisse passer sans rien te demander.

@@ -107,7 +107,7 @@
 
 ::: {.dire lab="À dire — le départ, dans l'ordre"}
 - Un tramway pour le centre. Banquettes de bois, vitres sales.
-- Un uniforme d'officier dans un tramway : c'est rare, c'est respecté, c'est craint.
+- Un uniforme d'officier dans un tramway. Les gens se serrent pour te laisser de la place.
 - Place des Trois-Gares.
 - Iaroslavski. Une tour à toit pointu, des faïences de couleur : une gare de conte.
 - Sur le quai, tu arrives seul, à l'heure. Deux permissionnaires te saluent.

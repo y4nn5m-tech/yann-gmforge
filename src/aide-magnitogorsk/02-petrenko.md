@@ -21,7 +21,6 @@
 - Un chien, dehors, longtemps.
 - Sur la table, le recueil : *Nouvelles procédures administratives*, 312 pages. « En vigueur au
   1er mai 1932. »
-- Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 - Sur la table : un dossier d'affectations de printemps, rapporté du bureau, que tu comptais finir
   ce soir.
 - Une lettre de l'institution où tu as grandi, pas encore ouverte.
@@ -35,6 +34,7 @@
 :::
 
 ::: {.dire lab="À dire — dans cet ordre, sans accélérer"}
+- Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 - Des bottes dans l'escalier. Plusieurs étages plus bas.
 - Elles s'arrêtent. Une porte, ailleurs. Pas la tienne.
 - Elles reprennent. Plus près.
@@ -82,9 +82,6 @@
 - Le chauffeur regarde la route. Un cou rasé, un col d'uniforme.
 - Les quais de la Neva. Eau noire, plaques de glace qui descendent vers la mer.
 - Le pont. Les réverbères, un sur deux allumé.
-- Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
-- Une grille latérale, un quai à l'écart, un employé qui détourne le regard.
-- Un compartiment. Un agent reste dans le couloir, debout.
 :::
 
 ::: {.dire lab="À dire — s'il parle"}
@@ -96,6 +93,15 @@
 
 ::: {.mj lab="À faire"}
 8. S'il se tait, ne force rien.
+:::
+
+::: {.dire lab="À dire — la gare"}
+- Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
+- Une grille latérale, un quai à l'écart, un employé qui détourne le regard.
+- Un compartiment. Un agent reste dans le couloir, debout.
+:::
+
+::: {.mj lab="À faire"}
 9. Pendant que l'agent s'installe dans le couloir, donne-lui son ordre de détachement, sans
    commentaire. Il le lit ou le range : les deux vont.
 10. S'il le lit : laisse venir le soulagement, puis la colère. Ne réponds pas aux pourquoi.

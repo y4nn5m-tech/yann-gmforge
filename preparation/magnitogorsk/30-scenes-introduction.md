@@ -190,7 +190,6 @@ La première phrase :
 - Un enfant rit. Deux fois, puis on le fait taire.
 - Un chien, dehors, longtemps.
 - Sur la table, le recueil : *Nouvelles procédures administratives*, 312 pages.
-- Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 
 > **Main au joueur — sa soirée. Tu donnes, il prend.** Ne rien lui demander d'inventer : **poser
 > trois éléments dans le décor**, deux sur la table, le troisième dans sa tête. Puis lui demander
@@ -216,10 +215,11 @@ La première phrase :
 
 À dire, dans cet ordre, sans accélérer :
 
+- Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 - Des bottes dans l'escalier. Plusieurs étages plus bas.
 - Elles s'arrêtent. Une porte, ailleurs. Pas la tienne.
 - Elles reprennent. Plus près.
-- Le bois de la cage d'escalier craque à la troisième marche depuis toujours. Elle craque.
+- La troisième marche craque depuis toujours. Elle craque.
 - Elles s'arrêtent. Tout près.
 - Un silence un peu trop long — le temps de vérifier un numéro sur un papier.
 - Trois coups secs.
@@ -260,15 +260,11 @@ La première phrase :
 
 ## D — La GAZ-A noire
 
-- En bas, une voiture. Phares ronds, moteur qui tourne depuis un moment — la vitre arrière est claire
-  de buée fondue.
+- En bas, une GAZ-A noire. Moteur qui tourne depuis un moment, vitre arrière embuée.
 - Tu es à l'arrière, encadré.
 - Le chauffeur regarde la route. De dos, un cou rasé, un col d'uniforme.
 - Les quais de la Neva. Eau noire, et des plaques de glace qui descendent vers la mer, lentement.
 - Le pont. Les réverbères espacés, un sur deux allumé.
-- Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
-- Pas l'entrée principale : une grille latérale, un quai à l'écart, un employé qui détourne le regard.
-- Un compartiment. Un agent reste dans le couloir, debout, et il y restera.
 
 > **Main au joueur — s'il parle.** Beaucoup de joueurs parlent dans la voiture : c'est le moment où
 > la peur devient bavarde. Prévoir les trois questions qui viennent, et la même réponse aux trois.
@@ -280,6 +276,10 @@ La première phrase :
 >   phrase qui fait le plus de dégâts, parce qu'elle laisse espérer.
 >
 > S'il ne parle pas du tout : ne rien forcer. Le silence dans cette voiture est juste.
+
+- Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
+- Pas l'entrée principale : une grille latérale, un quai à l'écart, un employé qui détourne le regard.
+- Un compartiment. Un agent reste dans le couloir, debout, et il y restera.
 
 ## E — Ce qu'on lui remet, et qui retourne la scène
 
@@ -363,7 +363,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Plans déroulés : une locomotive, le plan d'un essieu.
 - Papier, encre, tabac froid.
 - Une règle à calcul, une tasse qui sert de presse-papier.
-- Une bouilloire siffle au couloir. Personne ne va la chercher.
+- Une bouilloire siffle au couloir, longtemps.
 - Par la fenêtre, un ciel bas.
 - Ton bureau : une table de chêne usée. Dans un coin, tes flacons à insectes et ta pince.
 
@@ -385,7 +385,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Le directeur de l'institut entre **derrière** eux.
 - Visage fermé. Il regarde ailleurs.
 - [« Camarade Sergei Krasnoff ? »]
-- Les confrères lèvent la tête. Personne ne bouge.
+- Les confrères lèvent la tête. Ils restent figés.
 - [« Vous allez nous accompagner. Une vérification administrative. »]
 - Le mot « administrative » est dit sans ironie. Ils y croient peut-être.
 
@@ -417,10 +417,6 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Une secrétaire figée dans le hall, un dossier à la main.
 - Le concierge tient la porte. Sans un mot, sans un regard.
 - Dehors, la lumière est franche. Une voiture, moteur arrêté cette fois.
-- Au pied des marches, à l'écart, le premier te tend un document plié :
-  [« Votre ordre de détachement. »]
-
-**À faire : lui donner son ordre de détachement. Il le lit ou le range : les deux vont.**
 
 > **Main au joueur — le couloir.** Quarante mètres, et tout l'institut regarde. Qu'est-ce qu'il
 > fait de ces quarante mètres ?
@@ -431,8 +427,14 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 > - **Il parle fort, pour que ça s'entende** — « je reviens lundi », « prévenez l'association ».
 >   Efficace, et imprudent : les trois hommes entendent aussi.
 
+- Au pied des marches, à l'écart, le premier te tend un document plié :
+  [« Votre ordre de détachement. »]
+
+**À faire : lui donner son ordre de détachement. Il le lit ou le range : les deux vont.**
+
 ## D — Chez lui
 
+- La voiture te conduit chez toi.
 - Troisième étage. Un agent te prend la clé et ouvre.
 - Anya ouvre. Tablier, cheveux relevés.
 - Elle voit les trois hommes. Elle se tait.
@@ -599,7 +601,6 @@ il descend la chercher au deuxième et présente son ordre.
 - Il compte les roubles deux fois, pose ton billet de train par-dessus, et te pousse un bordereau à
   signer.
 - Pendant que tu signes : [« …En cette saison, remarque. Couvre-toi bien. »]
-- Rien d'autre. Personne ne te raccompagne.
 
 > **Pourquoi le guichet et pas un collègue de couloir.** Les deux répliques sont de la note de
 > première passe et elles sont bonnes ; ce qui ne tenait pas, c'est qu'un collègue **sache**. Rien
@@ -638,7 +639,7 @@ il descend la chercher au deuxième et présente son ordre.
 - Deux jours plus tard, en fin d'après-midi, **on frappe à ta porte** : un homme en casquette de
   service. [« Camarade Gousseff ? La voiture est en bas. »]
 - Tu as le temps de prendre ton manteau et ta valise, et **de fermer à clé**.
-- Une vieille voiture de service. **Personne ne monte derrière avec toi.**
+- Une vieille voiture de service. **Tu es seul à l'arrière.**
 - Gare de Iaroslavski. Elle te dépose devant l'entrée principale, dans le flot, et **elle repart**.
 - Charpente de fer, haut-parleurs qui grésillent.
 - **Tu présentes ton billet**, et on te laisse passer sans rien te demander.
@@ -846,7 +847,7 @@ il descend la chercher au deuxième et présente son ordre.
 Le départ, dans l'ordre :
 
 - Un tramway pour le centre. Banquettes de bois, vitres sales.
-- Un uniforme d'officier dans un tramway : c'est rare, c'est respecté, c'est craint.
+- Un uniforme d'officier dans un tramway. Les gens se serrent pour te laisser de la place.
 - Place des Trois-Gares.
 - Iaroslavski. Une tour à toit pointu, des faïences de couleur : une gare de conte.
 - Sur le quai, tu arrives seul, à l'heure. Deux permissionnaires te saluent.
@@ -976,7 +977,7 @@ rien.**
 
 ## D — Une dernière fois : le fonctionnaire
 
-- Un homme seul, avec son billet. **Personne dans le couloir derrière lui.**
+- Un homme seul, avec son billet. **Derrière lui, le couloir est vide.**
 - Manteau gris cintré, valise de cuir, porte-documents en main.
 - Un sourire poli, presque mondain.
 - Il range sa valise avec soin, croise les jambes, le porte-documents sur les genoux.
@@ -1038,14 +1039,14 @@ loue les draps, alimente le poêle à charbon, passe le thé, **verrouille les t
 des gares**, réveille ceux qui descendent. C'est à elle qu'on demande quoi que ce soit.
 
 Le **poêle** est à un bout du wagon : près de lui on étouffe, à l'autre bout on dort en manteau.
-Le compartiment 4 est au milieu, donc c'est supportable.
+Leur compartiment, le 4, est au milieu, donc c'est supportable.
 
 L'air sent le **charbon** — la fumée rabat sur le toit et rentre par les joints. Au bout de trois
 jours les cols de chemise sont gris, et plus personne ne le remarque.
 
 ### L'eau bouillante, qui est le centre de tout
 
-**Le titan**, réservoir d'eau bouillante au bout du wagon, coule toute la journée et c'est gratuit.
+**Le titan**, la grosse chaudière au bout du wagon, coule toute la journée et c'est gratuit.
 En gare, une borne marquée `КИПЯТОК` sur le quai, avec une file.
 
 Tout tourne autour : le thé, la soupe sèche, le rasage, la toilette. **Celui qui a un verre vit
@@ -1099,8 +1100,8 @@ dominos, on écoute le wagon d'à côté.
 endroit du train où l'on peut dire quelque chose. **Si deux joueurs veulent se parler vraiment,
 c'est là qu'il faut les envoyer** — et les autres voient qui sort avec qui.
 
-**Le couloir** — l'inverse : tout le monde passe, tout le monde entend. L'homme du compartiment 4
-s'y tient souvent.
+**Le couloir** — l'inverse : tout le monde passe, tout le monde entend. L'homme du compartiment
+voisin s'y tient souvent.
 
 ## Si on ne joue aucune de ces scènes
 
@@ -1148,9 +1149,8 @@ une affiche. Ouvrier non qualifié, il sera manœuvre. Il y croit, complètement
 > **Sa question, et c'est pour elle qu'il existe :**
 > [« Et vous, camarades ? Qu'est-ce que vous allez y faire ? »]
 >
-> **Les deux civils n'ont pas de réponse.** Ils ne savent pas où ils vont, ni pourquoi. Ils doivent
-> donc inventer quelque chose **devant les deux autres**, qui écoutent. C'est le premier moment où
-> ils s'entendent mentir.
+> **Ce qu'ils vont y faire ne se dit pas devant un inconnu** : ils inventent quelque chose devant
+> les deux autres, qui écoutent. C'est le premier moment où ils s'entendent mentir.
 >
 > Il la repose, autrement, deux jours plus tard. Il n'est pas soupçonneux : il est bavard.
 
@@ -1159,7 +1159,7 @@ une affiche. Ouvrier non qualifié, il sera manœuvre. Il y croit, complètement
 La cinquantaine, comptable au service des approvisionnements du combinat. Elle rentre d'un congé de
 trois semaines chez sa sœur. **C'est son quatrième hiver là-bas.**
 
-- Elle ne déballe rien, elle a l'habitude. Elle dort assise.
+- Son sac reste fermé à ses pieds. Elle dort assise.
 - Elle écoute Pavel Ilitch réciter ses chiffres sans rien dire. Puis elle corrige un détail.
 - Elle n'est pas cynique. Elle est exacte.
 
@@ -1176,13 +1176,12 @@ trois semaines chez sa sœur. **C'est son quatrième hiver là-bas.**
 > celle qu'ils ont faite sous contrainte, cinq scènes plus tôt. Ce qu'ils ont oublié leur revient
 > en pleine figure, et ils se comparent entre eux.
 
-### L'homme du compartiment 4
+### L'homme du compartiment voisin
 
-Il ne se présente pas. La quarantaine, un manteau correct, un livre qu'il ne tourne pas souvent. Il
+Il ne se présente pas. La quarantaine, un manteau correct, un livre ouvert, toujours à la même page. Il
 prend ses repas au wagon-restaurant, seul, et il revient.
 
 - Il salue poliment. Il répond quand on lui parle, brièvement.
-- Il écoute les conversations des autres sans en avoir l'air.
 - Il descend à chaque arrêt, fume, remonte.
 
 > **Il n'est personne.** Pas un agent, pas un indicateur, aucun secret, et il n'apparaîtra plus
@@ -1198,7 +1197,7 @@ prend ses repas au wagon-restaurant, seul, et il revient.
 Sept jours, **deux ou trois moments joués, pas plus**. Le reste s'élide.
 
 **Chaque jour joué met un personnage en difficulté, chacun son tour.** Un voyageur lui pose à voix
-haute la question qui touche ce qu'il cache, devant les trois autres et l'homme du compartiment 4.
+haute la question qui touche ce qu'il cache, devant les trois autres et l'homme du compartiment voisin.
 Tu provoques ; il répond comme il veut.
 
 | Quand | Ce qui tombe | Qui le porte | Qui est mis en difficulté |
@@ -1211,78 +1210,135 @@ Tu provoques ; il répond comme il veut.
 
 ## Les quatre moments, en détail
 
+**Dans l'ordre exact du jeu**, entre chaque jour joué, ce qui couche les jours sautés.
+
+**À faire : deux ou trois jours joués, pas plus. Si tu n'en joues qu'un, joue le premier soir.**
+
 ### 1er soir — « Qu'est-ce que vous allez y faire ? »
+
+À dire, dans l'ordre :
 
 - Lumière jaune des lampes. La samovariste et son chariot.
 - Thé brûlant, sucre en morceaux, biscuits secs.
-- Pavel Ilitch est dans le couloir, il parle à qui veut. Puis à eux.
-- Il raconte son affiche, son contrat, son oblast. Personne ne lui a rien demandé.
-- Puis : [« Et vous, camarades ? Qu'est-ce que vous allez y faire ? »]
+- (camarade Krasnoff, près de la porte) Dans le couloir, un homme lit contre la vitre. La
+  quarantaine, un manteau correct.
+- Un livre ouvert, toujours à la même page.
+
+**À faire : cet homme salue, répond bref, descend fumer à chaque arrêt. Il n'est personne : n'en
+fais rien.**
+
+À dire, dans l'ordre :
+
+- Une voix au bout du wagon, qui se rapproche. Un garçon qui parle fort, à qui veut.
+- Vingt-deux ans, une valise en carton. Il passe la tête chez vous.
+- [« Pavel Ilitch ! »] Une affiche, un contrat signé. Manœuvre au combinat.
+- Il récite les chiffres : le plus grand complexe d'Europe, le minerai le plus pur du monde.
+- [« Et vous, camarades ? Qu'est-ce que vous allez y faire ? »]
 
 > **Questions aux joueurs, dans cet ordre, et sans rien imposer :**
 >
 > - **Qui répond en premier ?** Celui qui parle le premier donne le ton pour les trois autres.
-> - **Qu'est-ce qu'il dit ?** Les deux civils n'ont aucune information. Ils improvisent, et les
->   autres entendent.
-> - **Est-ce que quelqu'un corrige, complète, ou laisse passer ?**
-> - **Qui paie le thé, quand la samovariste repasse ?**
+> - **Qu'est-ce qu'il dit ?** Ils improvisent, et les autres entendent.
+> - **Est-ce que quelqu'un corrige, complète, ou laisse passer ?** Quand chacun a parlé.
 >
-> **Ne jamais répondre à leur place.** Si le silence s'installe, c'est Pavel Ilitch qui le remplit —
-> jamais un PJ.
+> **Ne jamais répondre à leur place.** Quoi qu'on lui réponde, Pavel Ilitch enchaîne, sans
+> soupçon. Puis il relance les autres : [« Et vous ? »] Et à celui qui se tait : [« Vous n'avez
+> rien dit. »]
 
 > **Petrenko.** Une fois les réponses données, Pavel Ilitch se tourne vers lui :
 >
 > - [« Et vos parents, camarade ? Ils doivent être fiers. Ils font quoi ? »]
+>
+> Quoi qu'il réponde, Pavel Ilitch enchaîne sur le combinat.
+
+**À faire : la samovariste repasse. Demander qui paie le thé.**
+
+**À faire : Pavel Ilitch repart dans le couloir. Si deux joueurs veulent se parler vraiment, à
+partir de maintenant, les envoyer au soufflet. Les autres voient qui sort avec qui.**
+
+À dire, la nuit, puis le matin :
+
+- Le train s'arrête en pleine campagne. Quarante minutes. Puis il repart.
+- Les toilettes fermées avant chaque gare. La file du matin dans le couloir.
+- Le titan, la grosse chaudière au bout du wagon : de l'eau bouillante, toute la journée.
 
 ### 2e jour — les valises
 
-- Zinaïda Markovna, assise en face, qui n'a rien déballé.
-- Pavel Ilitch récite ses chiffres. Elle laisse finir, puis corrige un détail, sans méchanceté.
-- Elle décrit la boue du dégel, le vent, les baraquements, l'eau à faire bouillir.
-- Ni plainte ni avertissement : une description.
-- Puis : [« Vous avez de quoi vous couvrir ? Montrez-moi ce que vous avez pris. »]
+À dire, dans l'ordre :
+
+- Une femme d'une cinquantaine d'années s'assied en face. Son sac reste fermé à ses pieds.
+- [« Zinaïda Markovna. Approvisionnements, au combinat. C'est mon quatrième hiver. »]
+- Pavel Ilitch récite ses chiffres. Elle le laisse finir. Puis elle corrige un détail.
+- La boue du dégel, jusqu'au genou. Le vent. Les baraquements à quarante.
+- L'eau à faire bouillir, toujours. Chacun son verre et sa cuillère.
+- On y meurt beaucoup, de choses ordinaires.
+- [« Vous avez de quoi vous couvrir ? Non, vraiment. Montrez-moi ce que vous avez pris. »]
 
 > **Rouvrir les valises, pour de vrai.** Chaque joueur dit ce qu'il a emporté — c'est écrit depuis
 > sa scène d'introduction. Zinaïda dit ce qui manque.
 >
 > Ce que ça produit, sans que personne l'ait demandé : **ils se comparent.** Celui qui est parti
 > sous escorte avec trois affaires le voit. Celui qui a fait une valise tranquille aussi.
-
-> **Krasnoff.** Pendant qu'il rouvre sa valise :
 >
-> - [« La carte de Berlin glisse de ses papiers et tombe aux pieds de Pavel Ilitch. »]
+> **Les trois cercles ne passent pas par elle** : à l'arrivée, ils se voient avant de se comprendre.
+
+> **Krasnoff, s'il a gardé la carte de Berlin.** Pendant qu'il rouvre sa valise :
+>
+> - [La carte de Berlin glisse de tes papiers. Elle tombe aux pieds de Pavel Ilitch.]
 > - Pavel Ilitch la ramasse et la lit : [« Berlin ! Vous êtes allé à Berlin ? Et c'est qui, ce
 >   Werner ? »]
 >
-> L'objet qui tombe est la seule chose que tu imposes. Ensuite, il a la main.
+> Werner : son ami allemand. L'objet qui tombe est la seule chose que tu imposes. Ensuite, il a la
+> main.
 
-### 3e jour — l'arrêt en gare de province
+À dire, la nuit, puis le matin :
 
-- Iaroslavl, Kirov ou Perm. Quarante minutes, permission de descendre.
+- Le poêle à un bout du wagon : on y étouffe. À l'autre bout, on dort en manteau.
+- L'odeur de charbon. Les cols de chemise deviennent gris.
+
+### 3e jour — l'arrêt à Perm
+
+**Perm**, et pas Kirov : la ville s'appelle encore Viatka en 1932, elle n'est renommée qu'en
+décembre 1934.
+
+À dire, dans l'ordre :
+
+- Perm. Quarante minutes d'arrêt : on peut descendre.
 - Air glacial, bruine, vapeur sous les wagons.
-- Pirojki chauds, lait caillé, œufs durs, kvas.
-- À cinquante mètres, des wagons à bestiaux, portes ouvertes, un garde armé.
-- Familles entassées, enfants sur les genoux.
+- Sur le quai : pirojki chauds, lait caillé, œufs durs, kvas.
+- À cinquante mètres, des wagons à bestiaux, portes ouvertes. Un garde armé.
+- Des familles entassées, des enfants sur les genoux.
 - Une femme demande de l'eau pour son enfant.
-- Un soldat refuse. **Pas méchamment : réglementairement.**
+- Un soldat refuse, d'une voix égale.
+- Zinaïda Markovna regarde ailleurs.
 
 > **Aucun mauvais choix ici — mais noter lequel chacun fait.** Est-ce qu'on intervient ? Est-ce
 > qu'on s'approche ? Est-ce qu'on détourne les yeux ? Est-ce qu'on donne quelque chose en cachette ?
 >
+> Si l'un parle au soldat : [« Des koulaks, camarade. Ordre de transfert. Circulez. »]
+>
 > **C'est le premier test moral de la campagne, et personne ne sait que c'en est un.**
 >
-> Pavel Ilitch, lui, ne voit rien d'anormal. Zinaïda Markovna regarde ailleurs. **Ne pas les faire
-> commenter** : leur indifférence est le commentaire.
+> **Ne faire commenter ni Pavel Ilitch, ni Zinaïda Markovna** : leur silence est le commentaire.
+
+À dire, deux jours :
+
+- On dort dix, douze heures.
+- Aux arrêts, des femmes le long du train : pommes de terre chaudes, lait caillé, œufs.
+- Certaines gares, personne sur le quai.
 
 ### 5e jour — la *Pravda*
 
-- Un journal acheté à un arrêt, qui circule dans le wagon.
-- Un titre en première page : **« les saboteurs de l'industrie démasqués »**.
-- Trois colonnes, des noms, des aveux, des peines.
-- Le mot est exactement celui qui figure sur leurs ordres de mission.
+À dire, dans l'ordre :
+
+- Un journal acheté à un arrêt circule dans le wagon. La *Pravda*.
+- En première page : [« Les saboteurs de l'industrie démasqués »].
+- Trois colonnes. Des noms, des aveux, des peines.
 
 > **Le poser sur la table et ne rien dire.** Ne pas demander qui le lit. Ne pas faire parler un PJ.
 > Si personne ne le relève, Pavel Ilitch le lit à voix haute, enthousiaste, et c'est pire.
+>
+> Le mot est exactement celui qui figure sur leurs ordres de mission.
 
 > **Voronin.** Que le titre ait été lu par un PJ ou par Pavel Ilitch, celui-ci se tourne vers
 > l'uniforme :
@@ -1291,23 +1347,27 @@ Tu provoques ; il répond comme il veut.
 
 ### 6e jour — le passage de l'Oural
 
-- Le train monte vers les contreforts. Bouleaux, puis pins.
+À dire, dans l'ordre :
+
+- Le train monte dans les contreforts. Des bouleaux, puis des pins.
 - Un village de bois, des toits bas.
 - Au bord de la voie, une borne de marbre blanc.
-- D'un côté l'Europe, de l'autre l'Asie.
+- Zinaïda Markovna : [« On entre en Asie, camarades. »]
 - Le paysage devient plus vide, plus dur, plus minéral.
 
-> **La réplique « On entre en Asie, camarades » était écrite pour un PJ. La donner à Zinaïda
-> Markovna**, qui l'a vue vingt fois et le dit sans y penser — ou à personne, et laisser la borne
-> passer en silence.
-
-> **Guseff.** Zinaïda Markovna, en rassemblant ses affaires :
+> **Guseff, s'il s'est présenté comme fonctionnaire de la Logistique.** Il n'y a pas de bonne
+> réponse.
 >
-> - [« La Logistique Industrielle ? C'est donc vous qui signez nos tableaux. Alors dites-moi : le
->   ciment de mars, il est parti où ? »]
+> - Zinaïda Markovna rassemble ses affaires, puis elle te regarde.
+> - [« Pavel Ilitch m'a dit que vous étiez à la Logistique industrielle. Vous signez nos
+>   tableaux. »]
+> - [« En mars, vos papiers disent trois wagons de ciment. Moi, aux approvisionnements, pas un
+>   sac. »]
+> - S'il répond qu'il est arrivé : [« Sur le papier, oui. Le papier, c'est vous qui le signez. »]
 >
-> S'il a pris les tableaux dans sa scène de bureau, elle tombe en plein dessus. Le ciment de mars
-> est inventé : un retard banal, qu'il ne peut pas connaître.
+> C'est Pavel Ilitch, qui répète tout, qui le lui a dit : elle n'était pas là le premier soir. Les
+> trois wagons sont inventés : un retard banal, qu'il ne peut pas connaître, et sa signature
+> dessus.
 
 ---
 

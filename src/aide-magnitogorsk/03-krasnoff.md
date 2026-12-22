@@ -19,7 +19,7 @@
 - Plans déroulés : une locomotive, le plan d'un essieu.
 - Papier, encre, tabac froid.
 - Une règle à calcul, une tasse qui sert de presse-papier.
-- Une bouilloire siffle au couloir. Personne ne va la chercher.
+- Une bouilloire siffle au couloir, longtemps.
 - Par la fenêtre, un ciel bas.
 - Ton bureau : une table de chêne usée. Dans un coin, tes flacons à insectes et ta pince.
 - Dessus : le rapport sur les essieux des wagons de minerai, à rendre vendredi, à moitié écrit.
@@ -37,7 +37,7 @@
 - Trois hommes. Costumes corrects. Ils gardent leur manteau.
 - Le directeur de l'institut entre derrière eux. Visage fermé. Il regarde ailleurs.
 - « Camarade Sergei Krasnoff ? »
-- Les confrères lèvent la tête. Personne ne bouge.
+- Les confrères lèvent la tête. Ils restent figés.
 - « Vous allez nous accompagner. Une vérification administrative. »
 :::
 
@@ -76,6 +76,7 @@
 :::
 
 ::: {.dire lab="À dire — chez lui"}
+- La voiture te conduit chez toi.
 - Troisième étage. Un agent te prend la clé et ouvre.
 - Anya ouvre. Tablier, cheveux relevés.
 - Elle voit les trois hommes. Elle se tait.

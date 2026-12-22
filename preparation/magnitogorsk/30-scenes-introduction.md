@@ -1380,36 +1380,55 @@ décembre 1934.
 
 ## A — Tcheliabinsk, puis la steppe — à élider
 
-**Trois phrases, pas une unité.** Rien n'y change, et la table vient de passer sept jours en train.
+**Six lignes, pas plus.** Rien n'y change, et la table vient de passer sept jours en train.
 
-- À Tcheliabinsk, le transsibérien continue vers l'est. Eux descendent.
-- Un autre train, plus court, plus vieux, wagons disparates. Marchandises sous escorte en tête.
-- Deux cent soixante kilomètres en vingt heures. Aux arrêts, personne ne descend.
-
-> **Une seule ligne vaut d'être dite**, parce qu'elle prépare le quai : après huit jours de rail,
-> **ils ont tous la barbe poussée et les vêtements froissés.** Sauf Voronin, rasé de frais.
-> Le soin qu'ils ont mis à leur tenue dans leur
-> scène d'introduction a disparu.
+- Tcheliabinsk. Le transsibérien continue vers l'est. Vous, vous descendez.
+- Vous montez dans un autre train, plus court, plus vieux.
+- En tête, des wagons de marchandises, gardés par des soldats.
+- Derrière, des wagons à bestiaux, pleins d'ouvriers. Le vôtre est un vrai wagon de voyageurs, avec
+  des compartiments.
+- Deux cent soixante kilomètres en vingt heures.
+- Aux arrêts, la boue jusqu'aux mollets. Tout le monde reste à bord.
 
 ## B — L'air change
 
-- Un goût métallique dans la bouche. Avant de voir quoi que ce soit.
-- Poussière de fer, soufre, coke.
+- « Le 3 mai 1932, au matin. Une semaine depuis Moscou. »
+- Le train ralentit.
+- Un goût de métal dans la bouche.
+- Une odeur d'œuf pourri, de soufre. De la fumée de charbon.
+- Sur le rebord de la vitre, une poussière grise, fine, qui brille un peu.
 - À l'horizon, des panaches de fumée noire sur un ciel gris clair.
-- De hautes cheminées. Dix, peut-être plus. Impossible de compter.
+- De hautes cheminées. Dix, peut-être plus.
 
 ## C — Les trois cercles
 
 > **Quinze à vingt minutes, en couches, sans jamais expliquer.** Ils voient avant de comprendre.
 > C'est la seule fois de l'acte 1 où tu parles longtemps sans être interrompu.
 
-- **Les tentes et les yourtes.** Par centaines, sans alignement.
-- Des feux, du linge sur des cordes, des enfants pieds nus dans la boue.
-- **Les baraquements.** Bois brut non peint, toits de tôle ondulée.
-- Des rues sans pavage, des planches jetées en travers pour traverser.
-- **L'industrie.** Hauts-fourneaux, tours de refroidissement, convoyeurs.
-- Des voies qui s'entrelacent, des grues, des monceaux de minerai.
-- Le bruit, sourd, continu. Des vibrations dans le sol.
+- Une mer de tentes et de yourtes, plantées n'importe comment.
+- Les fumées de dizaines de feux. Une odeur de bouse brûlée.
+- De la boue noire entre les tentes. Pas un chemin.
+- Du linge sur des cordes, des chiens qui rôdent.
+- Des enfants pieds nus dans la boue, malgré le froid.
+- Ça dure vraiment longtemps, au moins plusieurs minutes.
+- Puis des baraquements, longs et bas, en planches noircies par l'humidité.
+- Des toits de tôle ondulée, rouillée.
+- Des vêtements qui sèchent sur des fils, entre les baraquements.
+- Des bottes pleines de boue alignées contre les murs.
+- Devant une porte, des ouvriers assis sur une caisse, qui fument.
+- Des rues de terre, des planches jetées en travers.
+- Le train avance au pas. Ça n'en finit pas.
+- Et puis l'usine.
+- Une lueur orange sur les nuages bas.
+- Des hauts-fourneaux.
+- Des tours de refroidissement, larges, qui crachent de la vapeur blanche.
+- Des échafaudages sur toutes les façades. Des grues qui pivotent lentement.
+- Des wagonnets de minerai rouge. De la poussière rouge à chaque déchargement.
+- Des slogans peints en lettres géantes. Des portraits de Staline.
+- Des files d'ouvriers dans la boue, le visage noir de suie.
+- Des hommes en haillons creusent à la pelle. Des soldats autour, le fusil à l'épaule.
+- Des voies qui s'entrelacent, des grues, des montagnes de minerai.
+- Un bruit sourd, continu. Le sol vibre.
 
 > **Une ville à l'envers, et il ne faut pas le dire.** Les plus pauvres dehors, l'usine au cœur. Les
 > trois cercles sont la thèse entière du scénario : ce que les créatures feront à trois personnes,
@@ -1420,15 +1439,19 @@ décembre 1934.
 > **L'effondrement du statut — c'est la scène.** En quelques minutes, l'uniforme, le costume, le
 > tweed et les habits de ville sont également maculés.
 
-- Zone de triage. Les marchandises poursuivent vers les entrepôts, sous escorte.
-- Les voyageurs sont déposés à un quai improvisé. Freins, chocs, cris.
-- Les portes s'ouvrent. Des centaines d'ouvriers se précipitent.
-- Sacs, balluchons, valises de carton.
-- Des familles qui crient pour ne pas se perdre. Une vieille femme tombe en descendant le
-  marchepied, **et personne ne s'arrête** — le flot la contourne.
+- Le train ralentit encore, de plus en plus. Il entre dans une zone de triage.
+- Les wagons de marchandises partent sur une autre voie, toujours sous escorte.
+- Votre wagon s'arrête le long d'un quai de fortune, en planches mal jointes.
+- Les freins grincent. Le wagon cogne, vous êtes secoués. Dehors, on crie déjà.
+- Les portes s'ouvrent. Des autres wagons, des centaines d'ouvriers descendent en se bousculant.
+- Sacs sur l'épaule, baluchons, valises de carton.
+- Des familles s'appellent en criant.
+- Une vieille femme tombe en descendant le marchepied. Le flot la contourne.
 - Des sifflets, des ordres criés en plusieurs langues.
-- En trois minutes, le sol piétiné devient une mare de boue.
-- **Aucun porteur. Personne pour les accueillir.**
+- Vous portez vos valises vous-mêmes, une main sur vos papiers. Vous avancez.
+- Très vite, le sol piétiné devient une mare de boue.
+- Vos vêtements sont couverts de boue. L'uniforme, le costume, le tweed.
+- La vieille femme est toujours à genoux dans la boue.
 
 > **Ne rien demander ici.** La version précédente posait trois questions — *qui porte sa valise ?*
 > *qui garde une main sur ses papiers ?* *qui aide la vieille femme ?* — et les deux premières
@@ -1444,8 +1467,9 @@ décembre 1934.
 > commentaire.**
 
 > **Si un joueur tient à sa tenue** — et Petrenko y tient, c'est dans son background —, le mettre
-> en décalage total. Les bottes qui s'enfoncent, la boue jusqu'au mollet, et personne autour pour
-> remarquer qu'il était élégant.
+> en décalage total :
+>
+> - (camarade Petrenko) Tes bottes s'enfoncent. La boue jusqu'au mollet.
 
 ## E — La gare, l'endroit le plus vivant de la ville
 

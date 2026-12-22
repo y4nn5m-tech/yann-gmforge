@@ -1259,9 +1259,34 @@ fais rien.**
 **À faire : Pavel Ilitch repart dans le couloir. Si deux joueurs veulent se parler vraiment, à
 partir de maintenant, les envoyer au soufflet. Les autres voient qui sort avec qui.**
 
-À dire, la nuit, puis le matin :
+À dire, la nuit :
 
-- Le train s'arrête en pleine campagne. Quarante minutes. Puis il repart.
+- Le train s'arrête en pleine campagne.
+- Dehors, le noir. Un cheminot longe le train avec une lanterne.
+- Des voyageurs descendent fumer le long de la voie.
+
+**À faire : « Qu'est-ce que vous faites ? » Chacun répond, et tu joues ce qu'ils font pendant
+l'arrêt. Puis le train repart.**
+
+> **Selon ce qu'ils font** — pour préparer, pas pour la table :
+>
+> - Si l'un interroge le cheminot : [« On laisse passer un convoi. Remontez, camarade. »]
+> - Si l'un fume avec les autres, deux voix dans le noir : [« Mon beau-frère y est, à
+>   Magnitka. »] — [« Et alors ? »] — [« Il n'écrit plus. »]
+> - Si l'un s'approche des wagons de tête, un soldat lève la main : [« On reste à sa voiture,
+>   camarade. »]
+>
+> Le fumeur descend à une gare quelconque, et on ne le revoit pas. *Magnitka* est le surnom de
+> Magnitogorsk.
+
+À dire, la reprise :
+
+- Un convoi passe en sens inverse, wagon après wagon. Long.
+- Un coup de sifflet. Les fumeurs remontent en courant.
+- Le train repart. Il est resté arrêté quarante minutes.
+
+À dire, le matin :
+
 - Les toilettes fermées avant chaque gare. La file du matin dans le couloir.
 - Le titan, la grosse chaudière au bout du wagon : de l'eau bouillante, toute la journée.
 
@@ -1371,6 +1396,25 @@ décembre 1934.
 > C'est Pavel Ilitch, qui répète tout, qui le lui a dit : elle n'était pas là le premier soir. Les
 > trois wagons sont inventés : un retard banal, qu'il ne peut pas connaître, et sa signature
 > dessus.
+
+### Le dernier soir
+
+À dire :
+
+- Le dernier soir. Demain matin, Tcheliabinsk.
+- À travers la cloison, Pavel Ilitch ronfle.
+- Le couloir est vide. Le soufflet aussi.
+
+**À faire : « Qu'est-ce que vous faites de cette dernière nuit ? » Chacun répond. Si deux joueurs
+veulent se parler, le soufflet est libre.**
+
+> **Selon ce qu'ils font** — pour préparer, pas pour la table :
+>
+> - Dans le soufflet : le froid, le fracas des tampons. On se parle de près.
+> - Si l'un réveille Pavel Ilitch : [« Demain, camarades ! Demain on y est ! »] Et il se rendort.
+> - La provodnitsa, la contrôleuse du wagon, passe dans le couloir : [« Tcheliabinsk à six
+>   heures. Ceux qui changent, prêts à six heures moins le quart. »] Le thé reste à la
+>   samovariste.
 
 ---
 

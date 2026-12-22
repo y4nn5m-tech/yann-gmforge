@@ -45,8 +45,24 @@
    maintenant, envoie-les au soufflet. Les autres voient qui sort avec qui.
 :::
 
-::: {.dire lab="À dire — la nuit, puis le matin"}
-- Le train s'arrête en pleine campagne. Quarante minutes. Puis il repart.
+::: {.dire lab="À dire — la nuit, dans l'ordre"}
+- Le train s'arrête en pleine campagne.
+- Dehors, le noir. Un cheminot longe le train avec une lanterne.
+- Des voyageurs descendent fumer le long de la voie.
+:::
+
+::: {.mj lab="À faire"}
+9. « Qu'est-ce que vous faites ? » Chacun répond, et tu joues ce qu'ils font pendant l'arrêt.
+   Puis le train repart.
+:::
+
+::: {.dire lab="À dire — la reprise, dans l'ordre"}
+- Un convoi passe en sens inverse, wagon après wagon. Long.
+- Un coup de sifflet. Les fumeurs remontent en courant.
+- Le train repart. Il est resté arrêté quarante minutes.
+:::
+
+::: {.dire lab="À dire — le matin, dans l'ordre"}
 - Les toilettes fermées avant chaque gare. La file du matin dans le couloir.
 - Le titan, la grosse chaudière au bout du wagon : de l'eau bouillante, toute la journée.
 :::
@@ -62,8 +78,8 @@
 :::
 
 ::: {.mj lab="À faire"}
-9. Chaque joueur dit ce qu'il a emporté. Zinaïda dit ce qui manque.
-10. S'il a gardé la carte de Berlin, lis à Krasnoff l'encart qui suit. Ensuite, laisse-lui la main.
+10. Chaque joueur dit ce qu'il a emporté. Zinaïda dit ce qui manque.
+11. S'il a gardé la carte de Berlin, lis à Krasnoff l'encart qui suit. Ensuite, laisse-lui la main.
     Werner : son ami allemand.
 :::
 
@@ -90,9 +106,9 @@
 :::
 
 ::: {.mj lab="À faire"}
-11. Demande à chacun ce qu'il fait. Note-le. Aucun choix n'est mauvais.
+12. Demande à chacun ce qu'il fait. Note-le. Aucun choix n'est mauvais.
     Si l'un parle au soldat : « Des koulaks, camarade. Ordre de transfert. Circulez. »
-12. Ne fais commenter ni Pavel Ilitch, ni Zinaïda.
+13. Ne fais commenter ni Pavel Ilitch, ni Zinaïda.
 :::
 
 ::: {.dire lab="À dire — deux jours"}
@@ -108,7 +124,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-13. Ne demande pas qui le lit. Si personne ne le relève, Pavel Ilitch le lit à voix haute,
+14. Ne demande pas qui le lit. Si personne ne le relève, Pavel Ilitch le lit à voix haute,
     enthousiaste.
 :::
 
@@ -126,7 +142,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-14. S'il s'est présenté comme fonctionnaire de la Logistique, lis à Guseff l'encart qui suit. Il
+15. S'il s'est présenté comme fonctionnaire de la Logistique, lis à Guseff l'encart qui suit. Il
     n'y a pas de bonne réponse.
 :::
 
@@ -135,6 +151,17 @@
 - « Pavel Ilitch m'a dit que vous étiez à la Logistique industrielle. Vous signez nos tableaux. »
 - « En mars, vos papiers disent trois wagons de ciment. Moi, aux approvisionnements, pas un sac. »
 - Si tu réponds qu'il est arrivé : « Sur le papier, oui. Le papier, c'est vous qui le signez. »
+:::
+
+::: {.dire lab="À dire — le dernier soir, dans l'ordre"}
+- Le dernier soir. Demain matin, Tcheliabinsk.
+- À travers la cloison, Pavel Ilitch ronfle.
+- Le couloir est vide. Le soufflet aussi.
+:::
+
+::: {.mj lab="À faire"}
+16. « Qu'est-ce que vous faites de cette dernière nuit ? » Chacun répond. Si deux joueurs veulent
+    se parler, le soufflet est libre.
 :::
 
 :::

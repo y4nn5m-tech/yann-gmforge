@@ -8,7 +8,7 @@
   banc, une fenêtre haute, quelqu'un devant la porte. On t'a donné à manger une fois.
 - Puis on t'a conduit ici.
 - Un compartiment vide. Quatre couchettes, une table sous la fenêtre, une lampe à abat-jour.
-- Odeur de charbon, de drap propre, de métal froid.
+- Ça sent le charbon, le drap propre, le métal froid.
 - Dehors, le quai. Des gens qui montent.
 - L'agent est resté dans le couloir, de dos.
 - Tu n'as presque rien mangé, rien dormi depuis la veille.
@@ -41,7 +41,7 @@
 - Un capitaine de l'Armée rouge. Bottes cirées.
 - S'il a pris le Tokarev : un étui en bandoulière, fermé.
 - Une enveloppe scellée à la main.
-- Visage juvénile, autorité immédiate.
+- Un visage jeune. Le dos droit, le menton levé.
 :::
 
 ::: {.mj lab="À faire"}

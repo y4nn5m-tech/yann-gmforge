@@ -20,7 +20,7 @@
 
 ::: {.dire lab="À dire — dans l'ordre"}
 - Une voix au bout du wagon, qui se rapproche. Un garçon qui parle fort, à qui veut.
-- Vingt-deux ans, une valise en carton. Il passe la tête chez vous.
+- Une vingtaine d'années, une valise en carton. Il passe la tête chez vous.
 - « Pavel Ilitch ! » Une affiche, un contrat signé. Manœuvre au combinat.
 - Il récite les chiffres : le plus grand complexe d'Europe, le minerai le plus pur du monde.
 - « Et vous, camarades ? Qu'est-ce que vous allez y faire ? »
@@ -80,9 +80,9 @@
 
 ::: {.dire lab="À dire — le troisième jour, dans l'ordre"}
 - Perm. Quarante minutes d'arrêt : on peut descendre.
-- Air glacial, bruine, vapeur sous les wagons.
+- Dehors, l'air est glacial. Il tombe une bruine fine. De la vapeur monte sous les wagons.
 - Sur le quai : pirojki chauds, lait caillé, œufs durs, kvas.
-- À cinquante mètres, des wagons à bestiaux, portes ouvertes. Un garde armé.
+- Un peu plus loin, des wagons à bestiaux, portes ouvertes. Un garde armé.
 - Des familles entassées, des enfants sur les genoux.
 - Une femme demande de l'eau pour son enfant.
 - Un soldat refuse, d'une voix égale.
@@ -96,7 +96,7 @@
 :::
 
 ::: {.dire lab="À dire — deux jours"}
-- On dort dix, douze heures.
+- On dort des heures entières.
 - Aux arrêts, des femmes le long du train : pommes de terre chaudes, lait caillé, œufs.
 - Certaines gares, personne sur le quai.
 :::

@@ -8,9 +8,10 @@
 
 ::: {.dire lab="À dire — dans l'ordre"}
 - « La veille, le 24 avril 1932, à Moscou. Alekseï Guseff arrive à son bureau. »
-- Kitaï-Gorod. Un ancien immeuble de banque, colonnes et fronton. Façade ocre, fenêtres hautes.
+- À Kitaï-Gorod, un ancien immeuble de banque : des colonnes, un fronton, une façade ocre, de
+  hautes fenêtres.
 - Le Bureau de la Logistique Industrielle.
-- Troisième étage. Un couloir : linoléum, odeur de cire et de papier.
+- Au troisième, un couloir en linoléum. Ça sent la cire et le papier.
 - Des portes identiques, des plaques émaillées. 312, 313, 314…
 - Quelqu'un porte une pile de chemises cartonnées et s'excuse en passant.
 - Tu pousses la porte du 314. Une pièce, six tables. Une dactylo près de la porte.
@@ -102,8 +103,9 @@
   Gousseff ? La voiture est en bas. »
 - Tu as le temps de prendre ton manteau et ta valise, et de fermer à clé.
 - Une vieille voiture de service. Tu es seul à l'arrière.
-- Gare de Iaroslavski. Elle te dépose devant l'entrée principale, dans le flot, et repart.
-- Charpente de fer, haut-parleurs qui grésillent.
+- La voiture te dépose devant la gare de Iaroslavski, à l'entrée principale, dans le flot, et
+  repart.
+- Sous la charpente de fer, des haut-parleurs grésillent.
 - Tu présentes ton billet. On te laisse passer sans rien te demander.
 - Un quai qui grouille : ballots, soldats en permission, une babouchka et ses pirojki.
 :::

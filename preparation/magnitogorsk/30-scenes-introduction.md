@@ -184,11 +184,11 @@ La première phrase :
 
 - Une cuisine modeste. Lampe à pétrole, lumière jaune qui tremble.
 - Un repas déjà froid. Un verre de thé tiède, le sucre au fond.
-- Fin avril à Leningrad : le dégel. L'eau coule dans les gouttières toute la nuit.
+- Fin avril à Leningrad. Dehors, le dégel. L'eau coule dans les gouttières, sans arrêt.
 - Ça sent le chou, la fumée de poêle, le linge humide d'un autre appartement.
 - En dessous, une femme parle. Un ton de reproche, pas de dispute.
 - Un enfant rit. Deux fois, puis on le fait taire.
-- Un chien, dehors, longtemps.
+- Dehors, un chien aboie, longtemps.
 - Sur la table, le recueil : *Nouvelles procédures administratives*, 312 pages.
 
 > **Main au joueur — sa soirée. Tu donnes, il prend.** Ne rien lui demander d'inventer : **poser
@@ -260,9 +260,9 @@ La première phrase :
 
 ## D — La GAZ-A noire
 
-- En bas, une GAZ-A noire. Moteur qui tourne depuis un moment, vitre arrière embuée.
+- En bas, une voiture noire, une GAZ-A. Le moteur tourne, la vitre arrière est embuée.
 - Tu es à l'arrière, encadré.
-- Le chauffeur regarde la route. De dos, un cou rasé, un col d'uniforme.
+- Devant, le chauffeur : un cou rasé, un col d'uniforme. Il regarde la route.
 - Les quais de la Neva. Eau noire, et des plaques de glace qui descendent vers la mer, lentement.
 - Le pont. Les réverbères espacés, un sur deux allumé.
 
@@ -361,7 +361,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Une salle de la chaire de mécanique, quatre tables. Trois confrères, chacun à son travail, en
   silence.
 - Plans déroulés : une locomotive, le plan d'un essieu.
-- Papier, encre, tabac froid.
+- Ça sent le papier, l'encre, le tabac froid.
 - Une règle à calcul, une tasse qui sert de presse-papier.
 - Une bouilloire siffle au couloir, longtemps.
 - Par la fenêtre, un ciel bas.
@@ -419,7 +419,7 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 - Dehors, la lumière est franche. Une voiture, moteur arrêté cette fois.
 
 > **Main au joueur — le couloir.** Quarante mètres, et tout l'institut regarde. Qu'est-ce qu'il
-> fait de ces quarante mètres ?
+> fait de ce couloir ?
 >
 > - **Il salue quelqu'un, il dit un mot.** Lui demander à qui, et quoi. Celui-là prend un risque pour
 >   lui, et le saura.
@@ -530,9 +530,10 @@ La première phrase, qui marque le retour en arrière après la scène du soir :
 À dire, dans l'ordre :
 
 - [« La veille, le 24 avril 1932, à Moscou. Alekseï Guseff arrive à son bureau. »]
-- Kitaï-Gorod. Un ancien immeuble de banque, colonnes et fronton. Façade ocre, fenêtres hautes.
+- À Kitaï-Gorod, un ancien immeuble de banque : des colonnes, un fronton, une façade ocre, de
+  hautes fenêtres.
 - Le Bureau de la Logistique Industrielle.
-- Troisième étage. Un couloir : linoléum, odeur de cire et de papier.
+- Au troisième, un couloir en linoléum. Ça sent la cire et le papier.
 - Des portes identiques, des plaques émaillées. 312, 313, 314…
 - Quelqu'un porte une pile de chemises cartonnées et s'excuse en passant.
 - Tu pousses la porte du 314. Une pièce, six tables. Une dactylo près de la porte.
@@ -640,8 +641,9 @@ il descend la chercher au deuxième et présente son ordre.
   service. [« Camarade Gousseff ? La voiture est en bas. »]
 - Tu as le temps de prendre ton manteau et ta valise, et **de fermer à clé**.
 - Une vieille voiture de service. **Tu es seul à l'arrière.**
-- Gare de Iaroslavski. Elle te dépose devant l'entrée principale, dans le flot, et **elle repart**.
-- Charpente de fer, haut-parleurs qui grésillent.
+- La voiture te dépose devant la gare de Iaroslavski, à l'entrée principale, dans le flot, et
+  **elle repart**.
+- Sous la charpente de fer, des haut-parleurs grésillent.
 - **Tu présentes ton billet**, et on te laisse passer sans rien te demander.
 - Un quai qui grouille : ballots, soldats en permission, une babouchka et ses pirojki.
 
@@ -736,10 +738,11 @@ il descend la chercher au deuxième et présente son ordre.
 
 - [« Le 25 avril 1932, au lever du jour. À la garnison de Reoutov, près de Moscou, le capitaine
   Mikhaïl Voronin est au mess. »]
-- Cour pavée, un drapeau qu'on hisse, une trompette.
+- Dans la cour pavée, on hisse le drapeau. Une trompette sonne.
 - Il fait encore à moitié nuit. Le sol est gelé en surface, boueux dessous.
-- Le mess. Thé fort, pain noir, hareng salé.
-- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule.
+- Au mess, de longues tables de bois, des officiers attablés.
+- Devant toi, du thé fort, du pain noir, du hareng salé.
+- Par la fenêtre, de jeunes appelés qui s'alignent mal. Un sous-officier gueule.
 - Autour de toi, on parle manœuvres, intendance. On blague sur les recrues.
 - Ça sent le cuir, le charbon, la soupe du matin.
 - En face de toi, Fiodorov, un sous-officier. Tu le couvres depuis une histoire de permission.
@@ -757,7 +760,7 @@ il descend la chercher au deuxième et présente son ordre.
 ## B — Premier étage
 
 - Tu montes au premier. Tu frappes.
-- Bureau de bois massif, parquet ciré, carte des districts de l'Ouest.
+- Un bureau de bois massif, un parquet ciré. Au mur, la carte des districts de l'Ouest.
 - Tikhonoff, debout à la fenêtre. Cheveux gris, moustache courte.
 - Il reste un moment de dos. Un signe : asseyez-vous. Tu t'assieds.
 - Puis le visage : fatigué, résigné.
@@ -825,10 +828,10 @@ il descend la chercher au deuxième et présente son ordre.
 
 À dire, le lendemain, dans l'ordre :
 
-- Ta chambre au cantonnement. Spartiate.
+- Ta chambre au cantonnement. Spartiate : un lit de fer, une couverture grise.
 - Sur la table, la montre de ton grand-père, sur un mouchoir blanc.
 - Ton sac de campagne, pliage militaire.
-- Une carte de l'Oural. Magnitogorsk : loin.
+- Une carte de l'Oural. Magnitogorsk est loin, très loin.
 
 > **Main au joueur — le paquetage.** Il est le seul des quatre à partir **préparé**, chez lui, sans
 > personne pour le presser. Lui faire dire l'ordre dans lequel il range, et ce qu'il emporte en plus
@@ -911,7 +914,7 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
   banc, une fenêtre haute, quelqu'un devant la porte. On t'a donné à manger une fois.
 - Puis on t'a conduit ici.
 - Un compartiment vide. Quatre couchettes, une table sous la fenêtre, une lampe à abat-jour.
-- Odeur de charbon, de drap propre, de métal froid.
+- Ça sent le charbon, le drap propre, le métal froid.
 - Dehors, le quai. Des gens qui montent.
 - L'agent est resté dans le couloir, de dos.
 - Tu n'as presque rien mangé, rien dormi depuis la veille.
@@ -950,7 +953,7 @@ rien.**
 - Un capitaine de l'Armée rouge. Bottes cirées.
 - S'il a pris le Tokarev : un étui en bandoulière, fermé.
 - Une enveloppe scellée à la main.
-- Visage juvénile, autorité immédiate.
+- Un visage jeune. Le dos droit, le menton levé.
 
 **À faire : donner au joueur de Voronin l'enveloppe marron.**
 
@@ -1230,7 +1233,7 @@ fais rien.**
 À dire, dans l'ordre :
 
 - Une voix au bout du wagon, qui se rapproche. Un garçon qui parle fort, à qui veut.
-- Vingt-deux ans, une valise en carton. Il passe la tête chez vous.
+- Une vingtaine d'années, une valise en carton. Il passe la tête chez vous.
 - [« Pavel Ilitch ! »] Une affiche, un contrat signé. Manœuvre au combinat.
 - Il récite les chiffres : le plus grand complexe d'Europe, le minerai le plus pur du monde.
 - [« Et vous, camarades ? Qu'est-ce que vous allez y faire ? »]
@@ -1304,9 +1307,9 @@ décembre 1934.
 À dire, dans l'ordre :
 
 - Perm. Quarante minutes d'arrêt : on peut descendre.
-- Air glacial, bruine, vapeur sous les wagons.
+- Dehors, l'air est glacial. Il tombe une bruine fine. De la vapeur monte sous les wagons.
 - Sur le quai : pirojki chauds, lait caillé, œufs durs, kvas.
-- À cinquante mètres, des wagons à bestiaux, portes ouvertes. Un garde armé.
+- Un peu plus loin, des wagons à bestiaux, portes ouvertes. Un garde armé.
 - Des familles entassées, des enfants sur les genoux.
 - Une femme demande de l'eau pour son enfant.
 - Un soldat refuse, d'une voix égale.
@@ -1323,7 +1326,7 @@ décembre 1934.
 
 À dire, deux jours :
 
-- On dort dix, douze heures.
+- On dort des heures entières.
 - Aux arrêts, des femmes le long du train : pommes de terre chaudes, lait caillé, œufs.
 - Certaines gares, personne sur le quai.
 

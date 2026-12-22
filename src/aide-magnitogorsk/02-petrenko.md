@@ -14,11 +14,11 @@
 ::: {.dire lab="À dire — chez lui, dans l'ordre"}
 - Une cuisine modeste. Lampe à pétrole, lumière jaune qui tremble.
 - Un repas déjà froid. Un verre de thé tiède, le sucre au fond.
-- Fin avril à Leningrad : le dégel. L'eau coule dans les gouttières toute la nuit.
+- Fin avril à Leningrad. Dehors, le dégel. L'eau coule dans les gouttières, sans arrêt.
 - Ça sent le chou, la fumée de poêle, le linge humide d'un autre appartement.
 - En dessous, une femme parle. Un ton de reproche, pas de dispute.
 - Un enfant rit. Deux fois, puis on le fait taire.
-- Un chien, dehors, longtemps.
+- Dehors, un chien aboie, longtemps.
 - Sur la table, le recueil : *Nouvelles procédures administratives*, 312 pages. « En vigueur au
   1er mai 1932. »
 - Sur la table : un dossier d'affectations de printemps, rapporté du bureau, que tu comptais finir
@@ -77,9 +77,9 @@
 :::
 
 ::: {.dire lab="À dire — la voiture"}
-- En bas, une GAZ-A noire. Moteur qui tourne depuis un moment, vitre arrière embuée.
+- En bas, une voiture noire, une GAZ-A. Le moteur tourne, la vitre arrière est embuée.
 - Tu es à l'arrière, encadré.
-- Le chauffeur regarde la route. Un cou rasé, un col d'uniforme.
+- Devant, le chauffeur : un cou rasé, un col d'uniforme. Il regarde la route.
 - Les quais de la Neva. Eau noire, plaques de glace qui descendent vers la mer.
 - Le pont. Les réverbères, un sur deux allumé.
 :::

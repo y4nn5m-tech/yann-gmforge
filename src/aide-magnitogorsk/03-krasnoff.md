@@ -17,7 +17,7 @@
 - Une salle de la chaire de mécanique, quatre tables. Trois confrères, chacun à son travail, en
   silence.
 - Plans déroulés : une locomotive, le plan d'un essieu.
-- Papier, encre, tabac froid.
+- Ça sent le papier, l'encre, le tabac froid.
 - Une règle à calcul, une tasse qui sert de presse-papier.
 - Une bouilloire siffle au couloir, longtemps.
 - Par la fenêtre, un ciel bas.
@@ -62,7 +62,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-5. Demande-lui ce qu'il fait de ces quarante mètres. S'il salue quelqu'un : à qui, et quoi.
+5. Demande-lui ce qu'il fait de ce couloir. S'il salue quelqu'un : à qui, et quoi.
    Note-le.
 :::
 

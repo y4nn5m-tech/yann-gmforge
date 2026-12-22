@@ -9,10 +9,11 @@
 ::: {.dire lab="À dire — dans l'ordre"}
 - « Le 25 avril 1932, au lever du jour. À la garnison de Reoutov, près de Moscou, le capitaine
   Mikhaïl Voronin est au mess. »
-- Cour pavée, un drapeau qu'on hisse, une trompette.
+- Dans la cour pavée, on hisse le drapeau. Une trompette sonne.
 - Il fait encore à moitié nuit. Le sol est gelé en surface, boueux dessous.
-- Le mess. Thé fort, pain noir, hareng salé.
-- Dehors, de jeunes appelés qui s'alignent mal, un sous-officier qui gueule.
+- Au mess, de longues tables de bois, des officiers attablés.
+- Devant toi, du thé fort, du pain noir, du hareng salé.
+- Par la fenêtre, de jeunes appelés qui s'alignent mal. Un sous-officier gueule.
 - Autour de toi, on parle manœuvres, intendance. On blague sur les recrues.
 - Ça sent le cuir, le charbon, la soupe du matin.
 - En face de toi, Fiodorov, un sous-officier. Tu le couvres depuis une histoire de permission.
@@ -28,7 +29,7 @@
 ::: {.dire lab="À dire"}
 - Un planton : « Camarade capitaine. Le commandant Tikhonoff vous attend. »
 - Tu montes au premier. Tu frappes.
-- Bureau de bois massif, parquet ciré, carte des districts de l'Ouest.
+- Un bureau de bois massif, un parquet ciré. Au mur, la carte des districts de l'Ouest.
 - Tikhonoff, debout à la fenêtre. Cheveux gris, moustache courte.
 - Il reste un moment de dos. Un signe : asseyez-vous. Tu t'assieds.
 - Puis le visage : fatigué, résigné.
@@ -89,10 +90,10 @@
 :::
 
 ::: {.dire lab="À dire — le lendemain, dans l'ordre"}
-- Ta chambre au cantonnement. Spartiate.
+- Ta chambre au cantonnement. Spartiate : un lit de fer, une couverture grise.
 - Sur la table, la montre de ton grand-père, sur un mouchoir blanc.
 - Ton sac de campagne, pliage militaire.
-- Une carte de l'Oural. Magnitogorsk : loin.
+- Une carte de l'Oural. Magnitogorsk est loin, très loin.
 :::
 
 ::: {.mj lab="À faire"}

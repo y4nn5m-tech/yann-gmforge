@@ -2,11 +2,11 @@
 
 ## Guseff — Moscou, 24 avril 1932
 
-::: {.mj lab="À faire"}
+::: {.mj}
 1. Donne-lui, de la main à la main : la carte du Parti, la photo de Natacha.
 :::
 
-::: {.dire lab="À dire — dans l'ordre"}
+::: {.dire}
 - « La veille, le 24 avril 1932, à Moscou. Alekseï Guseff arrive à son bureau. »
 - À Kitaï-Gorod, un ancien immeuble de banque : des colonnes, un fronton, une façade ocre, de
   hautes fenêtres.
@@ -22,14 +22,18 @@
 - Zoïa, une collègue, t'apporte ton thé. Elle parle beaucoup trop.
 - Dans ton tiroir, le double d'une demande de congé, déposée il y a un mois. Toujours sans
   réponse.
+
+**Tu lui demandes**
+
+- « Les tableaux, Zoïa, ta demande de congé : tu t'occupes de quoi ? »
 :::
 
-::: {.mj lab="À faire"}
-2. Demande-lui laquelle des trois il prend. Note son choix, et tout détail qu'il y ajoute : c'est
-   ce qu'il racontera de son travail pendant trois semaines.
+::: {.mj}
+2. Note son choix, et tout détail qu'il y ajoute : c'est ce qu'il racontera de son travail pendant
+   trois semaines.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - La dactylo, sans lever les yeux : « Camarade Guseff. On vous attend. Bureau 320. »
 - Tu longes le couloir jusqu'au 320. Tu frappes. « Entrez. »
 - Deux fenêtres sur une cour grise.
@@ -40,32 +44,35 @@
 - « Vous êtes détaché. Magnitogorsk. Départ après-demain. Trois semaines, aller-retour compris. »
 - « Coordination logistique, comme d'habitude. Le complexe accuse des retards. »
 - Il fait glisser vers toi ton ordre de mission, déjà rempli. Il n'y a qu'à signer.
-:::
 
-::: {.dire lab="À dire — s'il pose une question"}
+**S'il pose une question**
+
 - « Vous verrez le reste sur place. »
+
+**Tu lui demandes**
+
+- « Tu signes tout de suite, ou tu lis d'abord ? »
 :::
 
-::: {.mj lab="À faire"}
-3. Demande-lui s'il signe tout de suite, ou s'il lit d'abord. S'il lit ligne à ligne, note-le pour
-   l'aparté.
+::: {.mj}
+3. S'il lit ligne à ligne, note-le pour l'aparté.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - Lévine tamponne. Un bruit sec. Il te rend ton ordre.
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 4. Donne-lui son ordre de mission (n° 0447 / L.I.).
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - Lévine : « Passez au deuxième, au guichet des frais. Votre avance et votre billet de train vous
   y attendent. »
 - L'homme en noir te regarde toujours.
-:::
 
-::: {.dire lab="À dire — le guichet des frais, dans l'ordre"}
+**Le guichet des frais**
+
 - Au deuxième, une porte avec un guichet découpé dedans, un banc en bois en face. Deux personnes
   attendent.
 - Ton tour vient. Tu glisses ton ordre de mission par le guichet.
@@ -75,30 +82,43 @@
 - Il compte les roubles deux fois, pose ton billet de train par-dessus, et te pousse un bordereau à
   signer.
 - Pendant que tu signes : « …En cette saison, remarque. Couvre-toi bien. »
+
+**S'il a pris Zoïa**
+
+- En remontant, tu croises Zoïa.
 :::
 
-::: {.mj lab="À faire"}
-5. S'il a pris Zoïa, il peut la croiser en remontant. Elle ne sait rien : à lui de lui dire ou non.
+::: {.mj}
+5. Elle ne sait rien : à lui de lui dire ou non.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - Tu rentres chez toi. Tu as deux jours, seul.
+
+**Tu lui demandes**
+
+- « Qu'est-ce que tu mets dans ta valise ? »
 :::
 
-::: {.mj lab="À faire"}
-6. Demande-lui ce qu'il met dans sa valise. Sa fiche : vêtements chauds, nécessaire d'écriture,
-   carte du Parti, le livre, la photo.
+::: {.mj}
+6. Sa fiche : vêtements chauds, nécessaire d'écriture, carte du Parti, le livre, la photo.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - Sur ton étagère : « Fondations du Léninisme », de Staline. 164 pages. Dédicacé.
+
+**Tu lui demandes**
+
+- « Tu le prends ? »
 :::
 
-::: {.mj lab="À faire"}
-7. Demande-lui s'il le prend. Ne commente pas.
+::: {.mj}
+7. Ne commente pas.
 :::
 
-::: {.dire lab="À dire — deux jours plus tard, dans l'ordre"}
+::: {.dire}
+**Deux jours plus tard**
+
 - En fin d'après-midi, on frappe à ta porte. Un homme en casquette de service : « Camarade
   Gousseff ? La voiture est en bas. »
 - Tu as le temps de prendre ton manteau et ta valise, et de fermer à clé.
@@ -108,30 +128,31 @@
 - Sous la charpente de fer, des haut-parleurs grésillent.
 - Tu présentes ton billet. On te laisse passer sans rien te demander.
 - Un quai qui grouille : ballots, soldats en permission, une babouchka et ses pirojki.
-:::
 
-::: {.dire lab="À dire — s'il regarde le quai"}
+**S'il regarde le quai**
+
 - Un homme porte sa valise entre deux civils aux mains libres.
 - Un autre, plus âgé, entre par la grille latérale, la valise tenue à deux mains devant lui. Trois
   hommes le lâchent au marchepied.
 - Un militaire arrive seul, à l'heure. Deux permissionnaires le saluent.
 :::
 
-::: {.mj lab="À faire"}
-8. Décris, ne nomme personne. Il monte en dernier, quand les trois autres sont déjà dans le
-   compartiment.
+::: {.mj}
+8. Ne nomme personne. Il monte en dernier, quand les trois autres sont déjà dans le compartiment.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - Tu montes. Seconde classe, une couchette, une lampe à abat-jour.
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 9. Sors avec lui. Deux minutes, montre en main.
 10. Donne-lui la note pliée de son chef, et la feuille à en-tête de son rapport secret.
 :::
 
-::: {.dire lab="À dire — à lui seul"}
+::: {.dire}
+**À lui seul**
+
 - « Tu es un agent de la Guépéou. Ta vraie mission : surveiller les trois autres, et écrire un
   second rapport sur eux. »
 - « Les trois ont été choisis parce qu'ils sont sous le coup d'une enquête de fiabilité. Et si
@@ -141,7 +162,7 @@
   même par son chef. »
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 11. Ne lui demande rien d'en faire. Rentrez.
 :::
 

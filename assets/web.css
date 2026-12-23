@@ -11,10 +11,12 @@
   .head { background:#1d262c; }
   th { background:#202a31; color:#cfe0ec; border-bottom-color:#4a6a80; }
   td { border-bottom-color:#2c3a44; }
-  .dire{background:#12222e} .jeu{background:#132417} .mj{background:#2a1414}
+  .dire{background:#143449; border-color:#5fb0e8} .jeu{background:#132417} .mj{background:#4a1c1c; border-color:#f07a70}
   .obj{background:#1e1830} .warn{background:#2a2312}
-  .dire strong{color:#8fc4e8} .jeu strong{color:#8fd6a0} .mj strong{color:#f0a0a0}
+  .dire strong{color:#ffd97a} .jeu strong{color:#8fd6a0} .mj strong{color:#ffc9c0}
   .obj strong{color:#c0aaf0} .warn strong{color:#e8cf80}
+  .dire .lab{color:#8fc4e8} .jeu .lab{color:#8fd6a0} .mj .lab{color:#f0a0a0}
+  .obj .lab{color:#c0aaf0} .warn .lab{color:#e8cf80}
 }
 
 /* --- panneau de navigation (site seul) ---------------------------------

@@ -2,11 +2,13 @@
 
 ## Le monde en 1932
 
-::: {.mj lab="À faire"}
+::: {.mj}
 5. Lis le monde en 1932, posément. Une minute et demie.
 :::
 
-::: {.dire lab="À lire tel quel"}
+::: {.dire}
+**À lire tel quel**
+
 « Le monde, en 1932. L'Amérique est à genoux, ruinée par la Grande Dépression ; elle se replie sur
 elle-même. L'Allemagne n'a pas digéré Versailles, et Hitler y monte. En Italie, Mussolini tient le
 pays. Le Japon vient d'envahir la Mandchourie. La France et l'Angleterre ont encore leurs empires,
@@ -28,18 +30,20 @@ Alors, la nuit, dans les villes, des bottes montent un escalier, quelque part. E
 demande où est parti le voisin. »
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 6. Donne les enveloppes, sans un mot, chacune à son prénom.
 7. Ils ouvrent les enveloppes. Dix minutes. Attends que le dernier ait fini.
 :::
 
-::: {.dire lab="À dire — une fois les enveloppes ouvertes"}
+::: {.dire}
+**Une fois les enveloppes ouvertes**
+
 - « Lisez la fiche, puis le background. Prenez votre temps : dix minutes. »
 - « Cherchez comment il parle, ce qu'il veut, et ce qu'il préfère taire. »
 - « Gardez-le pour vous. Une question ? Faites-moi signe, je viens. »
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 8. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
 :::
 

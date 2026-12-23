@@ -132,6 +132,7 @@ titre existe encore : un titre renommé casse le contrôle, pas l'index en silen
 - `20-descriptions` › « Les baraquements collectifs »
 - `20-descriptions` › « Le réfectoire collectif »
 - le premier soir : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » › « J — Le baraquement »
+- le premier midi, s'ils sont passés par les chambres : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » › « K — Le repas de midi »
 - `50-temporalite` › « La soirée »
 - `60-kassym` › « Ce qu'il sait — par sujet » › « Où manger — le réfectoire collectif »
 

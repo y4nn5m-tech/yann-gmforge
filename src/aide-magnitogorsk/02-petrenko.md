@@ -2,16 +2,16 @@
 
 ## Petrenko — Leningrad, 25 avril 1932
 
-::: {.mj lab="À faire"}
+::: {.mj}
 1. Donne-lui, de la main à la main : la carte du Parti, le certificat d'études.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - « Le soir du 25 avril 1932, à Leningrad, dans un immeuble du cœur de la ville, au cinquième
   étage, Borislav Petrenko est chez lui. »
-:::
 
-::: {.dire lab="À dire — chez lui, dans l'ordre"}
+**Chez lui**
+
 - Une cuisine modeste. Lampe à pétrole, lumière jaune qui tremble.
 - Un repas déjà froid. Un verre de thé tiède, le sucre au fond.
 - Fin avril à Leningrad. Dehors, le dégel. L'eau coule dans les gouttières, sans arrêt.
@@ -26,14 +26,20 @@
 - Une lettre de l'institution où tu as grandi, pas encore ouverte.
 - Et tu penses à Griboïedov, un collègue muté la semaine dernière sans explication. Personne n'en
   parle.
+
+**Tu lui demandes**
+
+- « Qu'est-ce que tu fais de ta soirée ? »
 :::
 
-::: {.mj lab="À faire"}
-2. Demande-lui ce qu'il fait de sa soirée. Il prend l'une des trois et la joue.
+::: {.mj}
+2. Il prend l'une des trois et la joue.
 3. Note un nom, un projet, une chose à protéger. Ne commente pas, ne relance pas deux fois.
 :::
 
-::: {.dire lab="À dire — dans cet ordre, sans accélérer"}
+::: {.dire}
+**Dans cet ordre, sans accélérer**
+
 - Puis la nuit tombe pour de bon. Plus un bruit. Même le chien.
 - Des bottes dans l'escalier. Plusieurs étages plus bas.
 - Elles s'arrêtent. Une porte, ailleurs. Pas la tienne.
@@ -42,14 +48,17 @@
 - Elles s'arrêtent. Tout près.
 - Un silence un peu trop long.
 - Trois coups secs.
+
+**Tu lui demandes**
+
+- « Avant que la porte s'ouvre, tu as le temps de faire une seule chose. Laquelle ? »
 :::
 
-::: {.mj lab="À faire"}
-4. Demande-lui la seule chose qu'il fait avant que la porte s'ouvre. Accorde-la. S'il range, cache
-   ou brûle quelque chose : note quoi, sans commenter.
+::: {.mj}
+4. Accorde-la. S'il range, cache ou brûle quelque chose : note quoi, sans commenter.
 :::
 
-::: {.dire lab="À dire"}
+::: {.dire}
 - La porte s'ouvre sans qu'on ait répondu.
 - Deux hommes. Manteaux longs, humides aux épaules.
 - Boue séchée sur les bottes.
@@ -59,71 +68,82 @@
 - Il enchaîne : « Vous allez nous suivre. »
 - L'autre regarde la pièce. Il soulève le couvercle de la casserole. Le repose.
 - « Prenez vos affaires. »
+
+**S'il demande où, pourquoi, combien de temps**
+
+- Les deux hommes se taisent.
+
+**S'il insiste**
+
+- L'un des deux, presque gentiment : « Prenez de quoi tenir une semaine. »
+
+**Tu lui demandes**
+
+- « Qu'est-ce que tu emportes, dans l'ordre ? Et qu'est-ce que tu ajoutes ? »
 :::
 
-::: {.mj lab="À faire"}
-5. Où, pourquoi, combien de temps : ils ne répondent pas. S'il insiste, l'un des deux, presque
-   gentiment :
+::: {.mj}
+5. Sa fiche : vêtements de ville, réserve de tabac, carte du Parti, nécessaire d'écriture, le
+   recueil.
+6. Note ce qu'il laisse, sans le signaler.
 :::
 
-::: {.dire lab="À dire"}
-- « Prenez de quoi tenir une semaine. »
-:::
+::: {.dire}
+**La voiture**
 
-::: {.mj lab="À faire"}
-6. Demande-lui ce qu'il emporte, dans l'ordre, et ce qu'il ajoute. Sa fiche : vêtements de ville,
-   réserve de tabac, carte du Parti, nécessaire d'écriture, le recueil.
-7. Note ce qu'il laisse, sans le signaler.
-:::
-
-::: {.dire lab="À dire — la voiture"}
 - En bas, une voiture noire, une GAZ-A. Le moteur tourne, la vitre arrière est embuée.
 - Tu es à l'arrière, encadré.
 - Devant, le chauffeur : un cou rasé, un col d'uniforme. Il regarde la route.
 - Les quais de la Neva. Eau noire, plaques de glace qui descendent vers la mer.
 - Le pont. Les réverbères, un sur deux allumé.
-:::
 
-::: {.dire lab="À dire — s'il parle"}
+**S'il parle**
+
 - « Où est-ce qu'on va ? » → « À la gare. »
 - « Qu'est-ce qu'on me reproche ? » → un silence, puis l'autre, au chauffeur : « Prends les
   quais, c'est dégagé. »
 - « Est-ce que je peux prévenir quelqu'un ? » → « Vous écrirez. »
 :::
 
-::: {.mj lab="À faire"}
-8. S'il se tait, ne force rien.
+::: {.mj}
+7. S'il se tait, ne force rien.
 :::
 
-::: {.dire lab="À dire — la gare"}
+::: {.dire}
+**La gare**
+
 - Place Vosstaniya, la gare de Moscou. Façade jaune sous la pluie fine.
 - Une grille latérale, un quai à l'écart, un employé qui détourne le regard.
 - Un compartiment. Un agent reste dans le couloir, debout.
 :::
 
-::: {.mj lab="À faire"}
-9. Pendant que l'agent s'installe dans le couloir, donne-lui son ordre de détachement, sans
+::: {.mj}
+8. Pendant que l'agent s'installe dans le couloir, donne-lui son ordre de détachement, sans
    commentaire. Il le lit ou le range : les deux vont.
-10. S'il le lit : laisse venir le soulagement, puis la colère. Ne réponds pas aux pourquoi.
+9. S'il le lit : laisse venir le soulagement, puis la colère. Ne réponds pas aux pourquoi.
 :::
 
-::: {.dire lab="À dire — à la table"}
+::: {.dire}
+**À la table**
+
 - « Chacun aura deux minutes seul avec moi. Pendant ce temps, les autres relisent leur
   personnage. Ce qui s'y dit vous appartient. »
 :::
 
-::: {.mj lab="À faire"}
-11. Sors avec lui. Deux minutes, montre en main.
+::: {.mj}
+10. Sors avec lui. Deux minutes, montre en main.
 :::
 
-::: {.dire lab="À dire — à lui seul"}
+::: {.dire}
+**À lui seul**
+
 - « Tu as déposé ta candidature à la Guépéou il y a trois mois. Tu attends toujours la réponse.
   Cette mission est très probablement le test, et tu le sais. »
 - « Tu caches tes parents, des monarchistes fusillés : tu ne fais jamais un pas de travers. »
 :::
 
-::: {.mj lab="À faire"}
-12. Ne lui demande rien d'en faire. Rentrez.
+::: {.mj}
+11. Ne lui demande rien d'en faire. Rentrez.
 :::
 
 :::

@@ -75,7 +75,7 @@ est **curieux, et il n'ose qu'à moitié**.
 Ils ont deux chambres dans un baraquement collectif. Lui rentre chaque soir à la yourte familiale,
 en périphérie, avec les autres familles kazakhes et bachkires.
 
-- Les baraquements : pour ceux qui ont un contrat. Deux lits superposés, une armoire, un poêle loin.
+- Les baraquements : pour ceux qui ont un contrat. Deux lits, une armoire, un poêle loin.
 - Les tentes : pour les koulaks déportés et les prisonniers de droit commun.
 - Les yourtes : les familles venues des steppes. La sienne.
 - **Berezki** : les étrangers et les cadres du Parti. Huit kilomètres. [« On n'y va pas. »]

@@ -2,7 +2,9 @@
 
 ## Kassym
 
-::: {.dire lab="À dire — la pancarte, dans l'ordre"}
+::: {.dire}
+**La pancarte**
+
 - Après les wagons, le quai s'élargit.
 - Un garçon tient une pancarte à deux mains, au milieu du passage. On le bouscule, il ne bouge pas.
 - Seize ans, pas plus. De la boue jusqu'aux genoux, une chemise propre, usée aux coudes.
@@ -11,40 +13,64 @@
 - Il dévisage tous ceux qui passent.
 :::
 
-::: {.mj lab="À faire"}
-1. Attends qu'ils aillent vers lui et qu'ils parlent les premiers. S'ils passent sans s'arrêter, il
-   voit l'uniforme et court derrière eux.
+::: {.mj}
+1. Attends qu'ils aillent vers lui et qu'ils parlent les premiers.
 :::
 
-::: {.dire lab="À dire — quand ils se présentent"}
+::: {.dire}
+**S'ils passent sans s'arrêter**
+
+- Le garçon voit l'uniforme et court derrière vous.
+
+**Quand ils se présentent**
+
 - Il se redresse d'un coup et cache la pancarte dans son dos.
 - « Kassym Volkoff, du Komsomol ! C'est moi, votre guide. Ils m'ont choisi, moi. »
 - « Une délégation de Moscou… Pardon. Vos noms, camarades ? Pour que je ne me trompe pas. »
 :::
 
-::: {.mj lab="À faire"}
-2. Chacun donne son nom. Répète-les un par un, à voix basse, comme lui. Il ne se trompera plus
-   jamais.
+::: {.mj}
+2. Attends que chacun ait donné son nom.
 :::
 
-::: {.dire lab="À dire — dans l'ordre"}
+::: {.dire}
+**Kassym**
+
+- Il répète vos noms, un par un, à voix basse.
+:::
+
+::: {.mj}
+3. À partir de là, il ne se trompe plus jamais.
+:::
+
+::: {.dire}
 - Une équipe passe, la pelle sur l'épaule, couverte de boue. Ils chantent.
 - Kassym les regarde, puis vous : « Vous entendez ? Ils ont fait toute la nuit. »
 - « Il y a trois ans, ici, c'était de l'herbe. Cet hiver, la première fonte est sortie. Tout le
   monde criait ! »
-:::
 
-::: {.dire lab="À dire — camarade Krasnoff"}
+**Camarade Krasnoff**
+
 - « On m'a dit : ils viennent pour les accidents. C'est vous qui allez trouver, camarade ? Vous
   commencez par quoi ? »
 :::
 
-::: {.mj lab="À faire"}
-3. Laisse-le répondre, et les autres aussi. Kassym boit leurs paroles.
-4. Il sort de sa veste une feuille pliée en huit. Pose le plan A3 sur la table.
+::: {.mj}
+4. Laisse-le répondre, et les autres aussi.
 :::
 
-::: {.dire lab="À dire — le plan, dans l'ordre"}
+::: {.dire}
+- Kassym boit vos paroles.
+- Puis il sort de sa veste une feuille pliée en huit.
+:::
+
+::: {.mj}
+5. Pose le plan A3 sur la table.
+:::
+
+::: {.dire}
+**Le plan**
+
 - « C'est pour vous. J'ai écrit les noms moi-même. »
 - Il montre du doigt : « La gare, on est là. Les tentes. Les baraquements. L'usine, au milieu. »
 - « Là, c'est vous. Et là, c'est chez moi, la yourte. »
@@ -55,10 +81,22 @@
 - « Mais cette semaine, je ne descends pas. Cette semaine, je suis avec vous ! »
 :::
 
-::: {.mj lab="À faire"}
-5. Ne souligne rien. Laisse-les regarder le plan et poser leurs questions.
-6. Kassym prend trois valises d'un coup, c'est trop. Demande s'ils le laissent faire. Si l'un veut
-   reprendre la sienne : « Non, non, je porte ! »
+::: {.mj}
+6. Ne souligne rien. Laisse-les regarder le plan et poser leurs questions.
+:::
+
+::: {.dire}
+**Les valises**
+
+- Kassym prend trois valises d'un coup. C'est trop.
+- « Vous le laissez faire ? »
+
+**Si l'un veut reprendre la sienne**
+
+- « Non, non, je porte ! »
+:::
+
+::: {.mj}
 7. Note comment chacun le traite. La table peut rire de lui, toi jamais.
 :::
 

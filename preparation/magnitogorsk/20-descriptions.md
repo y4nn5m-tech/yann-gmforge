@@ -97,7 +97,7 @@ descend du plan large au détail à hauteur d'homme.
 ### Le couloir principal
 
 - Couloir long et étroit aux planches craquant sous chaque pas
-- Ampoule unique pendant au bout d'un fil tous les dix mètres
+- Une bougie ou une lampe à huile de loin en loin
 - Odeur de corps confinés, de soupe froide et de linge humide
 - Portes de chambres numérotées à la craie se succédant des deux côtés
 - Filet d'eau froide suintant d'une planche disjointe dans un coin
@@ -111,7 +111,7 @@ descend du plan large au détail à hauteur d'homme.
 ### La chambre des personnages
 
 - Pièce étroite éclairée par une seule bougie sur la table
-- Deux lits superposés aux montants métalliques rouillés
+- Deux lits aux montants métalliques rouillés
 - Matelas de paille recouvert d'une toile à sac grossière
 - Couverture militaire unique pliée au pied de chaque lit
 - Armoire bancale dont la porte ne ferme pas complètement
@@ -1276,8 +1276,8 @@ descend du plan large au détail à hauteur d'homme.
 - Odeur de charbon brûlé et de corps non lavés
 - Café improvisé de Sacha Orloff entre deux wagons LES BARAQUEMENTS / logement PJ
 - Long bâtiment de bois aux planches disjointes
-- Couloir étroit, ampoule unique pendant au fil
-- Chambre : deux lits superposés, une armoire bancale
+- Couloir étroit, une lampe à huile
+- Chambre : deux lits, une armoire bancale
 - Froid remontant du sol malgré le poêle distant
 - Odeur de paille humide et de corps confinés
 - Salle commune : poêle ronflant, vodka sous la table

@@ -1982,39 +1982,40 @@ Puis, sur l'autre rive :
 > **Et dans les deux cas, ils sont seuls.** Kassym rentre dormir à la yourte familiale — il l'a dit
 > dès la gare. Leur premier contact avec la salle commune se fait **sans guide et sans interprète**.
 
-### L'approche
+### Le chemin
 
-- Un long bâtiment rectangulaire, bas, sans fenêtres en façade.
-- Planches mal équarries, noircies par l'humidité. Toit de tôle rouillée, bombé.
-- Un numéro peint à la chaux sur la porte, à moitié effacé.
-- Des vêtements qui sèchent sur des fils tendus entre les baraquements.
-- Des paires de bottes alignées contre le mur, couvertes de boue.
-- Un groupe d'ouvriers fume en silence, assis sur une caisse. Ils les regardent passer.
-- Ça sent le bois mouillé et la fumée froide avant même d'entrer.
+À dire, s'ils arrivent de la gare (si l'un a gardé sa valise, seulement « Kassym repart aussitôt ») :
 
-### Le couloir
+- « Les chambres d'abord ! » Kassym repart aussitôt, vos valises à bout de bras.
+- Vous le suivez entre les baraquements. Il coupe à gauche, à droite, il vous montre les planches
+  cassées.
 
-- Long, étroit, les planches craquent sous chaque pas.
-- Une ampoule au bout d'un fil tous les dix mètres.
-- Des portes numérotées à la craie, des deux côtés.
-- Des clous plantés dans les murs en guise de patères, surchargés.
-- Un filet d'eau froide suinte d'une planche disjointe, dans un coin.
-- Un enfant court pieds nus sans qu'on sache d'où il vient.
-- Un ouvrier traverse en chemise sans regarder les nouveaux arrivants.
-- Des murmures derrière une porte close, qui s'interrompent à leur passage.
-- Odeur de corps confinés, de soupe froide, de linge humide.
+À dire, s'ils arrivent le soir :
 
-### Leur chambre
+- Le jour baisse. Kassym vous ramène entre les baraquements, une lampe à la main.
+- « Vos valises sont déjà là-bas, camarades. »
 
-- Une pièce étroite. Une seule bougie sur la table.
-- Deux lits superposés, montants métalliques rouillés.
-- Matelas de paille sous une toile à sac. Une couverture militaire pliée au pied de chaque lit.
-- Une armoire bancale dont la porte ne ferme pas tout à fait.
-- Deux chaises aux pieds inégaux, calées avec un bout de bois.
-- Une fenêtre minuscule, carreaux opaques de condensation.
-- Le froid remonte du sol malgré le poêle, qui est loin.
-- Une inscription griffonnée à l'ongle dans le bois du montant de lit.
-- Le lit du dessus grince au moindre mouvement.
+### L'arrivée, et les chambres
+
+À dire, dans l'ordre :
+
+- Il s'arrête devant un long bâtiment en bois, bas, noirci. Un numéro à la chaux sur la porte.
+- Dedans, un couloir sombre. Des bougies, une lampe à huile, des portes des deux côtés.
+- Ça sent la laine mouillée, la fumée et le chou.
+- Derrière une porte, des voix. Elles s'arrêtent quand vous passez.
+- Au fond, deux chambres, côte à côte.
+
+> **Camarade Voronin.** Son nom est le seul sur la pancarte : Kassym le prend pour le chef.
+>
+> - Kassym te tend deux clés : « Deux chambres, deux lits chacune. Qui dort avec qui, camarade
+>   capitaine ? »
+
+Puis, une fois répartis :
+
+- Deux lits, un matelas de paille, une couverture pliée au pied.
+- Une armoire, deux chaises, une table, une bougie.
+- Une petite fenêtre, pleine de buée.
+- La cloison est en planches. Dans la chambre d'à côté, on entend quelqu'un tousser.
 
 > **Main aux joueurs — qui dort avec qui.** Quatre personnes, deux chambres. **Premier choix social
 > du groupe, et il ne coûte rien à arbitrer.**
@@ -2028,6 +2029,24 @@ Puis, sur l'autre rive :
 > **L'inscription dans le montant du lit.** Quelqu'un a dormi là avant eux et a gravé quelque chose
 > à l'ongle. **Décider quoi avant la séance** — un prénom, une date, un décompte de jours, une
 > prière. Ça ne mène nulle part et ça ne s'explique jamais.
+
+### Les cartes de repas, et Kassym s'en va
+
+**À faire : donner à chacun sa carte de repas.** Kassym :
+
+- « Pour le réfectoire. Un repas par jour. Vous, vous n'attendez pas. »
+- « Pour se laver, c'est le bâtiment en face. »
+
+À dire, en fin de matinée :
+
+- « Je vous attends dehors, camarades. Prenez votre temps. »
+- Il sort. Dehors, il pleut.
+- Vous êtes seuls dans les chambres. Petrenko, qu'est-ce que tu fais ? Krasnoff ? Voronin ? Guseff ?
+
+À dire, le soir (le réfectoire a fermé à deux heures) :
+
+- « Je rentre à la yourte. Demain matin, je suis là ! »
+- Une femme vous tend du pain, deux tranches chacun.
 
 ### La salle commune — et c'est la vraie trouvaille
 
@@ -2096,6 +2115,59 @@ Puis, sur l'autre rive :
 > non à Sacha Orloff · et le choix du baraquement ou de la police.
 
 ---
+
+## K — Le repas de midi
+
+> **Seulement s'ils sont passés par les chambres d'abord.** S'ils sont allés chez Igor, il est midi
+> passé quand ils en sortent, et leur après-midi commence.
+
+À dire, dans l'ordre :
+
+- Dehors, Kassym vous attend sous la pluie, les cheveux collés. « C'est bien, les chambres ? »
+- « Venez, on mange. Après deux heures, c'est fermé. » Il repart devant.
+- Au bout des planches, un grand bâtiment gris. De la vapeur sort entre les planches des murs.
+- Une file longe tout le mur et tourne au coin. Chacun tient sa gamelle à la main.
+- Kassym montre la porte : « C'est là, camarades. Avec votre carte, vous passez devant. »
+
+**À faire : les laisser choisir, passer devant ou faire la queue. Le noter, sans commenter** — la
+salle commune du soir s'en souvient.
+
+À dire, s'ils passent devant :
+
+- La file vous regarde passer. Les voix baissent.
+
+S'ils font la queue, camarade Guseff :
+
+- L'homme devant toi se retourne, regarde ton manteau : « Moscou ? Et vous attendez ? »
+
+S'ils n'invitent pas Kassym — invité, il mange avec eux :
+
+- Kassym s'arrête à la porte. « Je vous attends là, camarades. »
+
+Dedans, dans l'ordre :
+
+- Il fait chaud, humide. De longues tables, des bancs, des gens serrés.
+- Une femme en tablier gris remplit vos gamelles à la louche.
+- À côté, des ouvriers se penchent pour voir combien on vous en a mis.
+- Soupe de chou, un os au fond, une tranche de pain gris.
+- Vous cherchez une place. Au bout d'un banc, des ouvriers se serrent, et vous vous asseyez.
+
+Les laisser parler s'ils en ont envie. Si l'un d'eux écoute autour de lui, sans jet :
+
+- « Elle est encore plus claire qu'hier, la soupe. »
+- « Encore un wagon couché. On a tout rechargé à la pelle. »
+- « J'ai vu des policiers dans le lac, avec des perches. Je me demande bien ce qu'ils fabriquent. »
+- Un des ouvriers voit que tu écoutes. Il touche le coude de son voisin, et ils se taisent.
+
+> **Le wagon, ce sont les sabotages ; les policiers dans le lac cherchent Tkachenko, le déserteur.**
+> Les ouvriers ne savent pas pourquoi ils y sont.
+> Deux des cinq dossiers d'Igor, entendus une heure avant qu'il les sorte. Rien de plus : devant des
+> inconnus en manteau de ville, les ouvriers se taisent vite.
+
+Puis, pour partir :
+
+- Les gamelles sont vides. Vous ressortez.
+- Kassym : « Camarades, le camarade Pavlenko nous attend. »
 
 # 8. Le briefing — Igor Pavlenko
 

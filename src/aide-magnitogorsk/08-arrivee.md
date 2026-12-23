@@ -2,7 +2,9 @@
 
 ## L'arrivée — Magnitogorsk, 3 mai 1932
 
-::: {.dire lab="À dire — Tcheliabinsk, dans l'ordre"}
+::: {.dire}
+**Tcheliabinsk**
+
 - Tcheliabinsk. Le transsibérien continue vers l'est. Vous, vous descendez.
 - Vous montez dans un autre train, plus court, plus vieux.
 - En tête, des wagons de marchandises, gardés par des soldats.
@@ -10,9 +12,9 @@
   avec des compartiments.
 - Deux cent soixante kilomètres en vingt heures.
 - Aux arrêts, la boue jusqu'aux mollets. Tout le monde reste à bord.
-:::
 
-::: {.dire lab="À dire — l'air change, dans l'ordre"}
+**L'air change**
+
 - « Le 3 mai 1932, au matin. Une semaine depuis Moscou. »
 - Le train ralentit.
 - Un goût de métal dans la bouche.
@@ -22,11 +24,13 @@
 - De hautes cheminées. Dix, peut-être plus.
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 1. Prends ton temps. N'explique rien.
 :::
 
-::: {.dire lab="À dire — par la fenêtre, dans l'ordre"}
+::: {.dire}
+**Par la fenêtre**
+
 - Une mer de tentes et de yourtes, plantées n'importe comment.
 - Les fumées de dizaines de feux.
 - De la boue noire entre les tentes. Pas un chemin.
@@ -40,20 +44,25 @@
 - Devant une porte, des ouvriers assis sur une caisse, qui fument.
 - Des rues de terre, des planches jetées en travers.
 - Le train avance au pas. Ça n'en finit pas.
-:::
 
-::: {.dire lab="À dire — Pavel Ilitch, dans l'ordre"}
+**Pavel Ilitch**
+
 - Pavel Ilitch est à votre porte, sa valise en carton à la main. Il regarde dehors.
 - « Vous avez vu les tentes ? Moi, on m'a promis un lit. »
 - « Vous croyez que c'est là qu'ils vont me mettre, camarades ? »
 :::
 
-::: {.mj lab="À faire"}
-2. Laisse-les répondre. Quoi qu'ils disent, il hoche la tête et retourne à la vitre du couloir.
-   S'ils se taisent, enchaîne.
+::: {.mj}
+2. Laisse-les répondre. S'ils se taisent, enchaîne.
 :::
 
-::: {.dire lab="À dire — l'usine, dans l'ordre"}
+::: {.dire}
+**Quoi qu'ils répondent**
+
+- Pavel Ilitch hoche la tête et retourne à la vitre du couloir.
+
+**L'usine**
+
 - Et puis l'usine.
 - Une lueur orange sur les nuages bas.
 - Des hauts-fourneaux.
@@ -65,9 +74,9 @@
 - Des hommes en haillons creusent à la pelle. Des soldats autour, le fusil à l'épaule.
 - Des voies qui s'entrelacent, des grues, des montagnes de minerai.
 - Un bruit sourd, continu. Le sol vibre.
-:::
 
-::: {.dire lab="À dire — le débarquement, dans l'ordre"}
+**Le débarquement**
+
 - Le train ralentit encore, de plus en plus. Il entre dans une zone de triage.
 - Les wagons de marchandises partent sur une autre voie, toujours sous escorte.
 - Votre wagon s'arrête le long d'un quai de fortune, en planches mal jointes.
@@ -83,12 +92,14 @@
 - La vieille femme est toujours à genoux dans la boue.
 :::
 
-::: {.mj lab="À faire"}
+::: {.mj}
 3. Ne la désigne pas, ne demande rien. Si quelqu'un remonte le flot pour l'aider, les autres le
    voient. Pas de jet, pas de commentaire.
 :::
 
-::: {.dire lab="À dire — camarade Petrenko"}
+::: {.dire}
+**Camarade Petrenko**
+
 - Tes bottes s'enfoncent. La boue jusqu'au mollet.
 :::
 

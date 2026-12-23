@@ -3,13 +3,13 @@
 ## Le premier soir
 
 ::: {.dire}
-**S'ils reviennent de chez Igor**
+**S'ils ont vu Igor l'après-midi**
 
 - Kassym vous ramène au baraquement, une lampe à la main.
 - « Je rentre à la yourte. Demain matin, je suis là ! »
 - À l'entrée, une femme vous tend du pain, deux tranches chacun.
 
-**S'ils viennent de s'installer dans les chambres**
+**S'ils ont enquêté l'après-midi**
 
 - Dans la chambre, votre souffle fait de la buée. Au bout du couloir, on entend des voix.
 

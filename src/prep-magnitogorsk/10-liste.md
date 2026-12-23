@@ -73,7 +73,9 @@ pluriel, écrit pour un groupe qui se déplace\
 *À vérifier avant d'écrire : `sources/magnitogorsk-descriptions/` couvre déjà les baraquements, le
 réfectoire, le dispensaire, la gare, l'usine, Berezki, les yourtes, les berges et les trois strates*
 
-☐ **Une ou plusieurs musiques** — introduction, moments clés
+☐ **Musique, séance 1** — `seance-1-intro-et-ambiance-4h.mp3`, à écouter sur l'enceinte, volume à régler\
+☐ **Musique, séances suivantes** — `ambiance-seule-4h.mp3`, au même volume\
+☐ **Musiques des moments clés** — à décider, ou l'ambiance seule partout
 
 ☐ **Ambiance**
 

@@ -30,7 +30,16 @@ demande où est parti le voisin. »
 
 ::: {.mj lab="À faire"}
 6. Donne les enveloppes, sans un mot, chacune à son prénom.
-7. Ils ouvrent et lisent : la fiche, puis le background. Cinq minutes.
+7. Ils ouvrent les enveloppes. Dix minutes. Attends que le dernier ait fini.
+:::
+
+::: {.dire lab="À dire — une fois les enveloppes ouvertes"}
+- « Lisez la fiche, puis le background. Prenez votre temps : dix minutes. »
+- « Cherchez comment il parle, ce qu'il veut, et ce qu'il préfère taire. »
+- « Gardez-le pour vous. Une question ? Faites-moi signe, je viens. »
+:::
+
+::: {.mj lab="À faire"}
 8. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
 :::
 

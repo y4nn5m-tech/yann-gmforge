@@ -77,6 +77,11 @@ réfectoire, le dispensaire, la gare, l'usine, Berezki, les yourtes, les berges 
 ☐ **Musique, séances suivantes** — `ambiance-seule-4h.mp3`, au même volume\
 ☐ **Musiques des moments clés** — à décider, ou l'ambiance seule partout
 
+☐ **Garder prête la première piste d'enquête**, après le briefing d'Igor — au cas où la séance 1
+finirait tôt
+
+☐ **Pendant la séance 1, noter l'heure au début de chaque scène** — pour avoir de vraies durées
+
 ☐ **Ambiance**
 
 ☐ **Enveloppe marron, Mikhaïl Voronin** — une C5 kraft : la liste des quatre noms, à la main, et

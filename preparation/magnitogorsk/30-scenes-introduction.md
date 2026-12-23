@@ -65,7 +65,8 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 4. Le hors jeu, puis les règles (A).
 5. Le monde en 1932, lu posément, une minute et demie (B).
 6. Les enveloppes, sans un mot, chacune à son prénom (C).
-7. Ils ouvrent et lisent : la fiche, puis le background. Cinq minutes.
+7. Ils ouvrent et lisent : la fiche, puis le background. Dix minutes, et attendre que le dernier ait
+   fini (C).
 8. Devant chacun, son chevalet, photo tournée vers la table. Pas de tour de table : les chevalets
    donnent les noms, et les personnages se rencontrent au compartiment.
 
@@ -144,6 +145,12 @@ marron de Voronin.
 
 **Dedans, la même chose pour les quatre : la fiche et le background.** Rien ne distingue celle de
 Guseff des autres.
+
+**Une fois les enveloppes ouvertes**, à dire, dans l'ordre :
+
+- [« Lisez la fiche, puis le background. Prenez votre temps : dix minutes. »]
+- [« Cherchez comment il parle, ce qu'il veut, et ce qu'il préfère taire. »]
+- [« Gardez-le pour vous. Une question ? Faites-moi signe, je viens. »]
 
 Les chevalets restent dans ta pile : ils se posent devant chacun une fois les enveloppes ouvertes.
 
@@ -874,8 +881,8 @@ suivante.
 > **Objectif — que personne ne dise à voix haute qu'il a été emmené.** Le pacte du silence est le
 > moteur de la scène, et il tient tout seul : aucun des deux civils n'a envie d'être le premier.
 >
-> Jouer chaque arrivée comme un temps distinct. Laisser le silence. **Ne jamais donner la parole —
-> attendre qu'elle vienne.**
+> Jouer chaque arrivée comme un temps distinct. **Ne pas attendre une conversation : demander un
+> geste à chacun, puis enchaîner.**
 
 > **Le quiproquo qui porte toute la scène.** Les deux civils croient être arrêtés. Voronin croit
 > escorter trois subordonnés. Guseff sait tout et ne dit rien. Personne ne corrige personne, parce
@@ -937,7 +944,8 @@ dit. »] Ne pas développer, ne pas s'excuser de l'ellipse.
 **À faire : demander au joueur de Krasnoff ce qu'il fait — il s'assied en face, il dit bonsoir, ou
 rien.**
 
-> **Main aux deux — le premier contact.** On se parle ? Un signe de tête ? On se jauge à voix basse ?
+> **Main aux deux — le premier contact.** Demander à chacun une seule chose qu'il fait. Puis faire
+> entrer Voronin.
 >
 > **Ce qu'aucun des deux ne dira** : qu'il a été emmené. Le premier qui l'avoue se désigne. Ils
 > peuvent parler du froid, du train, de Moscou, de tout sauf de ça.
@@ -945,7 +953,7 @@ rien.**
 > **Si ça patine** : [une samovariste passe dans le couloir avec son chariot.] **Qui paie ?** Un geste
 > suffit à ouvrir vingt minutes de conversation — mais c'est un joueur qui le fait, pas toi.
 
-> **Pour toi seul.** Ils ont exactement le même problème et ils ne le savent pas. Laisser durer. Ça
+> **Pour toi seul.** Ils ont exactement le même problème et ils ne le savent pas. Ça
 > ne se dénoue pas dans cette scène — ça se dénouera pendant les sept jours de train, ou jamais.
 
 ## C — La porte coulisse : un uniforme
@@ -998,7 +1006,24 @@ rien.**
 > **Ne pas le souligner.** Si un joueur le relève, c'est parfait et c'est à lui. S'il ne le relève
 > pas, ça resservira — il y a sept jours de train.
 
-## E — Le passage de main
+## E — La contrôleuse
+
+Les quatre sont assis. À dire, dans l'ordre :
+
+- Une femme en uniforme à la porte. La contrôleuse du wagon.
+- « Billets et papiers, camarades. »
+
+**À faire : chacun dit ce qu'il lui tend. Commencer par Petrenko, puis Krasnoff, Voronin et
+Guseff.**
+
+> **Camarade Voronin.**
+>
+> - Elle lit les papiers, puis se tourne vers toi : « Ils sont avec vous, camarade capitaine ? »
+>
+> Quoi qu'il réponde, elle rend les papiers et s'en va. Si un autre joueur veut réagir, lui laisser
+> la place. Sinon, enchaîner sur le départ.
+
+## F — Le passage de main
 
 Le sifflet, puis on attend.
 
@@ -1449,7 +1474,7 @@ veulent se parler, le soufflet est libre.**
 
 ## C — Les trois cercles
 
-> **Quinze à vingt minutes, en couches, sans jamais expliquer.** Ils voient avant de comprendre.
+> **Cinq minutes environ, en couches, sans jamais expliquer.** Ils voient avant de comprendre.
 > C'est la seule fois de l'acte 1 où tu parles longtemps. Une seule coupure, juste avant l'usine :
 > Pavel Ilitch.
 

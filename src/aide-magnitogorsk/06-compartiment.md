@@ -29,7 +29,7 @@
 
 ::: {.mj lab="À faire"}
 3. Demande au joueur de Krasnoff ce qu'il fait : il s'assied en face, il dit bonsoir, ou rien.
-4. Laisse durer. Ne donne pas la parole : attends qu'elle vienne.
+4. Demande à chacun une seule chose qu'il fait. Puis fais entrer Voronin.
 5. Si ça patine, fais passer la samovariste. Qui paie le thé, c'est un joueur qui le décide.
 :::
 
@@ -61,6 +61,24 @@
 ::: {.mj lab="À faire"}
 9. Laisse le joueur de Guseff présenter sa couverture. Ne la dis pas à sa place.
 10. S'il est relevé qu'il est arrivé seul et reposé, laisse-le aux joueurs. Ne le souligne pas.
+:::
+
+::: {.dire lab="À dire — la contrôleuse, dans l'ordre"}
+- Une femme en uniforme à la porte. La contrôleuse du wagon.
+- « Billets et papiers, camarades. »
+:::
+
+::: {.mj lab="À faire"}
+11. Chacun dit ce qu'il lui tend. Commence par Petrenko, puis Krasnoff, Voronin et Guseff.
+:::
+
+::: {.dire lab="À dire — camarade Voronin"}
+- Elle lit les papiers, puis se tourne vers toi : « Ils sont avec vous, camarade capitaine ? »
+:::
+
+::: {.mj lab="À faire"}
+12. Quoi qu'il réponde, elle rend les papiers et s'en va. Si un autre joueur veut réagir,
+    laisse-lui la place. Sinon, enchaîne sur le départ.
 :::
 
 ::: {.dire lab="À dire — le départ, dans l'ordre"}

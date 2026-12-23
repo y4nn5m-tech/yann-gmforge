@@ -28,7 +28,7 @@
 
 ::: {.dire lab="À dire — par la fenêtre, dans l'ordre"}
 - Une mer de tentes et de yourtes, plantées n'importe comment.
-- Les fumées de dizaines de feux. Une odeur de bouse brûlée.
+- Les fumées de dizaines de feux.
 - De la boue noire entre les tentes. Pas un chemin.
 - Du linge sur des cordes, des chiens qui rôdent.
 - Des enfants pieds nus dans la boue, malgré le froid.
@@ -40,6 +40,20 @@
 - Devant une porte, des ouvriers assis sur une caisse, qui fument.
 - Des rues de terre, des planches jetées en travers.
 - Le train avance au pas. Ça n'en finit pas.
+:::
+
+::: {.dire lab="À dire — Pavel Ilitch, dans l'ordre"}
+- Pavel Ilitch est à votre porte, sa valise en carton à la main. Il regarde dehors.
+- « Vous avez vu les tentes ? Moi, on m'a promis un lit. »
+- « Vous croyez que c'est là qu'ils vont me mettre, camarades ? »
+:::
+
+::: {.mj lab="À faire"}
+2. Laisse-les répondre. Quoi qu'ils disent, il hoche la tête et retourne à la vitre du couloir.
+   S'ils se taisent, enchaîne.
+:::
+
+::: {.dire lab="À dire — l'usine, dans l'ordre"}
 - Et puis l'usine.
 - Une lueur orange sur les nuages bas.
 - Des hauts-fourneaux.
@@ -70,7 +84,7 @@
 :::
 
 ::: {.mj lab="À faire"}
-2. Ne la désigne pas, ne demande rien. Si quelqu'un remonte le flot pour l'aider, les autres le
+3. Ne la désigne pas, ne demande rien. Si quelqu'un remonte le flot pour l'aider, les autres le
    voient. Pas de jet, pas de commentaire.
 :::
 

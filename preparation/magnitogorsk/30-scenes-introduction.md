@@ -1450,10 +1450,11 @@ veulent se parler, le soufflet est libre.**
 ## C — Les trois cercles
 
 > **Quinze à vingt minutes, en couches, sans jamais expliquer.** Ils voient avant de comprendre.
-> C'est la seule fois de l'acte 1 où tu parles longtemps sans être interrompu.
+> C'est la seule fois de l'acte 1 où tu parles longtemps. Une seule coupure, juste avant l'usine :
+> Pavel Ilitch.
 
 - Une mer de tentes et de yourtes, plantées n'importe comment.
-- Les fumées de dizaines de feux. Une odeur de bouse brûlée.
+- Les fumées de dizaines de feux.
 - De la boue noire entre les tentes. Pas un chemin.
 - Du linge sur des cordes, des chiens qui rôdent.
 - Des enfants pieds nus dans la boue, malgré le froid.
@@ -1465,6 +1466,21 @@ veulent se parler, le soufflet est libre.**
 - Devant une porte, des ouvriers assis sur une caisse, qui fument.
 - Des rues de terre, des planches jetées en travers.
 - Le train avance au pas. Ça n'en finit pas.
+
+Pavel Ilitch, dans l'ordre :
+
+- Pavel Ilitch est à votre porte, sa valise en carton à la main. Il regarde dehors.
+- « Vous avez vu les tentes ? Moi, on m'a promis un lit. »
+- « Vous croyez que c'est là qu'ils vont me mettre, camarades ? »
+
+**À faire : les laisser répondre. Quoi qu'ils disent, il hoche la tête et retourne à la vitre du
+couloir. S'ils se taisent, enchaîner.**
+
+> Il a gardé une place dans leur wagon ; les autres ouvriers sont dans les wagons à bestiaux. Au
+> débarquement, il se perd dans la foule.
+
+L'usine, dans l'ordre :
+
 - Et puis l'usine.
 - Une lueur orange sur les nuages bas.
 - Des hauts-fourneaux.

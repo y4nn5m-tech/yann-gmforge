@@ -9,7 +9,7 @@
 - « Je rentre à la yourte. Demain matin, je suis là ! »
 - À l'entrée, une femme vous tend du pain, deux tranches chacun.
 
-**S'ils sortent de leurs chambres**
+**S'ils viennent de s'installer dans les chambres**
 
 - Dans la chambre, votre souffle fait de la buée. Au bout du couloir, on entend des voix.
 

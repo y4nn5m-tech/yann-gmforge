@@ -1564,18 +1564,25 @@ L'usine, dans l'ordre :
 > **C'est l'endroit le plus vivant de toute la ville, et la confusion y est totale.** Ce n'est pas un décor de passage — c'est le
 > premier lieu de Magnitogorsk qu'ils voient, et il dit déjà tout.
 
-- Un quai rudimentaire, bordé d'entrepôts sans charme.
-- Des monceaux de marchandises à même le sol, bâchés, gardés.
-- Des voyageurs qui attendent depuis des heures, assis sur leurs ballots.
-- Des nouveaux arrivants qui déambulent en cherchant un responsable. Il n'y en a pas.
-- Des ouvriers qui déchargent des wagons, à la chaîne, sans s'arrêter.
-- Et des opportunistes qui monnayent toutes sortes de services.
-- Quelqu'un propose de porter une valise. Quelqu'un propose des bottes. Quelqu'un propose un lit.
-- Des ordres criés en russe, en kazakh, en allemand, en anglais.
+À dire, dans l'ordre :
 
-> **Ils cherchent une sortie et il n'y en a pas de claire.** Pas de hall, pas de guichet, pas de
-> panneau. C'est un quai au milieu d'une zone de triage. **Les laisser chercher une minute ou deux**
-> avant que Kassym les trouve — c'est lui qui les trouve, pas l'inverse.
+- Le flot vous pousse le long du quai. Des entrepôts, des marchandises sous des bâches, des gardes
+  devant.
+- Des gens dorment, assis sur leurs ballots.
+- Des ouvriers vident un wagon à la chaîne.
+- On crie en russe, en kazakh, en allemand, en anglais.
+- Des hommes vous abordent : « Des bottes, camarade ? » « Un lit pour ce soir ? »
+
+> **Camarade Krasnoff.**
+>
+> - Un homme a déjà la main sur la poignée de ta valise : « Je porte, camarade ? »
+>
+> Le laisser répondre. S'il refuse, l'homme passe au voyageur suivant. S'il accepte, l'homme la
+> porte jusqu'à la bâche et tend la main : c'est Krasnoff qui paie.
+
+> **Pas de hall, pas de guichet, pas de panneau** : un quai au milieu d'une zone de triage. **Ne pas
+> les laisser chercher la sortie.** Les planches les mènent à Sacha, puis à Kassym — c'est lui qui
+> les trouve, pas l'inverse.
 
 ## F — Le café bâché, et Sacha Orloff
 
@@ -1586,22 +1593,43 @@ L'usine, dans l'ordre :
 > fait le toit, et les deux bouts sont ouverts sur le quai. **On voit dedans depuis le quai, et on
 > voit tout le quai depuis dedans.**
 
-- Une bâche tendue entre deux wagons, qui claque au vent et goutte par endroits.
-- Des caisses retournées en guise de tables, dedans et dehors.
-- Un poêle au milieu. De la fumée qui ne monte pas et reste à hauteur d'homme.
-- Des hommes assis sur les caisses, d'autres debout contre les wagons, d'autres qui passent.
-- Des cartes sur une caisse. Un samovar cabossé. Des verres dépareillés.
-- Ça sent le charbon, la sueur et l'alcool de betterave.
-- Sur une planche posée sur deux fûts : du thé, du tabac, des bottes, des gants, des conserves
-  sans étiquette.
+À dire, dans l'ordre :
+
+- Des planches sur la boue. Elles longent deux wagons rouillés, avec une bâche tendue entre les
+  deux.
+- Elle claque au vent. De la fumée sort par les deux bouts.
+- Dessous, un poêle, un samovar cabossé. Des hommes jouent aux cartes sur une caisse.
+- Ça sent le charbon, la sueur et l'alcool.
+- Un petit homme sec sort et se met sur votre passage. Il sourit.
+
+> **Camarade Guseff.**
+>
+> - Il regarde ta valise de cuir : « Belle valise, camarade. Vous venez de Moscou ? »
+>
+> Le laisser répondre. Quoi qu'il dise : [« Longue route, longue route. »]
+
+À tous, dans l'ordre :
+
+- « Du thé ? J'ai du vrai thé. Pas celui du wagon. »
+- Sur une planche, derrière lui : du tabac, des bottes, des gants, des conserves.
+- « Il vous manque quelque chose ? Je trouve tout. Vraiment tout. »
+
+**À faire : ce qui manquait dans leurs valises, d'après Zinaïda, il l'a. Demander qui achète, et
+noter qui refuse.**
+
+Quand ils repartent :
+
+- Il s'écarte : « Moi, c'est Sacha Orloff. Je suis là tout le temps. »
+
+> **S'ils s'attardent sous la bâche** : elle goutte par endroits. Des caisses retournées en guise de
+> tables, dedans et dehors. La fumée ne monte pas, elle reste à hauteur d'homme. Des verres
+> dépareillés. La planche aux marchandises est posée sur deux fûts, et les conserves n'ont pas
+> d'étiquette.
 
 **Sacha Orloff** — petit homme sec, le regard bistre. **Il les a vus bien avant qu'ils le voient.**
 
 - Il a repéré les manteaux, les valises de cuir, les chaussures de ville. **Il voit des clients.**
 - Chaleureux, obséquieux, une bonhomie parfaitement maîtrisée.
-- [« Camarades ! Vous venez de Moscou ? Longue route, longue route. »]
-- [« Thé ? J'ai du vrai thé. Pas celui du wagon. »]
-- [« Vous cherchez quelque chose ? Je trouve tout. Vraiment tout. »]
 - Il ne demande pas qui ils sont. Il n'en a pas besoin : il le saura ce soir.
 
 > **Pourquoi il voit tout, et pourquoi ça compte.** De sa bâche, il a vue sur le quai entier : qui

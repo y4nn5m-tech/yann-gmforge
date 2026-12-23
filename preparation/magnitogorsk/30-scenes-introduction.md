@@ -2083,6 +2083,35 @@ Puis, une fois répartis :
 >
 > **Ne pas le signaler. Ne jamais prévenir.** C'est un test, et il ne doit pas en avoir l'air.
 
+### La sirène — la séance 1 s'arrête là
+
+**Décidé le 23 décembre : la première séance se termine sur ce cliffhanger.** Vers dix heures et demie,
+qu'ils soient dans la salle commune ou couchés.
+
+- Dehors, une sirène. Grave, longue. Elle s'arrête. Elle reprend.
+- Dans tout le baraquement, des portes claquent. Tout le monde sort en courant.
+- Le jeune homme passe devant eux, tout pâle, pieds nus. Il sort avec les autres.
+- Ils sont seuls. La porte est restée ouverte. La sirène continue.
+
+**On coupe là, et personne n'a dit que c'était la mine** : les joueurs font le lien eux-mêmes. Garder dix minutes pour y arriver. La séance 2 reprend à la même seconde :
+[« La sirène sonne toujours. Tout le monde court. Qu'est-ce que vous faites ? »] C'est là qu'ils
+choisissent de monter dans un camion ou de rester.
+
+**S'ils ont vu Igor le matin**, l'enquête commence l'après-midi et la séance 1 finira sans doute
+avant le soir. Un premier dossier, les sabotages par exemple, demande au moins deux heures de table :
+ne pas l'écourter pour atteindre la sirène. **Couper en pleine enquête, sur une découverte ou une
+menace** (un indice qui trouble, quelqu'un qui les surveille), jamais au milieu d'une discussion
+banale. La séance 2 reprend à la même seconde, et la sirène sonne le soir, pendant cette séance.
+
+S'il ne reste que quelques minutes en sortant de chez Igor, couper quand ils choisissent leur premier
+dossier.
+
+**La mine se prépare plus tôt dans la soirée, et à coup sûr.** Près du poêle, un jeune homme se chauffe
+les pieds, nus. Son voisin : [« Et tes bottes ? »] — [« C'est mon frère qui les a. Il est de nuit, à la
+mine. On n'a qu'une paire. »] Ils l'entendent quoi qu'ils fassent : dans la salle, ou à travers la
+cloison s'ils sont couchés. Ne rien souligner. Et Kassym est parti en promettant d'être là
+demain matin.
+
 ### La nuit
 
 - Ronflements et gémissements qui se répondent dans le noir.

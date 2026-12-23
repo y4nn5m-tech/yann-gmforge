@@ -2,8 +2,12 @@
 
 ::: {.jeu lab="Une enveloppe, pas un découpage"}
 **Cinq séances de 3 h 30 à 4 h, soit 18 à 20 h de table.** La source annonce 12 à 21 h pour les
-trois actes et l'épilogue, dont 8 à 15 h pour l'acte 1 seul. L'enveloppe tient — mais rien ne dit
-où chaque séance s'arrêtera, et ça ne se prépare pas.
+trois actes et l'épilogue, dont 8 à 15 h pour l'acte 1 seul. L'enveloppe tient.
+
+**Chaque séance s'arrête sur un cliffhanger** (décidé le 23 décembre). Séance 1 : la sirène de la
+mine, le soir du 3 mai — ou, s'ils ont vu Igor le matin, une découverte ou une menace en
+pleine enquête.
+Les suivantes se choisissent quand on sait où en est la table.
 :::
 
 ## Après chaque séance {.sec}

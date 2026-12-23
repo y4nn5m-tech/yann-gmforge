@@ -850,7 +850,7 @@ en ville.
 
 | Quand | Quoi |
 |---|---|
-| **3 mai, fin d'après-midi** — jour 1 | **une galerie s'effondre.** Pas d'explosion : la montagne s'ouvre d'elle-même. Rien de louche — mais rien d'ordinaire non plus |
+| **3 mai, vers dix heures du soir** — jour 1. La sirène sonne une demi-heure plus tard | **une galerie s'effondre.** Pas d'explosion : la montagne s'ouvre d'elle-même. Rien de louche — mais rien d'ordinaire non plus |
 | **4 mai au matin** — jour 2 | **Kassym n'est pas au rendez-vous.** Sa famille est parmi les disparus |
 | **4 mai** | **on entend taper dans la conduite d'air**, faiblement. Le 5, on n'entend plus rien |
 | les jours suivants | déblaiement. **Des corps sortent au fur et à mesure.** Rien ne peut l'accélérer |

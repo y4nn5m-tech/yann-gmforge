@@ -74,7 +74,7 @@
 ::: {.mj}
 **Le soir**
 
-4. Va au premier soir, dans la salle commune.
+4. Va au [premier soir](#le-premier-soir), dans la salle commune.
 :::
 
 :::

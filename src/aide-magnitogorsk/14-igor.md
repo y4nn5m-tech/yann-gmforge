@@ -184,9 +184,13 @@
 :::
 
 ::: {.mj}
-3. **S'il est midi :** l'après-midi est à eux. Va à la piste qu'ils choisissent. Le soir, va au
-   [baraquement](#le-baraquement).
-4. **Si le soir tombe :** note leur choix pour demain. Va au premier soir, dans la salle commune.
+3. **S'il est midi**, l'après-midi est à eux :
+    - Va à la piste qu'ils choisissent. Le soir, va au [baraquement](#le-baraquement).
+    - Si la séance se termine pendant l'enquête, coupe sur une découverte ou une menace. La séance 2
+      reprend à la même seconde.
+    - S'il ne reste que quelques minutes, coupe dès qu'ils ont choisi leur premier dossier.
+4. **Si le soir tombe :** note leur choix pour demain. Va au
+   [premier soir](#le-premier-soir), dans la salle commune.
 :::
 
 :::

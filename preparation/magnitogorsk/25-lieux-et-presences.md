@@ -567,8 +567,11 @@ La procédure est administrative et elle **demande la signature du Directeur du 
 
 | Si… | Alors |
 |---|---|
-| le Bagou sur Igor passe | il signe la demande, **et les archives s'ouvrent dans la journée** |
-| le Bagou rate | il faut obtenir la signature du Directeur — **une journée entière d'attente** |
+| ils font pression sur Igor (Moscou, le rapport) | il signe la demande, **et les archives s'ouvrent dans la journée**, quel que soit le dé. Test de Bagou : sur 1 ou 2, un agent les accompagne et répète à Igor quels dossiers ils ont ouverts |
+| ils ne font pas pression | il faut obtenir la signature du Directeur — **une journée entière d'attente** |
+
+**Y descendre** : derrière la porte au cadenas de la grande salle, un escalier de bois raide descend au
+sous-sol, creusé sous le baraquement. L'archiviste ouvre et passe devant.
 
 **La lecture elle-même** : plusieurs heures dans une petite pièce aveugle, une table, quelques
 chaises, un mauvais luminaire. **C'est là qu'on trouve les disparitions de matériel et le meurtre au

@@ -239,7 +239,7 @@ rend la règle lisible, et donc la perte visible.
 |---|---|---|
 | **Aller à Berezki** | **1 créneau entier**, et rien d'autre | 8 km aller, 8 km retour. Deux heures de marche dans chaque sens |
 | **Aller aux mines du mont Magnitnaïa** | **1 créneau entier** | 5 km, une heure et quart de marche aller |
-| **Les archives, par la voie officielle** | **1 créneau + 1 journée d'attente** | La signature du Directeur. Supprimé par *Jargon juridique*, ou par un jet de Bagou sur Igor |
+| **Les archives, par la voie officielle** | **1 créneau + 1 journée d'attente** | La signature du Directeur. Supprimé par *Jargon juridique*, ou en faisant pression sur Igor |
 | **Faire exhumer le noyé** | **1 créneau, puis un second** le lendemain | On ne déterre pas un corps dans l'après-midi |
 
 Ces quatre-là sont les seuls. Tout le reste coûte un créneau et un seul.

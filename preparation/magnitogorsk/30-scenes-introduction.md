@@ -59,15 +59,20 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 3. À portée de main, hors de leur vue : les objets de chaque personnage (C), les quatre ordres de
    détachement, les papiers de l'aparté de Guseff, l'enveloppe marron de Voronin, le plan A3, le
    calendrier, les dossiers de police, les dés.
+4. Sur l'enceinte : `seance-1-intro-et-ambiance-4h.mp3`, au début, en pause. Le volume se règle sur la
+   partie calme, après 1 min 32, en parlant par-dessus. Notifications coupées.
 
 **Tout le monde est assis**
 
-4. Le hors jeu, puis les règles (A).
-5. Le monde en 1932, lu posément, une minute et demie (B).
-6. Les enveloppes, sans un mot, chacune à son prénom (C).
-7. Ils ouvrent et lisent : la fiche, puis le background. Dix minutes, et attendre que le dernier ait
+5. Le hors jeu, puis les règles (A).
+6. **Lancer la musique**, sans un mot : un chœur, puis l'usine, puis une coupure nette. Une minute et
+   demie.
+7. Le monde en 1932, lu posément par-dessus le fond grave, une minute et demie (B). Ne plus toucher à
+   la musique : le fichier dure quatre heures.
+8. Les enveloppes, sans un mot, chacune à son prénom (C).
+9. Ils ouvrent et lisent : la fiche, puis le background. Dix minutes, et attendre que le dernier ait
    fini (C).
-8. Devant chacun, son chevalet, photo tournée vers la table. Pas de tour de table : les chevalets
+10. Devant chacun, son chevalet, photo tournée vers la table. Pas de tour de table : les chevalets
    donnent les noms, et les personnages se rencontrent au compartiment.
 
 Puis la scène de Petrenko.
@@ -2266,7 +2271,7 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 ## B bis — Les répliques de base
 
 - [« Ainsi, Moscou nous envoie des… renforts. Rassurez-vous, camarades : tout est sous contrôle. »]
-- [« Des accidents. Le chantier est immense, les hommes sont frustes, l'alcool circule. »]
+- [« Des accidents. Le chantier est immense, les hommes sont rudes, l'alcool circule. »]
 - Dès qu'on évoque le rapport ou Moscou, l'assurance tombe d'un coup :
 - [« …Naturellement. Naturellement. Tout ce qu'il vous faudra, camarades. »]
 
@@ -2278,12 +2283,15 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 > coopération pour la suite**. Le levier est toujours le même : une ligne dans le rapport, ou un
 > coup de téléphone à Moscou.
 >
-> **Réussi :** il signe l'accréditation pour les archives séance tenante.
+> **Dès qu'ils tirent ce levier, il signe l'accréditation pour les archives, quel que soit le dé.** Le
+> jet dit seulement ce que ça coûte.
 >
-> **Raté :** il promet, il traîne, il n'a pas le temps. **Les archives passeront alors par la
-> signature du Directeur — une journée d'attente**, soit deux créneaux perdus sur huit.
+> **3 ou plus :** ils iront seuls aux archives.
 >
-> **L'échec ne ferme rien : il coûte du temps.** Et le temps est la seule monnaie de cet acte.
+> **1 ou 2 :** le dé baisse d'un cran, et Igor leur colle un agent : [« Un de mes agents vous
+> accompagnera. Pour vous aider. »] L'agent lui répète quels dossiers ils ont ouverts.
+>
+> **Sans ce levier**, reste la voie officielle : la signature du Directeur, une journée d'attente.
 >
 > *Petrenko a **Bagou d6**, le plus bas de la table. Le lui dire avant qu'il prenne la parole par
 > réflexe hiérarchique.*
@@ -2317,11 +2325,16 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 
 | Dossier | Les faits | Sa version |
 |---|---|---|
-| **Les sabotages** | Déraillements de convois de minerai depuis un mois, signalés par l'ingénieur Faddei Nikitine. Déposition reçue il y a cinq jours seulement | *« Des maladresses qu'on habille du mot sabotage. Il n'y a pas de saboteurs ici. »* |
-| **Le déserteur** | Pavel Tkachenko, urbaniste, disparu il y a cinq jours | *« Un fauteur de troubles, lié à un complot d'envergure internationale. Il travaillait pour un Allemand. »* Il fait sonder les lacs |
 | **Le noyé** | Venyamin Kurbanoff, cadre au service du Directeur, mort il y a quatre jours | *« Un éboulement de la rive. Une chute, un choc à la tête. Affaire résolue. »* |
 | **La machine** | Une pièce de machinerie explosée il y a dix-sept jours, production bloquée | *« Du limon dans les conduites. Négligence. Les deux ingénieurs attendent leur jugement au bloc 27. »* |
 | **L'empoisonnement** | Plusieurs cadres malades depuis trois semaines, certains morts | *« La faible constitution des intellectuels urbains. Un mal pour un bien, quand la nature trie le bon grain de l'ivraie. »* |
+| **Les sabotages** | Déraillements de convois de minerai depuis un mois, signalés par l'ingénieur Faddei Nikitine. Déposition reçue il y a cinq jours seulement | *« Des maladresses qu'on habille du mot sabotage. Il n'y a pas de saboteurs ici. »* |
+| **Le déserteur** | Pavel Tkachenko, urbaniste, disparu il y a cinq jours | *« Un fauteur de troubles, lié à un complot d'envergure internationale. Il travaillait pour un Allemand. »* Il fait sonder les lacs |
+
+> **L'ordre dans lequel il les sort est le sien** : d'abord ce qui est résolu à ses yeux, le noyé et la
+> machine ; puis ce qui n'est pas un problème, l'empoisonnement et les sabotages ; et pour finir le
+> seul qu'il trouve sérieux, le déserteur. Il garde cette chemise en main, la pose la dernière, et
+> conclut : [« Voilà. Le reste, camarades, c'est de la routine. »]
 
 > **Celui des cinq qui compte : les sabotages.** C'est le seul vrai sabotage du lot, et il est noyé
 > dans quatre accidents. Igor le traite exactement comme les autres.
@@ -2347,8 +2360,10 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 
 ## F — Le passage de main
 
-- Il pousse cinq chemises vers eux.
-- Il se cale dans son fauteuil et attend qu'on le remercie.
+- **C'est lui qui écourte.** Il regarde sa montre, referme les chemises, les empile et les pousse vers
+  eux : [« Bon. J'ai beaucoup à faire, camarades. Je vous raccompagne. »]
+- Il est déjà debout, et il leur ouvre la porte du bureau. C'est désagréable, et rien ne peut lui être
+  reproché.
 
 > Puis, aux joueurs : **« Cinq dossiers. Il est midi passé. Par quoi vous commencez ? »**
 >
@@ -2368,3 +2383,61 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 > **La pression ne se révèle pas au briefing : elle monte.** Au troisième jour, ils auront dix
 > pistes et quatre créneaux, et ils comprendront d'un coup. C'est là que la feuille du temps prend
 > tout son sens.
+
+## G — Le déroulé, et ce qui relie les moments
+
+Ce que les sections précédentes ne disent pas : comment on y va, comment on entre, comment on sort.
+L'aide suit cet ordre.
+
+**Y aller.** Directement de la gare : [« Le camarade Pavlenko, alors ! »], et Kassym repart avec les
+valises ; à la grille, [« Je les pose dans vos chambres et je reviens ! »]. Depuis le réfectoire : il
+marche devant. Un quart d'heure de marche. À la grille, dans les deux cas :
+[« Moi, je reste ici, camarades. »]
+
+**Entrer.**
+
+- Devant les tentes, des prisonniers en rang, sous la pluie. Un garde fait l'appel. Il crie des noms.
+- Le garde de la grille ne demande que les papiers de Voronin : son ordre de mission et son livret
+  militaire, que le joueur a reçus à Reoutov.
+- Vous traversez une cour de boue. Au bout, un long baraquement en planches. Un drapeau rouge,
+  délavé, au-dessus de la porte.
+- Vous montez trois marches. Un couloir étroit. Derrière une porte, une machine à écrire.
+- Au bout du couloir, une grande salle, six tables, trois occupées. Deux agents écrivent. **Une femme en uniforme lève la
+  tête et les suit des yeux** : c'est Yelena Nikitina. Personne ne la présente, Igor non plus.
+- Dans un coin, une porte fermée par un cadenas, avec une plaque : « Archives ».
+- Igor les reçoit porte ouverte et parle fort. Il leur montre quatre chaises, plus basses que la
+  sienne.
+- [« Igor Pavlenko, chef de la section. Et vous êtes ? »] **Chacun se présente.**
+
+**Avant les dossiers, la conversation.** Sept sujets, un mot chacun dans l'aide :
+
+- **voyage** : sept jours de train, ils doivent être fatigués ;
+- **Magnitogorsk** : l'objectif de fonte dépassé, tout ce qu'on a bâti ici, sa fierté ;
+- **Staline** : le portrait derrière lui, la vigilance, les ennemis de classe ;
+- **ouvriers** : deux sur dix savent lire un tableau de charge ;
+- **étrangers** : leurs maisons, leurs primes en devises ;
+- **agents** : « compétents », et il ne peut en citer aucun ;
+- **palais** : l'administration, sur qui il faudrait enquêter.
+
+Le Directeur n'y est pas : c'est Igor qui le nomme, à la fin, sans qu'on lui en ait parlé.
+
+**Les chemises.** Les poser une par une, quand Igor en parle, puis laisser les joueurs les ouvrir.
+
+**L'indice des archives.** Sans lui, personne ne penserait à les demander. Il se donne en deux fois : la
+porte au cadenas, vue en entrant, puis Igor, une fois les cinq chemises posées : [« Les affaires plus
+anciennes sont aux archives. Toutes réglées. Vous n'y apprendrez rien. »] Il ferme une porte que
+personne n'a essayé d'ouvrir. Ne pas insister : s'ils ne relèvent pas, tant pis pour ce jour-là.
+
+**Répondre à leurs questions.**
+
+- Le retard de la déposition : [« Dix-neuf jours au palais administratif, camarade. Enquêtez sur eux.
+  Nous, ici, on travaille. »]
+- Rien fait depuis : [« J'avais un homme disparu le même jour. J'ai choisi le plus grave. »]
+- Tout le reste : [« C'est dans la chemise. »]
+- Les archives : [« Il faut la signature du camarade Directeur. Comptez une journée. »] **Le test de
+  Bagou se joue ici**, s'ils le menacent d'un rapport ou d'un coup de téléphone. Il remplit un
+  formulaire à leurs quatre noms et le signe dans tous les cas ; sur 1 ou 2, un agent les suivra.
+
+**Sortir.** Par la fenêtre, on voit Kassym à la grille, sous la pluie : c'est là qu'Igor parle de lui.
+S'il est midi, l'après-midi est à eux, et le soir ils découvrent le baraquement. Si le soir tombe, ils
+choisissent pour le lendemain et rentrent à la salle commune.

@@ -55,7 +55,7 @@
 :::
 
 ::: {.mj}
-3. Va au briefing.
+3. Va chez [Igor](#chez-igor-pavlenko).
 :::
 
 :::

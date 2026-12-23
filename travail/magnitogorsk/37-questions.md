@@ -36,6 +36,13 @@ le mot « enquête » ; accepter n'use pas le quiproquo et ne coûte rien de mé
 *Source : `91`, « L'invitation chez lui » ; `25`, « La porte d'entrée » ; répétition indépendante du
 dîner.*
 
+**« Les prisonniers devant la police : qu'est-ce que je réponds si on me demande qui ils sont ? »**
+Des droits communs, qui travaillent au chantier. Pas des koulaks : les déportés ont leurs propres
+tentes. Si la question vient au MJ, faire répondre le PNJ présent, Kassym à la grille ou le garde.
+Les accusés de l'affaire de la machine et du meurtre ne sont pas là : ils sont au bloc 27. Rien dans
+l'aide, à sa demande : elle doit rester facile à lire.
+*Source : `25`, « Le bureau de police » et « Le bloc 27 ». Les répliques de Kassym sont inventées.*
+
 ## Répétition 1 — l'épilogue
 
 **« Mettre le procès-verbal de la battue en ressource, c'est préparer à l'imprimer ? »**

@@ -3,7 +3,9 @@
 ## Le monde en 1932
 
 ::: {.mj}
-5. Lis le monde en 1932, posément. Une minute et demie.
+6. **Lance la musique.** Ne dis rien : un chœur, puis l'usine, de plus en plus fort.
+7. L'usine s'arrête net. Un son grave et très bas la remplace, vers 1 min 30. Lis le monde en 1932
+   par-dessus, posément. Ne touche plus à la musique jusqu'à la fin de la séance.
 :::
 
 ::: {.dire}
@@ -31,8 +33,8 @@ demande où est parti le voisin. »
 :::
 
 ::: {.mj}
-6. Donne les enveloppes, sans un mot, chacune à son prénom.
-7. Ils ouvrent les enveloppes. Dix minutes. Attends que le dernier ait fini.
+8. Donne les enveloppes, sans un mot, chacune à son prénom.
+9. Ils ouvrent les enveloppes. Dix minutes. Attends que le dernier ait fini.
 :::
 
 ::: {.dire}
@@ -44,7 +46,7 @@ demande où est parti le voisin. »
 :::
 
 ::: {.mj}
-8. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
+10. Pose devant chacun son chevalet, photo tournée vers la table. Pas de tour de table.
 :::
 
 :::

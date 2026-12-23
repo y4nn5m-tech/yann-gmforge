@@ -20,10 +20,12 @@ lang: fr
 3. À portée, hors de leur vue : les objets de chaque personnage, les ordres de détachement, les
    papiers de l'aparté de Guseff, l'enveloppe marron de Voronin, le plan A3, le calendrier, les
    dossiers de police, les dés.
+4. Sur l'enceinte : `seance-1-intro-et-ambiance-4h.mp3`, au début, en pause. Volume réglé sur la
+   partie calme, après 1 min 32, en parlant par-dessus. Notifications coupées.
 
 **Tout le monde est assis**
 
-4. Dis le hors jeu, puis les règles.
+5. Dis le hors jeu, puis les règles.
 :::
 
 ::: {.dire}

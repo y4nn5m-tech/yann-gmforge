@@ -26,7 +26,7 @@ dossier, dit ce qui se groupe, et tranche ce qu'on peut perdre.
 
 | Dossier | Minimum | Complet | Où |
 |---|---|---|---|
-| **Les archives** | **1** | 1 | salle aveugle — *+1 journée d'attente si le Bagou sur Igor a raté* |
+| **Les archives** | **1** | 1 | salle aveugle — *+1 journée d'attente s'ils passent par le Directeur, sans faire pression sur Igor* |
 | **Le déserteur** | 1 | 2 | sa chambre + le voisinage *(même lieu)* · le bureau d'études |
 | **Le noyé** | 1 | 2 | le lac · le médico-légal *(dispensaire)* · les suspects *(chez Igor)* |
 | **La machine** | 1 | 2 | le site + les ouvriers *(même lieu)* · le bloc 27 |

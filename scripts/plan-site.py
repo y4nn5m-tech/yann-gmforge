@@ -111,7 +111,7 @@ LEGENDE = [
     ("F", "l'usine", None),
     ("G", "administration", None),
     (None, None, None),
-    ("w", "route de Berezki", "une journée"),
+    ("w", "route de Berezki", "une demi-journée"),
     ("x", "voie ferrée — Tcheliabinsk", None),
     ("y", "voie ferrée du mont", None),
     ("z", "chemin du mont", "une demi-journée"),

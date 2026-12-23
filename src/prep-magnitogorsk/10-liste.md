@@ -105,6 +105,8 @@ elle pointe.*
 
 ☑ ~~Le calendrier de mai 1932~~ — le mois entier en six-jours, vierge : pas même le premier jour coché d'avance\
 ☑ ~~Le plan A3 du site~~ — aucun lieu nommé, seulement les quartiers\
+☐ **Corriger le plan A3 imprimé** — route de Berezki : « une demi-journée » et non « une journée ».
+Ajouter « demi- » au crayon, de la main de Kassym, ou réimprimer `plan-site.pdf` (23 décembre)\
 ☑ ~~Les sept dossiers de police et les deux dépositions de Faddei~~ — annotations d'Igor au stylo
 sur l'épreuve\
 ☑ ~~La copie de l'autopsie de Zina Krylova~~ — *celle qui manque au dossier du Komsomol et dort au dispensaire*\

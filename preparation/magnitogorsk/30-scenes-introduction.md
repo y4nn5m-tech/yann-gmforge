@@ -1581,8 +1581,7 @@ L'usine, dans l'ordre :
 > porte jusqu'à la bâche et tend la main : c'est Krasnoff qui paie.
 
 > **Pas de hall, pas de guichet, pas de panneau** : un quai au milieu d'une zone de triage. **Ne pas
-> les laisser chercher la sortie.** Les planches les mènent à Sacha, puis à Kassym — c'est lui qui
-> les trouve, pas l'inverse.
+> les laisser chercher la sortie.** Les planches les mènent à Sacha, puis à Kassym.
 
 ## F — Le café bâché, et Sacha Orloff
 
@@ -1662,11 +1661,17 @@ Quand ils repartent :
 
 ### Ce qu'ils voient d'abord
 
-- Au milieu du désordre, un garçon debout, une pancarte tenue à deux mains.
-- Seize ans. Bousculé par la foule, **il ne bouge pas de sa place**.
-- La pancarte : **un seul nom**, celui de Voronin, avec le grade, écrit à la main en grandes
-  lettres et avec application.
-- **Le nom a été écorché et repris par-dessus**, soigneusement.
+À dire, dans l'ordre :
+
+- Après les wagons, le quai s'élargit.
+- Un garçon tient une pancarte à deux mains, au milieu du passage. On le bouscule, il ne bouge pas.
+- Seize ans, pas plus. De la boue jusqu'aux genoux, une chemise propre, usée aux coudes.
+- Sur la pancarte, en grosses lettres : « Camarade capitaine Voronin ». Une lettre est repassée
+  par-dessus.
+- Il dévisage tous ceux qui passent.
+
+**À faire : attendre qu'ils aillent vers lui et qu'ils parlent les premiers. S'ils passent sans
+s'arrêter, il voit l'uniforme et court derrière eux.**
 
 > **Pourquoi un seul nom, et c'est un choix de conduite.** On a donné au Komsomol l'officier et
 > rien d'autre — c'est ce qu'une administration transmet à un garçon de seize ans qu'elle envoie
@@ -1681,22 +1686,38 @@ Quand ils repartent :
 >
 > **Son zèle se montre autrement, et mieux** : il demande leurs noms, il les répète à voix haute
 > pour les retenir, et il les redira sans se tromper pendant cinq séances.
-- Il est là **depuis l'aube**. Le train avait des heures de retard et il n'a pas bougé.
-- Sa meilleure chemise, lavée pour l'occasion. Elle est usée aux coudes et il le sait.
-- Il tente de se recoiffer, d'essuyer la boue sur ses chaussures avec le dos du mollet.
 
-### Ce qu'il fait quand il les reconnaît
+> **Pour toi.** Il est là depuis l'aube : le train avait des heures de retard et il n'a pas bougé.
+> C'est sa meilleure chemise, lavée pour l'occasion.
 
-- Il se redresse d'un coup. Il range la pancarte derrière son dos, comme si elle était de trop.
-- [« Camarade capitaine Voronin ? »] — à lui seul, parce que c'est le seul nom qu'il ait.
-- Puis, aux trois autres : [« Et vous êtes les camarades de Moscou. On m'a dit : quatre. »]
-- **Il demande leurs noms** et les répète après chacun, à voix basse, pour les retenir.
-- À partir de là il ne se trompera plus jamais, pendant cinq séances.
-- Il récite ce qu'il a préparé : il est Kassym Volkoff, du Komsomol, il a été désigné pour les
-  guider, il connaît la ville, il est à leur entière disposition.
-- Russe imparfait, accent kazakh. Il cherche ses mots — **et il s'excuse de les chercher**.
-- Il prend les valises sans qu'on le lui demande. **Il en prend trop**, et il refuse qu'on l'aide.
-- Il marche à reculons devant eux pour continuer à leur parler.
+### Quand ils se présentent
+
+À dire, dans l'ordre :
+
+- Il se redresse d'un coup et cache la pancarte dans son dos.
+- « Kassym Volkoff, du Komsomol ! C'est moi, votre guide. Ils m'ont choisi, moi. »
+- « Une délégation de Moscou… Pardon. Vos noms, camarades ? Pour que je ne me trompe pas. »
+
+**À faire : chacun donne son nom. Les répéter un par un, à voix basse, comme lui.** À partir de là
+il ne se trompera plus jamais, pendant cinq séances.
+
+> Russe imparfait, accent kazakh. Il cherche ses mots — **et il s'excuse de les chercher**.
+
+### Sa ville, et son impatience
+
+À dire, dans l'ordre :
+
+- Une équipe passe, la pelle sur l'épaule, couverte de boue. Ils chantent.
+- Kassym les regarde, puis vous : « Vous entendez ? Ils ont fait toute la nuit. »
+- « Il y a trois ans, ici, c'était de l'herbe. Cet hiver, la première fonte est sortie. Tout le
+  monde criait ! »
+
+> **Camarade Krasnoff.**
+>
+> - « On m'a dit : ils viennent pour les accidents. C'est vous qui allez trouver, camarade ? Vous
+>   commencez par quoi ? »
+>
+> Le laisser répondre, et les autres aussi. Kassym boit leurs paroles.
 
 > **Ce qu'il faut faire passer, et c'est de l'auteur.** Il est « très fier de s'être vu confier
 > cette mission », il sera « dévoué corps et âme à ces hauts dignitaires venus de la capitale, pour
@@ -1705,17 +1726,25 @@ Quand ils repartent :
 > **Par avance.** Il les admire avant de les connaître. Il a passé la nuit à s'en faire une idée, et
 > ce qu'il a imaginé est forcément mieux que ce qui descend du train.
 
-### Ce qu'il raconte en chemin, sans qu'on lui demande rien
+### Le plan, et sa famille à la mine
+
+**À faire : il sort de sa veste une feuille pliée en huit. Poser le plan A3 sur la table.**
+
+À dire, dans l'ordre :
+
+- « C'est pour vous. J'ai écrit les noms moi-même. »
+- Il montre du doigt : « La gare, on est là. Les tentes. Les baraquements. L'usine, au milieu. »
+- « Là, c'est vous. Et là, c'est chez moi, la yourte. »
+- « Cette route, c'est Berezki, chez les étrangers. Une demi-journée, aller et
+  retour. »
+- « Ce chemin, c'est la mine. Mon père, mon oncle, ma sœur, mes frères, ils y sont tous. Moi aussi,
+  d'habitude. »
+- « Mais cette semaine, je ne descends pas. Cette semaine, je suis avec vous ! »
 
 > **C'est ici qu'il dit ce qu'il fait là, et c'est capital pour la suite.** Il le dit avec fierté,
-> comme on annonce une promotion — parce que pour lui, c'en est une.
-
-- Normalement, il travaille **aux mines du mont Magnitnaïa**, comme toute sa famille.
-- Son père, son oncle, sa sœur et ses frères y sont. Ils y sont depuis bientôt trois ans.
-- Mais **on l'en a dispensé pour sept jours** : le Komsomol l'a désigné pour les guider.
-- [« Je ne descends pas cette semaine, camarades. On m'a dit : tu es avec eux. »]
-- Il le répète deux fois, à deux moments différents. Il n'en revient pas.
-- Il rentrera dormir à la yourte familiale chaque soir. Il sera là dès l'aurore, promis.
+> comme on annonce une promotion — parce que pour lui, c'en est une. Le Komsomol l'a dispensé de
+> mine pour sept jours. Les siens y sont depuis bientôt trois ans. Il rentre dormir à la yourte
+> chaque soir, et il sera là dès l'aurore.
 
 > **Ne rien souligner. Ne pas insister. Passer au détail suivant.**
 >
@@ -1725,14 +1754,18 @@ Quand ils repartent :
 > Ce soir, une galerie du mont Magnitnaïa s'effondrera. La table fera le rapprochement toute seule —
 > et c'est infiniment mieux que si tu le leur expliques.
 
-### Qui vit à Magnitogorsk — Kassym le raconte, et il désigne
+### Les valises
 
-> **La gare est le seul endroit où toutes les populations sont visibles en même temps.** C'est là
-> qu'on les pose, et c'est Kassym qui les nomme : son background dit qu'il connaît « les groupes
+**À faire : Kassym prend trois valises d'un coup, c'est trop. Demander s'ils le laissent faire.** Si
+l'un veut reprendre la sienne : [« Non, non, je porte ! »]
+
+### Qui vit à Magnitogorsk — si on l'interroge
+
+> **La gare est le seul endroit où toutes les populations sont visibles en même temps.** Si les
+> joueurs posent une question, c'est Kassym qui les nomme : son background dit qu'il connaît « les groupes
 > ethniques hétérogènes qui composent la population locale ».
 >
-> **Il ne fait pas un cours.** Il désigne en marchant, fier de savoir, et il saute d'un sujet à
-> l'autre.
+> **Il ne fait pas un cours.** Il répond, fier de savoir, et il s'arrête là.
 
 **Une hiérarchie de logement avant d'être une hiérarchie sociale :**
 
@@ -1746,7 +1779,7 @@ Quand ils repartent :
 
 > **Ce qui résume tout** : on tient ici **soit par idéalisme, soit sous la contrainte.** Il n'y a pas de troisième raison d'être là.
 
-**Ce qu'il dit en marchant, à piocher :**
+**Ce qu'il répond, à piocher :**
 
 - Les étrangers sont à Berezki, à huit kilomètres. [« On n'y va pas. Eux viennent, des fois. »]
 - Les Américains sont à l'usine, les Allemands au bureau d'études, un Français est reparti.
@@ -1765,11 +1798,8 @@ Quand ils repartent :
 > **Kassym est kazakh et il sait.** Il ne dira rien le premier jour, à des envoyés de Moscou qu'il
 > admire. **Ne pas le forcer** — ça viendra, ou ça ne viendra pas.
 
-> **Deux autres détails, à sortir un par un :**
->
-> - Il s'est trompé de personne deux fois ce matin, avant eux. Il le raconte en riant de lui-même.
-> - Il a préparé quelque chose à leur montrer — il le dit, mais il n'ose pas encore le sortir.
->   **C'est le plan**, et il le gardera plié dans sa veste jusqu'à ce qu'on lui demande où on va.
+> **Un autre détail, si l'occasion vient** : il s'est trompé de personne deux fois ce matin, avant
+> eux. Il le raconte en riant de lui-même.
 
 > **Le piège à éviter : ne pas en faire un comique.** Il est maladroit, il en fait trop, il parle
 > mal. Mais **il joue sa vie sur ces sept jours** : c'est sa seule chance de sortir des mines, et
@@ -1798,7 +1828,7 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 - Des planches jetées en travers des rues pour ne pas s'enfoncer.
 - Le fleuve en contrebas, gris, large, encore chargé de glaces.
 - Et au-delà, l'usine, qui ne s'arrête pas.
-- Kassym repose les valises, se redresse, et pose **sa** question :
+- Kassym s'arrête, se redresse, et pose **sa** question :
 - [« Camarades… qu'est-ce que vous voulez faire ? »]
 
 > **C'est le premier vrai choix de la campagne, et il arrive ici.** Pas au briefing : ici. Deux
@@ -1810,7 +1840,7 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 >
 > **Ne pas orienter.** Les deux sont bons, et le second dit quelque chose du groupe.
 
-### Le plan — il l'a préparé en les attendant
+### Le plan — il l'a annoté en les attendant, et il l'a donné à la gare
 
 > **Un A3 imprimé, posé sur la table.** Pas un croquis fait en direct : tu aurais à dessiner vite
 > devant quatre personnes, et le résultat devrait rester lisible pendant cinq séances.
@@ -1826,7 +1856,7 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 > **Un tirage de service n'emporte pas sa légende** : elle est sur une autre planche, restée au
 > bureau. Kassym l'a donc recopiée à la main dans la marge — A à G, puis les quatre voies —, et
 > **les deux trajets qui se paient y sont notés en temps de marche** : *route de Berezki — une
-> journée*, *chemin du mont — une demi-journée*. Un guide compte en journées, pas en kilomètres.
+> demi-journée*, *chemin du mont — une demi-journée*. Un guide compte en journées, pas en kilomètres.
 >
 > Sur la planche elle-même, **deux mentions au crayon et rien de plus** : *chez moi* dans la zone
 > des yourtes, *vous* sur leur baraquement. C'est tout ce qu'un guide a à écrire pour des gens
@@ -1838,8 +1868,8 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 > attendait** — il était là depuis l'aube, le train avait des heures de retard, et il voulait être
 > utile tout de suite.
 >
-> C'est ce qu'il avait « préparé à leur montrer » et qu'il n'osait pas proposer. **Il le sort quand
-> on lui demande où on va.**
+> **Il le leur donne dès la rencontre (G)** : c'est sa fierté de guide. Il est donc déjà sur la table
+> quand il leur demande où aller.
 
 > **Il ne porte aucun lieu — seulement les quartiers, les voies et le fleuve.** La source a deux
 > cartes : celle du meneur porte les dix-sept lieux numérotés, **celle des joueurs ne porte que les
@@ -1853,7 +1883,7 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 > *Mines du mont Magnitnaïa — 5 km — un créneau.* *Berezki — 8 km — un créneau.* Tout le reste est
 > à moins de vingt minutes à pied.
 >
-> Posé comme ça, **le plan rappelle la règle au moment exact où ils choisissent où aller**.
+> **Le plan sur la table rappelle la règle au moment exact où ils choisissent où aller**.
 
 > **À fabriquer — passe accessoires.** Script sur le modèle des chevalets, à partir de
 > `sources/magnitogorsk/plan-74.png` : le plan de l'auteur, sa légende, et les deux mentions de

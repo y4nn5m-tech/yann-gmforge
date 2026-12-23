@@ -24,7 +24,7 @@ jour.
 | Date | Créneaux d'enquête | Ce qui tombe |
 |---|---|---|
 | 26 avril → 2 mai | — | sept jours de train |
-| **3 mai — jour 1** | **0** | Arrivée le matin. Briefing d'Igor l'après-midi. **Le soir : l'effondrement de la mine.** |
+| **3 mai — jour 1** | **0**, ou **1** | Arrivée le matin. Briefing d'Igor l'après-midi — ou en fin de matinée s'ils y vont directement, et l'après-midi est à eux. **Le soir : l'effondrement de la mine.** |
 | **4 mai — jour 2** | **2** | Kassym manque au rendez-vous. Le déblaiement commence. |
 | **5 mai — jour 3** | **2** | |
 | **6 mai — jour 4** | **2** | |
@@ -212,7 +212,8 @@ trois choses précises, listées plus bas.
 
 **Huit créneaux d'enquête. Dix pistes.**
 
-Le jour 1 est consommé par l'arrivée et le briefing. Restent quatre jours pleins, soit huit
+Le jour 1 est consommé par l'arrivée et le briefing — sauf s'ils vont directement chez Igor : ils
+gagnent alors l'après-midi, soit un neuvième créneau. Restent quatre jours pleins, soit huit
 demi-journées. Et les pistes sont au nombre de dix :
 
 le déserteur · le noyé · la machine · l'empoisonnement · les sabotages · le pêcheur · le culte · les

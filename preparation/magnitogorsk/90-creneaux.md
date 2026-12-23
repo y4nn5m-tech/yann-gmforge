@@ -9,7 +9,7 @@ dossier, dit ce qui se groupe, et tranche ce qu'on peut perdre.
 
 | | |
 |---|---|
-| Créneaux disponibles | **8** — quatre jours pleins, le jour 1 étant consommé |
+| Créneaux disponibles | **8** — quatre jours pleins, le jour 1 étant consommé. **9** s'ils vont directement chez Igor |
 | Demandés au minimum | **13** |
 | Demandés pour tout boucler | **20** |
 

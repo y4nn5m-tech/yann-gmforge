@@ -1821,22 +1821,65 @@ l'un veut reprendre la sienne : [« Non, non, je porte ! »]
 > survivant de la famille Volkoff n'est pas sous les décombres » — ne se dit qu'**une fois**, le
 > jour où ils comprennent que les siens sont en bas. Pas avant.
 
-## H — Dehors : « Qu'est-ce que vous voulez faire ? »
+## H — Le trajet, quelle que soit la destination
 
-Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville.
+La gare est à l'est du fleuve. Tout le reste est à l'ouest. **Ils passent le pont avant d'avoir à
+choisir.**
 
-- Des planches jetées en travers des rues pour ne pas s'enfoncer.
-- Le fleuve en contrebas, gris, large, encore chargé de glaces.
-- Et au-delà, l'usine, qui ne s'arrête pas.
-- Kassym s'arrête, se redresse, et pose **sa** question :
-- [« Camarades… qu'est-ce que vous voulez faire ? »]
+| Destination | Distance | À pied |
+|---|---|---|
+| Le baraquement des personnages | 1,3 km | ~17 min |
+| Le secteur militarisé, chez Igor | 1,8 km | ~23 min |
 
-> **C'est le premier vrai choix de la campagne, et il arrive ici.** Pas au briefing : ici. Deux
-> destinations possibles, et elles n'ont pas le même prix.
+À dire, dans l'ordre :
+
+- Vous sortez entre deux entrepôts. Le bruit baisse un peu.
+- Devant vous, un fleuve gris, large. Des plaques de glace descendent le courant.
+- Kassym part devant : « Il faut passer le pont, camarades ! Tout est de l'autre côté. »
+- Le pont, des planches et de la tôle. Un camion passe, tout tremble.
+- Kassym marche vite. Il se retourne tous les dix pas.
+
+> **Camarade Petrenko.**
 >
-> - **Le baraquement** — déposer les affaires, se laver, souffler. Humain, et ça coûte la matinée.
-> - **Directement chez Igor** — commencer tout de suite, sales et fatigués, après huit jours de
->   train. Ça gagne une demi-journée, et ça se verra.
+> - « À Moscou, camarade… il y a des tramways partout ? Dans toutes les rues ? »
+>
+> Le laisser répondre. S'il dit qu'il vient de Leningrad : [« Leningrad ! C'est au bord de la mer,
+> non ? Vous l'avez vue ? »]
+
+Puis, sur l'autre rive :
+
+- Des baraquements en bois brut, tous pareils, à perte de vue.
+- La boue passe par-dessus la cheville, même avec les planches.
+- Des femmes font la queue devant un robinet, un seau à la main. La file ne bouge pas.
+- Un haut-parleur crie des chiffres de production.
+
+> **Vingt minutes de marche, trois minutes de table.** C'est le trajet qui leur montre Magnitogorsk
+> — pas une description depuis le train, mais le sol sous leurs bottes.
+>
+> **Ne pas le refaire.** C'est la seule fois où le trajet se décrit : après ça, on ne paie plus
+> jamais les déplacements en ville.
+
+## I — Le premier choix : « Qu'est-ce que vous voulez faire ? »
+
+- Kassym s'arrête, se tourne vers vous : « Camarades… qu'est-ce que vous voulez faire ? »
+- « Il y a vos chambres. Vous posez les affaires, vous vous lavez. »
+- « Ou le camarade Pavlenko, le chef de la police. Il vous attend cet après-midi. Mais si vous
+  voulez, on y va maintenant. »
+
+> **C'est le premier vrai choix de la campagne, et il arrive ici.** Les deux chemins jouent les mêmes
+> scènes dans un autre ordre, et ils n'ont pas le même prix.
+>
+> | | Les chambres d'abord | Igor d'abord |
+> |---|---|---|
+> | **Fin de matinée** | le baraquement | le briefing, sales et fatigués |
+> | **Midi** | le repas | rien, ou une ligne |
+> | **Après-midi** | le briefing | **leur première enquête** |
+> | **Soir** | la salle commune | le baraquement, qu'ils découvrent |
+> | **On barre** | le matin et l'après-midi | le matin seulement |
+> | **Il leur reste** | huit demi-journées | **neuf** |
+>
+> **Les valises.** S'ils vont d'abord chez Igor, Kassym les porte au baraquement pendant le briefing,
+> puis revient les attendre dehors. Ils n'y perdent rien.
 >
 > **Ne pas orienter.** Les deux sont bons, et le second dit quelque chose du groupe.
 
@@ -1894,10 +1937,15 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 > **Le compteur démarre ici, et ce doit être un geste.**
 >
 > Sortir le calendrier de mai 1932, le poser au centre de la table à côté du plan, et **barrer le
-> jour 1 devant eux**.
+> jour 1 devant eux** — le matin et l'après-midi s'ils passent par les chambres, le matin seulement
+> s'ils vont d'abord chez Igor.
 >
-> Leur dire la règle une fois, en clair : **sept jours sur place, deux demi-journées par jour, et le
-> train du retour part le 10 au soir.** Ne pas dire combien de pistes les attendent — ils le
+> Leur dire la règle une fois, en clair :
+>
+> - « On est le 3 mai, au matin. Le train du retour part le 10, au soir. »
+> - « Une journée, c'est deux demi-journées. Enquêter quelque part en prend une. »
+>
+> Ne pas dire combien de pistes les attendent — ils le
 > découvriront au briefing, et le calcul se fera tout seul.
 
 > **La feuille ne porte aucune de ces informations, et c'est voulu** : ni échéance, ni légende, ni
@@ -1917,39 +1965,14 @@ Ils sortent de la zone de triage. Le bruit tombe d'un cran. Devant eux, la ville
 > baraquement ou police. Posé après l'installation, il ne serait qu'une information. Posé
 > maintenant, c'est **la règle du jeu**, et leur première décision la teste immédiatement.
 
-## I — Le trajet, quelle que soit la destination
-
-La gare est à l'est du fleuve. Tout le reste est à l'ouest. **Quoi qu'ils choisissent, ils
-traversent l'Oural et les trois cercles.**
-
-| Destination | Distance | À pied |
-|---|---|---|
-| Le baraquement des personnages | 1,3 km | ~17 min |
-| Le secteur militarisé, chez Igor | 1,8 km | ~23 min |
-
-- Le pont. Des planches, des poutres, de la tôle. Il tremble quand un camion passe.
-- Dessous, le fleuve charrie encore des plaques de glace sales.
-- Sur l'autre rive, les baraquements. Du bois brut, non peint, à perte de vue.
-- Pas de rues : des intervalles. Pas de numéros : des repères.
-- La boue monte au-dessus de la cheville. Les planches jetées en travers ne suffisent pas.
-- Des femmes font la queue devant un point d'eau. La file ne bouge pas.
-- Un haut-parleur annonce des chiffres de production. Personne ne lève la tête.
-- Kassym marche vite, se retourne tous les dix pas pour vérifier qu'ils suivent.
-
-> **Vingt minutes de marche, trois minutes de table.** C'est le trajet qui leur montre Magnitogorsk
-> — pas une description depuis le train, mais le sol sous leurs bottes.
->
-> **Ne pas le refaire.** C'est la seule fois où le trajet se décrit : après ça, on ne paie plus
-> jamais les déplacements en ville.
-
 ## J — Le baraquement
 
-> **Ce n'est pas une branche : ils y dorment dans tous les cas.** Le choix de la sortie de gare ne
+> **Ce n'est pas une branche : ils y dorment dans tous les cas.** Le premier choix ne
 > porte que sur le **moment** — avant le briefing, ou après.
 >
 > | Ils y vont | Ce que ça coûte | Dans quel état ils découvrent la salle commune |
 > |---|---|---|
-> | **Avant Igor** | la matinée, un créneau barré | de jour, installés, lavés, après avoir choisi les chambres |
+> | **Avant Igor** | l'après-midi, que le briefing occupe | de jour, installés, lavés, après avoir choisi les chambres |
 > | **Après Igor** | rien de plus | le soir, d'un coup, sales et fatigués, la salle déjà pleine |
 >
 > **La seconde est plus dure, et c'est ce qui la rend intéressante.** Ils n'ont pas eu le temps de
@@ -2107,7 +2130,7 @@ par le baraquement.**
 > valises. Igor le remarque et ne dit rien — mais il les traite une fraction moins bien. **S'ils se
 > sont lavés**, l'uniforme et le costume font leur effet et il est plus nerveux.
 >
-> Leur choix de la sortie de gare produit son effet ici, sans que personne le commente.
+> Leur premier choix produit son effet ici, sans que personne le commente.
 
 ## B — Comment il parle
 
@@ -2138,7 +2161,8 @@ sans qu'il entrave rien.
 | **Kassym** | sur le pas de la porte, en regardant par la fenêtre : [« C'est le petit Kazakh qu'on vous a donné ? Ils sont dociles, ceux-là. Ne lui parlez pas devant les autres, ça lui monte à la tête. »] |
 
 > **La ligne sur Kassym est la plus rentable des cinq**, et elle est gratuite : il attend dehors
-> sous la pluie pendant tout le briefing. En une phrase, Igor devient détestable **et** la relation
+> sous la pluie pendant le briefing — après avoir porté leurs valises au baraquement, s'ils sont
+> venus directement. En une phrase, Igor devient détestable **et** la relation
 > des joueurs à leur guide se charge. Ne pas la commenter.
 
 ### Le registre : il parle en militant, pas en fonctionnaire
@@ -2256,11 +2280,14 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 
 > Puis, aux joueurs : **« Cinq dossiers. Il est midi passé. Par quoi vous commencez ? »**
 >
-> **Ne pas répéter le calendrier** — il est posé sur la table depuis la sortie de la gare, et ils
-> viennent de voir le jour 1 barré. Leur redire les dates ici affaiblirait le geste.
+> **S'ils sont passés par les chambres**, l'après-midi est finie : [« Cinq dossiers. Le soir tombe.
+> Par quoi vous commencez, demain ? »]
+>
+> **Ne pas répéter le calendrier** — il est posé sur la table depuis le premier choix, et ils
+> viennent de voir barrer le jour 1. Leur redire les dates ici affaiblirait le geste.
 
 > **Ce qu'ils ne savent pas encore, et qu'il ne faut surtout pas leur dire.** Ils voient **cinq**
-> pistes et il leur reste **huit créneaux** : ça a l'air confortable, et c'est voulu.
+> pistes et il leur reste **huit créneaux**, neuf s'ils sont venus directement : ça a l'air confortable, et c'est voulu.
 >
 > Les cinq autres arriveront en route — deux dormant aux archives (les disparitions de matériel, le
 > meurtre au Komsomol), deux qui viendront à eux (le promeneur, le pêcheur, le culte), et les

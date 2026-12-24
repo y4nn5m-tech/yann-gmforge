@@ -17,6 +17,25 @@
   .obj strong{color:#c0aaf0} .warn strong{color:#e8cf80}
   .dire .lab{color:#8fc4e8} .jeu .lab{color:#8fd6a0} .mj .lab{color:#f0a0a0}
   .obj .lab{color:#c0aaf0} .warn .lab{color:#e8cf80}
+  .dire a, .jeu a, .mj a, .obj a, .warn a { color:#9fd4f5; }
+}
+
+/* --- boutons de son (site seul) : posés là où le son commence, assez gros pour le pouce --- */
+.son { margin: 0.6rem 0; }
+.son button { width: 100%; min-height: 3rem; padding: 0.6rem 1rem; cursor: pointer;
+              border: 2px solid #34566b; border-radius: 0.6rem; background: #e6edf2; color: #24404f;
+              font: inherit; font-weight: bold; text-align: left; touch-action: manipulation; }
+.son button:active { background: #34566b; color: #fff; }
+.seance { margin: 0 0 1rem; text-align: center; }
+.dans-seance .seance { display: none; }
+.son.couper { position: fixed; left: 0.9rem; bottom: 0.9rem; z-index: 30; margin: 0; }
+.son.couper button { width: auto; border-radius: 2rem; font-size: 0.9rem;
+                     box-shadow: 0 2px 10px rgba(0,0,0,0.28); }
+body:has(.son.couper) { padding-bottom: 5rem; }
+@media (min-width: 64rem) { .son.couper { left: auto; right: 0.9rem; } }
+@media (prefers-color-scheme: dark) {
+  .son button { background: #243039; border-color: #7fb0d0; color: #dfe4e8; }
+  .son button:active { background: #7fb0d0; color: #14181b; }
 }
 
 /* --- panneau de navigation (site seul) ---------------------------------
@@ -62,6 +81,9 @@
 
 .toc ol { list-style: none; margin: 0; padding: 0.6rem 0.8rem 1.6rem 0.8rem; }
 .toc li { margin: 0.1rem 0; }
+/* Une aide en plusieurs pages : une partie repliable par page. */
+.toc summary, .toc a.toc-page { padding: 0.8rem; font-weight: bold; cursor: pointer;
+               font-size: 1rem; border-bottom: 1px solid #c3ccd2; }
 /* `text-indent` négatif : sur une entrée qui passe à la ligne, la suite du
    titre s'aligne sous le titre et non sous le chevron. Sans lui, les titres
    longs de l'annoté repartaient à gauche du repère. */
@@ -69,7 +91,7 @@
          text-indent: -1rem; border-radius: 3px;
          text-decoration: none; color: #1a1f23; font-size: 0.9rem;
          line-height: 1.3; overflow-wrap: anywhere; }
-.toc a.toc-home, .toc a.toc-close { text-indent: 0; }
+.toc a.toc-home, .toc a.toc-close, .toc a.toc-page { text-indent: 0; }
 .toc a:hover, .toc a:focus { background: #e6edf2; }
 /* Dans le panneau, l'étiquette d'usage se réduit à un chevron coloré.
    Répétée en pastille pleine sur dix-huit entrées d'un livret qui en compte
@@ -118,6 +140,7 @@
   .toc { background: #1a2126; border-color: #2c3a44; }
   .toc-head { background: #202a31; border-bottom-color: #2c3a44; color: #8fc4e8; }
   .toc a { color: #dfe4e8; }
+  .toc summary, .toc a.toc-page { border-bottom-color: #2c3a44; }
   .toc a.toc-home { color: #8fc4e8; }
   .toc a.toc-home:hover, .toc a.toc-home:focus { background: #243039; }
   .toc .use::before { color: #7fb0d0; }

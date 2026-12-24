@@ -100,6 +100,8 @@ local function largeurs(div)
 end
 
 function Div(el)
+  -- un bouton de son n'a de sens que sur le site : `build.py` l'y habille, et le retire du PDF
+  if EPUB and a_classe(el, "son") then return {} end
   if EPUB then
     for _, c in ipairs(el.classes) do
       if ORNEMENTS_DE_COUVERTURE[c] then return {} end

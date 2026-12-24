@@ -267,7 +267,8 @@ n'est pas une dégradation — c'est le régime dans lequel les documents se mè
 
 Ce qui remplace la page : **le panneau de navigation**, construit par `build.py` après pandoc — un
 bouton flottant l'ouvre depuis n'importe où, il s'épingle en colonne sur grand écran, et il se referme
-seul quand on clique une entrée. Le mécanisme est `:target`, **sans une ligne de JavaScript**. Plus
+seul quand on clique une entrée. Le mécanisme est `:target`, **sans une ligne de JavaScript** (il n'y en a que
+dans la page de séance, `assets/seance.html`, qui joue les sons autour de l'aide). Plus
 **les tableaux défilants** sur petit écran et une media query sous 40 rem.
 Le panneau ne vient pas de `--toc`, qui n'est plus passé : sur un livret pandoc ne remontait pas les
 titres, imbriqués à deux niveaux (`.unit` > `.head`) ; sur la note et l'annoté, dont les `h2` sont à la

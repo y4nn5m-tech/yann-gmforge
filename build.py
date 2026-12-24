@@ -166,9 +166,34 @@ def debordements(corps_html):
     return trouvés
 
 
+SON = re.compile(r'<div\s+class="son"\s+data-cle="([^"]+)"\s+data-nom="([^"]+)">\s*</div>\n*')
+
+
 def html_fragment(fs):
-    return subprocess.run(PANDOC_COMMUN + [*map(str, fs), "--to", "html5"],
-                          capture_output=True, text=True, check=True).stdout
+    corps = subprocess.run(PANDOC_COMMUN + [*map(str, fs), "--to", "html5"],
+                           capture_output=True, text=True, check=True).stdout
+    return SON.sub("", corps)
+
+
+def boutons_de_son(html, partout=False):
+    """`::: {.son cle="…" nom="…"}` devient un bouton, sur le site seulement.
+
+    Un formulaire dont la réponse tombe dans un cadre invisible : la page ne bouge pas, et pas une
+    ligne de JavaScript. Seul sur le site publié, il ne fait rien. Il joue le son dans la page de
+    séance (`page_de_seance`), ou quand `ambiance/boutons.py` sert l'aide depuis le Mac.
+
+    Le bouton qui coupe reste fixe en bas de l'écran, sur toutes les pages du livret : une ambiance
+    lancée dans une page s'arrête depuis une autre.
+    """
+    def bouton(cle, nom, classe="son"):
+        return (f'<form class="{classe}" method="post" action="/son/{cle}" target="ambiance">'
+                f"<button>{nom}</button></form>\n")
+
+    html, n = SON.subn(lambda m: bouton(m.group(1), "\u266a " + m.group(2)), html)
+    if not n and not partout:
+        return html
+    return html.replace("</body>", bouton("couper", "Couper le son", "son couper")
+                        + '<iframe name="ambiance" title="Ambiance" hidden></iframe>\n</body>', 1)
 
 
 def pdf(doc, fs, m):
@@ -215,9 +240,48 @@ def site(doc, fs, m):
                                     "--metadata", "title=",
                                     "--metadata", f"pagetitle={m.get('title','')}",
                                     "-o", str(cible)], check=True)
-    page = tableaux_defilants(cible.read_text(encoding="utf-8"))
-    cible.write_text(sommaire(page, not coule(m)), encoding="utf-8")
+    sonore = livret_sonore(m)
+    parties = parties_du_livret(doc, m)
+    page = boutons_de_son(tableaux_defilants(cible.read_text(encoding="utf-8")), sonore)
+    if sonore and (not parties or parties[0][0] == doc):
+        seance = page_de_seance(m, [f"{p[0]}.html" for p in parties] or [cible.name])
+        page = re.sub(r"(<body[^>]*>)", rf'\1\n<p class="seance"><a href="{seance}">Ouvrir avec les sons</a></p>',
+                      page, count=1)
+    cible.write_text(sommaire(page, not coule(m), parties), encoding="utf-8")
     return cible
+
+
+def page_de_seance(m, pages):
+    """L'aide dans un cadre, avec le lecteur de sons autour : changer de page ne coupe pas la musique.
+
+    Le lecteur est du JavaScript, et il n'y en a que là : les pages de l'aide n'en portent pas. Les
+    sons ne sont jamais sur le site ; `ambiance/telephone.py` les rassemble dans deux fichiers que le
+    téléphone garde chez lui. La page sait quels boutons porte l'aide, et dit ceux qui sont muets.
+    """
+    sources = (f.read_text(encoding="utf-8") for page in pages
+               for f in sorted((SRC / page.removesuffix(".html")).glob("*.md")))
+    boutons = re.findall(r'\{\.son cle="([^"]+)" nom="([^"]+)"\}', "\n".join(sources))
+    attendus = {cle: nom for cle, nom in reversed(boutons) if cle != "couper"}
+    gabarit = (ASSETS / "seance.html").read_text(encoding="utf-8")
+    for nom, valeur in (("TITRE", m.get("title", "")), ("LIVRET", m["livret"]), ("PAGES", json.dumps(pages)),
+                        ("SONS", json.dumps(attendus, ensure_ascii=False))):
+        gabarit = gabarit.replace("{{" + nom + "}}", valeur)
+    cible = OUT / f"seance-{m['livret']}.html"
+    cible.write_text(gabarit, encoding="utf-8")
+    shutil.copy(ASSETS / "sons-sw.js", OUT / "sons-sw.js")
+    return cible.name
+
+
+def livret_sonore(m):
+    """Une page du même livret porte-t-elle un bouton de son ?"""
+    if not m.get("livret"):
+        return False
+    for d in SRC.iterdir():
+        fs = sorted(d.glob("*.md")) if d.is_dir() else []
+        if fs and meta(fs).get("livret") == m["livret"]:
+            if any("{.son " in f.read_text(encoding="utf-8") for f in fs):
+                return True
+    return False
 
 
 def tableaux_defilants(html):
@@ -236,7 +300,54 @@ def tableaux_defilants(html):
                   html, flags=re.S)
 
 
-def sommaire(html, est_livret):
+def parties_du_livret(doc, m):
+    """Les pages web d'une même aide, quand elle en compte plusieurs.
+
+    Deux documents qui déclarent le même `livret:` partagent un seul menu : une
+    partie repliable par page, nommée par `menu:`, celle qu'on lit étant ouverte.
+    Une page qui se lit d'affilée déclare `lineaire: oui` : le menu n'y met qu'un
+    lien, sans détailler ses unités. Sans `livret:`, la liste est vide et le menu reste celui du document seul.
+    """
+    livret = m.get("livret")
+    if not livret:
+        return []
+    parties = []
+    for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
+        fs = sorted(d.glob("*.md"))
+        md = meta(fs) if fs else {}
+        if md.get("livret") == livret:
+            lineaire = md.get("lineaire") == "oui"
+            corps = None if lineaire or d.name == doc else html_fragment(fs)
+            parties.append((d.name, md.get("menu") or md.get("title", d.name), corps, lineaire))
+    return parties if len(parties) > 1 else []
+
+
+def entrees_livret(html, page=""):
+    # Une unité qui s'ouvre directement sur son titre, sans bandeau `.head`,
+    # sort de pandoc en <section id="…" class="unit">, et non en <div>.
+    entrées = [f'<li><a href="{page}#{ident}"><span class="use nul"></span>'
+               + " ".join(re.sub(r"<[^>]+>", " ", titre).split()) + "</a></li>"
+               for ident, titre in re.findall(
+                   r'<section\s+id="([^"]+)"\s+class="unit">\s*<h[12][^>]*>(.*?)</h[12]>', html, re.S)]
+    for u in unites(html):
+        t = (re.search(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', u, re.S)
+             or re.search(r'<h1 id="([^"]+)"[^>]*>(.*?)</h1>', u, re.S))
+        if not t:
+            continue
+        usage = re.search(r'<span class="use([^"]*)">(.*?)</span>', u, re.S)
+        # une espace, pas rien : sinon « <span class="num">2</span>Lundi »
+        # devient « 2Lundi »
+        titre = " ".join(re.sub(r"<[^>]+>", " ", t.group(2)).split())
+        cls = "use" + usage.group(1) if usage else ""
+        lab = " ".join(re.sub(r"<[^>]+>", "", usage.group(2)).split()) if usage else ""
+        # la couverture n'a pas d'étiquette d'usage : on lui donne quand
+        # même un marqueur, sinon elle se désaligne de toutes les autres
+        puce = f'<span class="{cls}">{lab}</span>' if lab else '<span class="use nul"></span>'
+        entrées.append(f'<li><a href="{page}#{t.group(1)}">{puce}{titre}</a></li>')
+    return entrées
+
+
+def sommaire(html, est_livret, parties=()):
     """Le panneau de navigation du site — la seule façon d'atteindre une unité.
 
     Il n'existe pas sans nous : `--toc` est bien passé à pandoc, mais les titres
@@ -261,21 +372,7 @@ def sommaire(html, est_livret):
     """
     entrées = []
     if est_livret:
-        for u in unites(html):
-            t = (re.search(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', u, re.S)
-                 or re.search(r'<h1 id="([^"]+)"[^>]*>(.*?)</h1>', u, re.S))
-            if not t:
-                continue
-            usage = re.search(r'<span class="use([^"]*)">(.*?)</span>', u, re.S)
-            # une espace, pas rien : sinon « <span class="num">2</span>Lundi »
-            # devient « 2Lundi »
-            titre = " ".join(re.sub(r"<[^>]+>", " ", t.group(2)).split())
-            cls = "use" + usage.group(1) if usage else ""
-            lab = " ".join(re.sub(r"<[^>]+>", "", usage.group(2)).split()) if usage else ""
-            # la couverture n'a pas d'étiquette d'usage : on lui donne quand
-            # même un marqueur, sinon elle se désaligne de toutes les autres
-            puce = f'<span class="{cls}">{lab}</span>' if lab else '<span class="use nul"></span>'
-            entrées.append(f'<li><a href="#{t.group(1)}">{puce}{titre}</a></li>')
+        entrées = entrees_livret(html)
     else:
         # la note n'a pas d'unités : ses sections coulent, marquées par h2.sec
         # une entrée vers le haut du document : la note et l'annoté n'ont pas
@@ -295,8 +392,15 @@ def sommaire(html, est_livret):
                 continue
             entrées.append(f'<li><a href="#{ident.group(1)}"><span class="use"></span>'
                            + " ".join(re.sub(r"<[^>]+>", " ", titre).split()) + "</a></li>")
-    if len(entrées) < 3:
+    if len(entrées) < 3 and not parties:
         return html
+    liste = "<ol>" + "".join(entrées) + "</ol>"
+    if parties:
+        liste = "".join(
+            f'<a class="toc-page" href="{doc}.html">{nom}</a>' if lineaire else
+            f'<details{" open" if corps is None else ""}><summary>{nom}</summary><ol>'
+            + "".join(entrées if corps is None else entrees_livret(corps, f"{doc}.html"))
+            + "</ol></details>" for doc, nom, corps, lineaire in parties)
     panneau = (
         '<a class="toc-open" href="#sommaire" aria-label="Ouvrir le sommaire">'
         "\u2630<span> Sommaire</span></a>"
@@ -304,7 +408,7 @@ def sommaire(html, est_livret):
         '<p class="toc-head">'
         '<a class="toc-home" href="index.html">\u2190 Tous les documents</a>'
         '<a class="toc-close" href="#_" aria-label="Fermer le sommaire">\u00d7</a></p>'
-        "<ol>" + "".join(entrées) + "</ol></nav>")
+        + liste + "</nav>")
     return html.replace("<body>", "<body>\n" + panneau, 1)
 
 

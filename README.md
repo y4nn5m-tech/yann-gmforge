@@ -46,6 +46,9 @@ title: "Bun & Run"
 subtitle: "Note d'arbitrage"
 scenario: "Bun & Run"        # groupe les documents d'un scénario sur l'index
 type: note                   # note | aide | annote | feuille | prep — décide des contrôles
+livret: "bun-and-run"        # facultatif : les documents de même livret partagent un menu repliable
+menu: "Séance 1"             # avec `livret`, le nom de cette page dans le menu
+lineaire: oui                # avec `livret`, un seul lien dans le menu, sans le détail des unités
 jeu: "Fevertown — kit de découverte v1.2"
 pied: "BUN & RUN — note d'arbitrage"
 lang: fr
@@ -122,6 +125,25 @@ Une micro-grille d'unité (aide de jeu) :
 - [PNJ —]{.g .p} Harvey, vexé et pas fou
 :::
 ```
+
+Un bouton de son, sur le site seulement (ni PDF ni EPUB), posé là où le son commence :
+
+```markdown
+::: {.son cle="sirene" nom="La sirène"}
+:::
+```
+
+La `cle` renvoie à `ambiance/<scenario>.json`, qui règle le fichier et le volume de chaque son. Dans la
+page de l'aide elle-même, le bouton ne fait rien. Deux façons de le faire jouer :
+
+- **le téléphone seul** — « Ouvrir avec les sons », en tête de l'aide, mène à `seance-<livret>.html` :
+  l'aide dans un cadre, le lecteur autour, et ça marche sans réseau. Les sons ne sont jamais publiés :
+  `python3 ambiance/telephone.py magnitogorsk` les copie par le câble dans les téléchargements du
+  téléphone (`adb`, débogage USB), et la page les garde. Après un son ajouté ou un volume changé,
+  relancer la commande : seul le fichier des bruits se recopie. La page dit quels boutons sont muets ;
+- **le Mac** — `python3 ambiance/boutons.py magnitogorsk` sert l'aide au téléphone et joue les sons.
+
+« Couper le son », fixe en bas de l'écran, est ajouté tout seul à toutes les pages du livret.
 
 ## Reproductibilité
 

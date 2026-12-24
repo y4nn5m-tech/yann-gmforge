@@ -1,0 +1,60 @@
+{
+  "piste": "sources/magnitogorsk-musique/ambiance-seule-4h.mp3",
+  "ouverture": "sources/magnitogorsk-musique/ouverture-seance-1.wav",
+  "accueil": "aide-magnitogorsk.html",
+  "sons": "sources/magnitogorsk-ambiance",
+  "vocabulaire": "Le meneur raconte : vous entrez, vous voyez le baraquement, le poêle, les casiers, les wagonnets, le registre des convois.",
+  "scenes": {
+    "train": {
+      "touche": "5",
+      "description": "Le train quitte Moscou : le sifflet du chef de gare, les portes qui claquent, la vapeur, le quai qui défile.",
+      "entree": "train-depart.wav",
+      "fond": "train.wav",
+      "volume": 1.0
+    },
+    "gare": {
+      "touche": "6",
+      "description": "Le train s'arrête à Magnitogorsk, le long d'un quai en planches : les freins qui grincent, la vapeur, la foule des ouvriers qui descend dans la boue, l'usine qui gronde derrière.",
+      "entree": "gare-arrivee.wav",
+      "fond": "gare.wav",
+      "volume": 1.0
+    },
+    "chambres": {
+      "touche": "1",
+      "description": "Le meneur décrit le baraquement : le bâtiment en bois, le couloir sombre, les chambres, les lits, la petite fenêtre pleine de buée, la pluie dehors.",
+      "fond": "pluie.wav",
+      "volume": 0.3
+    },
+    "salle-commune": {
+      "touche": "2",
+      "description": "Le meneur décrit la salle commune du baraquement, le soir : le gros poêle, les hommes qui jouent aux cartes, la bouteille, le banc, les enfants qui dorment.",
+      "fond": "poele.wav",
+      "volume": 1.0
+    },
+    "secteur-transport": {
+      "touche": "3",
+      "description": "Le meneur décrit l'arrivée au secteur transport : la voie ferrée étroite, les chevaux maigres qui tirent les wagonnets, l'écurie, le dépôt, le quai.",
+      "fond": "wagonnets.wav",
+      "volume": 1.0
+    },
+    "ailleurs": {
+      "touche": "4",
+      "description": "Le meneur décrit un autre lieu où les personnages viennent d'arriver : le bureau d'Igor, la rue, la voie ferrée, l'écurie, la gare, la cabane de Faddei, le train."
+    }
+  },
+  "ponctuels": {
+    "sirene": {
+      "touche": "s",
+      "phrases": [
+        "Dehors, une sirène",
+        "Une sirène, grave, longue"
+      ],
+      "scenes": [
+        "chambres",
+        "salle-commune"
+      ],
+      "son": "sirene.wav",
+      "volume": 0.9
+    }
+  }
+}

@@ -32,21 +32,22 @@
   <button id="ouvrir" aria-expanded="false" aria-controls="panneau">Sons</button>
 </div>
 <div id="panneau" hidden>
-  <label class="choisir">Choisir les fichiers de sons<input type="file" id="fichier" multiple></label>
-  <p>Dans les téléchargements, <b>{{LIVRET}}-musique.sons</b> et <b>{{LIVRET}}-bruits.sons</b>, copiés depuis le Mac. Ils
-    restent dans le téléphone et ne sont envoyés nulle part. Un son ajouté ou changé : seul le second est à reprendre.</p>
   <p id="manque" hidden></p>
+  <label class="choisir">Choisir le fichier de la musique<input type="file" id="fichier"></label>
+  <p>Dans les téléchargements, <b>{{LIVRET}}-musique.sons</b>, copié une fois depuis le Mac. Il reste dans le téléphone
+    et n'est envoyé nulle part. Les bruits, eux, arrivent avec la page, dès qu'elle s'ouvre avec du réseau.</p>
   <div id="reglages" hidden>
     <button id="piste-seule">Lancer la musique sans l'ouverture</button>
     <button id="arreter">Arrêter la musique</button>
   </div>
   <button id="copier">Copier le journal</button>
   <div id="journal"></div>
+  {{CREDITS}}
 </div>
 <iframe id="aide" title="{{TITRE}}"></iframe>
 <script>
-const LIVRET = '{{LIVRET}}', PAGES = {{PAGES}}, ATTENDUS = {{SONS}}
-const SIGNATURE = 'GMSONS1\n', ROLES = ['musique', 'bruits'], SEANCE_MS = 8 * 3600e3
+const LIVRET = '{{LIVRET}}', PAGES = {{PAGES}}, ATTENDUS = {{SONS}}, BRUITS = {{BRUITS}}
+const SIGNATURE = 'GMSONS1\n', MUSIQUE = `gmforge-${LIVRET}-musique.sons`, SEANCE_MS = 8 * 3600e3
 const VOLUME_PISTE = 0.5, BAISSE = 0.75, FONDU = 2.5
 const $ = id => document.getElementById(id)
 const cle = nom => `gmforge-${LIVRET}-${nom}`
@@ -68,7 +69,7 @@ const deplier = ouvert => {
   $('ouvrir').setAttribute('aria-expanded', ouvert)
 }
 
-// --- le fichier des sons : signature, longueur de l'en-tête, en-tête JSON, puis les sons bout à bout
+// --- la musique, dans un seul fichier : signature, longueur de l'en-tête, en-tête JSON, puis les sons bout à bout
 
 async function enTete(fichier) {
   const debut = SIGNATURE.length + 4
@@ -76,7 +77,7 @@ async function enTete(fichier) {
   if (new TextDecoder().decode(tete.slice(0, SIGNATURE.length)) !== SIGNATURE) throw new Error("ce n'est pas un fichier de sons")
   const long = new DataView(tete).getUint32(SIGNATURE.length)
   const infos = JSON.parse(await fichier.slice(debut, debut + long).text())
-  if (!ROLES.includes(infos.role)) throw new Error('fichier de sons inconnu')
+  if (infos.role !== 'musique') throw new Error("ce n'est pas la musique")
   if (infos.livret !== LIVRET) throw new Error(`ce sont les sons de « ${infos.livret} »`)
   let ou = debut + long
   const morceaux = {}
@@ -89,25 +90,19 @@ async function enTete(fichier) {
 }
 
 const dossier = () => navigator.storage.getDirectory()
-const paquet = role => `gmforge-${LIVRET}-${role}.sons`
-const range = async role => (await (await dossier()).getFileHandle(paquet(role))).getFile()
 
-async function importer(fichiers) {
+async function importer(fichier) {
   try {
-    const roles = []
-    for (const f of fichiers) roles.push((await enTete(f)).role)
-    const total = fichiers.reduce((n, f) => n + f.size, 0)
+    await enTete(fichier)
     let recu = 0
-    for (const [i, f] of fichiers.entries()) {
-      const compteur = new TransformStream({ transform(bloc, suite) {
-        recu += bloc.length
-        etat(`Copie des sons : ${Math.round(100 * recu / total)} %`)
-        suite.enqueue(bloc)
-      } })
-      const cible = await (await dossier()).getFileHandle(paquet(roles[i]), { create: true })
-      await f.stream().pipeThrough(compteur).pipeTo(await cible.createWritable())
-      noter(`copié dans le téléphone : ${roles[i]}`)
-    }
+    const compteur = new TransformStream({ transform(bloc, suite) {
+      recu += bloc.length
+      etat(`Copie de la musique : ${Math.round(100 * recu / fichier.size)} %`)
+      suite.enqueue(bloc)
+    } })
+    const cible = await (await dossier()).getFileHandle(MUSIQUE, { create: true })
+    await fichier.stream().pipeThrough(compteur).pipeTo(await cible.createWritable())
+    noter('musique copiée dans le téléphone')
     await navigator.storage.persist()
     location.reload()
   } catch (e) {
@@ -116,22 +111,54 @@ async function importer(fichiers) {
   }
 }
 
-async function charger() {
-  const tout = { morceaux: {}, scenes: {}, ponctuels: {} }
-  for (const role of ROLES) {
-    try {
-      const { morceaux, ...infos } = await enTete(await range(role))
-      Object.assign(tout, infos)
-      Object.assign(tout.morceaux, morceaux)
-    } catch (e) {
-      if (e.name !== 'NotFoundError') noter(`ERREUR, ${role} : ${e.message}`)
-    }
+async function chargerMusique() {
+  try {
+    const { morceaux, debutPiste } = await enTete(await (await (await dossier()).getFileHandle(MUSIQUE)).getFile())
+    Object.assign(sons.morceaux, morceaux)
+    sons.debutPiste = debutPiste
+  } catch (e) {
+    if (e.name !== 'NotFoundError') noter(`ERREUR, musique : ${e.message}`)
   }
-  return tout
 }
 
-const absents = () => Object.entries(ATTENDUS).filter(([nom]) =>
-  nom === 'musique' ? !sons.morceaux.piste : !sons.scenes[nom] && !sons.ponctuels[nom]).map(([, titre]) => titre)
+// --- les bruits, un fichier chacun, avec la page : son nom change avec son contenu, donc une copie n'est jamais périmée
+
+async function chargerBruits() {
+  const copies = await caches.open(cle('bruits'))
+  await Promise.all(Object.entries(BRUITS.fichiers).map(async ([nom, adresse]) => {
+    if (sons.morceaux[nom]) return
+    try {
+      let copie = await copies.match(adresse)
+      if (!copie) {
+        await copies.add(adresse)
+        copie = await copies.match(adresse)
+        noter(`bruit reçu : ${nom}`)
+      }
+      sons.morceaux[nom] = await copie.blob()
+    } catch (e) { noter(`bruit absent, ${nom} : ${e.message}`) }
+  }))
+  if (Object.keys(BRUITS.fichiers).some(nom => !sons.morceaux[nom])) return
+  const utiles = Object.values(BRUITS.fichiers).map(a => new URL(a, location).href)
+  for (const q of await copies.keys()) if (!utiles.includes(q.url)) await copies.delete(q)
+}
+
+const morceauxDe = nom => nom === 'musique' ? ['piste']
+  : [BRUITS.scenes[nom]?.entree, BRUITS.scenes[nom]?.fond, BRUITS.ponctuels[nom]?.son].filter(Boolean)
+const complet = nom => morceauxDe(nom).every(m => sons.morceaux[m])
+
+function direLeManque() {
+  const manque = Object.keys(ATTENDUS).filter(nom => !complet(nom))
+  const bruits = manque.filter(nom => nom !== 'musique').map(nom => ATTENDUS[nom])
+  $('manque').textContent = [
+    bruits.length && `Il manque : ${bruits.join(', ')}. Ouvre cette page avec du réseau, ils arrivent seuls.`,
+    manque.includes('musique') && 'Il manque la musique : choisis son fichier.',
+  ].filter(Boolean).join(' ')
+  $('manque').hidden = !manque.length
+  if (!voulue) etat(manque.length ? `Il manque ${manque.length} son${manque.length > 1 ? 's' : ''}` : 'Les sons sont prêts')
+  return manque.length
+}
+
+const decoder = async () => { for (const nom of Object.keys(sons.morceaux)) if (nom !== 'piste') await tampon(nom) }
 
 // --- le lecteur
 
@@ -164,7 +191,7 @@ async function preparer() {
   piste.onended = () => { piste.currentTime = sons.debutPiste; piste.play() }
   piste.onerror = () => noter(`ERREUR de la musique : ${piste.error?.message}`)
   ctx.createMediaElementSource(piste).connect(gainPiste)
-  for (const nom of Object.keys(sons.morceaux)) if (nom !== 'piste') await tampon(nom)
+  await decoder()
 }
 
 function eteindre(voix, duree) {
@@ -210,17 +237,18 @@ async function jouer(nom) {
     return ajusterPiste(FONDU)
   }
   if (nom === 'musique') return musique(0)
-  const scene = sons.scenes[nom], ponctuel = sons.ponctuels[nom]
+  if (!complet(nom)) throw new Error("il n'est pas dans ce téléphone")
+  const scene = BRUITS.scenes[nom], ponctuel = BRUITS.ponctuels[nom]
   if (scene) {
     const avant = ambiance
     ambiance = null
     eteindre(avant, 0.6)
     if (avant?.nom === nom) return ajusterPiste(FONDU)
     ambiance = { nom, ...await voix([scene.entree, scene.fond].filter(Boolean), scene.volume, true) }
-  } else if (ponctuel) {
+  } else {
     const p = await voix([ponctuel.son], ponctuel.volume, false, () => { ponctuels.delete(p); ajusterPiste(FONDU) })
     ponctuels.add(p)
-  } else throw new Error('il n\'est pas dans ce téléphone')
+  }
   ajusterPiste(0.6)
 }
 
@@ -283,7 +311,7 @@ $('aide').onload = () => {
 }
 
 $('ouvrir').onclick = () => deplier($('panneau').hidden)
-$('fichier').onchange = e => { if (e.target.files.length) importer([...e.target.files]) }
+$('fichier').onchange = e => { if (e.target.files[0]) importer(e.target.files[0]) }
 $('piste-seule').onclick = () => { lancer('piste seule', () => musique(sons.debutPiste)); deplier(false) }
 $('arreter').onclick = arreter
 $('reprendre').onclick = () => lancer('reprise', () => musique(piste.currentTime || recent('position') || 0))
@@ -295,19 +323,14 @@ async function ouvrir() {
   navigator.serviceWorker.register('sons-sw.js').catch(e => noter(`ERREUR hors connexion : ${e.message}`))
   caches.open(cle('pages')).then(c => c.addAll([location.pathname, ...PAGES, 'assets/screen.css', 'assets/web.css']))
     .catch(() => {})
-  sons = await charger()
-  const vide = !Object.keys(sons.morceaux).length, manque = absents()
-  if (manque.length) {
-    $('manque').textContent = `Il manque : ${manque.join(', ')}.`
-    $('manque').hidden = false
-    deplier(true)
-  }
-  if (vide) return etat('Les sons ne sont pas encore dans ce téléphone.')
+  etat('Préparation des sons…')
+  sons = { morceaux: {} }
+  await Promise.all([chargerMusique(), chargerBruits()])
   $('reglages').hidden = !sons.morceaux.piste
   $('reprendre').hidden = !sons.morceaux.piste || recent('position') === null
-  etat('Préparation des sons…')
   await preparer()
-  if (!voulue) etat(manque.length ? `Il manque ${manque.length} son${manque.length > 1 ? 's' : ''}` : 'Les sons sont prêts')
+  if (direLeManque()) deplier(true)
+  window.addEventListener('online', async () => { await chargerBruits(); await decoder(); direLeManque() })
 }
 ouvrir().catch(e => { noter(`ERREUR : ${e.message}`); etat(`Les sons ne marchent pas : ${e.message}`) })
 </script>

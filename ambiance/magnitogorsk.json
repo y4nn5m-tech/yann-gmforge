@@ -4,6 +4,20 @@
   "accueil": "aide-magnitogorsk.html",
   "sons": "sources/magnitogorsk-ambiance",
   "vocabulaire": "Le meneur raconte : vous entrez, vous voyez le baraquement, le poêle, les casiers, les wagonnets, le registre des convois.",
+  "credits": [
+    "« steam train departure », eliasheuninck, freesound.org/s/170465, CC BY 4.0",
+    "« peopleTalks », Zabuhailo, freesound.org/s/168807, CC BY 4.0",
+    "« Steam Train Interior », allh, freesound.org/s/133099, CC0",
+    "« Steam Train In and Stop », craigsmith, freesound.org/s/480825, CC0",
+    "« Steam Locomotive Idles and Leaves », craigsmith, freesound.org/s/438766, CC0",
+    "« Crowd of people on Russian street », MarStan, freesound.org/s/533860, CC0",
+    "« EXT Steel works far », deleted_user_2104797, freesound.org/s/164721, CC0",
+    "« steel factory industrial noisy6 with welding », kyles, freesound.org/s/637828, CC0",
+    "« Wood Burning Stove », richwise, freesound.org/s/455132, CC0",
+    "« background_chatter_tavern », dazzamoo, freesound.org/s/651364, CC0",
+    "« Horse and Carriage », thefilmbakery, freesound.org/s/137843, CC0",
+    "« Air Raid Siren », cocaine, freesound.org/s/157463, CC0"
+  ],
   "scenes": {
     "train": {
       "touche": "5",

@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
-"""Rassemble les sons d'une aide et les copie dans le téléphone, par le câble USB.
+"""Copie la musique d'une aide dans le téléphone, par le câble USB. Une seule fois : elle ne change guère.
 
-    python3 ambiance/telephone.py magnitogorsk             ce qui a changé depuis la dernière copie
-    python3 ambiance/telephone.py magnitogorsk --tout      la musique et les bruits
-    python3 ambiance/telephone.py magnitogorsk --sur-le-mac  fabrique les fichiers sans les copier
+    python3 ambiance/telephone.py magnitogorsk               la copie dans les téléchargements
+    python3 ambiance/telephone.py magnitogorsk --sur-le-mac  fabrique le fichier sans le copier
 
-Deux fichiers, dans les téléchargements du téléphone : la musique, lourde, qui ne change guère, et
-les bruits, légers, avec leurs volumes. La page « Ouvrir avec les sons » les lit et les garde. Rien ne
-passe par internet.
+La page « Ouvrir avec les sons » le lit et le garde. La musique ne passe jamais par internet ; les
+bruits, eux, sont sur le site (`ambiance/bruits.py`).
 
-Un fichier : la signature, la longueur de l'en-tête, l'en-tête JSON, puis les sons bout à bout.
+Le fichier : la signature, la longueur de l'en-tête, l'en-tête JSON, puis les sons bout à bout.
 """
 
 import argparse
-import hashlib
 import json
-import re
 import struct
 import subprocess
 import tempfile
@@ -36,13 +32,6 @@ def duree(fichier):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                         str(fichier)], capture_output=True, text=True, check=True)
     return float(r.stdout)
-
-
-def cles_de_l_aide(scenario):
-    """Les sons qui ont un bouton dans l'aide : les autres restent sur le Mac."""
-    textes = (f.read_text(encoding="utf-8") for d in (RACINE / "src").glob(f"aide-{scenario}*")
-              for f in d.glob("*.md"))
-    return {c for t in textes for c in re.findall(r'\{\.son cle="([^"]+)"', t)} - {"couper", "musique"}
 
 
 def ecrire(cible, infos, fichiers):
@@ -67,38 +56,14 @@ def musique(scenario, conf, cible, tmp):
            [("piste", seance, "audio/mpeg")])
 
 
-def bruits(scenario, conf, cible, tmp):
-    cles = cles_de_l_aide(scenario)
-    scenes = {c: {k: s[k] for k in ("entree", "fond", "volume") if k in s}
-              for c, s in conf["scenes"].items() if c in cles}
-    ponctuels = {c: {k: p[k] for k in ("son", "volume")} for c, p in conf["ponctuels"].items() if c in cles}
-    if inconnus := cles - scenes.keys() - ponctuels.keys():
-        raise SystemExit(f"Un bouton de l'aide n'a pas de son : {', '.join(sorted(inconnus))}")
-    noms = sorted({s[k] for s in scenes.values() for k in ("entree", "fond") if k in s}
-                  | {p["son"] for p in ponctuels.values()})
-    fichiers = []
-    for nom in noms:
-        leger = tmp / f"{Path(nom).stem}.ogg"
-        ffmpeg("-i", RACINE / conf["sons"] / nom, "-c:a", "libopus", "-b:a", "128k", leger)
-        fichiers.append((nom, leger, "audio/ogg"))
-    ecrire(cible, {"livret": scenario, "role": "bruits", "scenes": scenes, "ponctuels": ponctuels}, fichiers)
-
-
-def empreinte(fichier):
-    with fichier.open("rb") as f:
-        return hashlib.file_digest(f, "sha256").hexdigest()
-
-
 def fabriquer(scenario):
     conf = json.loads(Path(__file__).with_name(f"{scenario}.json").read_text(encoding="utf-8"))
-    cibles = {role: OUT / f"{scenario}-{role}.sons" for role in ("musique", "bruits")}
-    with tempfile.TemporaryDirectory() as d:
-        sources = [RACINE / conf["piste"], RACINE / conf["ouverture"], Path(__file__)]
-        date = max(s.stat().st_mtime for s in sources)
-        if not cibles["musique"].exists() or cibles["musique"].stat().st_mtime < date:
-            musique(scenario, conf, cibles["musique"], Path(d))
-        bruits(scenario, conf, cibles["bruits"], Path(d))
-    return cibles
+    cible = OUT / f"{scenario}-musique.sons"
+    date = max(s.stat().st_mtime for s in (RACINE / conf["piste"], RACINE / conf["ouverture"]))
+    if not cible.exists() or cible.stat().st_mtime < date:
+        with tempfile.TemporaryDirectory() as d:
+            musique(scenario, conf, cible, Path(d))
+    return cible
 
 
 def adb(*args):
@@ -120,38 +85,25 @@ def attendre_le_telephone():
         time.sleep(1)
 
 
-def copier(scenario, cibles, tout):
-    memoire = OUT / f"{scenario}-telephone.json"
-    connus = json.loads(memoire.read_text()) if memoire.exists() else {}
-    nouveaux = {role: empreinte(f) for role, f in cibles.items()}
-    a_copier = [r for r in cibles if tout or connus.get(r) != nouveaux[r]]
-    if not a_copier:
-        return print("Rien n'a changé depuis la dernière copie (--tout pour recopier).")
+def copier(cible):
     attendre_le_telephone()
-    for role in a_copier:
-        f = cibles[role]
-        print(f"Copie de {f.name} ({f.stat().st_size / 1e6:.0f} Mo)…", flush=True)
-        r = adb("push", str(f), f"/sdcard/Download/{f.name}")
-        if r.returncode:
-            raise SystemExit(f"La copie a échoué : {r.stderr.strip()}")
-        connus[role] = nouveaux[role]
-        memoire.write_text(json.dumps(connus))
-    noms = " et ".join(cibles[r].name for r in a_copier)
-    print(f"Copié. Dans l'aide, « Ouvrir avec les sons », puis « Sons » : choisis {noms}.")
+    print(f"Copie de {cible.name} ({cible.stat().st_size / 1e6:.0f} Mo)…", flush=True)
+    r = adb("push", str(cible), f"/sdcard/Download/{cible.name}")
+    if r.returncode:
+        raise SystemExit(f"La copie a échoué : {r.stderr.strip()}")
+    print(f"Copié. Dans l'aide, « Ouvrir avec les sons », puis « Sons » : choisis {cible.name}.")
 
 
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("scenario")
-    a.add_argument("--tout", action="store_true")
     a.add_argument("--sur-le-mac", action="store_true")
     o = a.parse_args()
-    cibles = fabriquer(o.scenario)
+    cible = fabriquer(o.scenario)
     if o.sur_le_mac:
-        for f in cibles.values():
-            print(f"{f} ({f.stat().st_size / 1e6:.0f} Mo)")
+        print(f"{cible} ({cible.stat().st_size / 1e6:.0f} Mo)")
     else:
-        copier(o.scenario, cibles, o.tout)
+        copier(cible)
 
 
 if __name__ == "__main__":

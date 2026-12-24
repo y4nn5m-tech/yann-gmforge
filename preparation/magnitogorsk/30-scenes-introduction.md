@@ -63,7 +63,8 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
    « Ouvrir avec les sons », puis attendre « Les sons sont prêts ». Au premier son, la page garde
    l'écran allumé. Le volume se règle avant, avec « Lancer la musique sans l'ouverture », en parlant
    par-dessus, puis « Arrêter la musique ».
-   Les sons se copient depuis le Mac, par le câble : `python3 ambiance/telephone.py magnitogorsk`.
+   La musique se copie une fois depuis le Mac, par le câble : `python3 ambiance/telephone.py magnitogorsk`.
+   Les bruits arrivent avec la page : après un ajout, l'ouvrir une fois avec du réseau avant le mode avion.
    En secours, le Mac relié à l'enceinte et au partage de connexion du téléphone :
    `python3 ambiance/boutons.py magnitogorsk`, puis le QR code.
    Les sons, seulement sur les scènes marquantes, chacun au mot qui le déclenche : le train (sept heures

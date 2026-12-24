@@ -137,10 +137,11 @@ La `cle` renvoie à `ambiance/<scenario>.json`, qui règle le fichier et le volu
 page de l'aide elle-même, le bouton ne fait rien. Deux façons de le faire jouer :
 
 - **le téléphone seul** — « Ouvrir avec les sons », en tête de l'aide, mène à `seance-<livret>.html` :
-  l'aide dans un cadre, le lecteur autour, et ça marche sans réseau. Les sons ne sont jamais publiés :
-  `python3 ambiance/telephone.py magnitogorsk` les copie par le câble dans les téléchargements du
-  téléphone (`adb`, débogage USB), et la page les garde. Après un son ajouté ou un volume changé,
-  relancer la commande : seul le fichier des bruits se recopie. La page dit quels boutons sont muets ;
+  l'aide dans un cadre, le lecteur autour, et ça marche sans réseau. Les bruits sont sur le site, dans
+  `ambiance/<scenario>/`, et le téléphone les garde à la première ouverture. Après un bruit ajouté ou
+  retravaillé : `python3 ambiance/bruits.py magnitogorsk`, son auteur dans `credits`, compiler, pousser. La
+  musique n'est jamais publiée : `python3 ambiance/telephone.py magnitogorsk` la copie une fois par le
+  câble (`adb`, débogage USB). La page dit quels boutons sont muets ;
 - **le Mac** — `python3 ambiance/boutons.py magnitogorsk` sert l'aide au téléphone et joue les sons.
 
 « Couper le son », fixe en bas de l'écran, est ajouté tout seul à toutes les pages du livret.

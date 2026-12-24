@@ -12,6 +12,7 @@ Produit dans out/ :
 Puis lance les contrôles du modèle et sort en code 1 si l'un échoue.
 """
 import hashlib
+import html
 import json
 import logging
 import os
@@ -251,20 +252,49 @@ def site(doc, fs, m):
     return cible
 
 
+def bruits_du_livret(livret, cles):
+    """Les bruits qui ont un bouton, copiés sur le site, et les noms à créditer.
+
+    L'empreinte est dans le nom du fichier : le téléphone ne recharge que les bruits qui ont changé.
+    """
+    conf = json.loads((RACINE / "ambiance" / f"{livret}.json").read_text(encoding="utf-8"))
+    scenes = {c: {k: v for k, v in s.items() if k in ("entree", "fond", "volume")}
+              for c, s in sorted(conf["scenes"].items()) if c in cles}
+    ponctuels = {c: {k: v for k, v in p.items() if k in ("son", "volume")}
+                 for c, p in sorted(conf["ponctuels"].items()) if c in cles}
+    noms = {b[k] for b in (*scenes.values(), *ponctuels.values()) for k in ("entree", "fond", "son") if k in b}
+    (OUT / "sons").mkdir(exist_ok=True)
+    fichiers = {}
+    for nom in sorted(noms):
+        source = RACINE / "ambiance" / livret / f"{Path(nom).stem}.ogg"
+        if not source.exists():
+            raise SystemExit(f"Il manque {source.relative_to(RACINE)} : python3 ambiance/bruits.py {livret}")
+        empreinte = hashlib.sha256(source.read_bytes()).hexdigest()[:10]
+        fichiers[nom] = f"sons/{source.stem}-{empreinte}.ogg"
+        shutil.copy(source, OUT / fichiers[nom])
+    if inconnus := cles - scenes.keys() - ponctuels.keys():
+        raise SystemExit(f"Un bouton de l'aide n'a pas de son : {', '.join(sorted(inconnus))}")
+    lignes = "".join(f"<li>{html.escape(c)}</li>" for c in conf.get("credits", []))
+    credits = f"<p>Sons retravaillés d'après :</p><ul>{lignes}</ul>" if lignes else ""
+    return {"scenes": scenes, "ponctuels": ponctuels, "fichiers": fichiers}, credits
+
+
 def page_de_seance(m, pages):
     """L'aide dans un cadre, avec le lecteur de sons autour : changer de page ne coupe pas la musique.
 
     Le lecteur est du JavaScript, et il n'y en a que là : les pages de l'aide n'en portent pas. Les
-    sons ne sont jamais sur le site ; `ambiance/telephone.py` les rassemble dans deux fichiers que le
-    téléphone garde chez lui. La page sait quels boutons porte l'aide, et dit ceux qui sont muets.
+    bruits viennent avec la page ; la musique n'est jamais sur le site, `ambiance/telephone.py` la copie
+    dans le téléphone. La page sait quels boutons porte l'aide, et dit ceux qui sont muets.
     """
     sources = (f.read_text(encoding="utf-8") for page in pages
                for f in sorted((SRC / page.removesuffix(".html")).glob("*.md")))
     boutons = re.findall(r'\{\.son cle="([^"]+)" nom="([^"]+)"\}', "\n".join(sources))
     attendus = {cle: nom for cle, nom in reversed(boutons) if cle != "couper"}
+    bruits, credits = bruits_du_livret(m["livret"], attendus.keys() - {"musique"})
     gabarit = (ASSETS / "seance.html").read_text(encoding="utf-8")
     for nom, valeur in (("TITRE", m.get("title", "")), ("LIVRET", m["livret"]), ("PAGES", json.dumps(pages)),
-                        ("SONS", json.dumps(attendus, ensure_ascii=False))):
+                        ("SONS", json.dumps(attendus, ensure_ascii=False)),
+                        ("BRUITS", json.dumps(bruits, ensure_ascii=False)), ("CREDITS", credits)):
         gabarit = gabarit.replace("{{" + nom + "}}", valeur)
     cible = OUT / f"seance-{m['livret']}.html"
     cible.write_text(gabarit, encoding="utf-8")

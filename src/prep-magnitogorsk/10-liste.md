@@ -75,7 +75,7 @@ réfectoire, le dispensaire, la gare, l'usine, Berezki, les yourtes, les berges 
 
 ☐ **Musique et sons** — l'ouverture, la piste de fond et les ambiances, à écouter sur l'enceinte depuis
 le téléphone, volumes et durées à régler\
-☐ **Sons dans le téléphone** — copiés depuis le Mac, puis une répétition entière en mode avion\
+☐ **Sons dans le téléphone** — la musique copiée depuis le Mac, les bruits avec la page, puis une répétition entière en mode avion\
 ☐ **Musiques des moments clés** — à décider, ou l'ambiance seule partout
 
 ☐ **Garder prête la première piste d'enquête**, après le briefing d'Igor — au cas où la séance 1

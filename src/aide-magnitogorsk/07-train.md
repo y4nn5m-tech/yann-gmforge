@@ -79,6 +79,9 @@
 ::: {.dire}
 **La nuit**
 
+::: {.son cle="couper" nom="Couper le son du train"}
+:::
+
 - Le train s'arrête en pleine campagne.
 - Dehors, le noir. Un cheminot longe le train avec une lanterne.
 - Des voyageurs descendent fumer le long de la voie.
@@ -89,13 +92,24 @@
 :::
 
 ::: {.mj}
-6. Chacun répond. Joue ce qu'ils font pendant l'arrêt, puis passe à la reprise.
+6. Chacun répond. Selon ce qu'il fait :
+   - **il reste à bord** : par la vitre, la lanterne passe juste en dessous. Un marteau tape sur une
+     roue, puis sur la suivante.
+   - **il fume avec les autres** : deux voix dans le noir. « Mon beau-frère y est, à Magnitka. »
+     « Et alors ? » « Il n'écrit plus. »
+   - **il interroge le cheminot** : « On laisse passer un convoi. Remontez, camarade. »
+   - **il s'éloigne le long du train** : un soldat lève la main. « On reste à sa voiture, camarade. »
+7. Pour le reste, il ne se passe rien. Passe à la reprise.
 :::
 
 ::: {.dire}
 **La reprise**
 
 - Un convoi passe en sens inverse, wagon après wagon. Long.
+
+::: {.son cle="train" nom="Le train repart"}
+:::
+
 - Un coup de sifflet. Les fumeurs remontent en courant.
 - Le train repart. Il est resté arrêté quarante minutes.
 
@@ -116,7 +130,7 @@
 :::
 
 ::: {.mj}
-7. Laisse chacun dire ce qu'il a emporté.
+8. Laisse chacun dire ce qu'il a emporté.
 :::
 
 ::: {.dire}
@@ -126,7 +140,7 @@
 :::
 
 ::: {.mj}
-8. S'il a gardé la carte de Berlin, lis à Krasnoff l'encart qui suit. Ensuite, laisse-lui la main.
+9. S'il a gardé la carte de Berlin, lis à Krasnoff l'encart qui suit. Ensuite, laisse-lui la main.
    Werner : son ami allemand.
 :::
 
@@ -163,8 +177,8 @@
 :::
 
 ::: {.mj}
-9. Note ce que chacun fait. Aucun choix n'est mauvais.
-10. Ne fais commenter ni Pavel Ilitch, ni Zinaïda.
+10. Note ce que chacun fait. Aucun choix n'est mauvais.
+11. Ne fais commenter ni Pavel Ilitch, ni Zinaïda.
 :::
 
 ::: {.dire}
@@ -182,7 +196,7 @@
 :::
 
 ::: {.mj}
-11. Ne demande pas qui le lit.
+12. Ne demande pas qui le lit.
 :::
 
 ::: {.dire}
@@ -205,7 +219,7 @@
 :::
 
 ::: {.mj}
-12. S'il s'est présenté comme fonctionnaire de la Logistique, lis à Guseff l'encart qui suit. Il
+13. S'il s'est présenté comme fonctionnaire de la Logistique, lis à Guseff l'encart qui suit. Il
     n'y a pas de bonne réponse.
 :::
 
@@ -229,7 +243,12 @@
 :::
 
 ::: {.mj}
-13. Chacun répond. Si deux joueurs veulent se parler, le soufflet est libre.
+14. Chacun répond. Selon ce qu'il fait :
+    - **deux joueurs veulent se parler** : le soufflet est libre. Le froid, le fracas des tampons. On
+      se parle de près.
+    - **il réveille Pavel Ilitch** : « Demain, camarades ! Demain on y est ! » Et il se rendort.
+    - **il sort dans le couloir** : la contrôleuse du wagon passe. « Tcheliabinsk à six heures. Ceux
+      qui changent, prêts à six heures moins le quart. »
 :::
 
 :::

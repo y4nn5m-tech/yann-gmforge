@@ -1,7 +1,7 @@
 # Les sabotages
 
 **Le dossier que la table travaillera le plus.** Deux chemins mènent à Larissa : la flagrance
-nocturne, et la contradiction du registre.
+nocturne, et la feuille de pointage du 27 avril.
 
 ---
 
@@ -69,7 +69,7 @@ arrêter les convois ».
 le monde le sait. **La douleur de Larissa ne la désigne pas** — sinon l'enquête se résout par
 « cherchez qui a le plus souffert », ce qui est facile et odieux.
 
-**Faddei ne soupçonne personne.** Il a relevé une anomalie de registre **sans en tirer la moindre
+**Faddei ne soupçonne personne.** Il a relevé une anomalie de pointage **sans en tirer la moindre
 conclusion** : il n'a pas fait le lien, et le carnet la note parmi vingt autres choses.
 
 ---
@@ -81,7 +81,8 @@ conclusion** : il n'a pas fait le lien, et le carnet la note parmi vingt autres 
 Le moyeu limé · la lanière tranchée puis **regraissée pour masquer la coupe** · la section de rail ·
 l'axe scié au tiers.
 
-*Un test de Torche suffit. **Krasnoff les lit sans jet** — génie mécanique et transports.*
+*Un test de Torche pour celui qui les examine, **Krasnoff compris** : enquêter le fatigue aussi. Il
+trouve quel que soit le dé ; sur 1 ou 2, le dé baisse d'un cran.*
 
 **Ce qu'ils en tirent** : c'est volontaire, les méthodes diffèrent, l'objectif est constant.
 
@@ -103,14 +104,14 @@ de pas, un harnachement sorti puis remis en place.
 > **Une information à placer** : *le lendemain de chaque incident nocturne, tout le monde est au
 > poste comme si de rien n'était.* **L'alibi diurne, à recouper avec le planning de Faddei.**
 
-### Étape 4 — la contradiction du registre
+### Étape 4 — la feuille du 27 avril
 
-Le jour du rail : **le registre dit le dépôt, deux témoins disent les écuries**, et personne ne sait
-qui a rempli l'entrée.
+**La feuille de pointage dit que les neuf étaient à leur poste à six heures. Elle ne vaut rien ce
+jour-là**, et Zinaida Plotnikova a vu Larissa ailleurs, les mains noires.
 
-En creusant : **Anna Vasyukova** l'a inscrite pour couvrir une absence sans rapport avec les
-sabotages — elle ignore tout du reste. Et c'est **Zinaida Plotnikova** qui l'a vue partir vers les
-écuries.
+Trois personnes, dans cet ordre : **Anna Vasyukova** reconnaît qu'elle n'a pas fait le tour — elle
+était partie chercher du pain · **Zinaida Plotnikova** raconte son matin · **Larissa** explique son
+passage aux écuries, et son explication tient.
 
 #### Le mercredi d'Anna — comment la feuille se lit
 
@@ -128,7 +129,8 @@ sur un tableau noir à l'entrée du dépôt, effacé et réécrit chaque semaine
 écrit permettrait de poser prévu et effectif côte à côte, et **l'écart du 27 se lirait seul** —
 alors que la note veut qu'il passe par deux bouches.
 
-**Ce que porte la feuille du 27**, et qu'un joueur dont c'est le métier voit sans jet : les neuf
+**Ce que porte la feuille du 27**, et que voit celui qui compare les feuilles — test de Torche,
+Petrenko compris ; il le voit quel que soit le dé, et sur 1 ou 2 le dé baisse d'un cran : les neuf
 marques sont de la même encre, du même geste, de la même inclinaison. Les autres jours, elles sont
 irrégulières — encres différentes, ratures, heures ajoutées. **La feuille du 27 a été remplie d'un
 coup, assise.**
@@ -138,8 +140,8 @@ coup, assise.**
 
 **Et le motif est périodique** : même aspect aux **6, 13, 20 et 27 avril**. Tous les mercredis.
 
-> **Anna n'a couvert personne.** Elle fait ça depuis septembre : sa sœur est aux cuisines du
-> secteur nord, le pain arrive le mercredi, celui qui n'est pas pris à six heures et demie reste,
+> **Anna n'a couvert personne.** Elle a vingt-cinq ans, elle est arrivée en septembre avec sa sœur,
+> et elle fait ça depuis : sa sœur est aux cuisines du secteur nord, le pain arrive le mercredi, celui qui n'est pas pris à six heures et demie reste,
 > et elle va le chercher. Elle part à six heures moins le quart, rentre vers sept heures et quart,
 > et remplit la feuille de mémoire en cochant tout le monde.
 >
@@ -152,7 +154,7 @@ coup, assise.**
 
 #### Comment roulent les convois — et pourquoi aucun vide n'est touché
 
-**Les wagonnets partent du dépôt à vide le matin**, montent les cinq kilomètres jusqu'au mont
+**Les wagonnets partent du dépôt à vide le matin, tirés par des chevaux**, montent les cinq kilomètres jusqu'au mont
 Magnitnaïa, chargent, et redescendent pleins. Le registre ne porte donc que des lignes
 `mine → usine` : ce sont les trajets qui comptent.
 
@@ -165,10 +167,10 @@ pour ça qu'on ne met personne là. *(Un gardien serait une porte de plus et un 
 **Le sabotage se fait au hangar, la nuit. L'effet se produit à la descente, en charge.** Un axe
 scié au tiers tient à vide et casse sous le poids ; un moyeu limé de même. C'est pour ça
 qu'**aucun convoi vide n'a jamais rien eu** — ce n'est pas un choix du saboteur, c'est de la
-mécanique, et Krasnoff le dit sans jet.
+mécanique, et celui qui a examiné les pièces le comprend.
 
 > **Conséquence sur les heures, et elle compte pour le témoignage** : le convoi part vers six
-> heures à vide, charge vers sept, et **la casse survient en fin de matinée**, vers huit heures et
+> heures à vide, charge vers sept, et **la casse survient dans la matinée**, vers huit heures et
 > demie ou neuf. Quand quelqu'un passe devant les écuries à cinq heures quarante-cinq, **personne
 > ne sait encore qu'il y aura un sabotage** — donc aucun témoin n'a de raison d'avoir fait
 > attention.
@@ -184,7 +186,7 @@ la présence.**
 
 | | |
 |---|---|
-| **nuit du 26 au 27** | le rail est tordu au virage du km 3,5 |
+| **nuit du 26 au 27** | le rail est desserré et poussé de côté, au virage du km 3,5 |
 | **5 h 45** | Anna part au secteur nord chercher le pain — **la distribution se tient le mercredi**, dans les entrepôts, et c'est la seule raison qu'elle ait d'être dehors à cette heure-là ce jour-là. Elle passe devant les écuries, qui sont sur le chemin. **La porte est ouverte, Plotnikova parle à quelqu'un** |
 | **vers 6 h** | le convoi part à vide vers la mine |
 | **8 h 30 – 9 h** | il redescend chargé. **La voie cède au km 3,5.** Bloquée une journée |
@@ -210,8 +212,7 @@ le sabotage venait d'être commis, et pas à son poste.
 
 > **Et c'est pour ça que le 27 est le seul jour exploitable.** Les autres matins, Anna fait le tour
 > pour de vrai : une rentrée à l'aube aurait été vue, et notée. Le 27 est le seul matin où personne
-> ne regarde — et le seul où quelqu'un l'a vue ailleurs, par accident, parce qu'Anna revenait par
-> un chemin qu'elle n'emprunte pas d'habitude.
+> ne regarde — et Plotnikova, qui l'a vue ailleurs, ne sait pas que ça compte.
 
 #### Plotnikova — le témoin qui ne sait pas qu'il témoigne
 
@@ -252,7 +253,7 @@ elle n'existe que si quelqu'un l'attrape au passage.
 > mercredi *parce que* le pointage y est faux. **Non** : les sabotages ont lieu la nuit, le
 > pointage du matin ne couvre personne pour la nuit, et les trois autres incidents ne sont pas des
 > mercredis. Ce que le mercredi produit est plus étroit et suffit : **le 27 au matin, personne n'a
-> vu personne**, donc une absence diurne a pu passer inaperçue ce jour-là, et seulement ce jour-là.
+> vu personne**, donc un retour à l'aube a pu passer inaperçu ce jour-là, et seulement ce jour-là.
 
 **Ce n'est pas une preuve. C'est une raison de la confronter.**
 
@@ -342,7 +343,7 @@ soixante centimètres où l'on ne passe pas de front, caisses empilées jusqu'au
 molle par endroits. Ce sont eux qui jettent, pour franchir ce qu'elle franchit sans y penser.
 
 **L'échec est permis, et c'est ce qui rend les dés honnêtes.** Si elle s'échappe sans avoir été
-reconnue, le dossier reste ouvert par l'autre chemin — le registre, Plotnikova, le carnet de
+reconnue, le dossier reste ouvert par l'autre chemin — la feuille du 27, Plotnikova, le carnet de
 Faddei. Elle ne reviendra simplement plus au hangar.
 
 ### Les trois fenêtres d'intervention
@@ -369,15 +370,15 @@ administratif**. Elle ne donnera pas le nom du vendeur.
 
 | Qui | Ce qu'il dit |
 |---|---|
-| **Le carnet de Faddei** | *« Le registre indique sa présence au dépôt. Je ne me souviens pas l'y avoir vue. »* |
-| **Zinaida Plotnikova** | *« Elle n'était pas au dépôt ce matin-là. Je l'ai vue partir vers les écuries avant le premier départ. Après, je ne sais pas. »* |
-| **Boris Shcherbakov** | *« C'est Faddei qui m'a demandé de noter les présences ce jour-là. Je n'ai pas tenu le registre moi-même. »* |
+| **Anna Vasyukova** | *« Le mercredi, je n'ai pas fait le tour. Je mets tout le monde présent parce que tout le monde est toujours présent. »* |
+| **Zinaida Plotnikova** | *« La petite de l'administration est passée. Elle s'est lavé les mains à l'abreuvoir. Elle les avait noires. »* |
+| **Yuri Bondarenko** | *« Un soir, il y avait quelqu'un debout à côté de la porte du hangar. Ce n'était pas Udovenko. C'était une femme. »* |
 
-**Ce que les joueurs en tirent** : le registre n'a pas été rempli par celui qui a constaté les
-présences. **Quelqu'un d'autre a inscrit l'entrée.**
+**Ce que les joueurs en tirent** : une femme, au hangar, la nuit — donc trois sur neuf. Plotnikova
+était à l'écurie, Anna au secteur nord. **La troisième avait les mains noires.**
 
-> **Trois hypothèses restent ouvertes** : erreur de transcription, souvenir imprécis, falsification
-> volontaire. **Aucune ne désigne Larissa.**
+> **Aucun des trois ne désigne Larissa à lui seul.** C'est la convergence qui la désigne, et c'est
+> aux joueurs de la faire. Ça donne une raison de la confronter, pas une preuve.
 
 ---
 
@@ -406,8 +407,8 @@ et de la sécurité. Une table qui cherche un mécontent le trouve en dix minute
 **Personne ne dénonce personne.** On ne livre pas un collègue dans une équipe soudée, en 1932, à des
 envoyés de Moscou. Il faut interroger, et les gens répondent au minimum.
 
-**Et c'est ce qui explique Anna Vasyukova.** Couvrir une collègue qu'on estime pour une sanction
-mineure est naturel. **Sans cette estime, la falsification du registre n'a aucun sens.**
+**Anna Vasyukova ne protège qu'elle-même.** Elle tait son pain du mercredi, et elle ne comprend
+qu'en le disant que sa feuille ne prouve rien pour les autres.
 
 > **Les tensions sont fortes, mais aucune alliance n'exclut un membre de l'équipe.** Personne n'est
 > isolé, donc personne n'est désigné — **et l'enquête ne peut pas se résoudre par élimination.**
@@ -415,8 +416,8 @@ mineure est naturel. **Sans cette estime, la falsification du registre n'a aucun
 ### Les questions que les joueurs devraient finir par poser
 
 - Qui avait accès au matériel avant les départs ?
-- Qui a inscrit la présence de Larissa au dépôt, ce jour-là ?
-- Quels étaient ses déplacements réels ?
+- Qui a rempli la feuille du 27, et à quelle heure ?
+- Où était Larissa avant six heures, ce matin-là ?
 - **Qui possède les clés du local de rangement ?**
 - Qui a intérêt à ralentir la production ?
 
@@ -428,8 +429,8 @@ mineure est naturel. **Sans cette estime, la falsification du registre n'a aucun
 ## Le dosage
 
 **Ne pas rendre le recoupement trop parfait.** Si chaque incident tombe exactement avant une
-livraison cruciale, la table comprend en deux minutes. **Les incidents ne surviennent ni au même
-moment de la journée, ni sur le même tronçon.**
+livraison cruciale, la table comprend en deux minutes. **Les incidents touchent toujours le premier
+convoi chargé, mais jamais au même endroit de la voie.**
 
 **Ce qui reste à la fin n'est pas une énigme résolue**, mais une question : *que font-ils d'une
 vérité dangereuse pour eux autant que pour elle ?* **Larissa livrée ferme un dossier sur cinq et

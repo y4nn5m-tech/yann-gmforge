@@ -59,8 +59,18 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 3. À portée de main, hors de leur vue : les objets de chaque personnage (C), les quatre ordres de
    détachement, les papiers de l'aparté de Guseff, l'enveloppe marron de Voronin, le plan A3, le
    calendrier, les dossiers de police, les dés.
-4. Sur l'enceinte : `seance-1-intro-et-ambiance-4h.mp3`, au début, en pause. Le volume se règle sur la
-   partie calme, après 1 min 32, en parlant par-dessus. Notifications coupées.
+4. Le téléphone branché, en mode avion, Bluetooth rallumé si l'enceinte en dépend. Dans l'aide,
+   « Ouvrir avec les sons », puis attendre « Les sons sont prêts ». Au premier son, la page garde
+   l'écran allumé. Le volume se règle avant, avec « Lancer la musique sans l'ouverture », en parlant
+   par-dessus, puis « Arrêter la musique ».
+   Les sons se copient depuis le Mac, par le câble : `python3 ambiance/telephone.py magnitogorsk`.
+   En secours, le Mac relié à l'enceinte et au partage de connexion du téléphone :
+   `python3 ambiance/boutons.py magnitogorsk`, puis le QR code.
+   Les sons, seulement sur les scènes marquantes, chacun au mot qui le déclenche : le train (sept heures
+   moins dix, au départ de Moscou ; coupé à l'arrêt en pleine campagne, relancé à la reprise),
+   l'arrivée en gare (les freins qui grincent, l'usine qui gronde derrière ; coupé à la bâche de Sacha), les chevaux et les
+   wagonnets (« Attention ! », en allant au secteur transport), le poêle et les voix (la porte de la
+   salle commune, le premier soir), la sirène.
 
 **Tout le monde est assis**
 
@@ -68,7 +78,7 @@ Petrenko et Krasnoff, et rien ne le distingue — c'est tout ce qu'on demande.
 6. **Lancer la musique**, sans un mot : un chœur, puis l'usine, puis une coupure nette. Une minute et
    demie.
 7. Le monde en 1932, lu posément par-dessus le fond grave, une minute et demie (B). Ne plus toucher à
-   la musique : le fichier dure quatre heures.
+   la musique : la piste de fond suit toute seule, et dure quatre heures.
 8. Les enveloppes, sans un mot, chacune à son prénom (C).
 9. Ils ouvrent et lisent : la fiche, puis le background. Dix minutes, et attendre que le dernier ait
    fini (C).
@@ -1298,13 +1308,16 @@ partir de maintenant, les envoyer au soufflet. Les autres voient qui sort avec q
 **À faire : « Qu'est-ce que vous faites ? » Chacun répond, et tu joues ce qu'ils font pendant
 l'arrêt. Puis le train repart.**
 
-> **Selon ce qu'ils font** — pour préparer, pas pour la table :
+> **Selon ce qu'ils font** :
 >
+> - Si l'un reste à bord : par la vitre, la lanterne passe juste en dessous. Un marteau tape sur une
+>   roue, puis sur la suivante.
 > - Si l'un interroge le cheminot : [« On laisse passer un convoi. Remontez, camarade. »]
 > - Si l'un fume avec les autres, deux voix dans le noir : [« Mon beau-frère y est, à
 >   Magnitka. »] — [« Et alors ? »] — [« Il n'écrit plus. »]
-> - Si l'un s'approche des wagons de tête, un soldat lève la main : [« On reste à sa voiture,
+> - Si l'un s'éloigne le long du train, un soldat lève la main : [« On reste à sa voiture,
 >   camarade. »]
+> - Pour le reste, il ne se passe rien. Le coup de sifflet les ramène.
 >
 > Le fumeur descend à une gare quelconque, et on ne le revoit pas. *Magnitka* est le surnom de
 > Magnitogorsk.
@@ -1438,7 +1451,7 @@ décembre 1934.
 **À faire : « Qu'est-ce que vous faites de cette dernière nuit ? » Chacun répond. Si deux joueurs
 veulent se parler, le soufflet est libre.**
 
-> **Selon ce qu'ils font** — pour préparer, pas pour la table :
+> **Selon ce qu'ils font** :
 >
 > - Dans le soufflet : le froid, le fracas des tampons. On se parle de près.
 > - Si l'un réveille Pavel Ilitch : [« Demain, camarades ! Demain on y est ! »] Et il se rendort.
@@ -2315,10 +2328,10 @@ L'invitation chez lui reste fixée au **soir du jour où ils ont ouvert le dossi
 > **Dès qu'ils tirent ce levier, il signe l'accréditation pour les archives, quel que soit le dé.** Le
 > jet dit seulement ce que ça coûte.
 >
-> **3 ou plus :** ils iront seuls aux archives.
+> **3 ou plus :** personne ne les suit.
 >
-> **1 ou 2 :** le dé baisse d'un cran, et Igor leur colle un agent : [« Un de mes agents vous
-> accompagnera. Pour vous aider. »] L'agent lui répète quels dossiers ils ont ouverts.
+> **1 ou 2 :** le dé baisse d'un cran, et Igor les fait suivre, sans le leur dire. La scène est dans
+> `91-dossier-igor.md`, *L'homme qui les suit*.
 >
 > **Sans ce levier**, reste la voie officielle : la signature du Directeur, une journée d'attente.
 >
@@ -2465,7 +2478,7 @@ personne n'a essayé d'ouvrir. Ne pas insister : s'ils ne relèvent pas, tant pi
 - Tout le reste : [« C'est dans la chemise. »]
 - Les archives : [« Il faut la signature du camarade Directeur. Comptez une journée. »] **Le test de
   Bagou se joue ici**, s'ils le menacent d'un rapport ou d'un coup de téléphone. Il remplit un
-  formulaire à leurs quatre noms et le signe dans tous les cas ; sur 1 ou 2, un agent les suivra.
+  formulaire à leurs quatre noms et le signe dans tous les cas ; sur 1 ou 2, il les fait suivre sans le dire (`91`, *L'homme qui les suit*).
 
 **Sortir.** Par la fenêtre, on voit Kassym à la grille, sous la pluie : c'est là qu'Igor parle de lui.
 S'il est midi, l'après-midi est à eux, et le soir ils découvrent le baraquement. Si le soir tombe, ils

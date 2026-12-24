@@ -72,7 +72,7 @@ annoncer avant.
 
 | Qui | Pourquoi il n'est pas là | Où on le trouve |
 |---|---|---|
-| **Timur Bakhytov** | sur la route avec son convoi, **8 h – 17 h** | au petit matin pendant l'attelage, ou le soir au retour, épuisé |
+| **Timur Bakhytov** | sur la route avec son convoi, **6 h – 17 h** | au petit matin pendant l'attelage, vers onze heures et demie au quai, ou le soir au retour, épuisé |
 | **Boris Shcherbakov** | sur les voies, à plusieurs kilomètres | **le soir, gratuitement** — ou une demi-journée pour y aller |
 | **Le gardien de nuit** | il dort le jour, dans un wagon désaffecté | le soir, dans sa guérite |
 | **Macha Fenenka** | **elle évite le Komsomol** depuis l'agression | seulement si on a compris ce qu'est Grigori, et si on est discret |
@@ -567,7 +567,7 @@ La procédure est administrative et elle **demande la signature du Directeur du 
 
 | Si… | Alors |
 |---|---|
-| ils font pression sur Igor (Moscou, le rapport) | il signe la demande, **et les archives s'ouvrent dans la journée**, quel que soit le dé. Test de Bagou : sur 1 ou 2, un agent les accompagne et répète à Igor quels dossiers ils ont ouverts |
+| ils font pression sur Igor (Moscou, le rapport) | il signe la demande, **et les archives s'ouvrent dans la journée**, quel que soit le dé. Test de Bagou : sur 1 ou 2, il les fait suivre sans le dire : `91-dossier-igor.md`, *L'homme qui les suit* |
 | ils ne font pas pression | il faut obtenir la signature du Directeur — **une journée entière d'attente** |
 
 **Y descendre** : derrière la porte au cadenas de la grande salle, un escalier de bois raide descend au

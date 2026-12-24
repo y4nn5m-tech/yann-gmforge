@@ -30,14 +30,14 @@ MARS   AVRIL                                              MAI
 | Date | Incident | Pièce conservée | Conséquence |
 |---|---|---|---|
 | **2 avril** | moyeu de roue désolidarisé, km 2 | **le moyeu et son axe** — limé | convoi arrêté 2 h |
-| **8 avril** | harnachement rompu, sortie du hangar | **la lanière** — tranchée puis regraissée | wagonnet renversé, chargement perdu |
+| **8 avril** | harnachement rompu, à la descente | **la lanière** — tranchée puis regraissée | wagonnet renversé, chargement perdu |
 | *10 avril* | — | — | **Faddei dépose au palais administratif** |
-| **19 avril** | rupture d'axe au départ du hangar | **l'axe** — scié au tiers | convoi immobilisé plusieurs heures |
+| **19 avril** | rupture d'axe, à la descente | **l'axe** — scié au tiers | convoi immobilisé plusieurs heures |
 | **27 avril** | rail déformé, virage km 3,5 | **la section de rail** | **voie bloquée une journée entière** |
 | *29 avril* | — | — | **le dossier arrive à la police**. Igor l'ouvre et le laisse |
 | **3 mai** | — | — | **les PJ arrivent. Briefing.** |
 
-> **Le 27 avril est la date clé** : c'est le jour de la fausse entrée au registre. *(C'était un
+> **Le 27 avril est la date clé** : c'est le jour où la feuille de pointage ne vaut rien. *(C'était un
 > mercredi.)*
 
 > **Quatre incidents, quatre pièces conservées.** Aucun autre — voir `70-rapports-imprimes.md`
@@ -55,6 +55,11 @@ par la fonderie, y figurent.
 
 > **Ce que ça produit, et c'est tout le gain** : des joueurs qui ont lu le registre peuvent
 > **prédire la bonne nuit**. Des joueurs qui veillent au hasard tirent au sort.
+
+## Les prochains convois lourds
+
+**Le 6 mai au matin, n° 238, trois cent vingt tonnes. Puis le 9 mai.** Faddei les connaît par cœur et
+les donne dès qu'on lui demande. **Les deux bonnes nuits sont donc celles du 5 au 6, et du 8 au 9.**
 
 ## À la table
 
@@ -100,7 +105,7 @@ par la fonderie, y figurent.
 12.04   n° 201   mine → usine   minerai   rien à signaler
 14.04   n° 204   mine → usine   minerai   rien à signaler
 16.04   n° 207   mine → usine   minerai   retard 2 h
-19.04   n° 212   mine → usine   minerai   axe rompu au départ. Pièce gardée.
+19.04   n° 212   mine → usine   minerai   axe rompu à la descente. Pièce gardée.
 21.04   n° 215   mine → usine   minerai   rien à signaler
 23.04   n° 218   mine → usine   minerai   rien à signaler
 25.04   n° 221   mine → usine   minerai   rien à signaler
@@ -134,9 +139,10 @@ Le rail, il faudrait quelqu'un qui s'y connaisse mieux que moi.
 > *Horaires*
 
 ```
-6 h – 7 h     bêtes, roues, attelages
-7 h – 8 h     chargement
-8 h           départ
+5 h – 6 h     bêtes, roues, attelages
+6 h           départ à vide
+7 h – 8 h     chargement à la mine
+8 h           descente
 retour        selon la piste
 ```
 
@@ -178,7 +184,8 @@ Ne pas accuser quelqu'un sans preuve.
 > Le convoi épargné est volontaire : un motif parfait se repère trop vite et sonne faux. Et c'est
 > lui qui empêche la table de conclure en trente secondes.
 >
-> **Ce qu'un joueur qui a croisé peut en tirer** : le prochain convoi lourd lui donne la nuit.
+> **Ce qu'un joueur qui a croisé peut en tirer** : le prochain convoi lourd lui donne la nuit — celle
+> du 5 au 6 mai, puis celle du 8 au 9.
 
 ---
 
@@ -189,14 +196,14 @@ Le 2, le moyeu était déjà fragile avant de partir. Pas de l'usure.
 Le 8, le harnais avait été vérifié — le conducteur est formel. Et pourtant.
 Le 27, le rail. La gelée n'explique pas ça. J'ai demandé, personne n'a rien vu.
 
-Le 27 — le registre marque Kazakova au dépôt de 8 h à 11 h 30.
-Je ne me souviens pas l'y avoir vue. Qui a écrit ça ?
+Le 27 — la feuille marque tout le monde au poste à 6 h.
+Je n'ai pas vu tout le monde. Qui a fait le tour ?
 
 ~~Demander à Vasyukova~~        (barré)
 
 À faire :
  — comparer les affectations avec les heures de départ
- — qui était au dépôt le 27 ?
+ — qui était au poste le 27 ?
  — qui a les clés du local ?
  — ne plus laisser traîner les pièces
 
@@ -204,7 +211,7 @@ Je ne veux pas accuser sans élément sérieux.
 ```
 
 > **La ligne barrée est l'indice le plus discret du carnet.** Faddei a pensé à demander à Vasyukova,
-> puis s'est ravisé — parce qu'il n'avait aucune raison de la soupçonner, elle.
+> puis s'est ravisé — il sait qu'elle arrive tard le mercredi, et il ne veut pas lui faire d'ennuis.
 >
 > **Ne jamais la désigner.** Si un joueur demande ce qui est barré, c'est lisible. S'il ne demande
 > rien, ça ne sert à rien.
@@ -218,47 +225,31 @@ Je ne veux pas accuser sans élément sérieux.
 ## Schéma A — la chaîne d'enquête
 
 ```
-                    ┌─────────────────────────────┐
-                    │  LE REGISTRE (page 1 + 3)   │
-                    │  « Kazakova au dépôt,       │
-                    │    le 27, 8 h – 11 h 30 »   │
-                    └──────────────┬──────────────┘
-                                   │  contredit par
-                   ┌───────────────┴───────────────┐
-                   ▼                               ▼
-     ┌─────────────────────────┐   ┌──────────────────────────────┐
-     │  PLOTNIKOVA (bêtes)     │   │  SHCHERBAKOV (voies)         │
-     │  « partie aux écuries   │   │  « Faddei m'avait demandé    │
-     │    avant le départ »    │   │    de noter. Je l'ai pas     │
-     │                         │   │    fait. »                   │
-     └─────────────────────────┘   └──────────────┬───────────────┘
-                                                  │  donc : qui a écrit ?
-                                                  ▼
-                              ┌──────────────────────────────────┐
-                              │  VASYUKOVA (écritures)           │
-                              │  avoue : c'est elle.             │
-                              │  Raison qu'elle donne :          │
-                              │  « elle était au carré, voir     │
-                              │    ses petits »                  │
-                              │  ← SINCÈRE, ET FAUX              │
-                              └──────────────┬───────────────────┘
-                                             │  vérification
-                                             ▼
-                        ┌────────────────────────────────────┐
-                        │  LE CARRÉ DES TOMBES               │
-                        │  personne ne l'y a vue.            │
-                        │  Trois planches, même nom.         │
-                        │  → une matinée inexpliquée         │
-                        └──────────────┬─────────────────────┘
-                                       │
-                                       ▼
-                        ┌────────────────────────────────────┐
-                        │  SACHA ORLOFF, à la gare           │
-                        │  « une femme du transport, elle    │
-                        │    demandait des explosifs »       │
-                        │  → SEULE PREUVE MATÉRIELLE         │
-                        │  → et un rendez-vous demain        │
-                        └────────────────────────────────────┘
+  LA FEUILLE DU 27 — les neuf marques sont du même geste
+        │  qui l'a remplie ?
+        ▼
+  VASYUKOVA (écritures) — « le mercredi, je n'ai pas fait le tour »
+        │  elle cherchait du pain. La feuille ne vaut rien.
+        │  « Plotnikova parlait à quelqu'un »
+        ▼
+  PLOTNIKOVA (bêtes) — « la petite de l'administration,
+        │                elle avait les mains noires »
+        │  deux femmes dans ce bureau, et Anna était au pain
+        ▼
+  LARISSA — elle a une explication, et elle tient
+        │
+        ▼
+  LA VEILLE, ou la confrontation
+
+
+  À PART, sans passer par le 27 :
+
+  BONDARENKO (chargement) — une femme, près du hangar, un soir
+  SHCHERBAKOV (voies) — le rail a été desserré, par quelqu'un du métier
+  SACHA ORLOFF (gare) — « une femme du transport, elle demandait
+                         des explosifs »
+                         → SEULE PREUVE MATÉRIELLE
+                         → et un rendez-vous demain
 ```
 
 **Chaque maillon est facultatif.** S'ils s'arrêtent avant, il reste la veille nocturne.
@@ -275,15 +266,15 @@ Je ne veux pas accuser sans élément sérieux.
   p.1 + p.2 croisées      OUI          LA MÉTHODE        non
   Les 10 infos 1d10        —              OUI            non
   Le carnet p.3            —               —          une anomalie
-  Plotnikova               —               —          une anomalie
-  Shcherbakov              —               —          une anomalie
-  Vasyukova                —               —           LARISSA
-  Le carré des tombes      —               —           LARISSA
+  Vasyukova                —               —          une anomalie
+  Shcherbakov             OUI             OUI            non
+  Bondarenko               —           UNE FEMME         non
+  Plotnikova               —               —          UNE SUR DEUX
   Sacha Orloff             —               —      LARISSA + PREUVE
   La flagrance            OUI             OUI       LARISSA + TOUT
 ```
 
-> **Ce que le schéma B montre d'un coup d'œil** : **rien ne désigne Larissa avant Vasyukova.**
+> **Ce que le schéma B montre d'un coup d'œil** : **rien ne désigne Larissa avant Plotnikova.**
 > Tout ce qui précède construit un profil — quelqu'un qui connaît le matériel, qui est petit, qui
 > travaille la nuit et qui est au poste le matin.
 >

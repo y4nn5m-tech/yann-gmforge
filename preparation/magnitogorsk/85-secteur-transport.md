@@ -28,8 +28,9 @@ Ce fichier ajoute ce qu'elle n'a pas : **ce que chacun est en train de faire qua
 
 ### Le bureau du suivi des convois — chez Faddei
 
-Une pièce de planches dans un angle de l'entrepôt principal, une fenêtre, un poêle qui ne chauffe
-que la moitié de la pièce. Des plans de voies punaisés, cornés, annotés. Des registres empilés par
+Une cabane de planches montée contre le flanc du dépôt, aux vitres noires de crasse. Deux portes :
+celle de Faddei, et celle du bureau d'Anna et de Larissa. **Entre les deux, une cloison de planches
+qui laisse tout entendre.** Chez Faddei, un poêle qui ne chauffe que la moitié de la pièce. Des plans de voies punaisés, cornés, annotés. Des registres empilés par
 mois. **Une caisse en bois fermée à clé, sous la table.**
 
 C'est là que se jouent le créneau 1 et une partie du créneau 3.
@@ -68,6 +69,16 @@ rester.
 
 ---
 
+## Le matin et l'après-midi
+
+| | Ce qu'on trouve en arrivant |
+|---|---|
+| **le matin** | les convois arrivent l'un derrière l'autre, chargés : du bruit, de la poussière rouge, il faut s'écarter des voies. Deux hommes attendent devant la cabane, des papiers à la main. **Bakhytov repasse vers onze heures et demie** |
+| **l'après-midi** | on décharge à la chaîne, les gestes sont lents |
+| **vers six heures du soir** | on rentre les wagonnets à la main, Udovenko met la barre, et tout le monde s'en va |
+
+---
+
 ## Où est qui, et ce qu'il fait
 
 ### Faddei Nikitine — ingénieur, responsable du transport
@@ -85,7 +96,8 @@ et il s'excuse de ne pas savoir.
 compter pendant qu'on lui parle, et il perd le fil, et il recommence.
 
 **Posture** : agacé qu'on l'interrompe, pas hostile. **Il croit à un saboteur venu de l'extérieur** —
-c'est sa thèse et il la ressort à chaque fois.
+c'est sa thèse et il la ressort à chaque fois. **Il sait que des outils traînent partout** depuis
+février.
 
 ### Stepan Udovenko — responsable du hangar aux wagonnets
 
@@ -100,13 +112,16 @@ noires, puis il y retourne.
 **Assise, dans le bureau, à côté de Larissa.** Elle écrit, elle recopie des colonnes, elle a de
 l'encre sur les doigts.
 
+Vingt-cinq ans, arrivée en septembre avec sa sœur, qui est aux cuisines du secteur nord.
+
 **Posture** : polie, nerveuse, elle cherche l'approbation de quelqu'un en répondant. **C'est elle
-qui a inscrit la présence au registre**, et elle le sait dès qu'on parle du sujet.
+qui remplit les feuilles de pointage**, et celles du mercredi sont fausses.
 
 ### Timur Bakhytov — conducteur de convoi
 
-**Introuvable entre 8 h et 17 h** : il est sur la route avec son convoi. On ne l'attrape qu'au
-petit matin pendant l'attelage, ou le soir au retour, épuisé.
+**Introuvable entre 6 h et 17 h** : il est sur la route avec son convoi. On ne l'attrape qu'au
+petit matin pendant l'attelage, **vers onze heures et demie au quai, pour trois quarts d'heure**, ou
+le soir au retour, épuisé.
 
 **Posture** : il se plaint. Des quotas, de la sécurité, de Faddei qui pousse. **Il est le suspect
 évident et il est innocent** — et il ne se rend pas compte qu'il se désigne.
@@ -117,7 +132,7 @@ petit matin pendant l'attelage, ou le soir au retour, épuisé.
 se retourner.
 
 **Posture** : directe, concrète, pas impressionnée par des gens de Moscou. **C'est elle qui a vu
-Larissa partir vers les écuries**, et elle le dira si on lui pose la question — simplement, sans y
+Larissa aux écuries, les mains noires**, et elle le dira en racontant son matin — simplement, sans y
 attacher d'importance.
 
 ### Boris Shcherbakov — entretien des voies
@@ -125,8 +140,8 @@ attacher d'importance.
 **Dehors, sur les voies, à plusieurs kilomètres.** Le plus difficile à trouver : **il faut une
 demi-journée pour aller le chercher**, ou l'attendre le soir.
 
-**Posture** : taciturne. Il répond par phrases courtes. **C'est lui que Faddei avait chargé de noter
-les présences**, et il dira qu'il ne l'a pas fait — sans comprendre que c'est important.
+**Posture** : taciturne, sauf sur sa voie, qu'il défend. **C'est lui qui a regardé le rail avant
+qu'on dégage**, et il sait qu'il n'était pas tordu.
 
 ### Yuri Bondarenko — chargement et déchargement
 
@@ -134,12 +149,13 @@ les présences**, et il dira qu'il ne l'a pas fait — sans comprendre que c'est
 s'arrête. Il répond entre deux charges, essoufflé.
 
 **Posture** : fataliste, amical. Proche de Zinaida Plotnikova. **Il a peur de perdre son poste** si
-on le retient trop longtemps.
+on le retient trop longtemps. **Il a vu une femme près du hangar, un soir**, et il ne le dit que
+poussé.
 
 ### Larissa Kazakova — suivi administratif des convois
 
-**Au bureau avec Anna le matin, dans les hangars l'après-midi** pour vérifier les chargements. Elle
-va partout, et personne ne s'en étonne : c'est son travail.
+**Au bureau avec Anna, derrière la cloison de Faddei.** Elle passe au hangar vérifier un chargement et
+elle revient. Elle va partout, et personne ne s'en étonne : c'est son travail.
 
 **Posture** : calme, serviable, précise. **Elle aide les enquêteurs.** Elle répond bien, elle
 propose des documents, elle accompagne.
@@ -193,23 +209,24 @@ porteurs est courte.*
 
 ## Ce qui s'est réellement passé, et que personne ne sait
 
-**La nuit** — Larissa déforme le rail au km 3,5. Elle rentre avant l'aube, dort deux heures.
+**La nuit** — au km 3,5, Larissa desserre les boulons qui tiennent deux rails bout à bout, et pousse
+le bout du rail de côté.
 
-**Le matin** — elle passe aux écuries en début de matinée, brièvement. **Zinaida la voit partir.**
-Puis elle disparaît jusque vers midi.
+**Avant six heures** — elle revient par les écuries, demande à Plotnikova si le convoi est parti, et
+se lave les mains à l'abreuvoir. Puis elle va à son bureau, et elle y reste toute la journée.
 
-**Où elle était vraiment : à la gare, chez Sacha Orloff**, pour commander les explosifs. C'est le
-seul moment de toute l'histoire où elle a quitté le secteur.
+**Au même moment** — Anna part chercher son pain au secteur nord. Elle rentre vers sept heures et
+quart, trouve Larissa à sa place, et coche les neuf.
 
-**Ce qu'Anna croit** : que Larissa est allée au carré des tombes, à la sortie est, où sont ses
-enfants. Elle y va souvent. **Anna la couvre pour ça** — les absences se sanctionnent, et on ne
-sanctionne pas une femme qui va voir ses morts.
+**Dans la matinée** — le premier convoi redescend chargé, et la voie cède. La chronologie complète
+est dans `80-sabotages.md`, *La chronologie du 27 au matin*.
 
-**Anna se trompe de bonne foi**, et c'est ce qui rend son aveu crédible.
+**Orloff, c'est un autre jour** : elle est allée le voir un soir d'avril, après la fermeture du
+secteur, pour commander les explosifs. **Rien ne le relie au 27.**
 
-> **La chaîne d'enquête complète, en quatre maillons :**
-> le registre → Boris et Zinaida le contredisent → Anna avoue l'avoir rempli → **le carré des tombes
-> est une fausse piste sincère** → **Sacha Orloff se souvient d'elle**.
+> **La chaîne d'enquête :**
+> la feuille du 27 → Anna avoue le pain → Plotnikova a vu des mains noires → Larissa a une
+> explication. **Et à part, sans passer par le 27 : Sacha Orloff se souvient d'elle.**
 >
 > **On ne prend jamais Larissa en défaut. On prend le document en défaut.**
 
@@ -219,12 +236,23 @@ sanctionne pas une femme qui va voir ses morts.
 
 ### Larissa Kazakova — et sa version est solide
 
-> *« J'étais au dépôt. Je suis passée aux écuries en début de matinée pour un harnais à vérifier,
-> puis je suis revenue. »*
+> *« J'étais à mon poste. J'arrive à six heures moins dix, j'allume la lampe, et je fais les écarts
+> de la veille. Le 27, il manquait onze tonnes entre le bon de la mine et le bon d'arrivée. »*
 
-**Elle ne se contredit jamais.** Sa version absorbe le témoignage de Zinaida au lieu de s'y heurter,
-et elle colle exactement au registre — ce qui est normal : c'est elle qui a demandé à Anna de
-l'inscrire.
+Si on lui demande si elle est passée ailleurs — **test de Bagou avec Désavantage** : elle est chez
+elle, une collègue en face, son chef derrière la cloison. Elle le dit quel que soit le dé ; sur 1 ou 2,
+le dé baisse d'un cran :
+
+> *« Si. Je suis passée aux écuries. Je cherchais le camarade Moskalev, pour l'écart de onze tonnes.
+> Il n'y était pas. J'ai demandé à la camarade Plotnikova si le convoi était parti, elle n'en savait
+> rien, et je suis revenue. »*
+
+**Elle ne se contredit jamais.** Sa version absorbe le témoignage de Zinaida au lieu de s'y heurter.
+**Elle ne parle pas des mains**, sauf si on les lui oppose : la rampe de son baraquement, qu'il faut
+repeindre.
+
+**Elle a tout entendu à travers la cloison**, si on a parlé du 27 chez Faddei : le registre et les
+bons sont déjà sortis sur sa table quand ils entrent.
 
 Si on insiste : elle précise, elle donne des détails, elle propose de vérifier. **Calme, serviable,
 précise.** Elle ne s'énerve pas, elle ne s'indigne pas.
@@ -234,45 +262,98 @@ précise.** Elle ne s'énerve pas, elle ne s'indigne pas.
 
 ### Faddei Nikitine
 
-> *« Le registre dit qu'elle était là. Je ne me souviens pas l'y avoir vue, mais je ne vois pas
+**Ce qu'il raconte de lui-même** : quatre accidents en un mois. Au premier, il a pensé à la voie. Au
+deuxième, il l'a fait vérifier, et elle était bonne. Il a gardé les quatre pièces, et il a écrit au
+palais.
+
+> *« Moi, je ne sais pas ce que ça veut dire. Je constate. »*
+
+**S'ils demandent qui** : il ne soupçonne personne, *« mais si c'est volontaire, c'est quelqu'un
+d'ici »*. **S'ils demandent à voir l'équipe chez lui** : il accepte, ça arrête le travail, et Anna ne
+dira rien devant lui.
+
+**Sur le 27** :
+
+> *« La feuille dit que tout le monde était là. Moi, je n'ai pas vu tout le monde. Mais je ne vois pas
 > tout. »*
 
-Il n'en tire rien. C'est une ligne de son carnet parmi vingt autres.
+Il n'en tire rien, et il ne nomme personne. C'est une ligne de son carnet parmi vingt autres.
+**Il sait qu'Anna arrive tard le mercredi**, et il ne lui a jamais demandé pourquoi.
+
+> **S'ils insistent — test de Bagou.** C'est la seule chose qu'il retient : il ne veut pas lui faire
+> d'ennuis. **Il finit par le dire, quel que soit le dé :** *« Vasyukova. Le mercredi, elle arrive en
+> retard. Je ne lui ai jamais demandé pourquoi. »* Le jet dit seulement ce que ça coûte.
+>
+> **3 ou plus :** il les laisse aller lui parler seuls.
+>
+> **1 ou 2 :** le dé baisse d'un cran, et il les accompagne : *« Je viens avec vous. Elle va prendre
+> peur. »* Devant lui, Anna ne dit rien. Il faudra la revoir sans lui.
+>
+> Sur tout le reste, il répond sans jet : il a écrit au palais pour qu'on vienne.
 
 ### Zinaida Plotnikova — en pansant un cheval, sans se retourner
 
-> *« Elle n'était pas au dépôt ce matin-là. Je l'ai vue partir vers les écuries avant le premier
-> départ. Après, je ne sais pas. »*
+> *« La petite de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit que
+> je n'en savais rien. Elle s'est lavé les mains à l'abreuvoir, je lui ai donné un chiffon. Elle les
+> avait noires. »*
 
-Elle le dit **simplement, sans y attacher d'importance**. Si on lui demande si c'est habituel :
-*« Elle passe, oui. Pour les harnais. Mais ce matin-là elle n'est pas restée. »*
+Elle le dit **au milieu du récit de son matin, sans y attacher d'importance**. Le récit entier est
+dans `80-sabotages.md`, *Plotnikova — le témoin qui ne sait pas qu'il témoigne*.
 
 ### Boris Shcherbakov — qu'il faut aller chercher sur les voies
 
-> *« C'est Faddei qui m'a demandé de noter les présences ce jour-là. Je ne l'ai pas fait. J'étais
-> dehors. »*
-
-**Il ne comprend pas que c'est important.** Si on lui demande qui a rempli le registre à sa place :
-*« Quelqu'un du bureau, j'imagine. »*
+> *« La voie est bonne. Le rail n'était pas tordu. Tout le monde dit tordu, mais il n'était pas tordu.
+> Les boulons étaient desserrés. Pas cassés, pas arrachés. Desserrés. Et le bout du rail avait été
+> poussé de côté, de la largeur d'une main. »*
+>
+> *« Il faut une clé pour faire ça. Une grande. Et il faut savoir sur quel joint. »*
 
 ### Anna Vasyukova — quand on remonte à elle
 
-D'abord elle nie, mal. Puis elle cède, et **elle pleure de soulagement plus que de peur**.
+**Devant Faddei, elle ne dit rien** : *« Je fais le tour tous les matins. »* Au bureau non plus :
+Larissa est en face d'elle, et Faddei derrière la cloison. **Le montrer** : elle se retient de parler, en
+regardant Larissa, puis la porte. C'est ce qui donne envie de la faire sortir. Dehors, seule, elle parle sans qu'il faille
+insister.
 
-> *« C'est moi. J'ai écrit qu'elle était là. Elle était allée voir ses petits — au carré, à la
-> sortie est. Elle y va, des fois. On ne peut pas marquer ça sur un registre, ils retirent la
-> journée. »*
+> **Test de Bagou avec Avantage** pour celui qui l'interroge dehors : elle a envie de parler. Elle dit
+> tout quel que soit le dé ; sur 1 ou 2, le dé baisse d'un cran.
+
+> *« Le mercredi, je n'ai pas fait le tour. Pas le 27. Tous les mercredis. Ma sœur est aux cuisines du
+> secteur nord. Le mercredi, il y a le pain qui arrive, et elle me le garde. »*
 >
-> *« Elle m'a rien demandé. Je l'ai fait. »*
+> *« Je remplis la feuille en arrivant. Je mets tout le monde présent parce que tout le monde est
+> toujours présent. Je n'ai inventé personne, camarade. Ils étaient là. Enfin, je suppose. »*
 
-**Ce dernier point est important et il est vrai** : Larissa n'a rien demandé. Anna a pris
-l'initiative. **Elle ne sait rien des sabotages**, et elle s'effondre si on le lui suggère.
+**Elle comprend en le disant, et elle devient très pâle.** Elle ne sait rien des sabotages, et elle
+ne soupçonne pas Larissa.
+
+> *« Le 27, en partant, je suis passée devant les écuries. La porte était ouverte, et la camarade
+> Plotnikova parlait à quelqu'un. J'ai entendu, pas vu. »*
 
 ### Grigori Moskalev — sans lever les yeux de son registre
 
 > *« Un type de la mine. Ils descendent, ils voient nos convois chargés, ça leur donne des idées. »*
 
-**Sa thèse, qu'il ressort à chaque fois.** Aucun fait derrière.
+**Sa thèse, qu'il ressort à chaque fois.** Aucun fait derrière. Si on lui demande autre chose :
+
+> *« Depuis février, on n'a plus de pièces. On démonte ce qui est cassé pour remonter ce qui roule. Il
+> y a de l'outillage partout : des clés, des limes, des scies à métaux. Avant, tout rentrait le soir.
+> Maintenant, non. »*
+
+**N'importe lequel des neuf a donc eu l'outil sous la main.**
+
+### Yuri Bondarenko — entre deux charges, essoufflé
+
+Il dit d'abord qu'il ne sait rien, puis il commence une phrase et s'arrête. **Il faut insister.**
+
+> *« Un soir, je suis parti tard. Il faisait nuit. Il y avait quelqu'un debout à côté de la porte du
+> hangar. J'ai dit bonsoir, j'ai cru que c'était le camarade Udovenko. On ne m'a pas répondu, et la
+> personne est partie vers les bureaux. »*
+>
+> *« Ce n'était pas lui. C'était une femme. Je ne sais pas laquelle, il faisait noir. Je ne veux
+> accuser personne. »*
+
+**La date** : une semaine ou deux avant le rail. Il ne peut pas dire le jour.
 
 ### Timur Bakhytov — au petit matin pendant l'attelage, ou le soir
 
@@ -283,22 +364,19 @@ Il se plaint fort et il n'a rien fait.
 
 ### Les autres
 
-**Stepan Udovenko** minimise par loyauté : *« Du matériel vieux, mal entretenu. »* — **Yuri
-Bondarenko** répond entre deux charges, essoufflé, et ne sait rien.
+**Stepan Udovenko** minimise par loyauté : *« Du matériel vieux, mal entretenu. »*
 
 ---
 
-## Le carré des tombes — une fausse piste sincère
+## Le carré des tombes — un lieu facultatif
 
 À la sortie est, un terrain sans clôture, des planches fichées en terre avec un nom au crayon de
 charpentier. **Trois planches côte à côte** portent le même nom de famille.
 
-**Personne ne l'y a vue ce matin-là.** Le gardien — s'il y en a un — ne tient aucun registre.
+**Ce n'est l'alibi de personne**, et rien n'y fait avancer l'enquête. Les joueurs y viennent s'ils ont
+vu les chutes de planche dans le casier, ou les certificats de décès, et qu'ils veulent comprendre.
 
-> **Ce que ça produit** : les joueurs vérifient l'alibi qu'Anna leur a donné, et il ne tient pas non
-> plus. Larissa n'était **ni au dépôt, ni au carré**. Il reste une matinée entière inexpliquée.
->
-> **Et trois planches avec le même nom, c'est le moment où la table commence à ne plus vouloir
+> **Trois planches avec le même nom, c'est le moment où la table commence à ne plus vouloir
 > trouver.**
 
 ## Sacha Orloff — le dernier maillon
@@ -353,7 +431,7 @@ craie réécrit par-dessus l'ancien. Faddei autorise sans discuter.
 |---|---|---|
 | **Moskalev** | un carnet où il compte **ses propres heures non payées**, trois ans de colonnes, jamais réclamées | il compte tout, tout le temps |
 | **Udovenko** | une paire de gants de travail | rien |
-| **Anna** | un cahier de brouillon au crayon, qu'elle recopie à l'encre sur les registres. **La ligne de Larissa, au 27, est ajoutée en bout de colonne, d'une encre plus pâle** | dit *ajoutée après*, sans dire par qui ni pourquoi. Raccourci vers Anna sans sauter Boris ni Zinaida |
+| **Anna** | un cahier de brouillon au crayon, qu'elle recopie à l'encre sur les registres | rien |
 | **Bakhytov** | une lettre en kazakh, pliée, **jamais envoyée** — il ne sait pas où est sa mère depuis la collectivisation | **Kassym peut la lire.** Ne mène à rien, et donne une scène à Kassym |
 | **Plotnikova** | du sucre en morceaux dans du papier journal | elle le sort elle-même, avant qu'on ouvre. C'est pour les bêtes, et c'est la seule chose qu'elle craigne |
 | **Shcherbakov** | une clé à éclisses, longue comme l'avant-bras | fausse piste qui se referme en une phrase : c'est son outil, il y en a quatre autres dans les caisses depuis février |
@@ -365,7 +443,7 @@ craie réécrit par-dessus l'ancien. Faddei autorise sans discuter.
 
 > **Ne jamais appuyer sur les planches.** Pas de pause, pas de « vous remarquez que ». On le dit au
 > même rythme que les chaussures de Bondarenko. Le prénom se retiendra tout seul, ou pas — et il
-> reviendra quand Anna parlera du carré.
+> reviendra s'ils passent au carré des tombes.
 
 ## Le classeur du service — gratuit, et c'est elle qui le sort
 
@@ -404,7 +482,7 @@ heures dorment tout habillés. On fouille des chambres où quelqu'un dort à deu
 |---|---|
 | **Moskalev** | quatorze bouteilles vides alignées sous le lit. Personne ne les a enlevées, personne n'en parlera |
 | **Udovenko** | une pièce pour cinq où vivent cinq : lui, sa femme, trois enfants, un drap tendu sur une corde. La chambre la mieux tenue du bâtiment |
-| **Anna** | dix-neuf ans, elle dort avec sa mère, qui travaille à la blanchisserie et répond par oui et par non |
+| **Anna** | elle partage un lit avec sa sœur, qui est aux cuisines du secteur nord et répond par oui et par non |
 | **Bondarenko** | un lit qui n'a pas été défait depuis longtemps. **Il dort au quatre, chez Plotnikova** — le responsable finit par le dire, et les deux le nieront poliment en face |
 | **Bakhytov** | un lit fait au carré par habitude et rien dessus |
 | **Shcherbakov** | de la terre sur le sol, des bottes, un homme qui dort en travers et ne bouge pas quand on entre |
@@ -438,7 +516,7 @@ décès déclarés, demandes et suites.
 | **Faddei Nikitine** | ingénieur, arrivé en 1929. Marié, sa femme est restée à Sverdlovsk. Une lettre de félicitation pour dépassement de quota, 1930 |
 | **Moskalev** | arrivé en 1929, célibataire. **Une demande de transfert vers un autre combinat — rejetée** |
 | **Udovenko** | arrivé en 1930, marié, trois enfants. **Pièce familiale attribuée** |
-| **Anna Vasyukova** | dix-neuf ans, arrivée en 1931 avec sa mère. Père non mentionné |
+| **Anna Vasyukova** | vingt-cinq ans, arrivée en septembre 1931 avec sa sœur, de Zlatooust. Père ouvrier aux forges |
 | **Bakhytov** | arrivé en 1930, origine région de Karaganda. **Famille non localisée**, mention administrative : *déplacé* |
 | **Plotnikova** | arrivée en 1929. **Veuve** — son mari est mort en 1930, accident de chantier. Sans enfants |
 | **Shcherbakov** | arrivé en 1931, marié, sa femme est restée au village. **Un enfant mort en bas âge**, déclaré au village |

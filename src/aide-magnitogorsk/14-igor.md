@@ -139,10 +139,9 @@
 - Son stylo s'arrête : « …Naturellement. Naturellement. Tout ce qu'il vous faudra, camarades. »
 - Si c'est pour avoir les archives, ils les ont. Il sort un formulaire, écrit leurs quatre noms, signe,
   et le leur tend.
-- Test de Bagou pour celui qui a parlé. Petrenko a d6, le plus bas de la table : préviens-le avant.
-- 3 ou plus : ils iront seuls aux archives.
-- 1 ou 2 : son dé baisse d'un cran, et Igor ajoute : « Un de mes agents vous accompagnera. Pour vous
-  aider. » L'agent lui répétera quels dossiers ils ont ouverts.
+- **\[Bagou\]** Petrenko a d6, le plus bas de la table : préviens-le avant.
+- 1 ou 2 : Igor va les faire suivre. Ne dis rien. Au prochain trajet, joue
+  [la filature](aide-magnitogorsk-filature.html).
 :::
 
 ::: {.dire}
@@ -185,12 +184,14 @@
 
 ::: {.mj}
 3. **S'il est midi**, l'après-midi est à eux :
-    - Va à la piste qu'ils choisissent. Le soir, va au [baraquement](#le-baraquement).
+    - Va au dossier qu'ils choisissent :
+      [les sabotages](aide-magnitogorsk-sabotages.html#le-secteur-transport). Le soir, va au
+      [premier soir, dans les chambres](aide-magnitogorsk-premier-soir.html#les-chambres-le-soir).
     - Si la séance se termine pendant l'enquête, coupe sur une découverte ou une menace. La séance 2
       reprend à la même seconde.
     - S'il ne reste que quelques minutes, coupe dès qu'ils ont choisi leur premier dossier.
 4. **Si le soir tombe :** note leur choix pour demain. Va au
-   [premier soir](#le-premier-soir), dans la salle commune.
+   [premier soir, dans la salle commune](aide-magnitogorsk-premier-soir.html#le-premier-soir).
 :::
 
 :::

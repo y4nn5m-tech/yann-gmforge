@@ -80,6 +80,10 @@
 - Le train ralentit encore, de plus en plus. Il entre dans une zone de triage.
 - Les wagons de marchandises partent sur une autre voie, toujours sous escorte.
 - Votre wagon s'arrête le long d'un quai de fortune, en planches mal jointes.
+
+::: {.son cle="gare" nom="L'arrivée en gare"}
+:::
+
 - Les freins grincent. Le wagon cogne, vous êtes secoués. Dehors, on crie déjà.
 - Les portes s'ouvrent. Des autres wagons, des centaines d'ouvriers descendent en se bousculant.
 - Sacs sur l'épaule, baluchons, valises de carton.

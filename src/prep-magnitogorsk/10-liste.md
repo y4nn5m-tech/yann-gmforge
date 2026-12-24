@@ -73,8 +73,9 @@ pluriel, écrit pour un groupe qui se déplace\
 *À vérifier avant d'écrire : `sources/magnitogorsk-descriptions/` couvre déjà les baraquements, le
 réfectoire, le dispensaire, la gare, l'usine, Berezki, les yourtes, les berges et les trois strates*
 
-☐ **Musique, séance 1** — `seance-1-intro-et-ambiance-4h.mp3`, à écouter sur l'enceinte, volume à régler\
-☐ **Musique, séances suivantes** — `ambiance-seule-4h.mp3`, au même volume\
+☐ **Musique et sons** — l'ouverture, la piste de fond et les ambiances, à écouter sur l'enceinte depuis
+le téléphone, volumes et durées à régler\
+☐ **Sons dans le téléphone** — copiés depuis le Mac, puis une répétition entière en mode avion\
 ☐ **Musiques des moments clés** — à décider, ou l'ambiance seule partout
 
 ☐ **Garder prête la première piste d'enquête**, après le briefing d'Igor — au cas où la séance 1
@@ -91,7 +92,9 @@ dans le compartiment (`30`, « C — La porte coulisse : un uniforme », 17 déc
 ☐ **La nouvelle aide, `src/aide-magnitogorsk/`** — une seule pour la campagne, tirée de la
 préparation (skill `aide`). L'aide de l'acte 1 est la première passe : on y pioche, on n'y écrit
 plus. **Séance 1 : plan validé le 20 décembre**, quatorze unités de la couverture au briefing
-d'Igor, le train en une seule. Puis la suite de l'acte 1, les actes 2, 3 et l'épilogue
+d'Igor, le train en une seule. Puis la suite de l'acte 1, les actes 2, 3 et l'épilogue. **À partir
+des dossiers, une page web par dossier** (décidé le 23 décembre), reliées par le menu : les sabotages
+sont dans `src/aide-magnitogorsk-sabotages/`, le premier soir dans `src/aide-magnitogorsk-premier-soir/`
 
 ☐ **Reporter dans la nouvelle aide**, à son unité — l'invitation et le dîner chez Igor ; la route de Berezki,
 goudronnée sur les cinq cents derniers mètres seulement ; et sortir de l'encart « À dire » de
@@ -314,6 +317,12 @@ ou non aux disparitions\
 ☐ **Les paliers d'Orloff** — les lieux disent « jamais un mot contre Zykov et Nikiforov », les sources
 les lui font donner comme suspects au palier 2\
 ☐ **Le convoi du 3 mai** — contradiction dans les disparitions\
+☐ **L'organigramme du secteur transport** — il porte encore l'ancienne chaîne (Anna couvre Larissa, les
+tombes en alibi) : à refaire d'après `86`, puis à réimprimer\
+☐ **Les fiches de révision** (`revision_donnees.py`) — même ancienne version pour Anna et Boris\
+☐ **Réimprimer le dossier des sabotages et les deux dépositions de Faddei** — le harnais du 8 et l'axe
+du 19 avril cassent à la descente, plus au hangar : `rapport-sab9.pdf`, `rapport-dep-faddei.pdf`. **Avant de réimprimer** : la dernière lettre des lignes
+pleines est rognée au bord droit, à corriger dans `rapports-police.py`\
 ☐ **« Arrivées du mois »** dans les lieux, contre cinq semaines au tableau\
 ☐ **La poussière** dans les lieux\
 ☐ **Le camion des mines** — 8 km ou 5 km\

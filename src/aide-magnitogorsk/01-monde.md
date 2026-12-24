@@ -4,6 +4,10 @@
 
 ::: {.mj}
 6. **Lance la musique.** Ne dis rien : un chœur, puis l'usine, de plus en plus fort.
+
+::: {.son cle="musique" nom="La musique"}
+:::
+
 7. L'usine s'arrête net. Un son grave et très bas la remplace, vers 1 min 30. Lis le monde en 1932
    par-dessus, posément. Ne touche plus à la musique jusqu'à la fin de la séance.
 :::

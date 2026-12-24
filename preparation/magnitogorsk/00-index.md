@@ -166,6 +166,7 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 - `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »
 - `40-igor-se-trahit` › « Les cinq répliques »
 - `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
+- l'agent qui les suit : `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer » › « L'homme qui les suit »
 
 ### Yelena Nikitina
 

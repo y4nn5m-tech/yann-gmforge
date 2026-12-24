@@ -15,6 +15,9 @@
 
 **La salle commune**
 
+::: {.son cle="salle-commune" nom="Le poêle et les voix"}
+:::
+
 - Vous poussez la porte. Il fait chaud, enfin. Un gros poêle ronfle au milieu.
 - La pièce est pleine. Des vêtements sèchent, des enfants dorment par terre, près du poêle.
 - Sous une lampe, des hommes jouent aux cartes. Une bouteille passe sous la table.
@@ -56,6 +59,10 @@
 **La sirène**
 
 - Il est tard. Le poêle baisse.
+
+::: {.son cle="sirene" nom="La sirène"}
+:::
+
 - Dehors, une sirène. Grave, longue. Elle s'arrête. Elle reprend.
 - Dans tout le baraquement, des portes claquent. Tout le monde sort en courant.
 - Le jeune homme passe devant vous, tout pâle, pieds nus. Il sort avec les autres.

@@ -56,8 +56,8 @@
 4. **Les chambres d'abord :** barre le matin et l'après-midi du 3 mai. Lis tout droit : [le
    baraquement](#le-baraquement), [le repas de midi](#le-repas-de-midi), puis [Igor](#chez-igor-pavlenko).
 5. **Igor d'abord :** barre le matin seulement. Kassym porte les valises au baraquement pendant
-   qu'Igor les reçoit. Saute à [Igor](#chez-igor-pavlenko). Ensuite, l'après-midi est à eux. Le soir, reviens au
-   [baraquement](#le-baraquement).
+   qu'Igor les reçoit. Saute à [Igor](#chez-igor-pavlenko). Ensuite, l'après-midi est à eux. Ils
+   découvrent leurs chambres le soir.
 :::
 
 :::

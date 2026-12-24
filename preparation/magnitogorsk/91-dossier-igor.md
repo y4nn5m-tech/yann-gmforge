@@ -104,6 +104,25 @@ le plus. Mais il observe, et certaines choses le rendent songeur :
 **Ce n'est pas une punition et ça ne ferme aucun dossier.** C'est le prix d'une autorité qui était
 empruntée depuis le début, et que personne ne leur avait garantie.
 
+### L'homme qui les suit
+
+**Seulement si le Bagou au briefing a donné 1 ou 2.** Igor n'annonce rien : un agent imposé, les joueurs
+le refuseraient. **Lev Ozeroff**, l'un des deux agents qui écrivaient dans la grande salle, les suit à
+partir du premier trajet qui suit le briefing. Il suit mal : d'habitude, il sonde les lacs.
+
+- **S'ils ne le remarquent pas ou le laissent faire**, il rapporte chaque soir à Igor où ils sont
+  allés et à qui ils ont parlé. Igor le laisse échapper à l'entrevue suivante.
+- **S'ils vont vers lui, il s'enfuit.** La poursuite tient en trois obstacles, une Sauvegarde chacun.
+  Une seule réussite suffit pour l'attraper. **Si tout rate**, il perd son carnet : leurs trajets y sont
+  notés, heure par heure, et la dernière page dit pour qui.
+- **S'ils lui tendent un piège**, ils l'ont sans jet.
+
+**Ce qu'il dit** (Bagou avec Avantage, il a peur) : c'est Igor qui l'envoie. Igor demande tous les
+soirs s'ils ont parlé de lui. Il ne sait pas pourquoi. **S'ils le renvoient à Igor, il retourne sonder
+les lacs** ; il propose donc d'écrire ce qu'ils voudront.
+
+**S'ils en parlent à Igor**, il nie, puis il parle de leur sécurité. **Il redevient *tenu*.**
+
 ### L'invitation chez lui — pourquoi elle n'est pas une contradiction
 
 **Un homme vaniteux qui vous méprise veut vous impressionner.** Il n'invite pas parce qu'il

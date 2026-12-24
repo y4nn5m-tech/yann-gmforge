@@ -120,6 +120,10 @@
 **Le départ**
 
 - Sept heures moins dix.
+
+::: {.son cle="train" nom="Le train"}
+:::
+
 - Le sifflet du chef de gare, des portes qui claquent, la vapeur.
 - Le train démarre.
 - Le quai défile, les fumées de Moscou, la banlieue, les bouleaux, le crépuscule.

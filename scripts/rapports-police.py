@@ -709,7 +709,7 @@ date.</p>
 <tr><th>N°</th><th>DATE</th><th>DESCRIPTION</th><th>CONSÉQUENCES</th></tr>
 <tr><td>1</td><td>2 avril</td><td>Déraillement — défaillance d'un moyeu de wagonnet</td><td>Convoi arrêté deux heures</td></tr>
 <tr><td>2</td><td>8 avril</td><td>Déraillement — rupture d'un harnachement de bête de somme</td><td>Wagonnet renversé, chargement perdu</td></tr>
-<tr><td>3</td><td>19 avril</td><td>Rupture d'axe d'un wagonnet au départ du hangar</td><td>Convoi immobilisé plusieurs heures</td></tr>
+<tr><td>3</td><td>19 avril</td><td>Rupture d'axe d'un wagonnet à la descente</td><td>Convoi immobilisé plusieurs heures</td></tr>
 <tr><td>4</td><td>27 avril</td><td>Rail déformé sur la voie principale</td><td><b>Blocage d'une journée complète</b></td></tr>
 </table>
 
@@ -931,7 +931,7 @@ PREMIER = [
 minerai du mont Magnitnaïa.""",
     """Le 2 avril, au kilomètre 2 de la voie, le moyeu d'une roue de wagonnet s'est désolidarisé
 en charge. Le convoi a été arrêté deux heures. J'ai conservé le moyeu et son axe.""",
-    """Le 8 avril, à la sortie du hangar, le harnachement d'une bête de somme a cédé. Le wagonnet
+    """Le 8 avril, à la descente, le harnachement d'une bête de somme a cédé. Le wagonnet
 s'est renversé et le chargement est perdu. J'ai conservé la lanière.""",
     """Je ne me prononce pas sur les causes, ce n'est pas mon métier. Je dis seulement qu'en quatre
 ans sur cette voie je n'ai pas vu deux avaries de cette nature en six jours, et que les deux
@@ -941,7 +941,7 @@ pièces sont à la disposition de qui voudra les examiner.""",
 
 SECOND = [
     """Je complète mon rapport du 10 avril. Personne n'est venu.""",
-    """Le 19 avril, au départ du hangar, l'axe d'un wagonnet s'est rompu en charge. Le convoi est
+    """Le 19 avril, à la descente, l'axe d'un wagonnet s'est rompu en charge. Le convoi est
 resté immobilisé plusieurs heures.""",
     """Le 27 avril, au virage du kilomètre 3,5, un rail s'est trouvé déformé. La voie a été bloquée
 une journée entière. Les deux pièces sont conservées avec les premières.""",

@@ -38,6 +38,9 @@
 ::: {.dire}
 **La bâche**
 
+::: {.son cle="couper" nom="Couper le son de la gare"}
+:::
+
 - Des planches sur la boue. Elles longent deux wagons rouillés, avec une bâche tendue entre les
   deux.
 - Elle claque au vent. De la fumée sort par les deux bouts.

@@ -229,7 +229,7 @@ ouverte à cette date.
 |---|---|---|---|
 | 1 | **2 avril** | déraillement — défaillance d'un moyeu de wagonnet | convoi arrêté deux heures |
 | 2 | **8 avril** | déraillement — rupture d'un harnachement de bête de somme | wagonnet renversé, chargement perdu |
-| 3 | **19 avril** | rupture d'axe d'un wagonnet au départ du hangar | convoi immobilisé plusieurs heures |
+| 3 | **19 avril** | rupture d'axe d'un wagonnet à la descente | convoi immobilisé plusieurs heures |
 | 4 | **27 avril** | rail déformé sur la voie principale | **blocage d'une journée complète** |
 
 **III. ÉTAT DE L'ENQUÊTE**

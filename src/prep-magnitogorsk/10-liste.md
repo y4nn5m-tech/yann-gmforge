@@ -319,7 +319,7 @@ les lui font donner comme suspects au palier 2\
 ☐ **Le convoi du 3 mai** — contradiction dans les disparitions\
 ☐ **L'organigramme du secteur transport** — il porte encore l'ancienne chaîne (Anna couvre Larissa, les
 tombes en alibi) : à refaire d'après `86`, puis à réimprimer\
-☐ **Les fiches de révision** (`revision_donnees.py`) — même ancienne version pour Anna et Boris\
+☑ **Les fiches de révision** (`revision_donnees.py`) — toutes comparées à la préparation et corrigées le 25 décembre\
 ☐ **Réimprimer le dossier des sabotages et les deux dépositions de Faddei** — le harnais du 8 et l'axe
 du 19 avril cassent à la descente, plus au hangar : `rapport-sab9.pdf`, `rapport-dep-faddei.pdf`. **Avant de réimprimer** : la dernière lettre des lignes
 pleines est rognée au bord droit, à corriger dans `rapports-police.py`\

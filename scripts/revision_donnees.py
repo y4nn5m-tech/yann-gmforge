@@ -15,6 +15,8 @@ Forme d'une fiche :
      "cache": [...],              # facultatif
      "dit": [{"qui": "…", "quoi": "…"}],
      "replique": "…",             # citée mot pour mot
+     "entretien": [{"q": "…", "r": ["…"], "mots": "…"}],   # facultatif : la question
+                                  # d'un joueur, ce que le PNJ répond, les mots de l'aide
      "piege": "…",                # « à ne pas faire »
      "questions": [{"q": "…", "choix": [...], "bonne": 0,
                     "pourquoi": "…", "ou": "fichier.md"}]}
@@ -30,7 +32,7 @@ l'ordre des choix au sort à chaque affichage.
 
 TITRE = "Réviser Magnitogorsk"
 CHAPEAU = ("Ce qu'il faut avoir en tête avant de mener, parce que ça ne se cherche pas "
-           "en pleine scène. Neuf modules, à parcourir ou à réviser par questions.")
+           "en pleine scène. Huit modules, à parcourir ou à réviser par questions.")
 
 # ══════════════════════════════════════════════════════════════════
 #  1. Les gens
@@ -44,7 +46,7 @@ GENS = [
               "Il ne sait pas que sa fiabilité est l'objet d'un rapport. <b>Il le craint.</b>"],
      "cache": ["Qu'il protège le trafic contre des livraisons chez lui, à Berezki.",
                "Qu'il a <b>détruit</b> — pas classé — la page de conclusion de Belousoff, "
-               "et muté l'agent six jours après.",
+               "classé le dossier six jours après, et muté l'agent.",
                "Un train de vie que son salaire n'explique pas : cognac français, conserves "
                "étrangères, une nappe introuvable en ville."],
      "dit": [{"qui": "ses agents", "quoi": "« J'ai des agents compétents » — "
@@ -84,7 +86,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "Il vante « des agents compétents » sans pouvoir en nommer un, "
                      "et <b>il ne la cite pas une fois</b>.",
-         "ou": "25-lieux-et-presences.md:543"}]},
+         "ou": "25-lieux-et-presences.md"}]},
 
     {"id": "yelena", "nom": "Yelena Nikitina", "role": "superviseure au bureau de police",
      "lieu": "la salle commune du poste, une table comme les agents — <b>elle n'a pas de bureau "
@@ -102,15 +104,15 @@ GENS = [
      "piege": "<b>Ne pas la jouer en victime</b> : elle a choisi de se taire, et elle le "
               "referait. Elle n'est pas coupable, et c'est ce qui la rend difficile à jouer.",
      "questions": [
-        {"q": "Comment obtient-on quelque chose de Yelena sur Igor ?",
-         "choix": ["En lui demandant son avis sur les autres responsables",
-                   "En lui demandant directement ce qu'elle pense d'Igor",
-                   "En lui promettant sa place",
-                   "En la menaçant d'un rapport"],
+        {"q": "Comment Yelena reconnaît-elle que la mutation d'Oleg était un ordre d'Igor ?",
+         "choix": ["Si on lui montre qu'on en veut à Igor, et pas à elle",
+                   "Si on l'interroge normalement sur la mutation",
+                   "Si on lui demande une déposition écrite",
+                   "Si on la menace d'un rapport"],
          "bonne": 0,
-         "pourquoi": "On n'obtient rien en demandant ce qu'elle pense de lui. "
-                     "<b>C'est en parlant des autres qu'elle se désigne.</b>",
-         "ou": "91-dossier-igor.md:33"}]},
+         "pourquoi": "Interrogée normalement, elle donne la version officielle. Si on loue le "
+                     "travail d'Oleg, <b>un silence</b>. Et elle ne mettra jamais rien par écrit.",
+         "ou": "91-dossier-igor.md"}]},
 
     {"id": "nesteroff", "nom": "Isidor Nesteroff", "role": "médecin-chef du dispensaire",
      "lieu": "le dispensaire. <b>Il ne s'arrête jamais</b> — il répond en marchant, en se lavant "
@@ -141,7 +143,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "<b>C'est le seul PNJ du scénario qui sanctionne directement la mauvaise "
                      "manière.</b>",
-         "ou": "25-lieux-et-presences.md:262"},
+         "ou": "25-lieux-et-presences.md"},
         {"q": "Quand lâche-t-il la remarque sur le rapport de la gymnaste ?",
          "choix": ["Au deuxième passage, sans qu'on demande rien",
                    "Dès la première visite",
@@ -150,18 +152,19 @@ GENS = [
          "bonne": 0,
          "pourquoi": "<b>Ce n'est pas une demande, c'est une humeur.</b> "
                      "Dite une fois, jamais répétée.",
-         "ou": "25-lieux-et-presences.md:336"}]},
+         "ou": "25-lieux-et-presences.md"}]},
 
     {"id": "kassym", "nom": "Kassym Volkoff", "role": "16 ans, komsomolets, leur guide",
      "lieu": "il vient les chercher à la gare le jour 1, et <b>rentre dormir à la yourte "
-             "familiale</b>. Absent au matin du jour 2.",
+             "familiale</b>. Absent au matin du jour 2, <b>sauf s'ils sont montés à la mine dans "
+             "la nuit</b>.",
      "sait": ["Où dormir, où manger, l'eau, les horaires, le troc, qui commande. "
               "Les raccourcis — <b>sa seule vraie compétence de guide</b>.",
               "<b>Le tengrisme.</b> Il est kazakh, il sait — et il ne dira rien à des envoyés "
               "de Moscou qu'il admire."],
      "cache": ["Qu'il a peur d'Igor Pavlenko.",
                "<b>Trois lieux où il n'est jamais allé</b> — le palais, Berezki, le bureau "
-               "d'études — et il les place faux sur son plan."],
+               "d'études."],
      "dit": [{"qui": "Grigori Novikoff", "quoi": "« C'est un tyran » — si la confiance est là, "
                                                  "<b>et sans faire le lien avec le meurtre</b>"},
              {"qui": "Berezki", "quoi": "« On n'y va pas. »"},
@@ -169,18 +172,17 @@ GENS = [
                                                   "sans y mettre de jugement"}],
      "piege": "<b>Il ne déballe rien de lui-même.</b> S'il explique tout d'affilée, c'est le MJ "
               "qui fait un cours pendant que personne ne joue. Il pose <b>une</b> question, et "
-              "ne la repose pas. Ses erreurs de plan ne se signalent pas : ils les découvriront "
-              "en se perdant.",
+              "ne la repose pas.",
      "questions": [
-        {"q": "Que fait-on de ses erreurs sur le plan de la ville ?",
-         "choix": ["Rien — ils les découvriront en se perdant",
-                   "Le corriger discrètement",
-                   "Lui faire refaire le plan",
-                   "Les signaler pour éviter de perdre un créneau"],
+        {"q": "Dans quels lieux Kassym n'est-il jamais allé ?",
+         "choix": ["Le palais administratif, Berezki, le bureau d'études",
+                   "La gare, les mines, le Komsomol",
+                   "Les mines, le réfectoire, la gare",
+                   "Le réfectoire, la zone des tentes, le Komsomol"],
          "bonne": 0,
-         "pourquoi": "Trois lieux où il n'est jamais allé : le palais, Berezki, le bureau "
-                     "d'études. <b>Ne pas le signaler.</b>",
-         "ou": "60-kassym.md:175"},
+         "pourquoi": "Il n'a pas le droit d'entrer au palais, il n'a rien à faire à Berezki, et "
+                     "le bureau d'études <b>n'est pas son monde</b>.",
+         "ou": "60-kassym.md"},
         {"q": "Sans Kassym à la filature du hangar zéro, que se passe-t-il ?",
          "choix": ["La table repart avec un culte inquiétant sur les bras",
                    "Ils ne trouvent pas le hangar",
@@ -189,17 +191,21 @@ GENS = [
          "bonne": 0,
          "pourquoi": "Lui seul peut les identifier comme des familles kazakhes. "
                      "<b>Et c'est exactement ce que le scénario veut.</b>",
-         "ou": "25-lieux-et-presences.md:1340"}]},
+         "ou": "25-lieux-et-presences.md"}]},
 
     {"id": "larissa", "nom": "Larissa Kazakova", "role": "suivi administratif des convois",
-     "lieu": "au bureau le matin, dans les hangars l'après-midi. <b>Elle va partout, et personne "
+     "lieu": "au bureau, face à Anna, derrière la cloison de Faddei. Elle passe au hangar "
+             "vérifier un chargement et elle revient. <b>Elle va partout, et personne "
              "ne s'en étonne : c'est son travail.</b>",
      "sait": ["Tout. Trois morts dans sa famille : mari, fille de 5 ans, fils de 3 ans."],
-     "cache": ["Sa version ne bouge jamais : « J'étais au dépôt. Je suis passée aux écuries en "
-               "début de matinée. » <b>Elle ne se contredit jamais</b> — sa version absorbe même "
-               "le témoignage de Zinaida.",
-               "Le 27 avril au matin, elle était à la gare <b>pour commander des explosifs</b> : "
-               "le seul moment où elle a quitté le secteur."],
+     "cache": ["Sa version ne bouge jamais : « J'étais à mon poste. J'arrive à six heures moins "
+               "dix. » Et si on lui demande si elle est passée ailleurs : « Si. Je suis passée "
+               "aux "
+               "écuries. Je cherchais le camarade Moskalev. » <b>Elle ne se contredit "
+               "jamais</b> — "
+               "sa version absorbe même le témoignage de Plotnikova.",
+               "Un soir d'avril, après la fermeture du secteur, elle est allée à la gare "
+               "<b>demander des explosifs à Orloff</b>. <b>Rien ne le relie au 27.</b>"],
      "piege": "<b>Six tells, un par jour maximum. Ne jamais appuyer.</b> Si un joueur relève, "
               "ne pas confirmer ; si personne ne relève, ne pas insister — il reste la veille "
               "nocturne. <b>On ne prend jamais Larissa en défaut : on prend le document en "
@@ -213,23 +219,86 @@ GENS = [
          "bonne": 0,
          "pourquoi": "Elle est administrative : aller partout <b>est</b> son travail. "
                      "On prend le document en défaut, pas elle.",
-         "ou": "85-secteur-transport.md:225"}]},
+         "ou": "85-secteur-transport.md"}]},
 
     {"id": "faddei", "nom": "Faddei Nikitine", "role": "ingénieur, responsable du transport",
-     "lieu": "son bureau de planches dans l'entrepôt principal — debout devant ses plans le "
-             "matin, assis devant ses registres l'après-midi. <b>Une caisse fermée à clé sous "
-             "la table</b> : les quatre pièces.",
+     "lieu": "sa cabane de planches contre le dépôt, première porte, ouverte. Penché sur ses "
+             "papiers. <b>Une caisse fermée à clé sous la table</b> : les quatre pièces.",
      "sait": ["Les quatre incidents, leurs dates, leurs causes.",
-              "L'anomalie du registre au 27 avril — <b>sans en tirer la moindre conclusion</b>.",
+              "Que la feuille du 27 avril dit tout le monde présent, et que lui n'a pas vu tout "
+              "le monde — <b>sans en tirer la moindre conclusion</b>.",
+              "Qu'Anna Vasyukova arrive en retard le mercredi. <b>Il ne le dit que si on "
+              "insiste.</b>",
               "Qu'il faudrait vérifier qui a les clés du local de rangement. "
               "<b>La question n'a jamais été posée.</b>"],
-     "dit": [{"qui": "le registre", "quoi": "« Le registre dit qu'elle était là. Je ne me "
-                                            "souviens pas l'y avoir vue, mais je ne vois pas "
-                                            "tout. » — <b>il n'en tire rien</b>"},
+     "dit": [{"qui": "la feuille du 27", "quoi": "« La feuille dit que tout le monde était là. "
+                                                 "Moi, je n'ai pas vu tout le monde. » — <b>il ne "
+                                                 "nomme personne</b>"},
              {"qui": "Timur Bakhytov", "quoi": "lui reproche de privilégier les quotas"},
              {"qui": "Stepan Udovenko", "quoi": "confiance — il le juge professionnel"}],
      "piege": "<b>Il ne soupçonne personne.</b> Débordé, coopératif, inquiet — il <i>veut</i> "
               "qu'on l'aide, répond longuement et s'excuse de ne pas savoir.",
+     "entretien": [
+        {"q": "Nous venons au sujet des accidents.",
+         "r": ["<i>Il pose son crayon et vous regarde, l'un après l'autre.</i>",
+               "« Vous venez de Moscou pour ça. »",
+               "<i>Il fait sortir l'ouvrier, ferme la porte et tire un banc.</i>",
+               "« Asseyez-vous. Il n'y a pas quatre places, vous ferez avec. »"],
+         "mots": "surpris, ferme la porte, un banc"},
+        {"q": "Racontez-nous ce qui s'est passé.",
+         "r": ["« Quatre accidents en un mois. Au premier, j'ai pensé à la voie. »",
+               "« Au deuxième, j'ai fait vérifier la voie. Elle était bonne. »",
+               "« Alors j'ai écrit au palais, parce que c'est là qu'on dépose. Et j'ai attendu. »",
+               "<i>Il ouvre une caisse à clé : quatre pièces, chacune dans un chiffon.</i>",
+               "« Moi, je ne sais pas ce que ça veut dire. Je constate. »"],
+         "mots": "quatre en un mois · voie vérifiée, bonne · écrit au palais, attendu · sort la "
+                 "caisse"},
+        {"q": "Quand est-ce arrivé ?",
+         "r": ["« Le 2, le 8, le 19 et le 27 avril. Dans la matinée. Toujours le premier convoi "
+               "chargé. »",
+               "« Je note tout, le soir. Pas pour la police. Pour moi. »",
+               "<i>Donner la page 1 du carnet.</i>"],
+         "mots": "2, 8, 19, 27 avril · matin, premier convoi chargé · carnet, page 1"},
+        {"q": "Qui travaille ici ?",
+         "r": ["« Neuf, avec moi. Vous les trouverez à leur poste. »",
+               "<i>Donner la page 2 du carnet.</i>"],
+         "mots": "neuf avec lui, à leur poste · carnet, page 2"},
+        {"q": "Faites-les venir ici.",
+         "r": ["« Je peux les faire venir. Mais ça arrête le travail, et c'est moi qui devrai "
+               "l'expliquer. »"],
+         "mots": "d'accord, mais ça arrête le travail · devant lui, Anna se tait"},
+        {"q": "Qui a pu faire ça ?",
+         "r": ["« Je ne soupçonne personne. Mais si c'est volontaire, c'est quelqu'un d'ici. »"],
+         "mots": "ne soupçonne personne · quelqu'un d'ici"},
+        {"q": "Qui était là le 27 ?",
+         "r": ["« La feuille de présence dit que tout le monde était là. Moi, je n'ai pas vu tout "
+               "le monde. »",
+               "« Les feuilles sont à côté, chez Vasyukova. »",
+               "<i>Donner la page 3 du carnet.</i>"],
+         "mots": "feuille : tous là · lui : pas vu tout le monde · feuilles à côté · carnet, "
+                 "page 3"},
+        {"q": "Qui n'avez-vous pas vu ? Répondez.",
+         "r": ["<i>Test de Bagou. Il hésite.</i>",
+               "« Vasyukova. Le mercredi, elle arrive en retard. Je ne lui ai jamais demandé "
+               "pourquoi. »",
+               "<i>Sur 1 ou 2, il se lève :</i> « Je viens avec vous. Elle va prendre peur. »"],
+         "mots": "Vasyukova, en retard le mercredi · 3 ou plus : seuls · 1 ou 2 : il vient avec "
+                 "eux"},
+        {"q": "Quel sera le prochain convoi visé ?",
+         "r": ["« Les convois lourds, la fonderie les attend. Le prochain, c'est le 6 au matin. "
+               "Puis le 9. »"],
+         "mots": "le 6 au matin, puis le 9"},
+        {"q": "Pourquoi Kazakova s'est-elle absentée trois fois ?",
+         "r": ["« Son mari en septembre. Sa fille en février. Son fils en mars. »"],
+         "mots": "mari en septembre, fille en février, fils en mars"},
+        {"q": "On veut fouiller les casiers.",
+         "r": ["« Allez-y. Ils sont au dépôt, il n'y a pas de serrure. »"],
+         "mots": "oui, au dépôt, pas de serrure"},
+        {"q": "Merci, camarade. Nous allons continuer.",
+         "r": ["<i>Il remet chaque pièce dans son chiffon et referme la caisse à clé.</i>",
+               "« Si vous voulez que je fasse quelque chose, dites-le-moi. Ne me laissez pas "
+               "deviner. »"],
+         "mots": "referme la caisse · « Ne me laissez pas deviner. »"}],
      "questions": [
         {"q": "Sa déposition du 10 avril porte combien d'incidents ?",
          "choix": ["Deux", "Quatre", "Trois", "Un seul"],
@@ -268,7 +337,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "C'est le pire résultat possible : <b>il devient prudent</b>, "
                      "et la porte se referme.",
-         "ou": "89-komsomol.md:244"}]},
+         "ou": "89-komsomol.md"}]},
 
     {"id": "tolia", "nom": "Tolia Zaïtsev", "role": "19 ans, le complice",
      "lieu": "parmi la troupe de Grigori",
@@ -284,7 +353,7 @@ GENS = [
          "pourquoi": "Les deux cassent une fois séparés de leur chef, et <b>tous deux demandent "
                      "ce qu'ils risquent</b> au lieu d'avouer. C'est le même ressort, posé deux "
                      "fois.",
-         "ou": "89-komsomol.md:214"}]},
+         "ou": "89-komsomol.md"}]},
 
     {"id": "macha", "nom": "Macha Fenenka", "role": "komsomolka, la victime que Zina a sauvée",
      "lieu": "<b>invisible — elle évite le Komsomol depuis l'agression.</b> "
@@ -297,12 +366,12 @@ GENS = [
         {"q": "À quelles conditions trouve-t-on Macha Fenenka ?",
          "choix": ["Avoir compris ce qu'est Grigori, être discret, offrir des garanties",
                    "Demander aux responsables du Komsomol",
-                   "Passer par Kassym",
+                   "Interroger toute la troupe de Grigori",
                    "La convoquer au bureau de police"],
          "bonne": 0,
          "pourquoi": "<b>On ne la trouve pas en demandant.</b> Elle évite le Komsomol, "
                      "et elle exige des garanties crédibles.",
-         "ou": "25-lieux-et-presences.md:719"}]},
+         "ou": "25-lieux-et-presences.md"}]},
 
     {"id": "zykov", "nom": "Kirill Zykov", "role": "chef d'équipe, zone de déchargement ouest",
      "lieu": "debout sur le quai, <b>jamais assis</b> — c'est son seul tic visible. "
@@ -323,18 +392,18 @@ GENS = [
         {"q": "Pourquoi ne jamais interroger Zykov et Nikiforov ensemble ?",
          "choix": ["Zykov parle et Nikiforov acquiesce",
                    "Ils se contredisent et se mettent sur leurs gardes",
-                   "Nikiforov refuse de parler devant témoin",
+                   "Nikiforov accuse Zykov et la scène tourne court",
                    "Zykov prévient Orloff aussitôt"],
          "bonne": 0,
          "pourquoi": "Séparés, ils donnent deux versions qui s'annulent. "
                      "Ensemble, il n'y en a plus qu'une.",
-         "ou": "87-disparitions.md:183"}]},
+         "ou": "87-disparitions.md"}]},
 
     {"id": "nikiforov", "nom": "Anton Nikiforov", "role": "déchargement, premiers wagons",
      "lieu": "l'allée du fond, à ranger des caisses — <b>il ne lève pas les yeux</b>",
      "sait": ["Il sort des caisses et les pose à un endroit convenu. "
               "<b>C'est tout ce qu'il sait, et c'est sincère.</b>",
-              "<b>Il ne connaît pas Orloff par son nom</b> — « le petit homme de la gare ». "
+              "<b>Il ne connaît pas Orloff par son nom</b> — « celui du café, à la gare ». "
               "S'il lâche ça, c'est énorme, et il ne s'en rend pas compte."],
      "dit": [{"qui": "son poste", "quoi": "« Les premiers wagons ? Personne n'en veut. "
                                           "Ceux qui ont le bras long passent au second train. "
@@ -354,7 +423,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "On ne met pas son meilleur homme à la corvée que personne ne veut, trois "
                      "fois par semaine, pendant dix-huit mois. <b>Ils mentent sur le sens.</b>",
-         "ou": "87-disparitions.md:171"}]},
+         "ou": "87-disparitions.md"}]},
 
     {"id": "gordeeva", "nom": "Margarita Gordeeva", "role": "responsable de l'entrepôt n°7",
      "lieu": "son bureau à cloison. Le matin elle compte des bobines, agacée ; "
@@ -384,7 +453,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "La rotation <b>est l'indice, pas l'obstacle</b> : si tout le monde tourne, "
                      "ceux qui ne bougent pas sautent aux yeux. Elle la donne en s'excusant.",
-         "ou": "87-disparitions.md:209"}]},
+         "ou": "87-disparitions.md"}]},
 
     {"id": "oleg", "nom": "Oleg Belousoff", "role": "agent muté à la surveillance des mines",
      "lieu": "le mont Magnitnaïa, à 5 km, dans une guérite. <b>Il n'est pas au fond : il "
@@ -412,7 +481,7 @@ GENS = [
          "bonne": 0,
          "pourquoi": "Il croit d'abord à un test d'Igor. Il faut dire quelque chose qui <b>le "
                      "mettrait en danger s'il le rapportait</b>.",
-         "ou": "87-disparitions.md:267"}]},
+         "ou": "87-disparitions.md"}]},
 
     {"id": "orloff", "nom": "Sacha Orloff", "role": "tenancier du café de la gare — "
                                                     "et indicateur d'Igor",
@@ -432,17 +501,18 @@ GENS = [
               "posture, pas de décor : il ne vient plus à vous, il attend que vous traversiez "
               "les vingt mètres. <b>Ne pas cacher qu'il est prévenu.</b>",
      "questions": [
-        {"q": "Orloff ne donne jamais de coupable. Que donne-t-il ?",
-         "choix": ["Igor", "Zykov", "Nikiforov", "Larissa"],
+        {"q": "Dans les disparitions, qui Orloff vise-t-il au palier 3, sans le nommer ?",
+         "choix": ["Igor", "Zykov", "Nikiforov", "Cheskov"],
          "bonne": 0,
-         "pourquoi": "Il protège les siens par intérêt et sacrifie Cheskov. "
-                     "<b>Orloff s'en sort toujours</b> — mais au palier 3, il livre Igor.",
-         "ou": "87-disparitions.md:447"}]},
+         "pourquoi": "Il protège les siens par intérêt et sacrifie Cheskov au palier 2. "
+                     "<b>Orloff s'en sort toujours.</b>",
+         "ou": "87-disparitions.md"}]},
 
     {"id": "cheskov", "nom": "Viktor Cheskov", "role": "transporteur à la charrette",
      "lieu": "<b>jamais à la gare en journée</b> — il vient la nuit. Au quai ouest vers 2 h "
              "la nuit du 6 au 7.",
-     "sait": ["<b>Le réduit derrière la gare</b> — il est le seul avec Orloff.",
+     "sait": ["<b>Le réduit derrière la gare</b> — dans le réseau, il est le seul avec Orloff à "
+              "le connaître.",
               "Il livre aussi chez Igor, à Berezki."],
      "cache": ["Tout — mais <b>pris de court, il nie mal</b>."],
      "dit": [{"qui": "Orloff", "quoi": "il le protège <b>par intérêt, pas par loyauté</b> : "
@@ -458,9 +528,9 @@ GENS = [
                    "Il a déjà été arrêté",
                    "Il veut quitter la ville"],
          "bonne": 0,
-         "pourquoi": "Tous les autres ont été interrogés ou se savent surveillés. "
+         "pourquoi": "Zykov et Nikiforov ont déjà été interrogés, Orloff est prévenu. "
                      "Lui n'a jamais eu à préparer quoi que ce soit.",
-         "ou": "87-disparitions.md:295"}]},
+         "ou": "87-disparitions.md"}]},
 
     {"id": "vinogradoff", "nom": "Leonid Vinogradoff", "role": "gradé — l'enquêteur du Komsomol",
      "lieu": "le bureau de police",
@@ -487,7 +557,7 @@ GENS = [
          "pourquoi": "<b>L'incompétence a fait le travail de la dissimulation.</b> "
                      "Et c'est ce qui distingue ce dossier de celui des disparitions, "
                      "où Igor a détruit la page lui-même.",
-         "ou": "89-komsomol.md:110"}]},
+         "ou": "89-komsomol.md"}]},
 ]
 
 # ── Les seconds rôles ─────────────────────────────────────────────
@@ -530,27 +600,34 @@ GENS += [
         "et non par calcul.</b>"]),
 
     _c("anna", "Anna Vasyukova", "ouvrière administrative",
-       "assise au bureau, <b>à côté de Larissa</b>. Elle recopie des colonnes, "
+       "assise au bureau, <b>face à Larissa</b>. Elle recopie des colonnes, "
        "de l'encre sur les doigts.",
-       ["<b>C'est elle qui a écrit la fausse entrée au registre</b>, de sa propre initiative, "
-        "pour couvrir ce qu'elle croyait être une visite au carré des tombes.",
-        "Polie, nerveuse — <b>elle cherche l'approbation de quelqu'un en répondant</b>. "
-        "Et elle sait de quoi il s'agit dès qu'on aborde le sujet."],
-       phrase="« Elle m'a rien demandé. Je l'ai fait. »",
-       q=[{"q": "Qui a écrit la fausse entrée du registre au 27 avril ?",
-           "choix": ["Anna Vasyukova, de sa propre initiative",
-                     "Larissa Kazakova elle-même",
-                     "Boris Shcherbakov, chargé des présences",
-                     "Faddei Nikitine, pour couvrir son équipe"],
+       ["<b>Elle remplit les feuilles de pointage, et celles du mercredi sont fausses.</b> Ce "
+        "jour-là, elle ne fait pas le tour : sa sœur, aux cuisines du secteur nord, lui garde du "
+        "pain.",
+        "Le 27, elle part à 5 h 45 et rentre vers 7 h 15. Larissa est à sa table. <b>Elle coche "
+        "les neuf de mémoire, et de bonne foi.</b>",
+        "En partant, elle a vu la porte de l'écurie ouverte et entendu Plotnikova parler à "
+        "quelqu'un.",
+        "Polie, nerveuse — <b>elle cherche l'approbation de quelqu'un en répondant</b>."],
+       phrase="« C'est seulement pour le pain. »",
+       piege="<b>Elle n'a couvert personne</b>, et elle ne soupçonne pas Larissa. Devant Faddei "
+             "ou Larissa, elle se tait : <b>il faut la faire sortir</b>.",
+       q=[{"q": "Pourquoi la feuille du 27 avril est-elle fausse ?",
+           "choix": ["Anna était partie chercher du pain et l'a remplie de mémoire",
+                     "Anna a voulu couvrir Larissa",
+                     "Larissa l'a remplie elle-même",
+                     "Faddei l'a corrigée pour protéger son équipe"],
            "bonne": 0,
-           "pourquoi": "Elle croyait couvrir une visite au carré des tombes. "
-                       "<b>C'est le premier élément qui désigne Larissa</b> — "
-                       "et personne ne l'y a vue, aux tombes.",
-           "ou": "85-secteur-transport.md:258"}]),
+           "pourquoi": "C'était un mercredi, le jour du pain. <b>Tous les mercredis se "
+                       "ressemblent</b> : le 6, le 13 et le 20 avril aussi. Elle n'a couvert "
+                       "personne.",
+           "ou": "80-sabotages.md"}]),
 
     _c("timur", "Timur Bakhytov", "conducteur de convoi",
-       "<b>introuvable entre 8 h et 17 h</b> — il est sur la route. On ne l'attrape qu'au "
-       "petit matin pendant l'attelage, ou le soir au retour, épuisé.",
+       "<b>introuvable entre 6 h et 17 h</b> — il est sur la route. On ne l'attrape qu'au "
+       "petit matin pendant l'attelage, <b>vers onze heures et demie au quai</b> pour trois "
+       "quarts d'heure, ou le soir au retour, épuisé.",
        ["Il se plaint : des quotas, de la sécurité, de Faddei qui pousse.",
         "<b>Il est le suspect évident et il est innocent</b> — et il ne se rend pas compte "
         "qu'il se désigne."],
@@ -565,35 +642,42 @@ GENS += [
            "bonne": 0,
            "pourquoi": "<b>C'est la preuve de son innocence, et elle coûte cher.</b> "
                        "Igor, lui, est ravi d'avoir un coupable.",
-           "ou": "85-secteur-transport.md:321"}]),
+           "ou": "85-secteur-transport.md"}]),
 
     _c("zinaida", "Zinaida Plotnikova", "entretien des bêtes de somme",
        "au hangar, en train de panser un cheval ou de curer une stalle. "
        "Elle parle en travaillant, <b>sans se retourner</b>.",
-       ["<b>C'est elle qui a vu Larissa partir vers les écuries</b> le 27 au matin — "
-        "et elle le dira si on pose la question, <b>sans y attacher d'importance</b>.",
+       ["Le 27, avant six heures, <b>« la petite de l'administration »</b> est passée à l'écurie. "
+        "Elle a demandé si le convoi était parti, et elle s'est lavé les mains à l'abreuvoir. "
+        "<b>Elle les avait noires.</b>",
+        "Elle le dit au milieu du récit de son matin, <b>sans y attacher d'importance</b>. Si "
+        "personne ne relève, elle ne le redit pas.",
         "Directe, concrète, pas impressionnée par des gens de Moscou."]),
 
     _c("boris", "Boris Shcherbakov", "entretien des voies",
        "dehors, sur les voies, à plusieurs kilomètres. <b>Le plus difficile à trouver</b> : "
        "une demi-journée pour aller le chercher, ou l'attendre le soir.",
-       ["<b>C'est lui que Faddei avait chargé de noter les présences</b> — et il dira qu'il "
-        "ne l'a pas fait, <b>sans comprendre que c'est important</b>.",
-        "Taciturne. Il répond par phrases courtes."],
+       ["<b>C'est lui qui a regardé le rail avant qu'on dégage.</b> Le rail n'était pas tordu : "
+        "les boulons étaient desserrés, et le bout poussé de côté, de la largeur d'une main.",
+        "Il faut une grande clé, et savoir sur quel joint.",
+        "Taciturne, <b>sauf sur sa voie, qu'il défend</b>."],
+       phrase="« La voie est bonne. »",
        q=[{"q": "Boris Shcherbakov est le plus dur à atteindre. Combien coûte-t-il ?",
            "choix": ["Une demi-journée si on va le chercher, gratuit le soir",
-                     "Un créneau entier", "Rien, il est au hangar",
+                     "Une journée entière, aller et retour", "Rien, il est au hangar",
                      "Deux créneaux, il est à 8 km"],
            "bonne": 0,
            "pourquoi": "Il est sur les voies à plusieurs kilomètres. "
                        "<b>L'attendre le soir ne coûte rien.</b>",
-           "ou": "25-lieux-et-presences.md:66"}]),
+           "ou": "25-lieux-et-presences.md"}]),
 
     _c("bondarenko", "Yuri Bondarenko", "chargement et déchargement",
        "<b>en train de porter quelque chose, toujours.</b> Il ne peut pas s'arrêter sans que "
        "la chaîne s'arrête. Il répond entre deux charges, essoufflé.",
        ["Fataliste, amical. Proche de Zinaida Plotnikova.",
-        "<b>Il a peur de perdre son poste</b> si on le retient trop longtemps."]),
+        "<b>Il a peur de perdre son poste</b> si on le retient trop longtemps.",
+        "<b>Un soir, il a vu une femme près de la porte du hangar.</b> Il ne le dit que si on "
+        "insiste, et il ne sait pas laquelle."]),
 
     # ── le Komsomol ───────────────────────────────────────────────
     _c("avdotya", "Avdotya Kuzmina", "komsomolka, à l'entraînement",
@@ -610,7 +694,7 @@ GENS += [
            "bonne": 0,
            "pourquoi": "Sans elle, les komsomoltsy partent sur l'espionnage et l'agent de "
                        "l'Ouest. <b>L'ordre des créneaux compte.</b>",
-           "ou": "25-lieux-et-presences.md:699"}]),
+           "ou": "25-lieux-et-presences.md"}]),
 
     _c("sofia", "Sofia Lysenka", "komsomolka",
        "au réfectoire ou au bâtiment principal",
@@ -635,7 +719,7 @@ GENS += [
            "bonne": 0,
            "pourquoi": "Il ne comprend pas ce qu'on lui reproche, et il a signé. "
                        "<b>C'est à eux de décider s'ils ont un créneau à dépenser pour ça.</b>",
-           "ou": "25-lieux-et-presences.md:605"}]),
+           "ou": "25-lieux-et-presences.md"}]),
 
     _c("ingenieurs", "Sorokin et Malysheff", "les deux ingénieurs de la machine",
        "le bloc 27, inculpés de négligence, en attente de jugement",
@@ -668,7 +752,7 @@ GENS += [
            "bonne": 0,
            "pourquoi": "Il le dit en faisant son éloge. <b>En 1932, c'est un dossier</b>, "
                        "et c'est aux joueurs de décider ce qu'ils en font.",
-           "ou": "25-lieux-et-presences.md:877"}]),
+           "ou": "25-lieux-et-presences.md"}]),
 
     _c("kelley", "Matthew Kelley", "un étranger de Berezki",
        "chez lui, <b>et il a bu</b> — c'est son état par défaut. Son message arrive devant "
@@ -688,7 +772,7 @@ GENS += [
            "bonne": 0,
            "pourquoi": "<b>Le seul témoignage exact de l'acte 1, et personne ne peut le "
                        "croire.</b> Quand ils auront vu, c'est lui qu'ils se rappelleront.",
-           "ou": "25-lieux-et-presences.md:1011"}]),
+           "ou": "25-lieux-et-presences.md"}]),
 
     _c("akmaral", "Akmaral", "la très vieille femme du hangar zéro",
        "le hangar zéro, la nuit, avec une poignée de familles kazakhes et bachkires",
@@ -700,12 +784,12 @@ GENS += [
              "rapport, et elle est à portée de main. Ne jamais le proposer. "
              "Ne jamais l'empêcher."),
 
-    _c("survivants", "Akim Korolyoff et Dmitri Volkoff", "les deux survivants de l'acte 2",
+    _c("survivants", "Akim Korolyoff et Dmitri Volkoff", "deux survivants de l'acte 2",
        "sous terre. <b>Akim</b> au fond du puits, jambe cassée, fou de douleur, mutique de "
        "longues minutes. <b>Dmitri</b>, le frère de Kassym, dans la troisième strate.",
        ["Akim remonte seul au petit matin du 9 mai <b>s'ils ne sont pas descendus</b>.",
-        "Dmitri est <b>vivant, fou, et connecté aux créatures</b>. Il meurt en une dizaine "
-        "de secondes."]),
+        "Dmitri est <b>vivant, fou, et connecté aux créatures</b>. <b>Si on laisse la larve "
+        "faire</b>, il meurt en une dizaine de secondes."]),
 ]
 
 # ══════════════════════════════════════════════════════════════════
@@ -740,21 +824,21 @@ PISTES = [
         "les étrangers témoignent par écrit contre Igor."],
        [{"q": "Qu'est-ce qui prouve en dix secondes que Tkachenko n'a pas été enlevé ?",
          "choix": ["Ses vêtements ont disparu, son matériel de travail est resté",
-                   "Un témoin l'a vu monter dans le train",
+                   "Son passeport a été retrouvé à la frontière",
                    "Sa chambre a été fouillée avant la police",
                    "Il a laissé une lettre"],
          "bonne": 0,
          "pourquoi": "<b>Un homme enlevé ne fait pas sa valise.</b> Igor cherche un cadavre, "
                      "la chambre répond à la question que la police n'a jamais posée.",
-         "ou": "25-lieux-et-presences.md:1289"},
+         "ou": "25-lieux-et-presences.md"},
         {"q": "Ce dossier est jugé sacrifiable. Qu'est-ce qui ne l'est pas ?",
          "choix": ["Le bureau d'études, seul endroit où on témoigne par écrit contre Igor",
                    "L'autopsie, qu'il faut demander",
                    "La fouille de la chambre", "Le sondage des lacs"],
          "bonne": 0,
-         "pourquoi": "Les architectes étrangers <b>signent</b> — les Russes refusent, "
+         "pourquoi": "Les architectes étrangers <b>signent</b> — les infirmières refusent, "
                      "les agents se taisent, les ouvriers ont peur.",
-         "ou": "25-lieux-et-presences.md:906"}]),
+         "ou": "25-lieux-et-presences.md"}]),
 
     _p("noye", "Le noyé", "1932-05/DEC — Venyamin Kurbanoff · CLASSÉ",
        "Accident : chute le long d'une berge escarpée, effondrement de la rive, choc et noyade. "
@@ -777,7 +861,7 @@ PISTES = [
          "pourquoi": "Elle est abrupte sur tout le pourtour et <b>stabilisée</b>. "
                      "Et le rapport le disait déjà : « l'eau n'y est pas profonde — "
                      "un homme adulte y a pied ».",
-         "ou": "25-lieux-et-presences.md:1210"},
+         "ou": "25-lieux-et-presences.md"},
         {"q": "Quel détail du rapport médico-légal n'est commenté par personne ?",
          "choix": ["Une marque au mollet, comme une grosse corde enroulée",
                    "L'absence d'eau dans les poumons",
@@ -786,7 +870,7 @@ PISTES = [
          "pourquoi": "Le rapport de police la range dans les lésions « compatibles avec une "
                      "chute ». <b>C'est le document le plus important du dispensaire pour ce "
                      "dossier.</b>",
-         "ou": "25-lieux-et-presences.md:328"}]),
+         "ou": "25-lieux-et-presences.md"}]),
 
     _p("machine", "La machine", "1932-04/SAB — explosion du 16 avril · CLASSÉ",
        "Accident technique : du limon venu du fleuve dans les conduites de refroidissement. "
@@ -795,11 +879,12 @@ PISTES = [
        "Sur le site, des résidus organiques projetés en tous sens — <b>les mêmes que sur le corps "
        "du pêcheur et dans le tuyau de l'empoisonnement</b>.",
        "L'explication officielle est <b>matériellement impossible</b>, et il n'en reste aucune "
-       "autre. Appui : les ouvriers ont entendu des <b>bruits suraigus, comme un animal qui "
+       "autre tant qu'on n'a pas décrit les résidus aux ingénieurs. Appui : les ouvriers ont "
+       "entendu des <b>bruits suraigus, comme un animal qui "
        "souffre</b>, quelques secondes avant — les ingénieurs parlent de métal sous pression, "
        "sans les avoir entendus eux-mêmes.",
        "Aucun coupable humain. Sorokin et Malysheff sont innocents de la cause.",
-       ["Le limon du fleuve : écarté par les grilles.",
+       ["Le limon aggloméré autour d'une branche : écarté par les grilles.",
         "Les ingénieurs <b>ne sont pas incompétents</b> : ils ont tort faute d'une donnée.",
         "Le soupçon de sabotage initial — à ne pas confondre avec le dossier 1932-09/SAB."],
        [{"q": "Pourquoi l'explication officielle de l'explosion est-elle impossible ?",
@@ -809,15 +894,16 @@ PISTES = [
                    "L'entretien avait été fait la veille"],
          "bonne": 0,
          "pourquoi": "Rien de la taille d'une branche n'a pu les franchir. <b>Une vérification "
-                     "le confirme</b> — et il ne reste alors aucune explication.",
-         "ou": "25-lieux-et-presences.md:1253"},
+                     "le confirme</b> — et il n'en reste aucune tant qu'ils n'ont pas parlé des "
+                     "résidus aux ingénieurs.",
+         "ou": "25-lieux-et-presences.md"},
         {"q": "Quel élément relie la machine, le pêcheur et l'empoisonnement ?",
          "choix": ["Les mêmes résidus organiques",
                    "Les mêmes témoins", "La même date", "Le même agent instructeur"],
          "bonne": 0,
          "pourquoi": "Nesteroff confirme leur identité si on les lui montre — "
                      "et il dit sans détour qu'il est <b>incapable de les identifier</b>.",
-         "ou": "25-lieux-et-presences.md:370"}]),
+         "ou": "25-lieux-et-presences.md"}]),
 
     _p("empoisonnement", "L'empoisonnement", "1932-08/EMP — ouvert",
        "« Constitutions faibles, rien de plus. » Contamination naturelle, on attend les analyses. "
@@ -835,7 +921,8 @@ PISTES = [
         "« La maladie frappe surtout les cadres » : <b>on a lu le document correctement et "
         "on s'est trompé</b>.",
         "Des gens ont bu la même eau sans être malades — ça ressemble à un argument pour Igor, "
-        "et ça n'en est pas un : les symptômes mettent <b>une journée</b> à venir."],
+        "et ça n'en est pas un : <b>dose plus faible, ou constitution plus "
+        "robuste</b>."],
        [{"q": "Qu'est-ce qui démolit la conclusion du rapport d'empoisonnement ?",
          "choix": ["Les victimes mangent dans trois réfectoires différents",
                    "Le médecin a refusé de signer",
@@ -844,38 +931,40 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Réfectoires B, C et D. <b>Si la cantine était en cause, elles mangeraient "
                      "au même endroit.</b> Le document se contredit tout seul.",
-         "ou": "88-empoisonnement.md:34"},
+         "ou": "88-empoisonnement.md"},
         {"q": "Quelle colonne manque au tableau des victimes — et c'est voulu ?",
-         "choix": ["Leur affectation de travail", "Leur âge",
-                   "La date des premiers symptômes", "Leur baraquement"],
+         "choix": ["Leur affectation de travail", "Leur fonction",
+                   "Leur état", "Leur réfectoire habituel"],
          "bonne": 0,
          "pourquoi": "Elles travaillent toutes dans le <b>secteur 4</b>. "
                      "Ne jamais ajouter cette colonne au document : la question doit se poser.",
-         "ou": "88-empoisonnement.md:112"},
+         "ou": "88-empoisonnement.md"},
         {"q": "L'analyse de l'eau du robinet ne donne rien. Pourquoi ?",
          "choix": ["La larve est partie, les résidus sont sur les parois du tuyau",
                    "L'analyse a été truquée",
                    "Ce n'est pas le bon robinet",
                    "Le laboratoire n'a pas le matériel"],
          "bonne": 0,
-         "pourquoi": "Il faut <b>faire démonter la tuyauterie</b> pour les trouver "
-                     "à l'intérieur.",
-         "ou": "88-empoisonnement.md:127"}]),
+         "pourquoi": "<b>Condamner le robinet, c'est le déposer</b> : le dépôt est dans le "
+                     "filetage. Personne n'a à demander d'ouvrir la conduite.",
+         "ou": "88-empoisonnement.md"}]),
 
     _p("sabotages", "Les sabotages", "1932-09/SAB — ouvert, instruit par Igor lui-même",
-       "Un saboteur extérieur au complexe, dont la présence resterait à établir. "
+       "Au briefing : « Des maladresses qu'on habille du mot sabotage. Il n'y a pas de saboteurs "
+       "ici. » Son rapport, lui, évoque un saboteur extérieur, dont la présence reste à établir. "
        "Aucun suspect identifié ni interrogé. Les pièces n'ont pas été examinées.",
        "<b>Larissa Kazakova</b>, suivi administratif des convois. Trois morts dans sa famille — "
        "mari, fille de 5 ans, fils de 3 ans. Elle frappe <b>la nuit qui précède un convoi "
        "important</b>, et le registre dit lesquels.",
-       "<b>La fausse entrée du registre au 27 avril.</b> Zinaida dit ne pas l'avoir vue au dépôt ; "
-       "Boris dit qu'il n'a pas tenu le registre ce jour-là ; <b>Anna Vasyukova avoue l'avoir "
-       "écrite</b> pour couvrir ce qu'elle croyait être une visite aux tombes. "
-       "Et personne ne l'a vue aux tombes : une matinée entière inexpliquée.",
+       "<b>La feuille de pointage du 27 avril ne vaut rien.</b> Elle met les neuf à leur poste "
+       "à six heures ; <b>Anna Vasyukova reconnaît qu'elle n'a pas fait le tour</b> : le "
+       "mercredi, elle va chercher du pain. <b>Plotnikova a vu Larissa aux écuries avant six "
+       "heures, les mains noires.</b> Larissa a une explication, et elle tient : c'est une "
+       "raison de la confronter, pas une preuve.",
        "Larissa Kazakova. Prise, elle avoue sans regret — sauf celui de n'avoir pas eu le temps.",
        ["<b>Timur Bakhytov, le suspect évident, est innocent.</b> Une table qui cherche un "
         "mécontent le trouve en dix minutes et perd un créneau.",
-        "Le saboteur extérieur : thèse d'Igor et de Moskalev, aucun fait derrière.",
+        "Le saboteur extérieur : thèse de Moskalev et du rapport d'Igor, aucun fait derrière.",
         "<b>Le mobile ne suffit pas.</b> La douleur de Larissa ne la désigne pas — sinon "
         "l'enquête se résout par « cherchez qui a le plus souffert ».",
         "Deux homonymies à tenir : Moskalev ≠ Novikoff, et Larissa Kazakova ≠ Maxim Kazakoff."],
@@ -883,20 +972,23 @@ PISTES = [
          "choix": ["Les méthodes diffèrent toutes, l'objectif est toujours le même",
                    "Les incidents tombent toujours un mercredi",
                    "Les pièces portent les mêmes marques d'outil",
-                   "Un témoin a vu une silhouette"],
+                   "Faddei soupçonne quelqu'un de son équipe"],
          "bonne": 0,
-         "pourquoi": "Un moyeu, un harnais, un rail — <b>rien en commun, sauf la conséquence</b> : "
+         "pourquoi": "Un moyeu, un harnais, un rail — <b>rien en commun, sauf la "
+                     "conséquence</b> : "
                      "interrompre le transport du minerai.",
-         "ou": "80-sabotages.md:62"},
-        {"q": "Sur quoi repose tout le dossier des sabotages ?",
-         "choix": ["Une fausse entrée au registre des convois, le 27 avril",
+         "ou": "80-sabotages.md"},
+        {"q": "Sans la prendre sur le fait, qu'est-ce qui mène à Larissa ?",
+         "choix": ["La feuille de pointage du 27 avril, qui ne vaut rien",
                    "Les aveux d'un complice",
                    "Une empreinte sur le rail déformé",
                    "La perquisition du baraquement 5"],
          "bonne": 0,
-         "pourquoi": "<b>On ne prend jamais Larissa en défaut. On prend le document en défaut.</b> "
-                     "Trois témoins démontent l'entrée, et il reste une matinée inexpliquée.",
-         "ou": "85-secteur-transport.md:214"},
+         "pourquoi": "<b>On ne prend jamais Larissa en défaut. On prend le document en "
+                     "défaut.</b> "
+                     "Anna n'a pas fait le tour, et Plotnikova a vu Larissa aux écuries, "
+                     "les mains noires.",
+         "ou": "85-secteur-transport.md"},
         {"q": "Comment prédire la nuit où elle frappera ?",
          "choix": ["Croiser le registre : elle vise les convois lourds",
                    "Elle frappe toutes les six nuits",
@@ -905,7 +997,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Quatre des cinq convois lourds ont été frappés. Des joueurs qui ont lu le "
                      "registre <b>prédisent la bonne nuit</b> ; les autres tirent au sort.",
-         "ou": "86-carnet-faddei.md:170"}]),
+         "ou": "86-carnet-faddei.md"}]),
 
     _p("pecheur", "Le pêcheur", "aucun dossier — et c'est l'information",
        "Pas d'enquête. C'est un koulak : « quelqu'un qui passe ses nerfs sur un koulak est plutôt "
@@ -921,22 +1013,22 @@ PISTES = [
         "<b>La berge de l'Oural : il n'y a rien à trouver.</b> Le dossier du pêcheur est au "
         "dispensaire, pas là-bas.",
         "S'ils n'insistent pas, le corps part et ne revient pas. <b>Ne pas les relancer.</b>"],
-       [{"q": "Le pêcheur est le dossier le moins cher du scénario. Pourquoi ?",
+       [{"q": "Pourquoi le dossier du pêcheur peut-il ne coûter aucun créneau ?",
          "choix": ["Son autopsie coûte zéro créneau si on est déjà au dispensaire",
                    "Igor donne le dossier spontanément",
-                   "Le corps est à côté des baraquements",
+                   "L'enquête se fait en une soirée",
                    "Un témoin raconte tout gratuitement"],
          "bonne": 0,
          "pourquoi": "<b>C'est le moyen le moins cher d'obtenir la substance</b> — à condition "
                      "d'insister pour l'autopsie, que personne ne voulait faire.",
-         "ou": "90-creneaux.md:119"},
+         "ou": "90-creneaux.md"},
         {"q": "Qu'est-ce qui ferme toute explication humaine de sa mort ?",
          "choix": ["Aucune marque de contrainte, et une asphyxie sans noyade",
                    "L'absence de témoin", "L'heure du décès", "La position du corps sur la berge"],
          "bonne": 0,
          "pourquoi": "<b>On ne plie pas un homme sans laisser de traces aux points d'appui.</b> "
                      "Et il est asphyxié sans avoir ses poumons pleins d'eau.",
-         "ou": "25-lieux-et-presences.md:365"}]),
+         "ou": "25-lieux-et-presences.md"}]),
 
     _p("culte", "Le culte", "aucun dossier — une soirée, jamais un créneau",
        "Rien. Des rumeurs d'habitants sur « des individus louches qui se déplacent la nuit » — "
@@ -944,7 +1036,8 @@ PISTES = [
        "est membre : la porte n'est jamais fermée, rien n'est jamais signalé.",
        "Une poignée de familles kazakhes et bachkires autour d'<b>Akmaral</b>, très vieille femme "
        "respectée. <b>Du tengrisme — un chamanisme turco-mongol.</b> Il n'y a rien de surnaturel.",
-       "<b>Kassym doit être de la filature.</b> Lui seul peut les identifier pour ce qu'ils sont : "
+       "<b>Kassym doit être de la filature.</b> Lui seul peut les identifier pour ce qu'ils "
+       "sont : "
        "ses parents ont fait appel à des chamans pour soigner des bêtes. S'il n'y est pas, la "
        "table repart avec un culte inquiétant sur les bras — <b>et c'est exactement ce que le "
        "scénario veut</b>.",
@@ -959,7 +1052,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Un chamanisme turco-mongol, autour d'Akmaral. <b>Rien de surnaturel</b> — "
                      "des rituels qui paraîtront étranges à des Russes élevés dans la modernité.",
-         "ou": "25-lieux-et-presences.md:1330"},
+         "ou": "25-lieux-et-presences.md"},
         {"q": "Qu'est-ce qui décide de la manière dont la table comprendra le culte ?",
          "choix": ["La présence ou non de Kassym pendant la filature",
                    "Un jet d'Érudition",
@@ -968,7 +1061,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Lui seul peut les identifier. <b>Sans lui, ils repartent avec un culte "
                      "inquiétant</b> — et des boucs émissaires tout trouvés pour le rapport.",
-         "ou": "25-lieux-et-presences.md:1336"}]),
+         "ou": "25-lieux-et-presences.md"}]),
 
     _p("archives", "Les archives", "pas une affaire — un lieu-péage",
        "La procédure demande la signature du Directeur. « J'ai des agents compétents » — "
@@ -992,7 +1085,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "La page d'Oleg : <b>malveillance</b>. L'autopsie de Zina : "
                      "<b>incompétence</b> — et elle fait le même travail.",
-         "ou": "89-komsomol.md:108"},
+         "ou": "89-komsomol.md"},
         {"q": "En étalant la pile des sept dossiers, qu'est-ce qui trahit Igor sans un mot ?",
          "choix": ["Les quatre clos sont signés à leur date, les trois ouverts tous du 2 mai",
                    "Ils sont tous de la même écriture",
@@ -1001,22 +1094,24 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Il les a fait taper <b>la veille du briefing</b>, pour être remis. "
                      "Les dates le trahissent seules.",
-         "ou": "70-rapports-imprimes.md:13"}]),
+         "ou": "70-rapports-imprimes.md"}]),
 
     _p("disparitions", "Les disparitions de matériel", "1932-03/ENT — CLASSÉ, deux pages",
        "« Erreurs de comptage lors des inventaires ou problèmes d'organisation imputables aux "
-       "équipes. » Et l'agent Belousoff est réaffecté aux mines au 1<sup>er</sup> avril, "
-       "« dans le cadre du rééquilibrage annuel des effectifs ».",
+       "équipes. » Et en marge, de sa main : « Belousoff — voir avec Nikitina pour "
+       "réaffectation. » La date de la mutation n'est pas au dossier.",
        "Un réseau de vol qui tient : <b>Zykov organise · Nikiforov exécute · Cheskov transporte · "
        "Orloff revend · Igor ferme les yeux</b> contre des livraisons chez lui, à Berezki. "
        "Pas de surnaturel : du vol ordinaire protégé par un chef de police.",
-       "Trois entrées, chacune suffisante. <b>Par les papiers</b> : dans une équipe où tout le "
-       "monde tourne, Zykov et Nikiforov n'ont jamais bougé en dix-huit mois. <b>Par les gens</b> : "
-       "Zykov dit « c'est mon meilleur », Nikiforov dit « personne n'en veut » — on ne met pas son "
-       "meilleur homme à la corvée pendant dix-huit mois. <b>Par la nuit</b> : le convoi du 6 mai, "
+       "Trois entrées, chacune suffisante. <b>Par les papiers</b> : au tableau des "
+       "affectations, un seul nom ne bouge jamais, Nikiforov. <b>Par les gens</b> : "
+       "Zykov dit « c'est mon meilleur », Nikiforov dit « personne n'en veut » — on ne met pas "
+       "son "
+       "meilleur homme à la corvée pendant dix-huit mois. <b>Par la nuit</b> : le convoi du 6 "
+       "mai, "
        "prélevé la nuit du 6 au 7.",
        "Zykov, Nikiforov, Cheskov, Orloff — et Igor. Orloff s'en sort toujours ; "
-       "<b>ce qu'il donne, c'est Igor</b>.",
+       "<b>ce que le dossier donne, c'est Igor</b>.",
        ["« Trop de temps a passé, ils sont tous partis » : piège explicite. "
         "<b>La rotation est l'indice, pas l'obstacle.</b>",
         "Vassili Petrov n'est pas une piste — mutation ordinaire, et un créneau perdu.",
@@ -1024,12 +1119,12 @@ PISTES = [
        [{"q": "Dans une équipe où tout le monde tourne, qu'est-ce qui désigne les coupables ?",
          "choix": ["Deux hommes n'ont jamais bougé en dix-huit mois",
                    "Trois absences le même jour",
-                   "Un nom qui revient dans les plaintes",
+                   "Un ouvrier dénoncé par Gordeeva",
                    "Les signatures manquantes sur les bordereaux"],
          "bonne": 0,
          "pourquoi": "Et sur les cinq dates de plainte, <b>Nikiforov est le seul nom présent "
                      "à chaque fois</b>. Le recoupement que personne n'a fait, pas même Oleg.",
-         "ou": "87-disparitions.md:75"},
+         "ou": "87-disparitions.md"},
         {"q": "Interrogés séparément, Zykov et Nikiforov se contredisent. Sur quoi ?",
          "choix": ["Le sens du poste : une faveur pour l'un, une corvée pour l'autre",
                    "La date du dernier convoi",
@@ -1038,7 +1133,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "« C'est mon meilleur » contre « personne n'en veut ». Plausibles "
                      "séparément, <b>elles s'annulent ensemble</b>. Nikiforov craque le premier.",
-         "ou": "87-disparitions.md:171"},
+         "ou": "87-disparitions.md"},
         {"q": "Que change la découverte qu'une page a été retirée du dossier ?",
          "choix": ["On n'enquête plus sur un vol, on tient un chef de section",
                    "Le dossier devient inutilisable",
@@ -1047,7 +1142,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "C'est la bascule de <b>nature</b> du dossier. Et le tampon CLASSÉ affirme "
                      "une clôture sur un dossier dont une page a été arrachée.",
-         "ou": "87-disparitions.md:341"}]),
+         "ou": "87-disparitions.md"}]),
 
     _p("komsomol", "Le meurtre au Komsomol", "1932-06/MRT — Zina Krylova · CLASSÉ",
        "Maxim Kazakoff est coupable : une photo de la victime, une mèche de cheveux et une "
@@ -1075,23 +1170,23 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "Le légiste l'écrit en réserve professionnelle. <b>La pièce est au "
                      "dispensaire, le dossier n'a que le renvoi.</b>",
-         "ou": "89-komsomol.md:105"},
+         "ou": "89-komsomol.md"},
         {"q": "Comment les joueurs apprennent-ils que cette autopsie existe ?",
          "choix": ["Nesteroff râle, au deuxième passage, sans qu'on demande rien",
-                   "Le renvoi figure au dossier d'archives",
+                   "Igor la mentionne au briefing",
                    "Vinogradoff finit par l'avouer",
                    "Avdotya Kuzmina en parle"],
          "bonne": 0,
          "pourquoi": "« J'ai rendu un rapport il y a un mois. Personne n'est venu le chercher. » "
                      "<b>Dit une fois, jamais répété.</b>",
-         "ou": "89-komsomol.md:128"},
+         "ou": "89-komsomol.md"},
         {"q": "Sans quel témoin le détail du légiste reste-t-il sans débouché ?",
          "choix": ["Tolia Zaïtsev, le complice, séparé de Grigori",
                    "Macha Fenenka", "Avdotya Kuzmina", "Le médecin légiste lui-même"],
          "bonne": 0,
          "pourquoi": "Comme Nikiforov, <b>il casse une fois séparé de son chef — et il demande "
                      "ce qu'il risque</b>. C'est lui qui fait tomber Grigori.",
-         "ou": "89-komsomol.md:217"},
+         "ou": "89-komsomol.md"},
         {"q": "Pourquoi les victimes de Grigori n'ont-elles jamais été crues ?",
          "choix": ["Son image de modèle suffisait à les discréditer",
                    "Elles n'ont jamais parlé",
@@ -1100,7 +1195,7 @@ PISTES = [
          "bonne": 0,
          "pourquoi": "<b>La bascule n'est pas matérielle, elle est d'autorité</b> : "
                      "devant la Guépéou, l'image ne vaut plus rien.",
-         "ou": "89-komsomol.md:232"}]),
+         "ou": "89-komsomol.md"}]),
 ]
 
 
@@ -1115,10 +1210,11 @@ COMPTES = [
                                       "on coche une case. <b>Un lieu, pas une action, pas un "
                                       "dossier, pas un interlocuteur.</b>",
      "sait": ["Deux créneaux par jour. Le jour 1 part en arrivée et briefing : "
-              "restent quatre jours pleins, soit <b>huit créneaux</b> — et dix pistes.",
+              "restent quatre jours pleins, soit <b>huit créneaux</b> — et dix pistes. "
+              "<b>Neuf</b> s'ils vont directement chez Igor en arrivant.",
               "Deux personnes au même endroit coûtent un créneau. <b>Dix aussi.</b>",
-              "<b>Trois lieux seulement portent plusieurs dossiers</b> : le dispensaire, "
-              "les archives, le bloc 27. Partout ailleurs, un lieu = un dossier.",
+              "<b>Quatre lieux portent plusieurs dossiers</b> : le dispensaire, les archives, "
+              "le bloc 27, la gare.",
               "On prépare en dossiers, <b>on arbitre en lieux</b>."],
      "cache": ["<b>Quatre actions seulement coûtent plus d'un créneau</b> : Berezki (un créneau "
                "entier, rien d'autre) · les mines (idem) · les archives par la voie officielle "
@@ -1132,7 +1228,8 @@ COMPTES = [
          "choix": ["Huit créneaux, dix pistes", "Dix créneaux, dix pistes",
                    "Huit créneaux, huit pistes", "Douze créneaux, dix pistes"],
          "bonne": 0,
-         "pourquoi": "Quatre jours pleins à deux demi-journées. "
+         "pourquoi": "Quatre jours pleins à deux demi-journées, plus une s'ils vont directement "
+                     "chez Igor. "
                      "<b>C'est l'arbitrage central de l'acte 1</b>, et il sort tout seul "
                      "des chiffres.",
          "ou": "50-temporalite.md"},
@@ -1148,21 +1245,20 @@ COMPTES = [
          "bonne": 0,
          "pourquoi": "Ils y retournent parce qu'ils ont une nouvelle question. <b>Ça se paie.</b>",
          "ou": "50-temporalite.md"},
-        {"q": "Quels sont les trois lieux qui portent plusieurs dossiers ?",
-         "choix": ["Le dispensaire, les archives, le bloc 27",
-                   "Les entrepôts, la gare, le Komsomol",
-                   "Le palais, le poste de police, Berezki",
-                   "Le dispensaire, la gare, les mines"],
+        {"q": "Quels sont les quatre lieux qui portent plusieurs dossiers ?",
+         "choix": ["Le dispensaire, les archives, le bloc 27, la gare",
+                   "Les entrepôts, la gare, le Komsomol, les mines",
+                   "Le palais, le bureau de police, le lac, le Komsomol",
+                   "Le dispensaire, les entrepôts, les mines, le lac"],
          "bonne": 0,
-         "pourquoi": "Partout ailleurs, un lieu = un dossier : les deux comptes donnent le même "
-                     "résultat. <b>Toute la différence tient sur ces trois lignes.</b>",
-         "ou": "50-temporalite.md"},
+         "pourquoi": "Un créneau y sert deux dossiers, <b>et quatre au dispensaire</b>.",
+         "ou": "90-creneaux.md"},
         {"q": "Un créneau au dispensaire bien mené en vaut combien ?",
          "choix": ["Trois", "Deux", "Un", "Quatre"],
          "bonne": 0,
          "pourquoi": "C'est le meilleur rendement du scénario : quatre dossiers y passent, "
                      "plus deux lignes sur Igor et Akim.",
-         "ou": "90-creneaux.md:61"},
+         "ou": "90-creneaux.md"},
         {"q": "Ils attendent une signature ou un corps. Que se passe-t-il ?",
          "choix": ["Le créneau est perdu, mais ils peuvent faire autre chose",
                    "Le créneau est gratuit",
@@ -1177,9 +1273,10 @@ COMPTES = [
                                       "Sept jours de train dans chaque sens, sept jours sur "
                                       "place. Départ de Moscou le 26 avril au soir, échéance "
                                       "le 17 mai.",
-     "sait": ["<b>3 mai</b> — arrivée le matin, briefing l'après-midi, "
-              "<b>l'effondrement le soir</b>.",
-              "<b>4 au 7 mai</b> — deux créneaux par jour. Kassym manque au rendez-vous le 4. "
+     "sait": ["<b>3 mai</b> — arrivée le matin, briefing l'après-midi (en fin de matinée s'ils "
+              "vont directement chez Igor), <b>l'effondrement le soir</b>.",
+              "<b>4 au 7 mai</b> — deux créneaux par jour. Le 4, Kassym manque au rendez-vous, "
+              "<b>sauf s'ils sont montés à la mine dans la nuit</b>. "
               "Le déblaiement court sur ces quatre jours.",
               "<b>7 mai au soir</b> — la galerie est rouverte. Aucun survivant de l'autre côté.",
               "<b>8 mai</b> — la descente. Dernier jour où elle ne coûte que trois jours "
@@ -1191,39 +1288,41 @@ COMPTES = [
                "cinq jours facturés.",
                "<b>17 mai</b> — l'échéance. Ils n'y sont pas.",
                "<b>20 mai</b> — l'arrivée réelle. Trois jours de retard.",
-               "<b>Ces trois dates ne figurent pas sur la feuille du temps</b> : les cinq jours "
+               "<b>La feuille du temps n'annonce ni le 13 ni le 20</b> : les cinq jours "
                "volés ne doivent pas être prévisibles."],
      "questions": [
         {"q": "Combien de temps dure le déblaiement de la galerie ?",
          "choix": ["Quatre jours", "Deux jours", "Une semaine", "Six jours"],
          "bonne": 0,
-         "pourquoi": "Du soir du 3 mai au soir du 7. <b>C'est lui qui fixe la longueur de "
+         "pourquoi": "Du soir du 3 mai au soir du 7, ou du 6 s'ils obtiennent le bois. <b>C'est "
+                     "lui qui fixe la longueur de "
                      "l'acte 1.</b>",
-         "ou": "50-temporalite.md:39"},
+         "ou": "50-temporalite.md"},
         {"q": "Que tombe-t-il le soir même de leur arrivée ?",
          "choix": ["L'effondrement de la mine", "Le corps du pêcheur",
                    "La mort de Kurbanoff", "Le départ de Maxim"],
          "bonne": 0,
          "pourquoi": "Arrivée le matin, briefing l'après-midi, <b>effondrement le soir</b>. "
-                     "Le jour 1 ne donne aucun créneau.",
-         "ou": "50-temporalite.md:27"},
-        {"q": "Que montre la feuille du temps, et que cache-t-elle ?",
-         "choix": ["Elle s'arrête au 10 mai : ni le 13, ni le 17, ni le 20",
-                   "Elle montre tout le calendrier jusqu'au retour",
-                   "Elle ne montre que les quatre jours d'enquête",
-                   "Elle porte la descente mais pas la sortie"],
+                     "Le jour 1 ne donne aucun créneau, ou un seul s'ils vont directement chez "
+                     "Igor.",
+         "ou": "50-temporalite.md"},
+        {"q": "Qu'est-ce que la feuille du temps annonce de la suite ?",
+         "choix": ["Rien : ni la descente, ni les cinq jours volés",
+                   "La descente du 8 mai",
+                   "Le déblaiement de la galerie",
+                   "La sortie du 13 mai"],
          "bonne": 0,
          "pourquoi": "<b>Les cinq jours volés ne doivent pas être prévisibles.</b> "
-                     "La ligne du retour y est : départ le 10, arrivée le 17.",
-         "ou": "50-temporalite.md:253"},
+                     "Les cases des 8 et 9 mai sont vides, comme les autres.",
+         "ou": "50-temporalite.md · 30-scenes-introduction.md"},
         {"q": "Que se passe-t-il le 9 mai s'ils ne sont pas descendus ?",
          "choix": ["Akim Korolyoff remonte seul au petit matin",
                    "La galerie se referme",
                    "Le Directeur les convoque",
-                   "Kassym descend sans eux"],
+                   "Le train du retour part"],
          "bonne": 0,
          "pourquoi": "Et le même jour, Maxim Kazakoff part pour le goulag.",
-         "ou": "50-temporalite.md:33"}]},
+         "ou": "50-temporalite.md"}]},
 
     {"id": "distances", "nom": "Les distances", "role": "ce qui se marche, ce qui se paie",
      "lieuLabel": "La règle", "lieu": "<b>Tous les trajets en ville sont gratuits.</b> "
@@ -1246,64 +1345,72 @@ COMPTES = [
          "bonne": 0,
          "pourquoi": "8 km et 5 km. <b>Tout le reste est en ville</b>, et le plus éloigné "
                      "est à dix-sept minutes.",
-         "ou": "50-temporalite.md:78"}]},
+         "ou": "50-temporalite.md"}]},
 
     {"id": "acte2", "nom": "Sous terre", "role": "l'acte 2, ce qui se compte",
      "lieuLabel": "Le cadre", "lieu": "Trois à cinq heures de jeu, une quinzaine de scènes, "
                                       "<b>trois strates</b> — et <b>une bougie par strate</b>. "
                                       "Le changement de bougie est l'entracte.",
-     "sait": ["<b>Seize étapes</b> entre le campement et le Nexus, un test de Torche à chacune : "
-              "sept en première strate, quatre en deuxième, cinq en troisième.",
+     "sait": ["<b>Un test de Torche à chaque nouvelle scène</b>, pour chaque joueur. Kassym ne "
+              "jette pas.",
               "<b>Onze disparus</b>, plus deux morts dans l'effondrement lui-même. "
               "<b>Kassym perd six personnes</b> : père, oncle, mère, deux frères, sa sœur.",
-              "<b>Deux survivants</b> : Akim Korolyoff, jambe cassée et fou de douleur, "
-              "et Dmitri Volkoff, fou et connecté aux créatures.",
+              "<b>Trois retrouvés vivants</b> : Akim Korolyoff, jambe cassée et fou de douleur, "
+              "Dmitri Volkoff, fou et connecté aux créatures, et Aksinia Volkova, la sœur de "
+              "Kassym, en strate 2.",
               "<b>Trois jets d'horreur, et trois seulement</b> : la peinture, le corps "
               "d'Anatoli, le double temporel.",
               "Une trentaine d'heures vécues sous terre, <b>cinq jours en surface</b>."],
      "cache": ["La montre tient un jour et demi à remontage manuel, et <b>trois dérèglements "
                "sont prévus, un par strate</b>.",
-               "Quand le dé de Torche tombe, <b>tu souffles sur la bougie</b>. Rien à annoncer."],
+               "Sur 1 ou 2, le dé de Torche baisse d'un cran, sans rien annoncer. <b>Son d4 "
+               "épuisé, le joueur éteint sa frontale pour de bon.</b> La lampe du milieu, celle "
+               "de Kassym, ne meurt qu'à la fin de la fuite."],
      "questions": [
-        {"q": "Combien d'étapes entre le campement et le Nexus ?",
-         "choix": ["Seize", "Douze", "Vingt", "Huit"],
+        {"q": "Sous terre, quand jette-t-on le dé de Torche ?",
+         "choix": ["À chaque nouvelle scène, tout le monde sauf Kassym",
+                   "Chaque fois qu'on cherche quelque chose",
+                   "Une fois par strate", "Toutes les heures de jeu"],
          "bonne": 0,
-         "pourquoi": "Sept en première strate, quatre en deuxième, cinq en troisième — "
-                     "un test de Torche à chacune.",
-         "ou": "src/note-magnitogorsk/30-chiffres.md:49"},
+         "pourquoi": "Une scène, c'est un titre de la préparation. <b>Sous terre, aucun test "
+                     "pour chercher</b> : ce qu'on éclaire se voit.",
+         "ou": "100-acte2-cadrage.md"},
         {"q": "Combien de personnes Kassym perd-il dans l'acte 2 ?",
          "choix": ["Six", "Quatre", "Deux", "Onze"],
          "bonne": 0,
          "pourquoi": "Son père, son oncle, sa mère, deux frères et sa sœur. "
                      "Quatre sont parmi les onze disparus, <b>deux sont morts dans "
                      "l'effondrement lui-même</b>.",
-         "ou": "100-acte2-cadrage.md:35"},
+         "ou": "100-acte2-cadrage.md"},
         {"q": "Combien de jets d'horreur dans tout l'acte 2 ?",
          "choix": ["Trois", "Un par strate, soit trois, plus les rencontres",
                    "Autant que de scènes marquantes", "Cinq"],
          "bonne": 0,
          "pourquoi": "<b>Trois, et trois seulement</b> : la peinture, le corps d'Anatoli, "
                      "le double temporel. Le budget d'horreur est fixé.",
-         "ou": "100-acte2-cadrage.md:229"},
-        {"q": "Que fais-tu quand le dé de Torche tombe ?",
-         "choix": ["Tu souffles sur la bougie, sans rien annoncer",
-                   "Tu annonces que la lumière faiblit",
-                   "Tu fais éteindre une frontale",
-                   "Tu changes de strate"],
+         "ou": "100-acte2-cadrage.md"},
+        {"q": "Que se passe-t-il quand le d4 de Torche d'un joueur est épuisé ?",
+         "choix": ["Il éteint sa frontale pour de bon",
+                   "La lampe du milieu s'éteint",
+                   "Il recharge sa lampe avec le bidon",
+                   "Le groupe change de strate"],
          "bonne": 0,
-         "pourquoi": "Rien à dire. <b>La lumière le dit.</b> "
-                     "(Faire éteindre une frontale, c'est la limite invisible de la strate 2.)",
-         "ou": "100-acte2-cadrage.md:117"}]},
+         "pourquoi": "<b>Chaque frontale est la lampe d'un personnage.</b> Le bidon ne recharge "
+                     "rien, et la lampe du milieu, celle de Kassym, tient jusqu'à la fin de la "
+                     "fuite.",
+         "ou": "100-acte2-cadrage.md"}]},
 
     {"id": "epilogue", "nom": "Le retour", "role": "l'acte 3 et l'épilogue",
      "lieuLabel": "Le cadre", "lieu": "L'acte 3 dure <b>une heure, action 5/5</b>. "
                                       "L'épilogue en demande une autre — dont une heure de "
                                       "discussion entre joueurs.",
-     "sait": ["Les larves les suivent avec <b>une minute d'avance en moyenne</b>.",
+     "sait": ["Les larves les suivent : <b>ils ont une minute d'avance en moyenne</b>, et tout "
+              "arrêt la réduit.",
               "S'ils courent tout droit : quatre étapes, et la dernière est "
               "<b>la mort du groupe entier</b>.",
               "<b>Quatre événements</b> : la rencontre, le labyrinthe, la vision, le gouffre.",
-              "Le rapport se rend <b>en main propre, dans deux jours</b>.",
+              "Le rapport se rend <b>en main propre, à Moscou, le 17 mai</b>. Le train du 13 au "
+              "soir y arrive le 20.",
               "<b>Cinq dossiers</b> sur la table d'Igor au briefing — mais quatre seulement "
               "ont motivé le signalement : le cinquième, les sabotages, c'est Igor qui l'ajoute."],
      "cache": ["<b>Les deux monnaies de l'épilogue</b> : Larissa, qui ferme un dossier, "
@@ -1320,7 +1427,7 @@ COMPTES = [
          "pourquoi": "Quatre incidents ont motivé le signalement, et <b>le cinquième dossier "
                      "est ajouté par Igor lui-même</b>. Les cinq autres, ils les découvrent "
                      "en route : rien ne les oblige.",
-         "ou": "105-epilogue-rapport.md:68"},
+         "ou": "105-epilogue-rapport.md"},
         {"q": "Quelles sont les deux monnaies d'échange de l'épilogue ?",
          "choix": ["Larissa et le dossier contre Igor",
                    "Maxim Kazakoff et Grigori Novikoff",
@@ -1329,7 +1436,7 @@ COMPTES = [
          "bonne": 0,
          "pourquoi": "L'une <b>ferme un dossier</b>, l'autre <b>fait tomber un homme</b>. "
                      "C'est ce qu'ils ont à poser sur la table.",
-         "ou": "90-creneaux.md:100"},
+         "ou": "90-creneaux.md"},
         {"q": "S'ils courent tout droit vers la sortie, dans l'acte 3 ?",
          "choix": ["Coincés entre deux hordes : mort de tout le groupe",
                    "Ils sortent épuisés mais vivants",
@@ -1337,8 +1444,9 @@ COMPTES = [
                    "Ils se perdent et doivent revenir"],
          "bonne": 0,
          "pourquoi": "Quatre étapes, et la quatrième ne pardonne pas. "
-                     "Les larves ont <b>une minute d'avance en moyenne</b>.",
-         "ou": "104-acte3-fuite.md:50"}]},
+                     "Ils ont <b>une minute d'avance en moyenne</b> sur les larves, et tout "
+                     "arrêt la réduit.",
+         "ou": "104-acte3-fuite.md"}]},
 ]
 
 
@@ -1353,7 +1461,7 @@ SOCLE = [
              "de sabotage. »</i> Une mission contre <b>les ennemis du peuple</b>, "
              "<b>trois semaines aller-retour compris</b> — et <b>aucun incident n'est "
              "nommé</b>.",
-     "sait": ["<b>La vraie raison, qu'ils ignorent</b> : les doutes du Directeur sur "
+     "sait": ["<b>La vraie raison, absente des ordres écrits</b> : les doutes du Directeur sur "
               "l'efficacité et la fidélité d'Igor Pavlenko. La Guépéou, jugeant peu probable "
               "qu'il soit un traître, <b>profite de l'occasion pour tester un groupe "
               "d'éléments extérieurs en cours d'évaluation</b>.",
@@ -1361,12 +1469,12 @@ SOCLE = [
               "C'est leur première information concrète.",
               "Quatre de ces cinq ont motivé le signalement — le noyé, le déserteur, la "
               "machine, l'empoisonnement. <b>Le cinquième, les sabotages, Igor l'ajoute "
-              "lui-même</b> : c'est le seul qu'il n'avait pas ouvert."],
+              "lui-même</b> : il n'a « pas eu le temps de s'y pencher »."],
      "cache": ["Cinq autres pistes se découvrent en route et ne sont dans aucun dossier : "
                "les disparitions de matériel, le meurtre au Komsomol, le pêcheur, Kelley, "
                "le culte. <b>Rien ne les oblige à les mentionner au rapport.</b>"],
-     "piege": "Ne jamais laisser entendre que la mission vise Igor. Les joueurs doivent le "
-              "déduire de ce qu'il dit, pas l'apprendre d'une confidence.",
+     "piege": "Ne jamais laisser entendre que la mission vise Igor. Le groupe le déduit de ce "
+              "qu'il dit, ou l'apprend de Voronin <b>s'il choisit de parler</b>.",
      "questions": [
         {"q": "Pourquoi la Guépéou envoie-t-elle vraiment cette équipe ?",
          "choix": ["Pour tester le groupe, en profitant des doutes du Directeur sur Igor",
@@ -1375,8 +1483,9 @@ SOCLE = [
                    "Pour enquêter sur la disparition de Pavel Tkachenko"],
          "bonne": 0,
          "pourquoi": "Deux choses à la fois : <b>les doutes du Directeur sur Igor</b>, et "
-                     "l'occasion d'évaluer des éléments extérieurs. <b>Les PJ ignorent les "
-                     "deux.</b>",
+                     "l'occasion d'évaluer des éléments extérieurs. <b>Chacun n'en sait qu'un "
+                     "bout, en aparté</b> : Voronin, les doutes sur Igor ; Petrenko et "
+                     "Krasnoff, que c'est un test ; Guseff, qu'il surveille les trois autres.",
          "ou": "105-epilogue-rapport.md"},
         {"q": "Combien de dossiers les attendent sur la table d'Igor au briefing ?",
          "choix": ["Cinq", "Sept", "Trois", "Dix"],
@@ -1387,7 +1496,7 @@ SOCLE = [
         {"q": "Que sait l'équipe des incidents avant d'arriver ?",
          "choix": ["Rien : aucun incident n'est nommé dans l'ordre de mission",
                    "Les cinq dossiers lui ont été transmis à Moscou",
-                   "Elle connaît les sabotages, pas le reste",
+                   "Elle connaît les quatre déraillements, pas le reste",
                    "Le Directeur l'a briefée en détail avant le départ"],
          "bonne": 0,
          "pourquoi": "<b>Rien.</b> Ils découvrent la matière de leur mission dans le bureau "
@@ -1425,7 +1534,8 @@ SOCLE = [
                    "Un créneau aux archives", "Deux, comme les disparitions",
                    "Un créneau par source interrogée"],
          "bonne": 0,
-         "pourquoi": "<b>Ni lieu ni créneau.</b> Six sources en parlent gratuitement, et "
+         "pourquoi": "<b>Ni lieu ni créneau.</b> Six sources en parlent, aucune ne demande un "
+                     "créneau à elle seule, et "
                      "c'est ce dossier-là qui décide de l'épilogue.",
          "ou": "91-dossier-igor.md"}]},
 
@@ -1454,7 +1564,8 @@ SOCLE = [
                    "Les quatre incidents du carnet de Faddei"],
          "bonne": 0,
          "pourquoi": "<b>Trois incidents, un seul phénomène.</b> Les sabotages sont humains "
-                     "— c'est Larissa — et le noyé est un accident.",
+                     "— c'est Larissa. Le noyé n'a qu'une marque au mollet droit : <b>« "
+                     "accident », c'est la version d'Igor</b>.",
          "ou": "88-empoisonnement.md"},
         {"q": "Que veulent les larves ?",
          "choix": ["Rien des humains : ce sont des nuisibles un peu gênants",
@@ -1475,15 +1586,17 @@ ACTES = [
     {"id": "acte1", "nom": "Acte 1 — l'enquête", "role": "quatre jours, huit créneaux",
      "lieuLabel": "Le régime",
      "lieu": "On choisit où aller, <b>on paie un créneau par lieu</b>, on recoupe. "
-             "Investigation 5/5.",
-     "sait": ["<b>Huit créneaux pour dix pistes.</b> Le jour 1 part en arrivée et briefing ; "
-              "restent quatre jours pleins à deux demi-journées.",
-              "<b>On prépare en dossiers, on arbitre en lieux.</b> Trois lieux seulement "
-              "portent plusieurs dossiers : le dispensaire, les archives, le bloc 27.",
+             "",
+     "sait": ["<b>Huit créneaux pour dix pistes</b>, neuf s'ils vont directement chez Igor en "
+              "arrivant. Sinon le jour 1 part en arrivée et briefing ; restent quatre jours "
+              "pleins à deux demi-journées.",
+              "<b>On prépare en dossiers, on arbitre en lieux.</b> Quatre lieux portent "
+              "plusieurs dossiers : le dispensaire, les archives, le bloc 27, la gare.",
               "<b>Ce qui le termine</b> : la galerie est rouverte le 7 au soir, et Kassym "
               "demande à descendre. La descente a lieu le 8."],
-     "cache": ["<b>Le minimum vital est de treize créneaux</b> pour tout faire — ils en ont "
-               "huit. <b>Le scénario est conçu pour qu'ils n'aillent pas partout.</b>"],
+     "cache": ["<b>Il faudrait treize créneaux au minimum</b>, vingt pour tout boucler — ils en "
+               "ont huit, neuf au mieux. <b>Le scénario est conçu pour qu'ils n'aillent pas "
+               "partout.</b>"],
      "questions": [
         {"q": "Qu'est-ce qui met fin à l'acte 1 ?",
          "choix": ["La galerie rouverte le 7 au soir, et Kassym qui demande à descendre",
@@ -1529,7 +1642,8 @@ ACTES = [
          "choix": ["Six", "Quatre", "Deux", "Toute sa famille, soit onze personnes"],
          "bonne": 0,
          "pourquoi": "Son père, son oncle, sa mère, deux frères, sa sœur. <b>Il ne lui reste "
-                     "rien.</b> Quatre sont parmi les onze disparus, deux sont morts dans "
+                     "rien</b>, sauf si Aksinia remonte avec lui. Quatre sont parmi les onze "
+                     "disparus, deux sont morts dans "
                      "l'effondrement lui-même.",
          "ou": "100-acte2-cadrage.md"},
         {"q": "Dans quel ordre jouer les trois phases des tubes ?",
@@ -1550,8 +1664,10 @@ ACTES = [
      "sait": ["<b>Il se joue dans la continuité du précédent</b> : pas de pause, pas de "
               "changement de séance.",
               "<b>Un groupe qui remonte avant le point de non-retour ne le joue jamais.</b>",
-              "Les larves ont <b>une minute d'avance en moyenne</b>.",
-              "Le dernier des trois jets d'horreur de la campagne est ici : <b>la vision</b>, "
+              "Ils ont <b>une minute d'avance en moyenne</b> sur les larves, et tout arrêt la "
+              "réduit.",
+              "Le dernier jet d'horreur de la campagne est ici, après les trois de l'acte 2 : "
+              "<b>la vision</b>, "
               "la salle à la Escher."],
      "questions": [
         {"q": "Qu'est-ce qui rend l'acte 3 facultatif ?",
@@ -1564,10 +1680,12 @@ ACTES = [
                      "ils cherchent le conduit et qu'il n'y est plus.",
          "ou": "104-acte3-fuite.md · 103-acte2-strate3.md"}]},
 
-    {"id": "epilogue", "nom": "L'épilogue — le rapport", "role": "une bonne heure, autour d'une table",
+    {"id": "epilogue", "nom": "L'épilogue — le rapport", "role": "une bonne heure, autour d'une "
+                                                                 "table",
      "lieuLabel": "L'étau",
-     "lieu": "Le rapport se rend <b>en main propre, dans deux jours</b>. Il faut "
-             "<b>sept jours</b> pour aller à Moscou. <b>Les cinq jours volés ne coûtent pas "
+     "lieu": "Le rapport se rend <b>en main propre, à Moscou, le 17 mai</b>. Le train du 13 au "
+             "soir y arrive le 20 : <b>trois jours de retard</b>. <b>Les cinq jours volés ne "
+             "coûtent pas "
              "du temps d'enquête : ils coûtent le délai.</b>",
      "sait": ["<b>Tout le reste n'a servi qu'à décider de ce qu'ils vont écrire dedans.</b>",
               "Trois stratégies : révéler la vérité <i>(une des pires solutions)</i> · des "
@@ -1585,10 +1703,11 @@ ACTES = [
         {"q": "Pourquoi les cinq jours volés sont-ils graves ?",
          "choix": ["Ils coûtent le délai du rapport, pas du temps d'enquête",
                    "Ils réduisent le nombre de créneaux de l'acte 1",
-                   "Ils font manquer le train du 10 mai",
+                   "Ils font d'eux des déserteurs recherchés",
                    "Ils laissent Larissa s'enfuir"],
          "bonne": 0,
-         "pourquoi": "Rapport dû dans deux jours, sept jours de train. <b>C'est maintenant "
+         "pourquoi": "Rapport dû le 17 mai, sept jours de train : partis le 13, ils arrivent le "
+                     "20. <b>C'est maintenant "
                      "que la mécanique du temps rend son verdict, et il n'y a rien à faire "
                      "contre.</b>",
          "ou": "105-epilogue-rapport.md"},
@@ -1632,8 +1751,9 @@ GROUPES = [
      "<b>Grigori Moskalev</b> est le contremaître. <b>Grigori Novikoff</b>, au Komsomol, est "
      "le meurtrier — <b>deux Grigori, et l'un des deux tue</b>."),
     ("Les entrepôts de l'ouest", "zykov nikiforov gordeeva",
-     "<b>Zykov et Nikiforov sont les deux qui ne bougent jamais</b> du tableau des "
-     "affectations. Gordeeva tient l'entrepôt n°7 et son carnet d'écarts."),
+     "<b>Zykov et Nikiforov sont les deux qui n'ont jamais changé de poste</b>. Au tableau des "
+     "affectations, un seul nom ne bouge pas : Nikiforov. Gordeeva tient l'entrepôt n°7 et son "
+     "carnet d'écarts."),
     ("Le Komsomol", "kassym grigori tolia macha avdotya sofia maxim",
      "<b>Maxim Kazakoff</b> est le condamné innocent. <b>Larissa Kazakova</b>, au transport, "
      "est la vraie coupable des sabotages — <b>aucun lien entre eux</b>."),
@@ -1651,10 +1771,11 @@ def _court(role):
     return _re.sub(r"^\d+ ans, ", "", role)
 
 
-def _noms():
+def _zones():
+    """Les PNJ rangés par zone, et les questions de noms de chaque zone."""
     par_id = {g["id"]: g for g in GENS}
     tirage = _rnd.Random(1932)
-    fiches = []
+    zones = []
     for titre, ids, piege in GROUPES:
         membres = [par_id[i] for i in ids.split() if i in par_id]
         autres = [g for g in GENS if g not in membres]
@@ -1669,23 +1790,21 @@ def _noms():
                 {"q": f"{role[0].upper() + role[1:]} — qui est-ce ?",
                  "choix": [m["nom"]] + [x["nom"] for x in leurres],
                  "bonne": 0, "pourquoi": f"<b>{m['nom']}</b> — {role}.",
-                 "ou": "module Les gens"})
+                 "ou": "section Les PNJ"})
             questions.append(
                 {"q": f"{m['nom']}, c'est qui ?",
                  "choix": [role] + [_court(x["role"]) for x in leurres],
                  "bonne": 0, "pourquoi": f"<b>{m['nom']}</b> — {role}.",
-                 "ou": "module Les gens"})
-        fiches.append(
-            {"id": "n-" + titre.lower().split()[-1], "nom": titre,
-             "role": f"{len(membres)} personnes",
-             "lieuLabel": "Qui est qui",
-             "lieu": " · ".join(f"<b>{m['nom']}</b> — {_court(m['role'])}" for m in membres),
-             "sait": [piege] if piege else [],
-             "questions": questions})
-    return fiches
+                 "ou": "section Les PNJ"})
+        zones.append(
+            {"id": "n-" + titre.lower().split()[-1], "nom": titre, "piege": piege,
+             "fiches": [m["id"] for m in membres], "questions": questions})
+    ranges = [i for z in zones for i in z["fiches"]]
+    assert sorted(ranges) == sorted(par_id), "un PNJ n'est dans aucune zone, ou dans deux"
+    return zones
 
 
-NOMS = _noms()
+ZONES = _zones()
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -1710,7 +1829,8 @@ LIEUX = [
               "<b>La salle commune, le soir</b>, et c'est le cœur : la rumeur y circule plus "
               "vite qu'eux. Ce qu'ils ont demandé dans la journée, quelqu'un l'a répété ici."],
      "cache": ["Ce qui y arrive sans qu'ils fassent rien : <b>le message de Kelley</b> déposé "
-               "devant leur porte · <b>Kassym qui ne vient pas</b>, au matin du jour 2."],
+               "devant leur porte · <b>Kassym qui ne vient pas</b>, au matin du jour 2, s'ils "
+               "ne sont pas montés à la mine dans la nuit."],
      "questions": [
         {"q": "Combien coûte une soirée à la salle commune des baraquements ?",
          "choix": ["Rien : les trois soirées sont gratuites",
@@ -1726,10 +1846,11 @@ LIEUX = [
      "lieu": "<b>Un créneau — mais il porte quatre dossiers.</b> C'est le meilleur rapport "
              "de tout l'acte 1.",
      "sait": ["<b>Dossiers : l'empoisonnement · le noyé · l'autopsie de Zina · le corps du "
-              "pêcheur.</b> Plus Igor, qu'on peut y croiser.",
+              "pêcheur.</b> Plus Igor, par ce que les infirmières racontent de lui.",
               "<b>Isidor Nesteroff</b>, médecin-chef : il penche pour une contamination "
               "alimentaire, et il ne cache pas qu'il ne comprend pas ce qu'il voit.",
-              "<b>Le corps du pêcheur est sur sa banquette</b>, sous leurs yeux. Dire « c'est "
+              "<b>À leur deuxième passage, le corps du pêcheur est sur une banquette</b>, sous "
+              "leurs yeux. Dire « c'est "
               "un autre dossier, ça coûte un créneau » serait absurde."],
      "piege": "C'est <b>le</b> lieu qui justifie d'arbitrer en lieux et non en dossiers. "
               "Quatre pistes pour une demi-journée.",
@@ -1738,11 +1859,10 @@ LIEUX = [
          "choix": ["Quatre — l'empoisonnement, le noyé, l'autopsie de Zina, le pêcheur",
                    "Un seul : l'empoisonnement",
                    "Deux : l'empoisonnement et le noyé",
-                   "Trois, plus le meurtre au Komsomol"],
+                   "Trois : l'empoisonnement, le noyé et le pêcheur"],
          "bonne": 0,
-         "pourquoi": "<b>Trois lieux seulement portent plusieurs dossiers</b> : le "
-                     "dispensaire, les archives et le bloc 27. Le dispensaire est le plus "
-                     "chargé des trois.",
+         "pourquoi": "<b>Quatre lieux portent plusieurs dossiers</b> : le dispensaire, les "
+                     "archives, le bloc 27 et la gare. Le dispensaire est le plus chargé.",
          "ou": "25-lieux-et-presences.md · 90-creneaux.md"}]},
 
     {"id": "police", "nom": "Le bureau de police", "role": "en ville — chez Igor",
@@ -1762,17 +1882,18 @@ LIEUX = [
                      "créneau</b>, avec Berezki, les mines et l'exhumation du noyé.",
          "ou": "90-creneaux.md"}]},
 
-    {"id": "entrepots", "nom": "Les entrepôts de l'ouest", "role": "1,4 km — le plus loin en ville",
+    {"id": "entrepots", "nom": "Les entrepôts de l'ouest", "role": "1,4 km — le plus loin en "
+                                                                   "ville",
      "lieuLabel": "Le coût",
      "lieu": "Un créneau, et <b>dix-sept minutes de marche qui ne se paient pas</b> : aucun "
              "trajet en ville n'est facturé.",
-     "sait": ["<b>Dossiers : les disparitions de matériel · les sabotages · tout ce qui se "
-              "vend.</b>",
+     "sait": ["<b>Dossier : les disparitions de matériel.</b> Les sabotages se jouent dans la "
+              "même zone, mais dans d'autres bâtiments : <b>un second créneau</b>, sauf s'ils "
+              "se séparent.",
               "<b>Margarita Gordeeva</b> tient l'entrepôt n°7 et <b>ne propose jamais "
-              "rien</b> : le tableau des affectations et son carnet d'écarts, il faut les "
-              "lui demander.",
+              "rien</b> : le tableau des affectations, il faut le lui demander.",
               "Le matin elle compte des bobines et répond entre deux chiffres ; "
-              "<b>l'après-midi, assise, elle sort son carnet d'elle-même</b>."],
+              "<b>l'après-midi, assise, elle sort son carnet d'écarts sans qu'on insiste</b>."],
      "questions": [
         {"q": "Comment obtient-on le tableau des affectations de Gordeeva ?",
          "choix": ["Il faut le lui demander : elle ne propose jamais rien",
@@ -1780,9 +1901,9 @@ LIEUX = [
                    "Il est affiché au mur de l'entrepôt",
                    "Il faut passer par le palais administratif"],
          "bonne": 0,
-         "pourquoi": "Elle réclame du monde chaque semaine et tient ce tableau <b>pour "
-                     "elle</b>. Le carnet d'écarts, en revanche, elle le sort de son propre "
-                     "chef — mais l'après-midi seulement.",
+         "pourquoi": "Elle a ce tableau parce qu'elle réclame du monde chaque semaine, <b>mais "
+                     "elle ne le propose pas</b>. Le carnet d'écarts, l'après-midi, elle le "
+                     "sort sans qu'on insiste.",
          "ou": "87-disparitions.md"}]},
 
     {"id": "bloc27", "nom": "Le bloc 27 — la prison", "role": "650 m, huit minutes",
@@ -1792,7 +1913,8 @@ LIEUX = [
      "sait": ["<b>Sorokin et Malysheff</b> partagent la même version : quelque chose s'est "
               "retrouvé dans le réseau de canalisations et a été emporté par le flux. "
               "<b>C'est l'aiguillage vers la conduite</b>.",
-              "Il faut <b>faire pression sur la police</b> pour les interroger."],
+              "<b>On les fait attendre debout dans un couloir</b>, un quart d'heure, sans "
+              "explication. Puis quelques démarches pour chaque détenu."],
      "questions": [
         {"q": "Qui est enfermé au bloc 27 ?",
          "choix": ["Les deux ingénieurs de la machine, et Maxim Kazakoff",
@@ -1915,8 +2037,8 @@ PJ = [
      "cache": ["Les quatre ont la même forme : <b>une chose que le personnage sait, qu'il ne "
                "peut pas dire, et qui ne l'oblige à rien.</b> Aucun ne pèse plus que les "
                "autres."],
-     "piege": "Volkoff n'a pas d'aparté : le cinquième personnage est le komsomolets, et "
-              "Kassym joue à côté de lui.",
+     "piege": "Volkoff n'a pas d'aparté : <b>c'est Kassym, le guide</b>, et c'est toi qui le "
+              "joues.",
      "questions": [
         {"q": "Pourquoi les quatre apartés durent-ils exactement le même temps ?",
          "choix": ["Pour que celui de Guseff ne se remarque pas",
@@ -1934,7 +2056,7 @@ PJ = [
      "sait": ["<b>Bureaucrate, pas ingénieur</b> : droit à l'Université d'État de Moscou, "
               "« un talent certain pour la compréhension et la mémorisation des "
               "réglementations ».",
-              "FOR 12 · DEX 13 · INT 14 · CON 10 · SAG 8 · CHA 12",
+              "FOR 12 · DEX 13 · INT 14 · CON 10 · SAG 12 · CHA 8",
               "Porte <i>Nouvelles procédures administratives en vigueur au 1er mai 1932</i>, "
               "312 pages. Et <b>une réserve de tabac (d6)</b> — une monnaie d'échange dans "
               "une ville où tout manque.",
@@ -1952,35 +2074,39 @@ PJ = [
     {"id": "krasnov", "nom": "Krasnoff", "role": "scientifique — 10 PV (d8)",
      "lieuLabel": "Capacités",
      "lieu": "Érudit · Déduction · Naturaliste",
-     "sait": ["Porte les <i>Souvenirs entomologiques</i> de J.-H. Fabre, <b>édition "
-              "anglaise</b>, 396 pages — <b>un livre étranger dans une valise qu'on peut "
-              "fouiller</b>.",
+     "sait": ["<b>La carte de Berlin</b>, l'adresse d'un Allemand au dos : <b>une pièce à charge "
+              "si on fouille ses affaires</b>. Et la photo d'Anya et Misha.",
+              "Ses <i>Souvenirs entomologiques</i> de J.-H. Fabre, édition anglaise, <b>sont "
+              "restés à Leningrad</b>.",
               "<b>Il parle anglais</b> : c'est ce qui permet de parler à Kelley."],
      "questions": [
-        {"q": "Qu'est-ce qui rend le livre de Krasnoff dangereux ?",
-         "choix": ["C'est une édition anglaise, dans une valise qu'on peut fouiller",
-                   "Il est dédicacé", "Il traite de biologie non soviétique",
-                   "Il est interdit depuis 1930"],
+        {"q": "Qu'est-ce qui est dangereux dans les affaires de Krasnoff ?",
+         "choix": ["La carte de Berlin : au dos, l'adresse d'un Allemand",
+                   "Son livre, une édition anglaise",
+                   "La photo d'Anya et Misha",
+                   "Son carnet de croquis"],
          "bonne": 0,
-         "pourquoi": "<b>Un livre étranger</b> en 1932. Le Staline de Guseff est dédicacé, "
-                     "ce qui est un autre genre de problème — et une autre question.",
-         "ou": "10-personnages.md"}]},
+         "pourquoi": "<b>L'adresse de Werner Halle</b>, son ami allemand. Le livre anglais, lui, "
+                     "est resté à Leningrad.",
+         "ou": "30-scenes-introduction.md · 10-personnages.md"}]},
 
     {"id": "voronin", "nom": "Voronin", "role": "militaire — 12 PV (d8)",
      "lieuLabel": "Capacités",
      "lieu": "Entraîné · Athlète · Artiste (chant)",
      "sait": ["FOR 14 · DEX 14 · INT 10 · CON 12 · SAG 9 · CHA 10",
-              "<b>C'est lui qui reçoit les documents officiels de la mission</b> — l'ordre "
-              "de détachement, le formulaire de rapport. <b>Petrenko les réclame.</b>"],
+              "<b>C'est lui qui reçoit le rapport de mission en blanc</b>, dans l'enveloppe "
+              "marron. Les ordres de détachement, chacun a le sien. <b>Petrenko réclamera "
+              "peut-être le rapport</b> : ne pas pousser."],
      "questions": [
-        {"q": "Qui porte les documents officiels de la mission ?",
+        {"q": "Qui reçoit le rapport de mission en blanc ?",
          "choix": ["Voronin, parce que c'est l'officier",
                    "Petrenko, parce que le rapport est son métier",
                    "Guseff, parce qu'il est de la Guépéou",
-                   "Personne : ils sont remis à Igor à l'arrivée"],
+                   "Personne : il est remis à Igor à l'arrivée"],
          "bonne": 0,
-         "pourquoi": "<b>Les documents officiels sont confiés au militaire.</b> Petrenko les "
-                     "réclame — petite friction d'ouverture, gratuite, et en caractère pour "
+         "pourquoi": "<b>Il est dans l'enveloppe marron, confiée au militaire.</b> Petrenko le "
+                     "réclamera peut-être — petite friction d'ouverture, gratuite, et en "
+                     "caractère pour "
                      "les deux.",
          "ou": "105-epilogue-rapport.md"}]},
 
@@ -1991,10 +2117,9 @@ PJ = [
               "<b>dédicacé</b> — par qui, et ce que ça dit de ses relations, reste ouvert.",
               "<b>Sa mission : surveiller les trois autres et écrire un second rapport.</b> "
               "Les autres joueurs l'ignorent.",
-              "<b>Sa crédibilité est supérieure à la leur à l'épilogue.</b> S'il les "
-              "dénonce, il s'en sort avec les honneurs et ils sont condamnés."],
-     "piege": "<b>C'est l'exception de la règle « chaque PJ trouve ce que les autres ne "
-              "peuvent pas »</b> — c'est son métier, pas un privilège de joueur.",
+              "<b>Sa crédibilité est supérieure à la leur à l'épilogue.</b> S'il "
+              "prétend qu'ils ont menti et propose une version plus acceptable pour le Parti, il "
+              "s'en sort avec les honneurs et ils sont condamnés."],
      "questions": [
         {"q": "Quelle est la vraie mission de Guseff ?",
          "choix": ["Surveiller les trois autres et écrire un second rapport",
@@ -2006,13 +2131,12 @@ PJ = [
                      "table ne remarque rien</b>.",
          "ou": "30-scenes-introduction.md · 105-epilogue-rapport.md"}]},
 
-    {"id": "volkov", "nom": "Volkoff", "role": "komsomolets — 10 PV (d6)",
+    {"id": "volkov", "nom": "Kassym Volkoff", "role": "komsomolets, le guide — 10 PV (d6)",
      "lieuLabel": "Capacités",
-     "lieu": "Crochetage — et c'est la seule, mais elle ouvre les portes fermées.",
+     "lieu": "Crochetage · Fougue · Réseau",
      "sait": ["<b>Des outils de crochetage et une bobine de ficelle.</b> Le gamin du "
               "Komsomol entre là où les autres frappent.",
-              "<b>Le d6 de vie</b> est le plus bas du groupe : c'est le personnage le plus "
-              "fragile de l'acte 2."],
+              "<b>Le d6 de vie</b> est le plus bas du groupe."],
      "questions": [
         {"q": "Lequel des cinq a le dé de vie le plus bas ?",
          "choix": ["Volkoff, avec un d6", "Petrenko, avec un d6",
@@ -2035,13 +2159,16 @@ PJ = [
 TABLE = [
     {"id": "depart", "nom": "Au départ", "role": "avant même d'arriver",
      "lieuLabel": "Ce qui est déjà dans leurs mains",
-     "lieu": "<b>L'ordre de détachement</b> — remis à Voronin à Moscou, le 24 avril. "
-             "<b>Le formulaire de rapport</b> — même paquet, et il reste sur la table "
-             "jusqu'à la dernière heure. <b>Le dossier de Guseff</b>, à son aparté.",
+     "lieu": "<b>Quatre ordres de détachement</b> — chacun reçoit le sien dans sa scène. "
+             "<b>Le rapport de mission en blanc</b> — dans l'enveloppe marron, donnée à Voronin "
+             "au compartiment ; une fois sorti, il reste sur la table jusqu'à la fin. <b>La note "
+             "de l'officier traitant et la feuille du rapport particulier</b> — à Guseff, à son "
+             "aparté.",
      "sait": ["<b>Les cases vides du formulaire font le travail pendant six jours.</b> "
               "L'échéance est posée, pas annoncée, et chaque découverte pose d'elle-même la "
               "question « est-ce que ça va dans le rapport ? »",
-              "<b>Les chevalets</b> se posent devant chaque joueur dès la première scène."],
+              "<b>Les chevalets</b> se posent devant chaque joueur avant la première scène, une "
+              "fois les enveloppes ouvertes et lues."],
      "questions": [
         {"q": "Quand le formulaire de rapport arrive-t-il sur la table ?",
          "choix": ["Dès le départ : ils l'ont depuis Moscou",
@@ -2050,14 +2177,15 @@ TABLE = [
                    "Au retour, dans le train"],
          "bonne": 0,
          "pourquoi": "<b>C'est ce qui le rend meilleur qu'une feuille sortie à la fin</b> : "
-                     "Igor se trahit au briefing, et la case « conduite des services locaux » "
+                     "Igor se trahit au briefing, et la case « Concours et obstacles rencontrés "
+                     "auprès des services locaux » "
                      "change de sens sans qu'on y ait touché.",
          "ou": "105-epilogue-rapport.md"}]},
 
     {"id": "jour1", "nom": "Le premier jour", "role": "arrivée, briefing",
      "lieuLabel": "Ce que Kassym remet",
-     "lieu": "<b>Les clés des chambres, les cartes de repas, et le plan du combinat</b> — "
-             "qu'il sort <b>quand on lui demande où on va</b>, pas avant.",
+     "lieu": "<b>Le plan du combinat</b>, dès la rencontre à la gare, de lui-même. <b>Les clés "
+             "des chambres et les cartes de repas</b>, au baraquement.",
      "sait": ["<b>Ce qu'Igor remet au briefing</b> : cinq dossiers sur les sept. Les deux "
               "autres dorment aux archives.",
               "<b>La feuille du temps</b> se pose au centre, vierge. <b>Rien n'y est coché "
@@ -2071,8 +2199,8 @@ TABLE = [
          "choix": ["Cinq", "Sept", "Quatre", "Six"],
          "bonne": 0,
          "pourquoi": "Deux dorment aux archives. Et le cinquième, les sabotages, <b>c'est "
-                     "Igor qui l'ajoute de son propre chef</b> — le seul qu'il n'avait pas "
-                     "ouvert.",
+                     "Igor qui l'ajoute de son propre chef</b> — il n'a « pas eu le temps "
+                     "de s'y pencher ».",
          "ou": "105-epilogue-rapport.md · 70-rapports-imprimes.md"},
         {"q": "Que porte la feuille du temps quand elle arrive sur la table ?",
          "choix": ["Rien : elle est entièrement vierge, même le 3 mai",
@@ -2116,13 +2244,12 @@ TABLE = [
     {"id": "jamais", "nom": "Ce qui ne sort jamais", "role": "et l'acte 2 vide la table",
      "lieuLabel": "Pour le meneur seul",
      "lieu": "<b>L'organigramme du secteur transport</b> · <b>les cinq aides de l'acte 2</b> "
-             "· <b>le tableau des affectations en version remplie</b>, qui dit quoi écrire "
-             "dans chaque case.",
+             "· <b>le plan du secteur transport</b>, pour la nuit de veille.",
      "sait": ["<b>À l'acte 2, tous les accessoires quittent la table.</b> Rapports, plan, "
               "carnet, cartes de repas : illisibles dans le noir, et <b>ils sont tous de "
               "l'acte 1</b>. La descente est le moment où les documents disparaissent.",
-              "<b>Le rapport particulier de Guseff</b> ne sort qu'à l'aparté final, pendant "
-              "que les autres attendent à côté."],
+              "<b>Le rapport particulier de Guseff</b> lui est remis à son premier aparté. Il ne "
+              "le remplit qu'à l'aparté final, pendant que les autres attendent à côté."],
      "questions": [
         {"q": "Que deviennent les accessoires pendant l'acte 2 ?",
          "choix": ["Ils quittent tous la table : ils sont de l'acte 1 et illisibles dans le noir",
@@ -2138,17 +2265,16 @@ TABLE = [
 
 MODULES = {
     "socle": {"titre": "Le socle",
-              "quoi": "La mission, le dispositif, la vérité. Se lit une fois, tient tout le reste.",
+              "quoi": "La mission, le dispositif, la vérité. Se lit une fois, tient tout le "
+                      "reste.",
               "fiches": SOCLE},
     "actes": {"titre": "Les actes",
               "quoi": "La structure d'ensemble : les régimes, les durées, ce qui bascule.",
               "fiches": ACTES},
-    "noms": {"titre": "Les noms",
-             "quoi": "Qui fait quoi — l'appariement pur, dans les deux sens, "
-                     "par secteur. Pour cesser de les confondre.",
-             "fiches": NOMS},
-    "gens": {"titre": "Les gens",
-             "quoi": "Qui est qui, ce qu'il sait, ce qu'il tait, et ce qu'il dit des autres.",
+    "gens": {"titre": "Les PNJ",
+             "quoi": "Par zone : qui fait quoi, ce qu'il sait, ce qu'il tait, et ce qu'il dit "
+                     "des autres.",
+             "zones": ZONES,
              "fiches": GENS},
     "lieux": {"titre": "Les lieux",
               "quoi": "L'unité d'arbitrage : ce que chacun coûte, et quels dossiers y vivent.",
@@ -2157,7 +2283,8 @@ MODULES = {
                "quoi": "Pour chacune : la version d'Igor, la vérité, et ce qui fait basculer.",
                "fiches": PISTES},
     "pj": {"titre": "Les PJ",
-           "quoi": "Les cinq prétirés, leurs capacités, leurs objets, et les quatre apartés.",
+           "quoi": "Les quatre prétirés et Kassym, leurs capacités, leurs objets, et les quatre "
+                   "apartés.",
            "fiches": PJ},
     "comptes": {"titre": "Les comptes",
                 "quoi": "Le calendrier, les créneaux, les distances, ce qui se compte.",
@@ -2213,34 +2340,36 @@ def _frise():
 
 
 _CHAINE = [
-    ("Zinaida Plotnikova", "entretien des bêtes",
-     "« Elle n'était pas au dépôt ce matin-là.", "Je l'ai vue partir vers les écuries. »"),
-    ("Boris Shcherbakov", "entretien des voies",
-     "« C'est Faddei qui m'a demandé de noter", "les présences. Je ne l'ai pas fait. »"),
-    ("Anna Vasyukova", "ouvrière administrative",
-     "« Elle m'a rien demandé.", "Je l'ai fait. »"),
-    ("Le carré des tombes", "personne ne l'y a vue",
-     "Une matinée entière", "inexpliquée."),
-    ("Sacha Orloff", "à la gare",
-     "« Une femme du transport.", "Elle demandait des explosifs. »"),
+    ("La feuille du 27", "tiroir du bas, chez Anna et Larissa",
+     "Neuf présents, neuf marques du même geste.", "Comme tous les mercredis."),
+    ("Anna Vasyukova", "une fois sortie du bureau",
+     "Le mercredi, elle va chercher du pain.", "Elle a coché les neuf de mémoire."),
+    ("Zinaida Plotnikova", "en racontant son matin",
+     "« La petite de l'administration est passée.", "Elle avait les mains noires. »"),
+    ("Larissa Kazakova", "et sa version tient",
+     "« Je cherchais le camarade Moskalev,", "pour les onze tonnes. »"),
+    ("À part : Sacha Orloff", "à la gare, un soir d'avril",
+     "Une femme du transport cherchait", "des explosifs. Rien à voir avec le 27."),
 ]
 
 
 def _chaine():
-    """La chaîne du registre, dans l'ordre — quatre témoins et une preuve.
+    """La feuille du 27, dans l'ordre — quatre étapes, et une preuve à part.
 
     C'est le seul endroit du scénario où l'ordre des interrogatoires
     compte autant, et c'est ce qu'un diagramme tient mieux que sept fiches.
     """
-    H, x = 104, 16
-    haut = 44 + H * len(_CHAINE)
+    H, x, debut = 104, 16, 60
+    haut = debut + H * len(_CHAINE) + 14
     el = [f'<svg viewBox="0 0 330 {haut}" xmlns="http://www.w3.org/2000/svg" '
           f'font-family="system-ui, sans-serif" role="img" '
-          f'aria-label="La chaîne des témoignages du registre">',
+          f'aria-label="La feuille du 27 avril, étape par étape">',
           f'<text x="{x}" y="22" font-size="12.5" font-weight="600" fill="#132c3c">'
-          f'LE 27 AVRIL — ce que dit le registre, et ce qu\'il ne dit pas</text>']
+          f'LE 27 AVRIL</text>',
+          f'<text x="{x}" y="39" font-size="12" fill="#132c3c">'
+          f'ce que dit la feuille, et ce qu\'elle ne dit pas</text>']
     for i, (nom, role, l1, l2) in enumerate(_CHAINE):
-        y = 44 + H * i
+        y = debut + H * i
         dernier = i == len(_CHAINE) - 1
         c = "#b3271e" if dernier else "#34566b"
         el.append(f'<circle cx="{x + 10}" cy="{y + 14}" r="9" fill="{c}"/>')
@@ -2260,19 +2389,20 @@ def _chaine():
             el.append(f'<path d="M {x + 6} {y + H - 18} L {x + 10} {y + H - 11} '
                       f'L {x + 14} {y + H - 18}" fill="none" stroke="#c3cfd7" '
                       f'stroke-width="1.6"/>')
-    el.append(f'<text x="{x}" y="{haut - 8}" font-size="11" fill="#b3271e" '
-              f'font-style="italic">On ne prend jamais Larissa en défaut. '
-              f'On prend le document en défaut.</text>')
+    for n, bout in enumerate(("On ne prend jamais Larissa en défaut.",
+                              "On prend le document en défaut.")):
+        el.append(f'<text x="{x}" y="{haut - 23 + 15 * n}" font-size="11" fill="#b3271e" '
+                  f'font-style="italic">{bout}</text>')
     el.append("</svg>")
     return "".join(el)
 
 
 SCHEMAS = {
     "gens": [
-        {"titre": "La chaîne du registre",
-         "leg": "Les quatre témoignages qui démontent la fausse entrée du 27 avril, dans "
-                "l'ordre où il faut les obtenir — puis la seule preuve matérielle de toute "
-                "l'enquête. Chacun est sincère, et aucun ne désigne personne tout seul.",
+        {"titre": "La feuille du 27 avril",
+         "leg": "Comment on va de la feuille de présence jusqu'à Larissa, dans l'ordre. Puis, à "
+                "part, la seule preuve matérielle de l'enquête. Rien, ici, ne prouve les "
+                "sabotages : c'est une raison de la confronter.",
          "svg": _chaine()},
     ],
     "comptes": [

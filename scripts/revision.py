@@ -7,7 +7,7 @@ revision.py — les pages de révision, à lire sur un téléphone.
 Ce n'est pas un document de table : c'est un outil pour **apprendre avant**
 la séance. Il se consulte dans les transports, debout, une main.
 
-Cinq modules, et le découpage vient de ce qu'un MJ doit avoir en tête
+Huit modules, et le découpage vient de ce qu'un MJ doit avoir en tête
 parce que ça ne se cherche pas en pleine scène. **L'ordre est celui de
 l'apprentissage**, pas celui du scénario : sans la structure, les dix
 pistes sont dix choses à mémoriser au lieu d'une arborescence.
@@ -16,7 +16,7 @@ pistes sont dix choses à mémoriser au lieu d'une arborescence.
                   la vérité du phénomène. **Se lit une fois**
     les actes     les quatre régimes de jeu, leurs durées, et ce qui
                   fait basculer de l'un à l'autre
-    les gens      une trentaine de PNJ — poste, ce qu'ils savent, ce
+    les PNJ       une trentaine, rangés par zone — poste, ce qu'ils savent, ce
                   qu'ils cachent, et surtout **ce qu'ils disent des
                   autres**, qui est ce qui se perd le plus vite
     les pistes    pour chacune des dix : la version d'Igor, la vérité,
@@ -24,12 +24,16 @@ pistes sont dix choses à mémoriser au lieu d'une arborescence.
     les comptes   le calendrier, les huit créneaux, les distances,
                   les étapes du dé de Torche
 
-Trois manières de s'en servir :
+Quatre manières de s'en servir :
 
     parcourir     la fiche entière, repliée ; on déplie ce qu'on veut
     réviser       des questions tirées au sort, corrigées sur place.
                   **Une question ratée revient** — dans la même série,
                   puis en priorité à la session suivante
+    à voix haute  un joueur pose une question, on répond tout haut, puis on
+                  compare avec la réplique et avec les mots-clés de l'aide.
+                  **C'est là que vivent les répliques** : à la table, l'aide
+                  ne porte que les mots
     les schémas   la chronologie et la carte des relations, en SVG
 
 Dans les données, **la bonne réponse s'écrit toujours en premier** : c'est
@@ -128,6 +132,11 @@ details.fiche > summary .role { font-size: .82rem; color: var(--tres-sourd); }
 .piege { color: var(--mj-t); background: var(--mj-f); border-left: 3px solid var(--mj-b);
          padding: .5rem .7rem; border-radius: 0 5px 5px 0; margin-top: .3rem; }
 
+.zone { font-family: var(--display); font-size: 1.15rem; color: var(--encre);
+        margin: 1.8rem 0 .5rem; }
+.zone:first-child { margin-top: 0; }
+.confondre { font-size: .85rem; color: var(--sourd); margin: 0 0 .7rem; line-height: 1.45; }
+
 /* ── réviser : le quiz ──────────────────────────────────────── */
 .quiz { background: var(--surface); border: 1px solid var(--regle); border-radius: 10px;
         padding: 1.1rem; }
@@ -157,6 +166,15 @@ details.fiche > summary .role { font-size: .82rem; color: var(--tres-sourd); }
 .suite { width: 100%; font: inherit; font-size: .95rem; font-weight: 600; margin-top: .9rem;
          padding: .8rem; background: var(--encre); color: #fff; border: none;
          border-radius: 8px; cursor: pointer; }
+
+/* ── à voix haute ───────────────────────────────────────────── */
+.quiz .reponse p { margin: 0 0 .5rem; line-height: 1.5; }
+.quiz .mots { margin-top: .9rem; font-size: .88rem; color: var(--mj-t); background: var(--mj-f);
+              border-left: 3px solid var(--mj-b); padding: .5rem .7rem;
+              border-radius: 0 5px 5px 0; }
+.quiz .juge { display: flex; gap: .5rem; }
+.quiz .juge .suite.non { background: var(--surface); color: var(--encre);
+                         border: 1px solid var(--regle); }
 
 /* ── le bilan ───────────────────────────────────────────────── */
 .bilan { text-align: center; padding: 1.5rem 1rem; }
@@ -203,20 +221,24 @@ const garder = () => {
   try { localStorage.setItem(CLE, JSON.stringify(acquis)); } catch (e) {}
 };
 
-const questions = m => DONNEES[m].fiches.flatMap(
+/* Les PNJ ont deux familles de questions : les noms, portés par les zones, et
+   ce que chacun sait, porté par les fiches. Sans famille, on prend tout. */
+const questions = (m, famille) => [
+  ...(famille === "savoir" ? [] : DONNEES[m].zones || []),
+  ...(famille === "noms" ? [] : DONNEES[m].fiches)].flatMap(
   f => (f.questions || []).map(q => ({ ...q, ctx: f.nom, id: f.id + "/" + q.q.slice(0, 24) })));
 
-const su = m => questions(m).filter(q => (acquis[q.id] || 0) >= 2).length;
+const su = (m, famille) => questions(m, famille).filter(q => (acquis[q.id] || 0) >= 2).length;
 
 /* Le tirage : les moins sues d'abord, et du hasard à score égal pour que
    deux séries ne se ressemblent pas. */
-function serie(m, n) {
-  const tout = questions(m).map(q => ({ q, poids: (acquis[q.id] || 0) + Math.random() }));
+function serie(m, n, famille) {
+  const tout = questions(m, famille).map(q => ({ q, poids: (acquis[q.id] || 0) + Math.random() }));
   tout.sort((a, b) => a.poids - b.poids);
   return tout.slice(0, Math.min(n, tout.length)).map(x => x.q);
 }
 
-let vue = { ecran: "accueil", module: null, mode: "reviser" };
+let vue = { ecran: "accueil", module: null, mode: "parcourir" };
 let jeu = null;
 
 /* ── l'accueil ─────────────────────────────────────────────── */
@@ -238,7 +260,7 @@ function accueil() {
     La progression reste sur ce téléphone.
     <button id="oublier">Tout remettre à zéro</button></div>`;
   $("#page").querySelectorAll(".module").forEach(b =>
-    b.onclick = () => { vue = { ecran: "module", module: b.dataset.module, mode: "reviser" };
+    b.onclick = () => { vue = { ecran: "module", module: b.dataset.module, mode: "parcourir" };
                         rendre(); });
   $("#oublier").onclick = () => {
     if (confirm("Effacer toute la progression ?")) { acquis = {}; garder(); rendre(); }
@@ -254,19 +276,31 @@ function module_() {
     `<button data-mode="${k}" aria-pressed="${vue.mode === k}">${l}</button>`;
   const schemas = (SCHEMAS[vue.module] || []).length
     ? onglet("schemas", "Schémas") : "";
+  const voix = m.fiches.some(f => f.entretien) ? onglet("voix", "À voix haute") : "";
   $("#page").innerHTML = `<h1>${m.titre}</h1><p class="chapeau">${m.quoi}</p>
-    <div class="modes">${onglet("reviser", "Réviser")}${onglet("parcourir", "Parcourir")}${schemas}</div>
+    <div class="modes">${onglet("parcourir", "Parcourir")}${onglet("reviser", "Réviser")}${voix}${schemas}</div>
     <div id="zone"></div>`;
   $("#page").querySelectorAll(".modes button").forEach(b =>
     b.onclick = () => { vue.mode = b.dataset.mode; module_(); });
   if (vue.mode === "parcourir") parcourir(m);
   else if (vue.mode === "schemas") schemasDe(vue.module);
+  else if (vue.mode === "voix") entretiens(m);
+  else if (m.zones) familles(vue.module);
   else demarrer(vue.module);
 }
 
 /* ── parcourir ─────────────────────────────────────────────── */
 function parcourir(m) {
-  $("#zone").innerHTML = m.fiches.map(f => {
+  const par = Object.fromEntries(m.fiches.map(f => [f.id, f]));
+  $("#zone").innerHTML = m.zones
+    ? m.zones.map(z => `<h2 class="zone">${z.nom}</h2>
+        ${z.piege ? `<p class="confondre">${z.piege}</p>` : ""}
+        ${fichesDe(z.fiches.map(i => par[i]))}`).join("")
+    : fichesDe(m.fiches);
+}
+
+function fichesDe(fiches) {
+  return fiches.map(f => {
     const bloc = (titre, html) => html ? `<dt>${titre}</dt><dd>${html}</dd>` : "";
     const liste = t => Array.isArray(t) ? `<ul>${t.map(x => `<li>${x}</li>`).join("")}</ul>` : t;
     const dits = (f.dit || []).map(d => `<li class="dit"><b>${d.qui}</b> — ${d.quoi}</li>`).join("");
@@ -284,8 +318,19 @@ function parcourir(m) {
 }
 
 /* ── réviser ───────────────────────────────────────────────── */
-function demarrer(m) {
-  jeu = { file: serie(m, 10), i: 0, bons: 0, rates: [], repondu: false };
+function familles(m) {
+  const carte = (famille, nom, quoi) => `<button class="module" data-famille="${famille}">
+    <span class="nom">${nom}</span><span class="quoi">${quoi}</span>
+    <span class="compte">${su(m, famille)} sur ${questions(m, famille).length} questions sues</span>
+    </button>`;
+  $("#zone").innerHTML = carte("noms", "Les noms", "Qui fait quoi. Des questions rapides.")
+    + carte("savoir", "Ce qu'ils savent", "Ce que chacun sait, tait, et dit des autres.");
+  $("#zone").querySelectorAll(".module").forEach(b =>
+    b.onclick = () => demarrer(m, b.dataset.famille));
+}
+
+function demarrer(m, famille) {
+  jeu = { famille, file: serie(m, 10, famille), i: 0, bons: 0, rates: [], repondu: false };
   if (!jeu.file.length) { $("#zone").innerHTML = `<p class="chapeau">Pas encore de question ici.</p>`;
                           return; }
   poser();
@@ -351,7 +396,55 @@ function bilan() {
     <div class="score">${jeu.bons}<span class="sur"> / ${n}</span></div>
     <p class="mot">${mot}</p>
     <button class="suite" id="encore">Une autre série</button>${revoir}</div>`;
-  $("#encore").onclick = () => demarrer(vue.module);
+  $("#encore").onclick = () => demarrer(vue.module, jeu.famille);
+}
+
+/* ── à voix haute ──────────────────────────────────────────── */
+const cleVoix = (f, e) => f.id + "/voix/" + e.q.slice(0, 40);
+
+function entretiens(m) {
+  const fiches = m.fiches.filter(f => f.entretien);
+  $("#zone").innerHTML = `<p class="chapeau">Un joueur te parle. Réponds à voix haute, puis
+    regarde ce que le personnage dit.</p>` + fiches.map((f, i) => {
+    const ok = f.entretien.filter(e => (acquis[cleVoix(f, e)] || 0) >= 2).length;
+    return `<button class="module" data-f="${i}"><span class="nom">${f.nom}</span>
+      <span class="quoi">${f.role}</span>
+      <span class="compte">${ok} sur ${f.entretien.length} réponses sues</span></button>`;
+  }).join("");
+  $("#zone").querySelectorAll(".module").forEach(b =>
+    b.onclick = () => entretien(m, fiches[+b.dataset.f]));
+}
+
+function entretien(m, f) {
+  const file = f.entretien.map(e => ({ e, poids: (acquis[cleVoix(f, e)] || 0) + Math.random() }))
+    .sort((a, b) => a.poids - b.poids).map(x => x.e);
+  const n = file.length;
+  let faites = 0;
+  const demander = () => {
+    if (!file.length) return entretiens(m);
+    const e = file[0];
+    $("#zone").innerHTML = `<div class="quiz">
+      <div class="ou-en"><span>${f.nom}</span><span>${faites} sur ${n}</span></div>
+      <div class="barre"><i style="width:${Math.round(100 * faites / n)}%"></i></div>
+      <div class="question">« ${e.q} »</div>
+      <div id="apres"><button class="suite">Voir sa réponse</button></div></div>`;
+    $("#apres .suite").onclick = () => {
+      $("#apres").innerHTML = `<div class="reponse">${e.r.map(x => `<p>${x}</p>`).join("")}</div>
+        <div class="mots">${e.mots}</div>
+        <div class="juge"><button class="suite non">À revoir</button>
+          <button class="suite oui">Je l'avais</button></div>`;
+      const juger = su => {
+        acquis[cleVoix(f, e)] = su ? (acquis[cleVoix(f, e)] || 0) + 1 : 0;
+        garder();
+        file.shift();
+        if (su) faites++; else file.push(e);
+        demander();
+      };
+      $("#apres .non").onclick = () => juger(false);
+      $("#apres .oui").onclick = () => juger(true);
+    };
+  };
+  demander();
 }
 
 /* ── les schémas ───────────────────────────────────────────── */
@@ -365,7 +458,7 @@ function rendre() {
   window.scrollTo(0, 0);
   if (vue.ecran === "accueil") accueil(); else module_();
 }
-$("#barre-retour").onclick = () => { vue = { ecran: "accueil", module: null, mode: "reviser" };
+$("#barre-retour").onclick = () => { vue = { ecran: "accueil", module: null, mode: "parcourir" };
                                      rendre(); };
 rendre();
 """

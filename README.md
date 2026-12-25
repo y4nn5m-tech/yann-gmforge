@@ -23,6 +23,7 @@ python3 build.py note-bun-and-run
 ```
 scripts/extraire.py   la passe mécanique : un PDF source → texte greppable + manifeste
 scripts/index.py      la page d'accueil du site, reconstruite à chaque build
+scripts/verifier-vues.py  les pages de l'aide et les fiches à relire quand la préparation change
 assets/print.css      charte d'impression — la charte elle-même, sans copie ailleurs
 assets/screen.css     même identité, régime reflowable : site et EPUB
 assets/web.css        extras du site seul : mode sombre, tableaux qui défilent
@@ -64,6 +65,9 @@ cherchant le mot « note » dans `pied`, et un pied libellé autrement laisse pa
 `out/index.html` : un bloc par scénario, ses documents en dessous, chacun avec ses trois formats et son
 nombre de pages. **Aucune liste à tenir à jour** — ajouter un scénario, c'est ajouter un répertoire
 dans `src/`. La CI la reconstruit à chaque passage avant de déployer.
+
+Un document qui déclare `accueil: non` n'y est pas listé, mais il reste compilé et son adresse marche.
+Les pages d'un même `livret:` n'y font qu'une ligne, « Aide de jeu », qui ouvre la première.
 
 ## Conventions d'écriture
 

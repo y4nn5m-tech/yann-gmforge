@@ -3,6 +3,7 @@ title: "Magnitogorsk"
 subtitle: "Note d'arbitrage — première passe"
 scenario: "Magnitogorsk"
 type: note
+accueil: non
 jeu: "Cthulhu Hack — Tales of C., 2024"
 pied: "MAGNITOGORSK — note d'arbitrage"
 lang: fr

@@ -85,6 +85,15 @@ def documents():
             continue
         m = meta(fs)
         nom = d.name
+        # `accueil: non` retire un document de la page d'accueil, sans l'empêcher
+        # d'être compilé : son adresse marche toujours.
+        if (m.get("accueil") or "").strip().lower() == "non":
+            continue
+        # Les pages d'un même `livret:` partagent un menu : seule la première,
+        # `aide-<livret>`, est listée, et sans PDF ni EPUB, qui n'en couvrent qu'une.
+        livret = m.get("livret")
+        if livret and nom != f"aide-{livret}":
+            continue
         side = OUT / f"{nom}.meta.json"
         pages = None
         if side.is_file():
@@ -92,17 +101,18 @@ def documents():
                 pages = json.loads(side.read_text(encoding="utf-8")).get("pages")
             except (ValueError, OSError):
                 pass
-        sorties = [(ext, lib) for ext, lib in FORMATS if (OUT / f"{nom}.{ext}").is_file()]
+        sorties = [(ext, lib) for ext, lib in FORMATS if (OUT / f"{nom}.{ext}").is_file()
+                   and (not livret or ext == "html")]
         trouves.append({
             "nom": nom,
             "titre": m.get("title", nom),
-            "soustitre": m.get("subtitle", ""),
+            "soustitre": "" if livret else m.get("subtitle", ""),
             # `scenario` groupe les documents ; à défaut le titre fait l'affaire,
             # ce qui est juste tant qu'un scénario n'a qu'un document.
             "scenario": m.get("scenario") or m.get("title") or nom,
             "jeu": m.get("jeu", ""),
             "type": (m.get("type") or "").strip().lower(),
-            "pages": pages,
+            "pages": None if livret else pages,
             "sorties": sorties,
         })
     return trouves

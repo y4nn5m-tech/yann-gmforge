@@ -3,6 +3,7 @@ title: "Magnitogorsk"
 subtitle: "Conduite de campagne"
 scenario: "Magnitogorsk"
 type: prep
+accueil: non
 jeu: "Cthulhu Hack — Tales of C., 2024"
 pied: "MAGNITOGORSK — conduite de campagne"
 lang: fr

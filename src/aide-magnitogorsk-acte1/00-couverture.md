@@ -3,6 +3,7 @@ title: "Magnitogorsk — acte 1"
 subtitle: "Aide de jeu acte 1 — première passe"
 scenario: "Magnitogorsk"
 type: aide
+accueil: non
 jeu: "Cthulhu Hack — Tales of C., 2024"
 pied: "MAGNITOGORSK ACTE 1 — aide de jeu MJ"
 lang: fr

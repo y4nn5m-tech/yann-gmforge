@@ -30,43 +30,18 @@
 :::
 
 ::: {.mj}
-3. Laisse-les regarder et poser leurs questions. Il parle peu, sauf pour défendre sa voie.
+**Shcherbakov** — parle peu, sauf pour défendre sa voie
 
-**S'ils demandent ce qui s'est passé le 27 avril**
-
-- « C'est moi qui ai regardé, avant qu'on dégage. Le rail n'était pas tordu. »
-- « Les boulons étaient desserrés. Pas cassés. Desserrés. »
-- « Et le bout du rail était poussé de côté, de la largeur d'une main. »
-
-**S'ils demandent comment on fait ça**
-
-- Il montre deux rails, bout à bout, et la plaque boulonnée qui les tient.
-- « Il faut une clé. Une grande. Et il faut savoir sur quel joint. »
-- « Avec la clé, dix minutes. Tout seul. Pas besoin d'être costaud. »
-
-**S'ils demandent qui a une clé comme ça**
-
-- « Moi. Elle est dans mon casier. Il y en a quatre autres dans les caisses, au dépôt. »
-
-**S'ils demandent pourquoi le convoi n'a pas déraillé à la montée**
-
-- « Il monte à vide, ça passe. Il redescend chargé, le rail bouge. »
-
-**S'ils demandent où est le rail**
-
-- « Changé. Le bout abîmé, c'est l'ingénieur qui l'a gardé. »
-
-**S'ils demandent s'il travaille la nuit**
-
-- « Jamais. Personne ne travaille de nuit ici, sauf la mine et les fourneaux. »
-
-**S'ils cherchent des traces**
-
-- Il n'y a rien à trouver : l'équipe a tout piétiné en dégageant. Dis-le, sans test.
-
-**S'ils demandent si l'endroit est surveillé**
-
-- Ni clôture, ni lampe, ni garde, depuis le dépôt. La nuit, on vient ici à pied sans être vu.
+- **Le 27** : a regardé avant qu'on dégage · rail pas tordu · boulons desserrés, pas cassés · bout du rail
+  poussé de côté, une largeur de main
+- **Comment on fait** : montre le joint, deux rails et une plaque boulonnée · une grande clé · savoir sur
+  quel joint · dix minutes, seul, sans force
+- **Qui a une clé** : lui, dans son casier · quatre autres dans les caisses, au dépôt
+- **Pourquoi pas à la montée** : à vide, ça passe · chargé, le rail bouge
+- **Le rail** : changé · le bout abîmé est chez Faddei
+- **La nuit** : jamais · personne, sauf la mine et les fourneaux
+- **Des traces** : rien, l'équipe a tout piétiné · dis-le, sans test
+- **Surveillé ?** ni clôture, ni lampe, ni garde depuis le dépôt · la nuit, on vient à pied sans être vu
 :::
 
 ::: {.dire}
@@ -85,7 +60,7 @@
 :::
 
 ::: {.mj}
-4. Selon l'heure :
+3. Selon l'heure :
     - **La matinée est finie :** va au lieu qu'ils choisissent. Au secteur, reviens à
       l'[accueil du dossier](#les-sabotages).
     - **La journée se termine :** va à [Quitter le secteur](#quitter-le-secteur), à six heures du soir.

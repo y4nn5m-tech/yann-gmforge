@@ -210,6 +210,45 @@ GENS = [
               "ne pas confirmer ; si personne ne relève, ne pas insister — il reste la veille "
               "nocturne. <b>On ne prend jamais Larissa en défaut : on prend le document en "
               "défaut.</b>",
+     "entretien": [
+        {"q": "Où étiez-vous le 27 avril au matin ?",
+         "r": ["« À mon poste. J'arrive à six heures moins dix, j'allume la lampe, et je"
+               " fais les écarts de la veille. »",
+               "« Il manquait onze tonnes entre le bon de la mine et le bon d'arrivée. »",
+               "<i>Elle le dit sans ouvrir le registre.</i>"],
+         "mots": "à son poste · six heures moins dix, la lampe, les écarts · onze tonnes"},
+        {"q": "Vous n'êtes passée nulle part ailleurs ?",
+         "r": ["<i>Test de Bagou avec désavantage. Elle regarde par la fenêtre, vers les"
+               " écuries.</i>",
+               "« Si. Je suis passée aux écuries. Je cherchais le camarade Moskalev, "
+               "pour les onze tonnes. »",
+               "« Il n'y était pas. J'ai demandé à la camarade Plotnikova si le convoi "
+               "était parti. Elle n'en savait rien, et je suis revenue. »"],
+         "mots": "si, aux écuries · cherchait Moskalev · demandé à Plotnikova si le convoi"
+               " était parti"},
+        {"q": "On vous a vue avec les mains noires.",
+         "r": ["« La rampe de mon baraquement. Il faut la repeindre. »"],
+         "mots": "la rampe de son baraquement, à repeindre"},
+        {"q": "Montrez-nous le registre des convois.",
+         "r": ["<i>Une ligne par convoi chargé : le numéro, les heures, le poids, "
+               "l'équipe.</i>",
+               "<i>Les quatre accidents sont au crayon. Toujours le premier convoi "
+               "chargé de la journée.</i>"],
+         "mots": "une ligne par convoi chargé · accidents au crayon · toujours le premier "
+               "convoi chargé"},
+        {"q": "Que savez-vous de l'équipe ?",
+         "r": ["<i>Elle pose neuf chemises sur la table, par date d'arrivée, et retourne"
+               " à ses colonnes.</i>",
+               "<i>Bakhytov : trois avertissements. Bondarenko : deux jours de mise à "
+               "pied. Shcherbakov : « fiable, lent ».</i>",
+               "<i>Elle-même : trois absences, en septembre, en février et en mars. "
+               "Autorisées, sans motif.</i>"],
+         "mots": "neuf chemises · Bakhytov trois avertissements · Bondarenko mise à pied ·"
+               " Larissa trois absences sans motif"},
+        {"q": "Merci, camarade. Nous allons continuer.",
+         "r": ["<i>Elle leur ouvre la porte.</i>",
+               "« Si vous avez besoin d'autre chose, je suis là. »"],
+         "mots": "ouvre la porte · « je suis là »"}],
      "questions": [
         {"q": "Pourquoi ne peut-on pas coincer Larissa par l'interrogatoire ?",
          "choix": ["Sa version ne se contredit jamais et absorbe les témoignages",
@@ -568,7 +607,7 @@ GENS = [
 #  personnes**, et c'est là qu'on se mélange.
 
 
-def _c(id, nom, role, lieu, donne, phrase=None, piege=None, q=None):
+def _c(id, nom, role, lieu, donne, phrase=None, piege=None, q=None, voix=None):
     f = {"id": id, "nom": nom, "role": role, "lieuLabel": "Où on le trouve", "lieu": lieu,
          "sait": donne}
     if phrase:
@@ -577,6 +616,8 @@ def _c(id, nom, role, lieu, donne, phrase=None, piege=None, q=None):
         f["piege"] = piege
     if q:
         f["questions"] = q
+    if voix:
+        f["entretien"] = voix
     return f
 
 
@@ -622,7 +663,45 @@ GENS += [
            "pourquoi": "C'était un mercredi, le jour du pain. <b>Tous les mercredis se "
                        "ressemblent</b> : le 6, le 13 et le 20 avril aussi. Elle n'a couvert "
                        "personne.",
-           "ou": "80-sabotages.md"}]),
+           "ou": "80-sabotages.md"}],
+       voix=[
+        {"q": "Montrez-nous les feuilles de présence.",
+         "r": ["<i>Au bureau. Elle sort une grosse liasse du tiroir du bas.</i>",
+               "« Une par jour, depuis septembre. C'est moi qui les remplis. »"],
+         "mots": "tiroir du bas · une par jour depuis septembre"},
+        {"q": "Pourquoi les neuf marques du 27 sont-elles pareilles ?",
+         "r": ["<i>Au bureau, devant Larissa.</i>",
+               "« Je fais le tour tous les matins, camarade. Tous les matins. »",
+               "<i>Elle se retient de parler. Elle regarde Larissa, puis la porte.</i>"],
+         "mots": "« tous les matins » · se retient · regarde Larissa, puis la porte"},
+        {"q": "Nous sommes seuls. Que s'est-il passé le 27 ?",
+         "r": ["<i>Dehors. Test de Bagou avec avantage.</i>",
+               "« Le mercredi, je ne fais pas le tour. Pas seulement le 27. Tous les "
+               "mercredis. »",
+               "« Ma sœur est aux cuisines du secteur nord. Le mercredi, le pain arrive."
+               " Elle m'en garde. »",
+               "« Je remplis la feuille en rentrant. Je mets tout le monde présent. Ils "
+               "sont toujours là. »"],
+         "mots": "tous les mercredis · sa sœur, le pain · feuille remplie en rentrant, "
+               "tous présents"},
+        {"q": "Donc vous avez inventé les présences.",
+         "r": ["« Je n'ai inventé personne, camarade. Ils étaient là. Enfin… je suppose. »",
+               "<i>Elle s'arrête. Elle est devenue très pâle.</i>",
+               "« C'est seulement pour le pain. »"],
+         "mots": "« Enfin… je suppose. » · très pâle · « seulement pour le pain »"},
+        {"q": "Qu'avez-vous vu ce matin-là ?",
+         "r": ["« En partant, je suis passée devant les écuries. La porte était ouverte. »",
+               "« La camarade Plotnikova parlait à quelqu'un. J'ai entendu, pas vu. »"],
+         "mots": "porte des écuries ouverte · Plotnikova parlait à quelqu'un · entendu, "
+               "pas vu"},
+        {"q": "À quelle heure ?",
+         "r": ["« Je suis partie à six heures moins le quart. Je suis rentrée vers sept "
+               "heures et quart. »"],
+         "mots": "partie à six heures moins le quart · rentrée vers sept heures et quart"},
+        {"q": "Où était Kazakova ?",
+         "r": ["« Quand je suis rentrée, elle était à sa table. »",
+               "« Elle sait tout faire, ici. Moi, je recopie. Elle, elle comprend. »"],
+         "mots": "à sa table · ne la soupçonne pas"}]),
 
     _c("timur", "Timur Bakhytov", "conducteur de convoi",
        "<b>introuvable entre 6 h et 17 h</b> — il est sur la route. On ne l'attrape qu'au "
@@ -669,7 +748,35 @@ GENS += [
            "bonne": 0,
            "pourquoi": "Il est sur les voies à plusieurs kilomètres. "
                        "<b>L'attendre le soir ne coûte rien.</b>",
-           "ou": "25-lieux-et-presences.md"}]),
+           "ou": "25-lieux-et-presences.md"}],
+       voix=[
+        {"q": "Que s'est-il passé ici, le 27 ?",
+         "r": ["« C'est moi qui ai regardé, avant qu'on dégage. Le rail n'était pas "
+               "tordu. »",
+               "« Les boulons étaient desserrés. Pas cassés. Desserrés. »",
+               "« Et le bout du rail était poussé de côté, de la largeur d'une main. »"],
+         "mots": "rail pas tordu · boulons desserrés, pas cassés · bout poussé, une "
+               "largeur de main"},
+        {"q": "Comment on fait ça ?",
+         "r": ["<i>Il montre deux rails, bout à bout, et la plaque boulonnée qui les "
+               "tient.</i>",
+               "« Il faut une clé. Une grande. Et il faut savoir sur quel joint. »",
+               "« Avec la clé, dix minutes. Tout seul. Pas besoin d'être costaud. »"],
+         "mots": "une grande clé · savoir quel joint · dix minutes, seul, sans force"},
+        {"q": "Qui a une clé comme ça ?",
+         "r": ["« Moi. Elle est dans mon casier. Il y en a quatre autres dans les "
+               "caisses, au dépôt. »"],
+         "mots": "lui, dans son casier · quatre autres au dépôt"},
+        {"q": "Pourquoi il n'a pas déraillé à la montée ?",
+         "r": ["« Il monte à vide, ça passe. Il redescend chargé, le rail bouge. »"],
+         "mots": "à vide, ça passe · chargé, le rail bouge"},
+        {"q": "Où est le rail ?",
+         "r": ["« Changé. Le bout abîmé, c'est l'ingénieur qui l'a gardé. »"],
+         "mots": "changé · le bout abîmé chez Faddei"},
+        {"q": "Vous travaillez la nuit ?",
+         "r": ["« Jamais. Personne ne travaille de nuit ici, sauf la mine et les "
+               "fourneaux. »"],
+         "mots": "jamais · personne, sauf la mine et les fourneaux"}]),
 
     _c("bondarenko", "Yuri Bondarenko", "chargement et déchargement",
        "<b>en train de porter quelque chose, toujours.</b> Il ne peut pas s'arrêter sans que "

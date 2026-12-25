@@ -20,64 +20,35 @@
 :::
 
 ::: {.mj}
-1. Laisse-les poser leurs questions. Larissa répond la première, calme et serviable.
-2. Le mercredi 4 mai, Anna n'est pas là avant sept heures et quart.
-3. Montre un seul de ces détails par visite, sans insister :
-    - Les mains de Larissa sont abîmées.
-    - Elle a de la graisse sur une manche.
-    - Elle met du temps à répondre à une question banale.
+Le mercredi 4 mai, Anna n'est pas là avant sept heures et quart.
 
-**S'ils demandent les feuilles de présence**
+**Larissa** — calme, serviable, précise · répond la première
 
-- Anna sort une grosse liasse du tiroir du bas : « Une par jour, depuis septembre. C'est moi qui les
-  remplis. »
-- Le 27 avril : neuf noms, neuf marques, aucune remarque.
+- **Le 27** : à son poste · six heures moins dix, la lampe, les écarts de la veille · onze tonnes entre le
+  bon de la mine et le bon d'arrivée · sans ouvrir le registre
+- **Passée ailleurs ? \[Bagou avec désavantage\]** : regarde vers les écuries · si, aux écuries · cherchait
+  Moskalev, pour les onze tonnes · pas là · a demandé à Plotnikova si le convoi était parti
+- **Ses mains noires** : la rampe de son baraquement, à repeindre
+- **Le registre des convois** : une ligne par convoi chargé · quatre accidents, au crayon · toujours le
+  premier convoi chargé
+- **L'équipe** : neuf chemises, par date d'arrivée · elle retourne à ses colonnes
+    - Bakhytov : trois avertissements pour retard, l'an dernier
+    - Bondarenko : deux jours de mise à pied en janvier, rendement
+    - Shcherbakov : « fiable, lent », écrit par Faddei
+    - Larissa : trois absences, trois jours en septembre, deux en février, quatre en mars · autorisées,
+      sans motif · le motif : [Faddei](#la-cabane-de-faddei)
+    - les autres : rien
+- **À montrer**, un seul par visite, sans insister : mains abîmées · graisse sur une manche · long
+  silence sur une question banale
 
-**S'ils comparent les feuilles \[Torche\]**
+**Anna** — polie, nerveuse
 
-- Les neuf marques du 27 sont pareilles : même encre, même geste. Les autres jours, il y a des
-  ratures, des heures ajoutées.
-- Le 6, le 13 et le 20 avril ressemblent au 27.
-
-**S'ils demandent à Anna pourquoi**
-
-- « Je fais le tour tous les matins, camarade. Tous les matins. »
-- Vous sentez qu'elle se retient de parler. Elle regarde Larissa, puis la porte.
-- Elle ne dira rien de plus ici. S'ils la font sortir, va à [Anna, dehors](#anna-dehors).
-
-**S'ils demandent à Larissa où elle était le 27**
-
-- « À mon poste. J'arrive à six heures moins dix, j'allume la lampe, et je fais les écarts de la
-  veille. »
-- « Il manquait onze tonnes entre le bon de la mine et le bon d'arrivée. »
-- Elle le dit sans ouvrir le registre.
-
-**S'ils insistent : est-elle passée ailleurs ? \[Bagou avec désavantage\]**
-
-- Elle regarde par la fenêtre, vers les écuries, puis elle répond.
-- « Si. Je suis passée aux écuries. Je cherchais le camarade Moskalev, pour les onze tonnes. »
-- « Il n'y était pas. J'ai demandé à la camarade Plotnikova si le convoi était parti. Elle n'en savait
-  rien, et je suis revenue. »
-
-**S'ils lui parlent de ses mains noires**
-
-- « La rampe de mon baraquement. Il faut la repeindre. »
-
-**S'ils demandent le registre des convois**
-
-- Une ligne par convoi chargé : le numéro, les heures, le poids, l'équipe.
-- Les quatre accidents sont notés au crayon. C'est toujours le premier convoi chargé de la journée.
-
-**S'ils demandent des renseignements sur l'équipe**
-
-- Larissa pose neuf chemises sur la table, rangées par date d'arrivée, et retourne à ses colonnes.
-- Bakhytov : trois avertissements pour retard, l'an dernier.
-- Bondarenko : deux jours de mise à pied en janvier, pour son rendement.
-- Shcherbakov : « fiable, lent », écrit par Faddei.
-- Larissa : trois absences. Trois jours en septembre, deux en février, quatre en mars. Autorisées par
-  Faddei, sans motif.
-- Les autres : rien.
-- S'ils veulent le motif des absences, [Faddei](#la-cabane-de-faddei) le connaît.
+- **Les feuilles de présence** : tiroir du bas · une par jour depuis septembre, remplies par elle · le 27 :
+  neuf noms, neuf marques, aucune remarque
+- **Les comparer \[Torche\]** : le 27, même encre, même geste · les autres jours, ratures, heures ajoutées ·
+  6, 13, 20 avril : pareils au 27
+- **Pourquoi** : « Je fais le tour tous les matins. » · se retient · regarde Larissa, puis la porte · rien de
+  plus ici · s'ils la font sortir : [Anna, dehors](#anna-dehors)
 :::
 
 ::: {.dire}
@@ -93,8 +64,8 @@
 :::
 
 ::: {.mj}
-4. Reviens à l'[accueil du dossier](#les-sabotages). S'il est six heures du soir, va à
-   [Quitter le secteur](#quitter-le-secteur).
+Ensuite, reviens à l'[accueil du dossier](#les-sabotages). S'il est six heures du soir, va à
+[Quitter le secteur](#quitter-le-secteur).
 :::
 
 :::

@@ -166,14 +166,15 @@ quand un gradé entre**.
 
 ## Ce qu'il ne sait pas
 
-**Trois lieux où il n'est jamais allé**, et le plan qu'il trace en porte la marque :
+**Trois lieux où il n'est jamais allé** :
 
 - le **palais administratif** — il n'a pas le droit d'y entrer
 - **Berezki** — huit kilomètres, et rien à y faire pour lui
 - le **bureau d'études** — ce n'est pas son monde
 
-Il les place de mémoire, approximativement, et **se trompe**. Ne pas le signaler : ils le
-découvriront en se perdant.
+Son plan n'en dit rien : c'est un tirage de la direction des travaux, exact, et il ne porte aucun
+lieu (`30-scenes-introduction` › « Le plan — il l'a annoté en les attendant, et il l'a donné à la
+gare »). Si on lui demande ce qu'il y a à l'intérieur, il ne sait pas.
 
 **Ce qu'il ne comprend pas** : le vocabulaire administratif, les procédures, ce qu'est une
 accréditation. Si on lui demande d'obtenir un document, il ira, il reviendra sans, et il s'en

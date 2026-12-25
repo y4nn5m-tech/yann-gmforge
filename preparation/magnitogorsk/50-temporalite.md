@@ -36,8 +36,8 @@ jour.
 | **17 mai** | — | Échéance. Ils n'y sont pas. |
 | 20 mai | — | Arrivée réelle. **Trois jours de retard.** |
 
-**Le déblaiement dure quatre jours** — du soir du 3 mai au soir du 7. **C'est lui qui fixe la
-longueur de l'acte 1.**
+**Le déblaiement dure quatre jours** — du soir du 3 mai au soir du 7 ; trois s'ils obtiennent le
+bois dans la nuit du 3. **C'est lui qui fixe la longueur de l'acte 1.**
 
 ### La nuit du 3 — ce qu'on peut leur demander, et ce que ça change
 
@@ -312,7 +312,7 @@ l'avouer. Même impasse au bloc 27 *(Sorokin et Kazakoff sont dans la même pris
 la gare et Berezki à 8 km. En comptant par dossier, il faut décréter « celui-là en vaut plusieurs »
 sans pouvoir l'expliquer, et un joueur qui demande pourquoi n'obtient rien. **Avec le lieu, la réponse est sur la carte** — et le plan A3 retrouve son emploi.
 
-> **La charge mentale invoquée contre le lieu est une illusion : il n'y a que trois lieux à
+> **La charge mentale invoquée contre le lieu est une illusion : il n'y a que quatre lieux à
 > connaître.**
 >
 > | Lieu | Ce qu'il porte |
@@ -320,9 +320,10 @@ sans pouvoir l'expliquer, et un joueur qui demande pourquoi n'obtient rien. **Av
 > | **Le dispensaire** | empoisonnement · noyé · autopsie de Zina · pêcheur · Igor |
 > | **Les archives** | disparitions · meurtre au Komsomol |
 > | **Le bloc 27** | la machine *(Sorokin, Malysheff)* · le meurtre *(Kazakoff)* |
+> | **La gare** | sabotages · disparitions *(Orloff, pour les deux)* |
 >
 > Partout ailleurs, un lieu = un dossier : les deux systèmes y donnent le même résultat. **Toute la
-> différence tient sur ces trois lignes.**
+> différence tient sur ces quatre lignes.**
 
 **Les deux comptes coexistent, et ne s'adressent pas aux mêmes yeux.** Le tableau de
 `90-creneaux.md` chiffre les dossiers — *sabotages : 2, disparitions : 3* — et c'est la vue du MJ,

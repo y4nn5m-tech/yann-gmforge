@@ -853,8 +853,8 @@ en ville.
 | **3 mai, vers dix heures du soir** — jour 1. La sirène sonne une demi-heure plus tard | **une galerie s'effondre.** Pas d'explosion : la montagne s'ouvre d'elle-même. Rien de louche — mais rien d'ordinaire non plus |
 | **4 mai au matin** — jour 2 | **Kassym n'est pas au rendez-vous.** Sa famille est parmi les disparus |
 | **4 mai** | **on entend taper dans la conduite d'air**, faiblement. Le 5, on n'entend plus rien |
-| les jours suivants | déblaiement. **Des corps sortent au fur et à mesure.** Rien ne peut l'accélérer |
-| **à ta discrétion** | la galerie rouvre. **Aucun survivant de l'autre côté**, et certains manquent toujours |
+| les jours suivants | déblaiement. **Des corps sortent au fur et à mesure.** Seul le bois, obtenu dans la nuit du 3, fait gagner une journée (`50`, « Le bois ») |
+| **7 mai au soir**, ou le 6 s'ils ont obtenu le bois | la galerie rouvre. **Aucun survivant de l'autre côté**, et certains manquent toujours |
 
 > **Igor n'en parle jamais spontanément.** Ce n'est pas un dossier, c'est un accident industriel
 > ordinaire — et c'est exactement pourquoi c'est la porte de l'acte 2.

@@ -1,0 +1,610 @@
+# Magnitogorsk — les vues
+
+**Ce fichier dit d'où viennent chaque page de l'aide et chaque fiche de révision.** Rien ne se décrit
+ici : il pointe, comme l'index. Quand une section citée change, `python3 scripts/verifier-vues.py
+magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corrigée :
+`python3 scripts/verifier-vues.py magnitogorsk --relu <vue>`.
+
+
+## aide-magnitogorsk
+
+### aide-magnitogorsk/00-couverture
+
+- `30-scenes-introduction` › « Le déroulé, pas à pas »
+- `30-scenes-introduction` › « A — Ce qu'on dit hors jeu »
+
+### aide-magnitogorsk/01-monde
+
+- `30-scenes-introduction` › « Le déroulé, pas à pas »
+- `30-scenes-introduction` › « B — Le monde en 1932 — à lire tel quel »
+
+### aide-magnitogorsk/02-petrenko
+
+- `30-scenes-introduction` › « 1. Petrenko — les bottes dans l'escalier »
+
+### aide-magnitogorsk/03-krasnoff
+
+- `30-scenes-introduction` › « 2. Krasnoff — la vérification administrative »
+
+### aide-magnitogorsk/04-guseff
+
+- `30-scenes-introduction` › « 3. Guseff — le bureau 320 »
+
+### aide-magnitogorsk/05-voronin
+
+- `30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff »
+
+### aide-magnitogorsk/06-compartiment
+
+- `30-scenes-introduction` › « 5. Le compartiment — les quatre se rencontrent »
+
+### aide-magnitogorsk/07-train
+
+- `30-scenes-introduction` › « 6. Les sept jours de train »
+
+### aide-magnitogorsk/08-arrivee
+
+- `30-scenes-introduction` › « A — Tcheliabinsk, puis la steppe — à élider »
+- `30-scenes-introduction` › « B — L'air change »
+- `30-scenes-introduction` › « C — Les trois cercles »
+- `30-scenes-introduction` › « D — Le débarquement »
+
+### aide-magnitogorsk/09-gare
+
+- `30-scenes-introduction` › « E — La gare, l'endroit le plus vivant de la ville »
+- `30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »
+
+### aide-magnitogorsk/10-kassym
+
+- `30-scenes-introduction` › « G — Kassym »
+- `60-kassym` › « Comment il parle »
+
+### aide-magnitogorsk/11-ville
+
+- `30-scenes-introduction` › « H — Le trajet, quelle que soit la destination »
+- `30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »
+
+### aide-magnitogorsk/12-baraquement
+
+- `30-scenes-introduction` › « J — Le baraquement »
+
+### aide-magnitogorsk/13-repas
+
+- `30-scenes-introduction` › « K — Le repas de midi »
+
+### aide-magnitogorsk/14-igor
+
+- `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »
+- `40-igor-se-trahit` › « Les cinq répliques »
+
+
+## aide-magnitogorsk-filature
+
+### aide-magnitogorsk-filature/00-filature
+
+- `91-dossier-igor` › « L'homme qui les suit »
+- `30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »
+
+
+## aide-magnitogorsk-premier-soir
+
+### aide-magnitogorsk-premier-soir/00-chambres
+
+- `30-scenes-introduction` › « J — Le baraquement »
+
+### aide-magnitogorsk-premier-soir/10-salle-commune
+
+- `30-scenes-introduction` › « J — Le baraquement »
+- `25-lieux-et-presences` › « La salle commune, le soir — et c'est le cœur »
+
+
+## aide-magnitogorsk-sabotages
+
+### aide-magnitogorsk-sabotages/00-accueil
+
+- `85-secteur-transport` › « Les quatre lieux »
+- `85-secteur-transport` › « Le matin et l'après-midi »
+- `80-sabotages` › « Ce qui ouvre l'enquête »
+
+### aide-magnitogorsk-sabotages/10-arrivee
+
+- `85-secteur-transport` › « Les quatre lieux »
+- `85-secteur-transport` › « Le matin et l'après-midi »
+
+### aide-magnitogorsk-sabotages/20-faddei
+
+- `85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »
+- `85-secteur-transport` › « Faddei Nikitine — ingénieur, responsable du transport »
+- `85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »
+- `80-sabotages` › « Étape 1 — les pièces, chez Faddei »
+- `80-sabotages` › « Étape 2 — le registre des convois »
+- `86-carnet-faddei` › « 3. Le texte à recopier »
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+
+### aide-magnitogorsk-sabotages/30-bureau
+
+- `85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »
+- `85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »
+- `85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »
+- `85-secteur-transport` › « Larissa Kazakova — et sa version est solide »
+- `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
+- `85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »
+- `80-sabotages` › « Étape 4 — la feuille du 27 avril »
+
+### aide-magnitogorsk-sabotages/35-anna-dehors
+
+- `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
+- `80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »
+
+### aide-magnitogorsk-sabotages/70-voie
+
+- `85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »
+- `85-secteur-transport` › « Boris Shcherbakov — entretien des voies »
+- `85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »
+
+### aide-magnitogorsk-sabotages/90-quitter
+
+- `85-secteur-transport` › « Le matin et l'après-midi »
+- `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
+
+
+## revision/socle
+
+### revision/socle/mission
+
+- `105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »
+- `30-scenes-introduction` › « C — L'aparté »
+- `30-scenes-introduction` › « Les quatre apartés »
+
+### revision/socle/dispositif
+
+- `40-igor-se-trahit` › « Les cinq répliques »
+- `40-igor-se-trahit` › « La question qu'il finit par poser »
+- `91-dossier-igor` › « Les six sources, par ordre d'accessibilité »
+
+### revision/socle/verite
+
+- `88-empoisonnement` › « La vérité »
+- `25-lieux-et-presences` › « Ce que l'autopsie donne — et c'est le pont vers tout le reste »
+- `103-acte2-strate3` › « La rencontre — la première larve »
+- `105-epilogue-rapport` › « 1. Révéler la vérité — une des pires solutions »
+
+
+## revision/actes
+
+### revision/actes/acte1
+
+- `50-temporalite` › « Le calendrier »
+- `50-temporalite` › « Le compte, et c'est tout le dispositif »
+- `50-temporalite` › « Pourquoi le lieu, et pas le dossier »
+- `90-creneaux` › « Le constat, et il est plus dur que prévu »
+- `90-creneaux` › « Ce qui se groupe — et c'est là que se gagnent les créneaux »
+- `100-acte2-cadrage` › « Le raccord — comment ils descendent »
+
+### revision/actes/acte2
+
+- `100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »
+- `100-acte2-cadrage` › « Les trois strates, et ce qu'elles font »
+- `100-acte2-cadrage` › « La lumière à la table — le dispositif »
+- `101-acte2-strate1` › « La structure — deux branches, et une seule mène plus bas »
+- `102-acte2-strate2` › « La règle de dosage — intercaler, jamais enchaîner »
+- `102-acte2-strate2` › « Les tubes — en trois phases »
+
+### revision/actes/acte3
+
+- `104-acte3-fuite` › « Le principe de jeu — cinématique et QTE »
+- `104-acte3-fuite` › « L'écart »
+- `104-acte3-fuite` › « La vision — le dernier jet d'horreur »
+- `103-acte2-strate3` › « Le point de non-retour »
+
+### revision/actes/epilogue
+
+- `105-epilogue-rapport` › « L'étau »
+- `105-epilogue-rapport` › « Les trois stratégies »
+- `105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »
+- `105-epilogue-rapport` › « À la table, pendant l'heure finale »
+
+
+## revision/gens
+
+### revision/gens/igor
+
+- `91-dossier-igor` › « La mécanique centrale — et elle n'était écrite nulle part »
+- `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
+- `91-dossier-igor` › « Les pièces, et ce qu'elles pèsent »
+- `40-igor-se-trahit` › « Les cinq répliques »
+- `40-igor-se-trahit` › « Le filet, si personne ne tilte »
+- `30-scenes-introduction` › « B — Comment il parle »
+- `87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »
+
+### revision/gens/yelena
+
+- `91-dossier-igor` › « Yelena Nikitina — le portrait complet »
+- `87-disparitions` › « Yelena Nikitina — au bureau de la police, et c'est le morceau délicat »
+- `25-lieux-et-presences` › « Le bureau de police » › « Qui est là »
+
+### revision/gens/nesteroff
+
+- `25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »
+- `25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »
+- `25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »
+- `88-empoisonnement` › « Nesteroff — les trois paliers »
+- `89-komsomol` › « Comment le dossier vient à eux — Nesteroff râle »
+
+### revision/gens/kassym
+
+- `60-kassym` › « Ce qu'il sait — par sujet »
+- `60-kassym` › « Ce qu'il ne sait pas »
+- `60-kassym` › « Ce qu'il ne dira pas »
+- `60-kassym` › « Il n'explique pas : il demande »
+- `30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » » › « Le plan — il l'a annoté en les attendant, et il l'a donné à la gare »
+- `25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »
+- `50-temporalite` › « Les deux entrées du jour 2, et aucune n'est la bonne »
+
+### revision/gens/larissa
+
+- `80-sabotages` › « Larissa Kazakova »
+- `85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »
+- `85-secteur-transport` › « Larissa Kazakova — et sa version est solide »
+- `85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »
+
+### revision/gens/faddei
+
+- `85-secteur-transport` › « Faddei Nikitine — ingénieur, responsable du transport »
+- `85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »
+- `80-sabotages` › « Étape 1 — les pièces, chez Faddei »
+- `86-carnet-faddei` › « 3. Le texte à recopier »
+
+### revision/gens/grigori
+
+- `89-komsomol` › « Les trois excès de Grigori — et ils sont gratuits »
+- `89-komsomol` › « La vérité »
+- `89-komsomol` › « Ce qui fait preuve, et ce qui n'en fait pas »
+- `25-lieux-et-presences` › « Le quartier du Komsomol » › « Ce qu'ils disent les uns des autres »
+
+### revision/gens/tolia
+
+- `89-komsomol` › « Tolia Zaïtsev — le complice »
+- `25-lieux-et-presences` › « Tolia Zaïtsev — le complice »
+
+### revision/gens/macha
+
+- `25-lieux-et-presences` › « Macha Fenenka — la clé, et elle se mérite »
+- `89-komsomol` › « Étape 4 — Macha Fenenka »
+
+### revision/gens/zykov
+
+- `87-disparitions` › « Kirill Zykov — chef d'équipe, sur le quai, jamais assis »
+- `87-disparitions` › « La contradiction centrale — faveur ou corvée »
+
+### revision/gens/nikiforov
+
+- `87-disparitions` › « Anton Nikiforov — ouvrier, trouvé au déchargement ou au baraquement »
+- `87-disparitions` › « La contradiction centrale — faveur ou corvée »
+
+### revision/gens/gordeeva
+
+- `87-disparitions` › « Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison »
+- `25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qu'ils disent les uns des autres »
+- `25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qui ne vient que si on demande »
+
+### revision/gens/oleg
+
+- `87-disparitions` › « Oleg Belousoff — aux mines, à 5 km »
+- `87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »
+
+### revision/gens/orloff
+
+- `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
+- `87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »
+- `85-secteur-transport` › « Sacha Orloff — le dernier maillon »
+
+### revision/gens/cheskov
+
+- `87-disparitions` › « Viktor Cheskov — le maillon que personne n'a interrogé »
+- `25-lieux-et-presences` › « La nuit du 6 au 7 — un choix à faire, et un seul »
+
+### revision/gens/vinogradoff
+
+- `89-komsomol` › « Vinogradoff — faux et sincère »
+- `25-lieux-et-presences` › « Le bureau de police » › « Ce qu'ils disent des autres »
+
+### revision/gens/moskalev
+
+- `85-secteur-transport` › « Grigori Moskalev — contremaître des convois »
+- `85-secteur-transport` › « Grigori Moskalev — sans lever les yeux de son registre »
+
+### revision/gens/udovenko
+
+- `85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »
+
+### revision/gens/anna
+
+- `85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »
+- `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
+- `80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »
+- `80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »
+
+### revision/gens/timur
+
+- `85-secteur-transport` › « Timur Bakhytov — conducteur de convoi »
+- `85-secteur-transport` › « Timur Bakhytov — au petit matin pendant l'attelage, ou le soir »
+- `85-secteur-transport` › « Si les joueurs accusent Timur Bakhytov »
+
+### revision/gens/zinaida
+
+- `85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »
+- `85-secteur-transport` › « Zinaida Plotnikova — en pansant un cheval, sans se retourner »
+- `80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »
+
+### revision/gens/boris
+
+- `85-secteur-transport` › « Boris Shcherbakov — entretien des voies »
+- `85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »
+- `85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »
+
+### revision/gens/bondarenko
+
+- `85-secteur-transport` › « Yuri Bondarenko — chargement et déchargement »
+- `85-secteur-transport` › « Yuri Bondarenko — entre deux charges, essoufflé »
+
+### revision/gens/avdotya
+
+- `89-komsomol` › « Étape 1 — Avdotya Kuzmina, et elle ouvre tout »
+- `25-lieux-et-presences` › « Le quartier du Komsomol » › « Qui est là »
+
+### revision/gens/sofia
+
+- `25-lieux-et-presences` › « Le quartier du Komsomol » › « Reconstituer l'après-midi du meurtre »
+- `25-lieux-et-presences` › « Le quartier du Komsomol » › « Qui est là »
+
+### revision/gens/maxim
+
+- `25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »
+- `89-komsomol` › « L'horloge »
+
+### revision/gens/ingenieurs
+
+- `25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »
+
+### revision/gens/may
+
+- `25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »
+
+### revision/gens/kelley
+
+- `25-lieux-et-presences` › « Matthew Kelley — un témoignage vrai que personne ne peut croire »
+
+### revision/gens/akmaral
+
+- `25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »
+
+### revision/gens/survivants
+
+- `101-acte2-strate1` › « Branche A · Le survivant — Akim Korolyoff »
+- `103-acte2-strate3` › « Dmitri Volkoff — le dernier frère »
+- `103-acte2-strate3` › « Scénario 2 — l'appel de Dmitri »
+- `25-lieux-et-presences` › « Akim Korolyoff — la bascule »
+
+
+## revision/lieux
+
+### revision/lieux/baraquements
+
+- `25-lieux-et-presences` › « Les baraquements — leur base »
+- `50-temporalite` › « La soirée »
+
+### revision/lieux/dispensaire
+
+- `25-lieux-et-presences` › « Le dispensaire principal »
+- `90-creneaux` › « Le dispensaire — quatre dossiers »
+
+### revision/lieux/police
+
+- `25-lieux-et-presences` › « Le bureau de police »
+
+### revision/lieux/entrepots
+
+- `25-lieux-et-presences` › « La zone de déchargement ouest »
+- `87-disparitions` › « Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison »
+
+### revision/lieux/bloc27
+
+- `25-lieux-et-presences` › « Le bloc 27 — la prison »
+- `90-creneaux` › « Le bloc 27 — deux dossiers »
+
+### revision/lieux/komsomol
+
+- `25-lieux-et-presences` › « Le quartier du Komsomol »
+- `89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »
+
+### revision/lieux/mines
+
+- `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
+- `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines »
+
+### revision/lieux/berezki
+
+- `25-lieux-et-presences` › « Berezki — le village des étrangers »
+- `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
+
+### revision/lieux/fouiller
+
+- `25-lieux-et-presences` › « Les lieux à fouiller »
+- `50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »
+
+
+## revision/pistes
+
+### revision/pistes/deserteur
+
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
+- `71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »
+- `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
+- `25-lieux-et-presences` › « Ce que le lieu donne vraiment »
+
+### revision/pistes/noye
+
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
+- `71-rapports-textes` › « 1932-05/DEC — le noyé · **CLASSÉ — 1er mai** · *une demi-page* »
+- `25-lieux-et-presences` › « Le lac artificiel — *le noyé* »
+
+### revision/pistes/machine
+
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
+- `71-rapports-textes` › « 1932-04/SAB — la machine · **CLASSÉ — 22 avril** »
+- `25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »
+- `25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »
+
+### revision/pistes/empoisonnement
+
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
+- `71-rapports-textes` › « 1932-08/EMP — l'empoisonnement · *pas de tampon* »
+- `88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »
+
+### revision/pistes/sabotages
+
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
+- `71-rapports-textes` › « 1932-09/SAB — les sabotages · *pas de tampon* »
+- `80-sabotages` › « Les sabotages »
+- `85-secteur-transport` › « Ce que chacun répond »
+- `86-carnet-faddei` › « 2. Quand Larissa frappe »
+
+### revision/pistes/pecheur
+
+- `25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »
+- `25-lieux-et-presences` › « La berge de l'Oural — *le pêcheur* »
+- `90-creneaux` › « Le coût par dossier »
+
+### revision/pistes/culte
+
+- `25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »
+- `60-kassym` › « Ce qu'il ne dira pas »
+
+### revision/pistes/archives
+
+- `25-lieux-et-presences` › « Les archives — le seul créneau à péage »
+- `90-creneaux` › « Les archives — deux dossiers y dorment »
+
+### revision/pistes/disparitions
+
+- `71-rapports-textes` › « 1932-03/ENT — les disparitions de matériel · **CLASSÉ — 28 mars** · *deux pages* »
+- `70-rapports-imprimes` › « Ce que les documents doivent conserver »
+- `87-disparitions` › « Les disparitions de matériel — relier, et laisser tirer »
+
+### revision/pistes/komsomol
+
+- `71-rapports-textes` › « 1932-06/MRT — le meurtre au Komsomol · **CLASSÉ — 28 avril** »
+- `89-komsomol` › « Le meurtre au Komsomol — l'innocent qu'on peut encore sauver »
+
+
+## revision/pj
+
+### revision/pj/aparte
+
+- `30-scenes-introduction` › « Les quatre apartés »
+- `30-scenes-introduction` › « 1. Petrenko — les bottes dans l'escalier » › « F — L'aparté »
+- `30-scenes-introduction` › « 2. Krasnoff — la vérification administrative » › « F — L'aparté »
+- `30-scenes-introduction` › « 3. Guseff — le bureau 320 » › « E — L'aparté »
+- `30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff » › « C — L'aparté »
+
+### revision/pj/petrenko
+
+- `10-personnages` › « Les cinq personnages joueurs »
+- `105-epilogue-rapport` › « À la table, pendant l'heure finale »
+
+### revision/pj/krasnov
+
+- `10-personnages` › « Les cinq personnages joueurs »
+- `30-scenes-introduction` › « 2e jour — les valises »
+
+### revision/pj/voronin
+
+- `10-personnages` › « Les cinq personnages joueurs »
+- `30-scenes-introduction` › « C — La porte coulisse : un uniforme »
+
+### revision/pj/gusev
+
+- `10-personnages` › « Les cinq personnages joueurs »
+- `30-scenes-introduction` › « 3. Guseff — le bureau 320 » › « E — L'aparté »
+- `105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »
+
+### revision/pj/volkov
+
+- `10-personnages` › « Les cinq personnages joueurs »
+
+
+## revision/comptes
+
+### revision/comptes/creneaux
+
+- `90-creneaux` › « Les dix dossiers, branchés sur les créneaux »
+- `50-temporalite` › « L'unité : la demi-journée »
+- `50-temporalite` › « Mener la mécanique — la fiche d'arbitrage »
+
+### revision/comptes/calendrier
+
+- `50-temporalite` › « Le calendrier »
+- `50-temporalite` › « La feuille à la table »
+- `50-temporalite` › « Les cinq jours volés »
+- `30-scenes-introduction` › « Le calendrier, posé dans la foulée »
+
+### revision/comptes/distances
+
+- `50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »
+- `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
+
+### revision/comptes/acte2
+
+- `100-acte2-cadrage` › « La Torche sous terre »
+- `100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »
+- `100-acte2-cadrage` › « Le budget d'horreur »
+- `100-acte2-cadrage` › « Le temps sous terre »
+- `102-acte2-strate2` › « Le bassin — Aksinia Volkova »
+
+### revision/comptes/epilogue
+
+- `105-epilogue-rapport` › « L'étau »
+- `105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »
+- `104-acte3-fuite` › « Troisième strate — la Grande Galerie en alerte »
+- `90-creneaux` › « Les trois indispensables — 5 créneaux »
+
+
+## revision/table
+
+### revision/table/depart
+
+- `30-scenes-introduction` › « Le déroulé, pas à pas »
+- `30-scenes-introduction` › « C — Qui joue qui : une enveloppe par joueur »
+- `105-epilogue-rapport` › « Le formulaire — remis au départ, rempli à la fin »
+
+### revision/table/jour1
+
+- `30-scenes-introduction` › « G — Kassym »
+- `30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »
+- `30-scenes-introduction` › « J — Le baraquement »
+- `70-rapports-imprimes` › « Les rapports de police »
+
+### revision/table/demande
+
+- `86-carnet-faddei` › « 3. Le texte à recopier »
+- `25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qui ne vient que si on demande »
+- `89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »
+
+### revision/table/jamais
+
+- `100-acte2-cadrage` › « La lumière à la table — le dispositif »
+- `105-epilogue-rapport` › « Le second formulaire — celui de Guseff »
+
+
+## revision/schemas
+
+### revision/schemas/gens
+
+- `80-sabotages` › « Étape 4 — la feuille du 27 avril »
+- `85-secteur-transport` › « Ce que chacun répond »
+- `85-secteur-transport` › « Sacha Orloff — le dernier maillon »
+
+### revision/schemas/comptes
+
+- `50-temporalite` › « Le calendrier »

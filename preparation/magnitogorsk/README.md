@@ -21,6 +21,7 @@ liste aucune option écartée : **il dit ce qui est joué.**
 | | |
 |---|---|
 | `00-index` | **par lieu, par PNJ, par jour, par dossier** : les sections à lire avant une scène |
+| `vues` | **de quelles sections vient chaque page de l'aide et chaque fiche de révision** — `scripts/verifier-vues.py` dit lesquelles relire |
 | `10-personnages` | les cinq PJ, ce que portent Voronin et Krasnoff, les objets qui servent |
 | `20-descriptions` | **dix-huit lieux en matière à piocher** — une idée par ligne, par palier |
 | `25-lieux-et-presences` | **dix-sept lieux** — qui s'y trouve, dans quelle posture, ce qu'il dit des autres |

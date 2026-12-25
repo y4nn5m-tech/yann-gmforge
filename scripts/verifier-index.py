@@ -17,8 +17,10 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
-RENVOI = re.compile(r"`([^`]+)`((?:\s*›\s*«\s*[^»]+?\s*»)+)")
-TITRE = re.compile(r"«\s*([^»]+?)\s*»")
+# Un titre peut lui-même contenir une citation entre guillemets.
+_TITRE = r"«\s*((?:[^«»]|«[^«»]*»)+?)\s*»"
+RENVOI = re.compile(r"`([^`]+)`((?:\s*›\s*" + _TITRE.replace("((", "(?:(") + r")+)")
+TITRE = re.compile(_TITRE)
 ENTETE = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
 
 

@@ -1,0 +1,468 @@
+{
+ "aide-magnitogorsk/00-couverture": {
+  "`30-scenes-introduction` › « Le déroulé, pas à pas »": "810490d87b76",
+  "`30-scenes-introduction` › « A — Ce qu'on dit hors jeu »": "c4e1f052e0b2"
+ },
+ "aide-magnitogorsk/01-monde": {
+  "`30-scenes-introduction` › « Le déroulé, pas à pas »": "810490d87b76",
+  "`30-scenes-introduction` › « B — Le monde en 1932 — à lire tel quel »": "70f83708a23a"
+ },
+ "aide-magnitogorsk/02-petrenko": {
+  "`30-scenes-introduction` › « 1. Petrenko — les bottes dans l'escalier »": "9b5e97707fb3"
+ },
+ "aide-magnitogorsk/03-krasnoff": {
+  "`30-scenes-introduction` › « 2. Krasnoff — la vérification administrative »": "6018456172f7"
+ },
+ "aide-magnitogorsk/04-guseff": {
+  "`30-scenes-introduction` › « 3. Guseff — le bureau 320 »": "9668021acb04"
+ },
+ "aide-magnitogorsk/05-voronin": {
+  "`30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff »": "1105e66305df"
+ },
+ "aide-magnitogorsk/06-compartiment": {
+  "`30-scenes-introduction` › « 5. Le compartiment — les quatre se rencontrent »": "17f1aa32c589"
+ },
+ "aide-magnitogorsk/07-train": {
+  "`30-scenes-introduction` › « 6. Les sept jours de train »": "5c56eb8edeed"
+ },
+ "aide-magnitogorsk/08-arrivee": {
+  "`30-scenes-introduction` › « A — Tcheliabinsk, puis la steppe — à élider »": "4b24cc67e183",
+  "`30-scenes-introduction` › « B — L'air change »": "787eb2ef8f3f",
+  "`30-scenes-introduction` › « C — Les trois cercles »": "a4ed3d19dd03",
+  "`30-scenes-introduction` › « D — Le débarquement »": "f905bf196d51"
+ },
+ "aide-magnitogorsk/09-gare": {
+  "`30-scenes-introduction` › « E — La gare, l'endroit le plus vivant de la ville »": "990bedcccb3f",
+  "`30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »": "0a5b65533ce3"
+ },
+ "aide-magnitogorsk/10-kassym": {
+  "`30-scenes-introduction` › « G — Kassym »": "ac59f2b671c2",
+  "`60-kassym` › « Comment il parle »": "ed2ad9861834"
+ },
+ "aide-magnitogorsk/11-ville": {
+  "`30-scenes-introduction` › « H — Le trajet, quelle que soit la destination »": "cb8262fa3b7d",
+  "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »": "0f0e20875084"
+ },
+ "aide-magnitogorsk/12-baraquement": {
+  "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9"
+ },
+ "aide-magnitogorsk/13-repas": {
+  "`30-scenes-introduction` › « K — Le repas de midi »": "d78dbca985cb"
+ },
+ "aide-magnitogorsk/14-igor": {
+  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "bba606674ed9",
+  "`40-igor-se-trahit` › « Les cinq répliques »": "c3b9712b3443"
+ },
+ "aide-magnitogorsk-filature/00-filature": {
+  "`91-dossier-igor` › « L'homme qui les suit »": "13824f129c55",
+  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "bba606674ed9"
+ },
+ "aide-magnitogorsk-premier-soir/00-chambres": {
+  "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9"
+ },
+ "aide-magnitogorsk-premier-soir/10-salle-commune": {
+  "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9",
+  "`25-lieux-et-presences` › « La salle commune, le soir — et c'est le cœur »": "dad89d80f309"
+ },
+ "aide-magnitogorsk-sabotages/00-accueil": {
+  "`85-secteur-transport` › « Les quatre lieux »": "a86b78b3f3d6",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`80-sabotages` › « Ce qui ouvre l'enquête »": "e15c33f9a5c7"
+ },
+ "aide-magnitogorsk-sabotages/10-arrivee": {
+  "`85-secteur-transport` › « Les quatre lieux »": "a86b78b3f3d6",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20"
+ },
+ "aide-magnitogorsk-sabotages/20-faddei": {
+  "`85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »": "581eaf7e21c7",
+  "`85-secteur-transport` › « Faddei Nikitine — ingénieur, responsable du transport »": "0b814a61badf",
+  "`85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »": "91da22aa5e6a",
+  "`80-sabotages` › « Étape 1 — les pièces, chez Faddei »": "b3f140a2f449",
+  "`80-sabotages` › « Étape 2 — le registre des convois »": "33d16e4005da",
+  "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4",
+  "`85-secteur-transport` › « Les casiers, au dépôt — gratuit »": "9e60ab7fc3d2"
+ },
+ "aide-magnitogorsk-sabotages/30-bureau": {
+  "`85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »": "581eaf7e21c7",
+  "`85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »": "cf15061992d4",
+  "`85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »": "f8634e18c934",
+  "`85-secteur-transport` › « Larissa Kazakova — et sa version est solide »": "0dd9b578a98f",
+  "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
+  "`85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »": "7324fc88c2ce",
+  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "53925c9c0fce"
+ },
+ "aide-magnitogorsk-sabotages/35-anna-dehors": {
+  "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
+  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "88b81f6f71d2"
+ },
+ "aide-magnitogorsk-sabotages/70-voie": {
+  "`85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »": "ebf064946a6a",
+  "`85-secteur-transport` › « Boris Shcherbakov — entretien des voies »": "31051691ecd5",
+  "`85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »": "5c9eae96f97d"
+ },
+ "aide-magnitogorsk-sabotages/90-quitter": {
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
+ },
+ "revision/socle/mission": {
+  "`105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »": "48461f330728",
+  "`30-scenes-introduction` › « C — L'aparté »": "b572e302ceda",
+  "`30-scenes-introduction` › « Les quatre apartés »": "b966f2692af7"
+ },
+ "revision/socle/dispositif": {
+  "`40-igor-se-trahit` › « Les cinq répliques »": "c3b9712b3443",
+  "`40-igor-se-trahit` › « La question qu'il finit par poser »": "71f85bb6a743",
+  "`91-dossier-igor` › « Les six sources, par ordre d'accessibilité »": "5e1a4a06a129"
+ },
+ "revision/socle/verite": {
+  "`88-empoisonnement` › « La vérité »": "598e175b4f8f",
+  "`25-lieux-et-presences` › « Ce que l'autopsie donne — et c'est le pont vers tout le reste »": "7f0b763cdd02",
+  "`103-acte2-strate3` › « La rencontre — la première larve »": "fa576c91b4be",
+  "`105-epilogue-rapport` › « 1. Révéler la vérité — une des pires solutions »": "9287fca594f6"
+ },
+ "revision/actes/acte1": {
+  "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca",
+  "`50-temporalite` › « Le compte, et c'est tout le dispositif »": "df747bdf2050",
+  "`50-temporalite` › « Pourquoi le lieu, et pas le dossier »": "4aa359c0ab86",
+  "`90-creneaux` › « Le constat, et il est plus dur que prévu »": "a6ec9ce80f1b",
+  "`90-creneaux` › « Ce qui se groupe — et c'est là que se gagnent les créneaux »": "aeb3e2d3f7cf",
+  "`100-acte2-cadrage` › « Le raccord — comment ils descendent »": "58ce563c0333"
+ },
+ "revision/actes/acte2": {
+  "`100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »": "f152a9f24202",
+  "`100-acte2-cadrage` › « Les trois strates, et ce qu'elles font »": "aafc58e11afc",
+  "`100-acte2-cadrage` › « La lumière à la table — le dispositif »": "ec9d6f1fce2d",
+  "`101-acte2-strate1` › « La structure — deux branches, et une seule mène plus bas »": "0c937eadc27a",
+  "`102-acte2-strate2` › « La règle de dosage — intercaler, jamais enchaîner »": "e3abeaead810",
+  "`102-acte2-strate2` › « Les tubes — en trois phases »": "4618e8745376"
+ },
+ "revision/actes/acte3": {
+  "`104-acte3-fuite` › « Le principe de jeu — cinématique et QTE »": "050c8a2fe798",
+  "`104-acte3-fuite` › « L'écart »": "cdfe879c23df",
+  "`104-acte3-fuite` › « La vision — le dernier jet d'horreur »": "19a2cc075ecd",
+  "`103-acte2-strate3` › « Le point de non-retour »": "521c084d88c0"
+ },
+ "revision/actes/epilogue": {
+  "`105-epilogue-rapport` › « L'étau »": "b73a4df827b4",
+  "`105-epilogue-rapport` › « Les trois stratégies »": "21ca2ef66dd8",
+  "`105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »": "5904f3004a28",
+  "`105-epilogue-rapport` › « À la table, pendant l'heure finale »": "cb34041ae9dd"
+ },
+ "revision/gens/igor": {
+  "`91-dossier-igor` › « La mécanique centrale — et elle n'était écrite nulle part »": "166bd5074f2b",
+  "`91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »": "aa6fdde01cd6",
+  "`91-dossier-igor` › « Les pièces, et ce qu'elles pèsent »": "adeae1be806e",
+  "`40-igor-se-trahit` › « Les cinq répliques »": "c3b9712b3443",
+  "`40-igor-se-trahit` › « Le filet, si personne ne tilte »": "5b07d5b75b1b",
+  "`30-scenes-introduction` › « B — Comment il parle »": "e3796e4a6e2e",
+  "`87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »": "78f4a72ccd76"
+ },
+ "revision/gens/yelena": {
+  "`91-dossier-igor` › « Yelena Nikitina — le portrait complet »": "02a83cff7cea",
+  "`87-disparitions` › « Yelena Nikitina — au bureau de la police, et c'est le morceau délicat »": "20f41b366c3c",
+  "`25-lieux-et-presences` › « Le bureau de police » › « Qui est là »": "43fb31086206"
+ },
+ "revision/gens/nesteroff": {
+  "`25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »": "c47c09f5d0b5",
+  "`25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »": "10c93982069c",
+  "`25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »": "0ba1677d6251",
+  "`88-empoisonnement` › « Nesteroff — les trois paliers »": "074e351cea73",
+  "`89-komsomol` › « Comment le dossier vient à eux — Nesteroff râle »": "c2cfa07d0247"
+ },
+ "revision/gens/kassym": {
+  "`60-kassym` › « Ce qu'il sait — par sujet »": "5b8a769ee7e9",
+  "`60-kassym` › « Ce qu'il ne sait pas »": "93751fde7ecb",
+  "`60-kassym` › « Ce qu'il ne dira pas »": "2a0bcc1dc41e",
+  "`60-kassym` › « Il n'explique pas : il demande »": "178d0b6b358c",
+  "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » » › « Le plan — il l'a annoté en les attendant, et il l'a donné à la gare »": "635e573dbabb",
+  "`25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »": "558809415f6c",
+  "`50-temporalite` › « Les deux entrées du jour 2, et aucune n'est la bonne »": "de160fae3c6e"
+ },
+ "revision/gens/larissa": {
+  "`80-sabotages` › « Larissa Kazakova »": "e68581584e64",
+  "`85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »": "f8634e18c934",
+  "`85-secteur-transport` › « Larissa Kazakova — et sa version est solide »": "0dd9b578a98f",
+  "`85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »": "348c1aaeca01"
+ },
+ "revision/gens/faddei": {
+  "`85-secteur-transport` › « Faddei Nikitine — ingénieur, responsable du transport »": "0b814a61badf",
+  "`85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »": "91da22aa5e6a",
+  "`80-sabotages` › « Étape 1 — les pièces, chez Faddei »": "b3f140a2f449",
+  "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4"
+ },
+ "revision/gens/grigori": {
+  "`89-komsomol` › « Les trois excès de Grigori — et ils sont gratuits »": "7f63156a24c9",
+  "`89-komsomol` › « La vérité »": "e5251f4c6559",
+  "`89-komsomol` › « Ce qui fait preuve, et ce qui n'en fait pas »": "d471a4de1891",
+  "`25-lieux-et-presences` › « Le quartier du Komsomol » › « Ce qu'ils disent les uns des autres »": "aa9f27a27145"
+ },
+ "revision/gens/tolia": {
+  "`89-komsomol` › « Tolia Zaïtsev — le complice »": "0467dbfcd5ef",
+  "`25-lieux-et-presences` › « Tolia Zaïtsev — le complice »": "bbb29383191d"
+ },
+ "revision/gens/macha": {
+  "`25-lieux-et-presences` › « Macha Fenenka — la clé, et elle se mérite »": "34e90e323acf",
+  "`89-komsomol` › « Étape 4 — Macha Fenenka »": "a60cf0bf523c"
+ },
+ "revision/gens/zykov": {
+  "`87-disparitions` › « Kirill Zykov — chef d'équipe, sur le quai, jamais assis »": "7b8fedf5a874",
+  "`87-disparitions` › « La contradiction centrale — faveur ou corvée »": "f537950d9425"
+ },
+ "revision/gens/nikiforov": {
+  "`87-disparitions` › « Anton Nikiforov — ouvrier, trouvé au déchargement ou au baraquement »": "7bc6c654e697",
+  "`87-disparitions` › « La contradiction centrale — faveur ou corvée »": "f537950d9425"
+ },
+ "revision/gens/gordeeva": {
+  "`87-disparitions` › « Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison »": "288e7220705d",
+  "`25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qu'ils disent les uns des autres »": "ce9fb01f1f7e",
+  "`25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qui ne vient que si on demande »": "f03e3372cd04"
+ },
+ "revision/gens/oleg": {
+  "`87-disparitions` › « Oleg Belousoff — aux mines, à 5 km »": "7ca0c24cc849",
+  "`87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »": "78f4a72ccd76"
+ },
+ "revision/gens/orloff": {
+  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "854db16aafe2",
+  "`87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »": "890c3d184ee1",
+  "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff"
+ },
+ "revision/gens/cheskov": {
+  "`87-disparitions` › « Viktor Cheskov — le maillon que personne n'a interrogé »": "cfe4fcda9aca",
+  "`25-lieux-et-presences` › « La nuit du 6 au 7 — un choix à faire, et un seul »": "bc1adfda161e"
+ },
+ "revision/gens/vinogradoff": {
+  "`89-komsomol` › « Vinogradoff — faux et sincère »": "ec8f600dadb7",
+  "`25-lieux-et-presences` › « Le bureau de police » › « Ce qu'ils disent des autres »": "63009368503c"
+ },
+ "revision/gens/moskalev": {
+  "`85-secteur-transport` › « Grigori Moskalev — contremaître des convois »": "b318d4463dee",
+  "`85-secteur-transport` › « Grigori Moskalev — sans lever les yeux de son registre »": "cbda34a7b243"
+ },
+ "revision/gens/udovenko": {
+  "`85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »": "335a9f03ed9c"
+ },
+ "revision/gens/anna": {
+  "`85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »": "cf15061992d4",
+  "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
+  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "88b81f6f71d2",
+  "`80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »": "2246389f4d14"
+ },
+ "revision/gens/timur": {
+  "`85-secteur-transport` › « Timur Bakhytov — conducteur de convoi »": "a1fd9505729e",
+  "`85-secteur-transport` › « Timur Bakhytov — au petit matin pendant l'attelage, ou le soir »": "a673bc974c4e",
+  "`85-secteur-transport` › « Si les joueurs accusent Timur Bakhytov »": "c652efe3a41e"
+ },
+ "revision/gens/zinaida": {
+  "`85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »": "9a8d0b887b20",
+  "`85-secteur-transport` › « Zinaida Plotnikova — en pansant un cheval, sans se retourner »": "fb20a54e72ac",
+  "`80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »": "a62ca58dcfe4"
+ },
+ "revision/gens/boris": {
+  "`85-secteur-transport` › « Boris Shcherbakov — entretien des voies »": "31051691ecd5",
+  "`85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »": "5c9eae96f97d",
+  "`85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »": "ebf064946a6a"
+ },
+ "revision/gens/bondarenko": {
+  "`85-secteur-transport` › « Yuri Bondarenko — chargement et déchargement »": "27aafdc813c2",
+  "`85-secteur-transport` › « Yuri Bondarenko — entre deux charges, essoufflé »": "864fa614d4cc"
+ },
+ "revision/gens/avdotya": {
+  "`89-komsomol` › « Étape 1 — Avdotya Kuzmina, et elle ouvre tout »": "c5b1ced41603",
+  "`25-lieux-et-presences` › « Le quartier du Komsomol » › « Qui est là »": "f837a12b8887"
+ },
+ "revision/gens/sofia": {
+  "`25-lieux-et-presences` › « Le quartier du Komsomol » › « Reconstituer l'après-midi du meurtre »": "22d5c1ef252b",
+  "`25-lieux-et-presences` › « Le quartier du Komsomol » › « Qui est là »": "f837a12b8887"
+ },
+ "revision/gens/maxim": {
+  "`25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »": "560ebfd9fcad",
+  "`89-komsomol` › « L'horloge »": "c42a9ea3e553"
+ },
+ "revision/gens/ingenieurs": {
+  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "60d64acaabbf"
+ },
+ "revision/gens/may": {
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "0e262a1ef49e"
+ },
+ "revision/gens/kelley": {
+  "`25-lieux-et-presences` › « Matthew Kelley — un témoignage vrai que personne ne peut croire »": "8257f3266d12"
+ },
+ "revision/gens/akmaral": {
+  "`25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »": "558809415f6c"
+ },
+ "revision/gens/survivants": {
+  "`101-acte2-strate1` › « Branche A · Le survivant — Akim Korolyoff »": "257f2d24a7a5",
+  "`103-acte2-strate3` › « Dmitri Volkoff — le dernier frère »": "fb2a0d8e5e27",
+  "`103-acte2-strate3` › « Scénario 2 — l'appel de Dmitri »": "23c1842182a1",
+  "`25-lieux-et-presences` › « Akim Korolyoff — la bascule »": "151a3b6308d1"
+ },
+ "revision/lieux/baraquements": {
+  "`25-lieux-et-presences` › « Les baraquements — leur base »": "86ac0a168c13",
+  "`50-temporalite` › « La soirée »": "e40f8884b26a"
+ },
+ "revision/lieux/dispensaire": {
+  "`25-lieux-et-presences` › « Le dispensaire principal »": "99946854862e",
+  "`90-creneaux` › « Le dispensaire — quatre dossiers »": "9f797afb1c41"
+ },
+ "revision/lieux/police": {
+  "`25-lieux-et-presences` › « Le bureau de police »": "6858804d33c2"
+ },
+ "revision/lieux/entrepots": {
+  "`25-lieux-et-presences` › « La zone de déchargement ouest »": "4974c154b633",
+  "`87-disparitions` › « Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison »": "288e7220705d"
+ },
+ "revision/lieux/bloc27": {
+  "`25-lieux-et-presences` › « Le bloc 27 — la prison »": "0b18c93c3941",
+  "`90-creneaux` › « Le bloc 27 — deux dossiers »": "e802cba56e74"
+ },
+ "revision/lieux/komsomol": {
+  "`25-lieux-et-presences` › « Le quartier du Komsomol »": "71c445a3f4b3",
+  "`89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »": "b511ffab64e5"
+ },
+ "revision/lieux/mines": {
+  "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d",
+  "`25-lieux-et-presences` › « Le mont Magnitnaïa — les mines »": "c5276b98e0d6"
+ },
+ "revision/lieux/berezki": {
+  "`25-lieux-et-presences` › « Berezki — le village des étrangers »": "8a54245ae4cb",
+  "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d"
+ },
+ "revision/lieux/fouiller": {
+  "`25-lieux-et-presences` › « Les lieux à fouiller »": "f2e1058a4b94",
+  "`50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »": "9ba922a39a45"
+ },
+ "revision/pistes/deserteur": {
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
+  "`71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »": "92f320723947",
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2080fd96a5e6",
+  "`25-lieux-et-presences` › « Ce que le lieu donne vraiment »": "5063ce2ade76"
+ },
+ "revision/pistes/noye": {
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
+  "`71-rapports-textes` › « 1932-05/DEC — le noyé · **CLASSÉ — 1er mai** · *une demi-page* »": "baa2d938bb9e",
+  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "f227c8273f98"
+ },
+ "revision/pistes/machine": {
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
+  "`71-rapports-textes` › « 1932-04/SAB — la machine · **CLASSÉ — 22 avril** »": "d6f0299328a6",
+  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "1dedab3dfdf0",
+  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "60d64acaabbf"
+ },
+ "revision/pistes/empoisonnement": {
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
+  "`71-rapports-textes` › « 1932-08/EMP — l'empoisonnement · *pas de tampon* »": "4904a0737a53",
+  "`88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »": "26befc068ba0"
+ },
+ "revision/pistes/sabotages": {
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
+  "`71-rapports-textes` › « 1932-09/SAB — les sabotages · *pas de tampon* »": "bd2ace3519a2",
+  "`80-sabotages` › « Les sabotages »": "e08a03ea1a06",
+  "`85-secteur-transport` › « Ce que chacun répond »": "553f82e081b5",
+  "`86-carnet-faddei` › « 2. Quand Larissa frappe »": "83efa5dea375"
+ },
+ "revision/pistes/pecheur": {
+  "`25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »": "10c93982069c",
+  "`25-lieux-et-presences` › « La berge de l'Oural — *le pêcheur* »": "3cd2275baa7d",
+  "`90-creneaux` › « Le coût par dossier »": "851bbf98bd25"
+ },
+ "revision/pistes/culte": {
+  "`25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »": "558809415f6c",
+  "`60-kassym` › « Ce qu'il ne dira pas »": "2a0bcc1dc41e"
+ },
+ "revision/pistes/archives": {
+  "`25-lieux-et-presences` › « Les archives — le seul créneau à péage »": "eda322a30f5f",
+  "`90-creneaux` › « Les archives — deux dossiers y dorment »": "a677f89fe71a"
+ },
+ "revision/pistes/disparitions": {
+  "`71-rapports-textes` › « 1932-03/ENT — les disparitions de matériel · **CLASSÉ — 28 mars** · *deux pages* »": "d1e8a63bb62f",
+  "`70-rapports-imprimes` › « Ce que les documents doivent conserver »": "389620ace6a2",
+  "`87-disparitions` › « Les disparitions de matériel — relier, et laisser tirer »": "479a99ee1ff7"
+ },
+ "revision/pistes/komsomol": {
+  "`71-rapports-textes` › « 1932-06/MRT — le meurtre au Komsomol · **CLASSÉ — 28 avril** »": "1edfb5295ba4",
+  "`89-komsomol` › « Le meurtre au Komsomol — l'innocent qu'on peut encore sauver »": "ce2cd8c9dad2"
+ },
+ "revision/pj/aparte": {
+  "`30-scenes-introduction` › « Les quatre apartés »": "b966f2692af7",
+  "`30-scenes-introduction` › « 1. Petrenko — les bottes dans l'escalier » › « F — L'aparté »": "7e51f794b31e",
+  "`30-scenes-introduction` › « 2. Krasnoff — la vérification administrative » › « F — L'aparté »": "d8d5959817fe",
+  "`30-scenes-introduction` › « 3. Guseff — le bureau 320 » › « E — L'aparté »": "560819db1bbe",
+  "`30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff » › « C — L'aparté »": "b572e302ceda"
+ },
+ "revision/pj/petrenko": {
+  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`105-epilogue-rapport` › « À la table, pendant l'heure finale »": "cb34041ae9dd"
+ },
+ "revision/pj/krasnov": {
+  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`30-scenes-introduction` › « 2e jour — les valises »": "95efdf36bd10"
+ },
+ "revision/pj/voronin": {
+  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`30-scenes-introduction` › « C — La porte coulisse : un uniforme »": "6a9909498ce7"
+ },
+ "revision/pj/gusev": {
+  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`30-scenes-introduction` › « 3. Guseff — le bureau 320 » › « E — L'aparté »": "560819db1bbe",
+  "`105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »": "5904f3004a28"
+ },
+ "revision/pj/volkov": {
+  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888"
+ },
+ "revision/comptes/creneaux": {
+  "`90-creneaux` › « Les dix dossiers, branchés sur les créneaux »": "43df640ffb42",
+  "`50-temporalite` › « L'unité : la demi-journée »": "190b89f81148",
+  "`50-temporalite` › « Mener la mécanique — la fiche d'arbitrage »": "074063a3d6e6"
+ },
+ "revision/comptes/calendrier": {
+  "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca",
+  "`50-temporalite` › « La feuille à la table »": "8f1c710bbf3d",
+  "`50-temporalite` › « Les cinq jours volés »": "4bc9b6938e4f",
+  "`30-scenes-introduction` › « Le calendrier, posé dans la foulée »": "5f44243722e8"
+ },
+ "revision/comptes/distances": {
+  "`50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »": "9ba922a39a45",
+  "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d"
+ },
+ "revision/comptes/acte2": {
+  "`100-acte2-cadrage` › « La Torche sous terre »": "f4aaf295a61d",
+  "`100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »": "f152a9f24202",
+  "`100-acte2-cadrage` › « Le budget d'horreur »": "a9556954a986",
+  "`100-acte2-cadrage` › « Le temps sous terre »": "dd35a1b11f72",
+  "`102-acte2-strate2` › « Le bassin — Aksinia Volkova »": "b53d7bf4f233"
+ },
+ "revision/comptes/epilogue": {
+  "`105-epilogue-rapport` › « L'étau »": "b73a4df827b4",
+  "`105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »": "48461f330728",
+  "`104-acte3-fuite` › « Troisième strate — la Grande Galerie en alerte »": "265896991b90",
+  "`90-creneaux` › « Les trois indispensables — 5 créneaux »": "554ce4348346"
+ },
+ "revision/table/depart": {
+  "`30-scenes-introduction` › « Le déroulé, pas à pas »": "810490d87b76",
+  "`30-scenes-introduction` › « C — Qui joue qui : une enveloppe par joueur »": "9a3e22ac139a",
+  "`105-epilogue-rapport` › « Le formulaire — remis au départ, rempli à la fin »": "fde720b5c927"
+ },
+ "revision/table/jour1": {
+  "`30-scenes-introduction` › « G — Kassym »": "ac59f2b671c2",
+  "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »": "0f0e20875084",
+  "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9",
+  "`70-rapports-imprimes` › « Les rapports de police »": "3c9a450a5ac3"
+ },
+ "revision/table/demande": {
+  "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4",
+  "`25-lieux-et-presences` › « La zone de déchargement ouest » › « Ce qui ne vient que si on demande »": "f03e3372cd04",
+  "`89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »": "b511ffab64e5"
+ },
+ "revision/table/jamais": {
+  "`100-acte2-cadrage` › « La lumière à la table — le dispositif »": "ec9d6f1fce2d",
+  "`105-epilogue-rapport` › « Le second formulaire — celui de Guseff »": "f38fa687c64d"
+ },
+ "revision/schemas/gens": {
+  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "53925c9c0fce",
+  "`85-secteur-transport` › « Ce que chacun répond »": "553f82e081b5",
+  "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff"
+ },
+ "revision/schemas/comptes": {
+  "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca"
+ }
+}

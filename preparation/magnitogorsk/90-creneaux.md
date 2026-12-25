@@ -44,7 +44,7 @@ dossier, dit ce qui se groupe, et tranche ce qu'on peut perdre.
 
 ## Ce qui se groupe — et c'est là que se gagnent les créneaux
 
-**Trois lieux servent plusieurs dossiers.** Un groupe qui l'a compris fait deux dossiers pour un
+**Quatre lieux servent plusieurs dossiers.** Un groupe qui l'a compris fait deux dossiers pour un
 créneau.
 
 ### Le dispensaire — quatre dossiers

@@ -67,13 +67,25 @@ Cinq kilomètres. Des voies étroites, des traces de roues larges imprimées dan
 **Trop longues pour être surveillées**, sauf à se séparer — ce qui est une mauvaise idée et doit le
 rester.
 
+**S'ils veulent aller voir les rails**, on ne refuse pas, on annonce le prix : *« Une heure de marche pour
+y aller, autant pour revenir. Vous y passerez la demi-journée. Vous y allez ? »* **Un créneau.**
+
+- **Au virage du km 3,5** : une dizaine de traverses neuves, plus claires, et du minerai renversé en
+  contrebas. La voie est réparée, les convois roulent. Le bout de rail abîmé est chez Faddei.
+- **Aucune trace, aucun objet** : l'équipe a tout piétiné en dégageant. Ne rien y mettre qui désigne.
+- **Shcherbakov est là**, et il montre le joint : une grande clé, dix minutes, seul, sans force
+  particulière, mais il faut savoir où desserrer. **Ça ferme la piste du costaud et rouvre le cercle
+  des neuf.** Ses répliques sont plus bas, dans *Ce que chacun répond*.
+- **Ni clôture, ni lampe, ni garde** depuis le dépôt. La nuit, personne ne voit personne : c'est ce qui
+  donne l'idée de la veille.
+
 ---
 
 ## Le matin et l'après-midi
 
 | | Ce qu'on trouve en arrivant |
 |---|---|
-| **le matin** | les convois arrivent l'un derrière l'autre, chargés : du bruit, de la poussière rouge, il faut s'écarter des voies. Deux hommes attendent devant la cabane, des papiers à la main. **Bakhytov repasse vers onze heures et demie** |
+| **le matin** | les convois arrivent l'un derrière l'autre, chargés : du bruit, de la poussière rouge. Deux hommes attendent devant la cabane, des papiers à la main. **Bakhytov repasse vers onze heures et demie** |
 | **l'après-midi** | on décharge à la chaîne, les gestes sont lents |
 | **vers six heures du soir** | on rentre les wagonnets à la main, Udovenko met la barre, et tout le monde s'en va |
 

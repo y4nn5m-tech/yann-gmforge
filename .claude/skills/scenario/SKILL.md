@@ -18,6 +18,7 @@ scénario à l'autre. `<s>` est le nom du scénario.
 | **la source** | `sources/<s>/` (ignoré par git) | le scénario du commerce, mot pour mot. Se vérifie par `grep`, ne se reformule pas |
 | **la préparation** | `preparation/<s>/` | **ce qu'on mène à la table, et elle fait foi.** Une décision qui n'y est pas n'existe pas le jour de la partie. Jamais le fichier de même nom dans `travail/`. Les scénarios préparés avant ce dossier n'en ont pas : leurs documents dans `src/` font foi |
 | **l'index** | `preparation/<s>/*-index.md` | par lieu, par PNJ, par jour, par dossier : les sections de la préparation à lire, désignées par leur **titre**, jamais par un numéro de ligne |
+| **les vues** | `preparation/<s>/vues.md` | pour chaque page de l'aide et chaque fiche de révision, les sections de la préparation dont elle se tire. `vues.json` garde leur état à la dernière relecture ; il ne s'écrit que par le script |
 | **le dialogue** | `travail/<s>/*-repetitions-dialogue.md` | ce qui se dit à la table pendant une répétition, et rien d'autre |
 | **le carnet** | `travail/<s>/*-repetitions.md` (pas le dialogue) | le pourquoi des répétitions : règle mère, règles dégagées, fil, fautes relevées, encarts de conduite |
 | **les questions de conduite** | `modele/QUESTIONS-conduite.md` | les questions sur le métier de meneur, valables pour tout scénario : la règle seule, sans exemple tiré d'un scénario |
@@ -74,6 +75,7 @@ aucune.
 | **le carnet** | voir la skill `repetition` ; hors répétition, une règle de conduite dégagée y va |
 | **la préparation** | chaque décision validée, dans le fichier qui la mène, phrase montrée avant |
 | **l'index** | une section créée ou renommée en préparation y est reportée, puis `python3 scripts/verifier-index.py <s>` doit sortir sans renvoi cassé |
+| **les vues** | `python3 scripts/verifier-vues.py <s>` nomme les pages de l'aide et les fiches à relire. Chacune se relit contre la section citée, se corrige, puis `--relu <vue>`. **Jamais `--relu` sans avoir relu** ; ce qui reste est « à reporter » |
 | **les questions** | les questions posées pendant l'étape, classées ; les questions de conduite si l'une est générale |
 | **la page de suivi** | les points ouverts ajoutés ou retirés, les tâches cochées |
 | **la campagne** | un arbitrage touché, une séance jouée au journal |

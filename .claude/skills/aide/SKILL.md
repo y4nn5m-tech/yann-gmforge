@@ -58,11 +58,12 @@ dans l'index, et les entrées qui le citent sont les unités à reprendre.
 
 Au bilan d'une journée de jeu répétée, ou entre deux séances :
 
-1. Prendre les « à reporter » de l'aide, et les sections de préparation modifiées depuis la
-   dernière passe (`git log` / `git diff` sur `preparation/<s>/`).
-2. Pour chaque section modifiée, chercher son titre dans l'index : les entrées qui la citent
-   désignent les unités à reprendre.
+1. Prendre les « à reporter » de l'aide.
+2. `python3 scripts/verifier-vues.py <s>` : il nomme les pages et les fiches de révision dont une
+   section source a changé.
 3. Reprendre ces unités, montrées avant d'être écrites, puis compiler.
+4. Pour chaque vue relue : `python3 scripts/verifier-vues.py <s> --relu <vue>`. Une page nouvelle
+   s'ajoute d'abord à `preparation/<s>/vues.md`.
 
 ## Clore l'étape
 

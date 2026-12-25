@@ -11,7 +11,7 @@ ne servent pas.
 | **Guseff** | agent officieux | 12 (d8) | Prudent · Cartésien · Inquisiteur | *Fondations du Léninisme*, Staline, 164 p., **dédicacé** |
 | **Volkoff** | komsomolets | 10 (d6) | Crochetage | — |
 
-**Caractéristiques** : Petrenko FOR 12 · DEX 13 · INT 14 · CON 10 · SAG 8 · CHA 12.
+**Caractéristiques** : Petrenko FOR 12 · DEX 13 · INT 14 · CON 10 · SAG 12 · CHA 8.
 Voronin FOR 14 · DEX 14 · INT 10 · CON 12 · SAG 9 · CHA 10.
 
 **Les dés de ressource** — Torche, Bagou, Santé mentale — sont dans

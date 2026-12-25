@@ -143,8 +143,8 @@ donner la clé.
 
 ## La contradiction centrale — faveur ou corvée
 
-**C'est la mécanique du dossier**, l'équivalent de la fausse entrée au registre des convois. Elle ne
-se voit qu'en interrogeant les deux hommes **séparément**, et en comparant.
+**C'est la mécanique du dossier**, l'équivalent de la feuille de pointage du 27 avril dans les
+sabotages. Elle ne se voit qu'en interrogeant les deux hommes **séparément**, et en comparant.
 
 ### Ce que dit Zykov, seul
 
@@ -310,8 +310,7 @@ Les trois paliers sont dans `sources/magnitogorsk-aides-ia/`. **Quatre précisio
   explosifs de Larissa arrive avec un capital — ou avec une dette. `85-secteur-transport.md` le
   traite comme le dernier maillon de l'autre dossier ; **c'est le même homme, le même café, et il
   s'en souvient.**
-- **Un créneau à la gare peut servir les deux dossiers** — à ajouter à la table des lieux partagés
-  de `90-creneaux.md`.
+- **Un créneau à la gare peut servir les deux dossiers** (`90-creneaux.md`, « Ce qui se groupe »).
 - **Les deux acheteurs qu'il lâche au palier 2 ne mènent nulle part** : on y trouve ce qu'il a dit,
   et rien derrière.
 - **Il s'en sort parce qu'il est utile, pas faute de preuves.** Il dénonce (`105` : *« le risque de

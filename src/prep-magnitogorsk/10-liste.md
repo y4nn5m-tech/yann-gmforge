@@ -279,7 +279,7 @@ de kraft, un contrecollage, ou le jauni
 ☑ ~~Relever les caractéristiques~~ de Krasnoff, Guseff et Volkoff sur les fiches, et recontrôler
 les dés de Torche, Bagou et Santé mentale — *relevées le 16 décembre dans `fiches-magnitogorsk.py` :
 les dés de départ sont ceux de la planche*\
-☐ **Le Bagou en cours de partie** — *le Bagou de Petrenko, Krasnoff et Guseff n'est relevé nulle part depuis l'acte 1* — *planche dans `src/note-magnitogorsk/40-planche.md`*\
+☐ **Le Bagou en cours de partie** — *le Bagou de Petrenko, Krasnoff et Guseff n'est relevé nulle part depuis l'acte 1* — *dés de départ dans `10-personnages`*\
 ☐ **Qui peut découvrir quoi** — chaque PJ a-t-il de quoi trouver ce que les autres ne peuvent pas ?
 *Guseff est l'exception, c'est son métier*\
 ☑ ~~L'agression d'une larve~~ — *tranchée dans `103` : Kassym marque sans tuer, un PJ est

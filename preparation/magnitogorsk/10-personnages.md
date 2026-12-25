@@ -14,8 +14,15 @@ ne servent pas.
 **Caractéristiques** : Petrenko FOR 12 · DEX 13 · INT 14 · CON 10 · SAG 12 · CHA 8.
 Voronin FOR 14 · DEX 14 · INT 10 · CON 12 · SAG 9 · CHA 10.
 
-**Les dés de ressource** — Torche, Bagou, Santé mentale — sont dans
-`src/note-magnitogorsk/40-planche.md`.
+**Les dés de ressource, au départ** :
+
+| | Torche | Bagou | Santé mentale |
+|---|---|---|---|
+| **Petrenko** | d10 | d6 | d8 |
+| **Krasnoff** | d8 | d8 | d8 |
+| **Voronin** | d8 | d6 | d10 |
+| **Guseff** | d10 | d8 | d6 |
+| **Volkoff** | d6 | d8 | d10 |
 
 **Petrenko est bureaucrate**, pas ingénieur. Droit à l'Université d'État de Moscou, « un talent
 certain pour la compréhension et la mémorisation des réglementations ».
@@ -27,9 +34,8 @@ certain pour la compréhension et la mémorisation des réglementations ».
 Uniforme de capitaine · pistolet Tokarev TT 33 (d8) · papiers militaires · couteau · montre de poche.
 
 1. **La montre.** C'est l'instrument de mesure du scénario.
-2. **Le Tokarev**, qui ne sert qu'à être vu — arbitrage B1.
-3. **Le statut militaire**, sur lequel repose la vraie mission transmise de vive voix par Tikhonoff —
-   arbitrage A4.
+2. **Le Tokarev**, qui ne sert qu'à être vu.
+3. **Le statut militaire**, sur lequel repose la vraie mission transmise de vive voix par Tikhonoff.
 4. **La hiérarchie.** Tikhonoff dit à Voronin : *« Trois civils vous accompagneront. Vous êtes leur
    supérieur hiérarchique. »*
 

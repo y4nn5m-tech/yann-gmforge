@@ -28,7 +28,6 @@ reçoit Krasnoff** — préparation, « 0. Avant la première scène » (décid�
 :::
 
 ::: {.jeu lab="Ce que la composition règle d'elle-même"}
-Les cinq prétirés moins Kassym font **exactement quatre PJ** : aucun n'est écarté, et la note
-gardait de toute façon Alekseï dès qu'il y a de quoi le jouer. **L'épilogue garde donc son
-contre-rapport**, et les deux dernières lames tombent comme la note les décrit.
+Les cinq prétirés moins Kassym font **exactement quatre PJ** : aucun n'est écarté.
+**L'épilogue garde donc son contre-rapport.**
 :::

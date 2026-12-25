@@ -15,8 +15,8 @@ dossier, dit ce qui se groupe, et tranche ce qu'on peut perdre.
 
 **Ce n'est donc pas « deux pistes tombent ». C'est la moitié de l'acte 1 qui ne sera pas jouée.**
 
-> **Et c'est cohérent avec le propos.** L'arbitrage A6 dit déjà que Larissa « ne ferme qu'un dossier
-> sur cinq » et que « quatre morts inexpliquées et un chef de police à juger restent sur la table ».
+> **Et c'est cohérent avec le propos.** Larissa ne ferme qu'un dossier sur cinq : quatre
+> morts inexpliquées et un chef de police à juger restent sur la table.
 > Le rapport final **doit** être incomplet. Ce qui change, c'est qu'on le sait d'avance et qu'on
 > peut le piloter.
 
@@ -100,7 +100,7 @@ même prison. **Une visite, deux dossiers.**
 | Dossier | Pourquoi |
 |---|---|
 | **Les archives** | 1 créneau. Sans elles, deux dossiers n'existent pas |
-| **Les sabotages** | 2 créneaux. **Larissa est la monnaie de l'épilogue** — A6 |
+| **Les sabotages** | 2 créneaux. **Larissa est la monnaie de l'épilogue** |
 | **Les disparitions** | 2 créneaux. **Le dossier contre Igor**, l'autre monnaie d'échange |
 
 ### Plus un des trois incidents « aquatiques » — 1 à 2 créneaux
@@ -115,7 +115,7 @@ la bascule.
 
 ### Sacrifiables sans rien casser
 
-**Le culte secret** — fausse piste voulue, B7 dit qu'elle se referme en dix minutes.
+**Le culte secret** — fausse piste voulue, elle se referme en dix minutes.
 **Le pêcheur** — mais **son autopsie ne l'est pas** : elle donne la substance, l'asphyxie sans
 noyade et le corps plié sans marques, **pour zéro créneau** s'ils sont déjà au dispensaire. Ce
 qu'on peut sacrifier, c'est l'enquête sur l'homme, pas le corps.

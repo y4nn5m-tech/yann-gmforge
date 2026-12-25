@@ -18,8 +18,8 @@ où les dés au-dessus de la valeur de départ sont déjà barrés.
 
 Les valeurs sont relevées sur les fiches du commerce, une à une
 (sources/magnitogorsk-pretires/fiche-0{1,3,5,7,9}.png), et recoupées
-avec src/note-magnitogorsk/40-planche.md : les dés de ressource y sont
-identiques. Les noms suivent la décision du 16 décembre — Krasnoff,
+avec preparation/magnitogorsk/10-personnages.md : les dés de ressource
+y sont identiques. Les noms suivent la décision du 16 décembre — Krasnoff,
 Volkoff, **Guseff** là où la fiche du commerce dit « Guseva ». La photo
 de la fiche du commerce n'est pas reprise : le chevalet la montre.
 

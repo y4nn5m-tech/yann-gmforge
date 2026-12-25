@@ -2233,7 +2233,7 @@ par le baraquement.**
 > aveux. Alors il les sort tous. Ça noie le vrai sabotage dans le lot des accidents, et ça lui
 > permet d'exhiber un registre bien tenu.
 
-> **Le quiproquo (B3).** Il les croit tous membres de la Guépéou de Moscou, sauf Kassym. **Tant
+> **Le quiproquo.** Il les croit tous membres de la Guépéou de Moscou, sauf Kassym. **Tant
 > qu'il y croit, il obtempère.** Faire sentir à la table que cette croyance est une ressource, sans
 > le dire : appuyer sur ce qu'il lâche dès qu'on prononce « Moscou », « rapport » ou « téléphone ».
 

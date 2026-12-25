@@ -1,10 +1,9 @@
 ## Ce que cette table tranche autrement {.sec}
 
-::: {.warn lab="Une seule divergence avec la note, et elle est lourde"}
-**Kassym est un PNJ.** La note le recommande joué (A2) parce qu'il est le seul moteur de deux actes
-sur quatre — c'est lui qui demande à descendre, et lui qui tient l'acte 3. En PNJ, il redevient un
-MJ qui pousse, et une table qui le sent se met à suivre au lieu de décider.\
-**L'acte 2 est réglé** — voir ci-dessous. **L'acte 3 reste ouvert.**
+::: {.warn lab="Kassym est un PNJ"}
+Il est le moteur de deux actes sur quatre. Le risque : un MJ qui pousse, et une table qui se met à
+suivre au lieu de décider.\
+**L'acte 2 est réglé** — voir ci-dessous. **L'acte 3 aussi** : les PNJ et les paliers d'écart, dans `104`.
 :::
 
 ## La descente — comment elle se déclenche {.sec}
@@ -52,7 +51,7 @@ Celui-là n'a rien à voir avec Kassym. Il donne au bureaucrate et à l'agent un
 +----------------------+--------------------------------------------------------------------------+
 :::
 
-::: {.warn lab="Akim n'est pas un déclencheur — la note le survend"}
+::: {.warn lab="Akim n'est pas un déclencheur"}
 Un survivant devenu fou est un **avertissement**, pas une invitation : un groupe prudent y verra une
 raison de ne pas descendre. Et son récit s'arrête « jusqu'à ce que son groupe parte chercher de
 l'eau » — il ne sait rien des créatures.\
@@ -68,11 +67,6 @@ ou Igor qui minimise pour prendre les devants.
 La source est explicite : c'est « la meilleure situation pour les personnages », et elle prévient
 que ce sera « potentiellement frustrant pour les joueurs ».\
 Ils auront alors **quatorze créneaux d'enquête au lieu de huit**, de quoi monter un dossier complet
-sur Igor — que la note décrit comme la meilleure monnaie d'échange du groupe à l'épilogue. Et Akim
+sur Igor — la meilleure monnaie d'échange du groupe à l'épilogue. Et Akim
 leur reste sur les bras, inexpliqué.
 :::
-
-## Ce qui reste ouvert {.sec}
-
-☐ **Ce qui tient l'acte 3**, puisque Kassym en PNJ ne peut pas porter la fuite comme un joueur
-l'aurait fait

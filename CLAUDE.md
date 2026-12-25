@@ -9,6 +9,9 @@ libre, versionnées et greppables, que `build.py` ne lit pas. Ni charte, ni cont
 volume — elles cherchent l'exhaustivité, et les documents de `src/` s'en tirent ensuite. Un
 répertoire de travail ne se crée qu'à la demande ; il n'y en a pas pour la plupart des scénarios.
 
+`archives/<scénario>/` garde les documents remplacés. **Ils ne sont plus à jour : ne pas les lire comme
+source, ne pas en copier une phrase.** Rien ne les compile ni ne les publie.
+
 Deux chemins, et ils n'ont presque rien en commun. Lis celui qui correspond à la demande.
 
 ---

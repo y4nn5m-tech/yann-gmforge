@@ -5,8 +5,8 @@ contrôlé ni publié. Ces notes cherchent l'exhaustivité, pas la mise en page 
 quarante pages, se contredire d'un fichier à l'autre le temps qu'une question se tranche, et
 reprendre la source mot pour mot quand c'est utile.
 
-**Les documents finaux se tirent d'ici, à la fin**, dans `src/`, et c'est là seulement que la
-charte, les cinq couleurs et les contrôles s'appliquent.
+**Rien ne se tire plus d'ici** : ce qui se mène est dans `preparation/magnitogorsk/`, et l'aide se tire
+de là.
 
 ## Ce qui sert de matière
 
@@ -17,7 +17,6 @@ charte, les cinq couleurs et les contrôles s'appliquent.
 | `sources/magnitogorsk-aides-ia/` | les aides de jeu complètes, 31 pages |
 | `sources/magnitogorsk-pretires/` | les cinq prétirés, 10 pages |
 | `sources/magnitogorsk-rapports/` | les rapports, 8 pages |
-| `src/note-magnitogorsk/` · `src/aide-magnitogorsk-acte1/` | la première passe — on y pioche, on ne la modifie plus |
 
 `sources/` est ignoré par git : c'est le texte du scénario mot pour mot.
 

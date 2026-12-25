@@ -50,12 +50,12 @@
   "`30-scenes-introduction` › « K — Le repas de midi »": "d78dbca985cb"
  },
  "aide-magnitogorsk/14-igor": {
-  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "bba606674ed9",
+  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "049224b3b7ff",
   "`40-igor-se-trahit` › « Les cinq répliques »": "c3b9712b3443"
  },
  "aide-magnitogorsk-filature/00-filature": {
   "`91-dossier-igor` › « L'homme qui les suit »": "13824f129c55",
-  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "bba606674ed9"
+  "`30-scenes-introduction` › « 8. Le briefing — Igor Pavlenko »": "049224b3b7ff"
  },
  "aide-magnitogorsk-premier-soir/00-chambres": {
   "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9"
@@ -89,11 +89,11 @@
   "`85-secteur-transport` › « Larissa Kazakova — et sa version est solide »": "0dd9b578a98f",
   "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
   "`85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »": "7324fc88c2ce",
-  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "53925c9c0fce"
+  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "3d7c174ab839"
  },
  "aide-magnitogorsk-sabotages/35-anna-dehors": {
   "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
-  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "88b81f6f71d2"
+  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "feb2eadf6596"
  },
  "aide-magnitogorsk-sabotages/70-voie": {
   "`85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »": "ebf064946a6a",
@@ -124,7 +124,7 @@
   "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca",
   "`50-temporalite` › « Le compte, et c'est tout le dispositif »": "df747bdf2050",
   "`50-temporalite` › « Pourquoi le lieu, et pas le dossier »": "4aa359c0ab86",
-  "`90-creneaux` › « Le constat, et il est plus dur que prévu »": "a6ec9ce80f1b",
+  "`90-creneaux` › « Le constat, et il est plus dur que prévu »": "6e36091228b9",
   "`90-creneaux` › « Ce qui se groupe — et c'est là que se gagnent les créneaux »": "aeb3e2d3f7cf",
   "`100-acte2-cadrage` › « Le raccord — comment ils descendent »": "58ce563c0333"
  },
@@ -244,7 +244,7 @@
  "revision/gens/anna": {
   "`85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »": "cf15061992d4",
   "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
-  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "88b81f6f71d2",
+  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "feb2eadf6596",
   "`80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »": "2246389f4d14"
  },
  "revision/gens/timur": {
@@ -356,7 +356,7 @@
  "revision/pistes/sabotages": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-09/SAB — les sabotages · *pas de tampon* »": "bd2ace3519a2",
-  "`80-sabotages` › « Les sabotages »": "e08a03ea1a06",
+  "`80-sabotages` › « Les sabotages »": "18d4a3c05ca6",
   "`85-secteur-transport` › « Ce que chacun répond »": "553f82e081b5",
   "`86-carnet-faddei` › « 2. Quand Larissa frappe »": "83efa5dea375"
  },
@@ -376,7 +376,7 @@
  "revision/pistes/disparitions": {
   "`71-rapports-textes` › « 1932-03/ENT — les disparitions de matériel · **CLASSÉ — 28 mars** · *deux pages* »": "d1e8a63bb62f",
   "`70-rapports-imprimes` › « Ce que les documents doivent conserver »": "389620ace6a2",
-  "`87-disparitions` › « Les disparitions de matériel — relier, et laisser tirer »": "479a99ee1ff7"
+  "`87-disparitions` › « Les disparitions de matériel — relier, et laisser tirer »": "6a5adc2a021c"
  },
  "revision/pistes/komsomol": {
   "`71-rapports-textes` › « 1932-06/MRT — le meurtre au Komsomol · **CLASSÉ — 28 avril** »": "1edfb5295ba4",
@@ -390,27 +390,27 @@
   "`30-scenes-introduction` › « 4. Voronin — le bureau de Tikhonoff » › « C — L'aparté »": "b572e302ceda"
  },
  "revision/pj/petrenko": {
-  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`10-personnages` › « Les cinq personnages joueurs »": "9717b7c905c9",
   "`105-epilogue-rapport` › « À la table, pendant l'heure finale »": "cb34041ae9dd"
  },
  "revision/pj/krasnov": {
-  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`10-personnages` › « Les cinq personnages joueurs »": "9717b7c905c9",
   "`30-scenes-introduction` › « 2e jour — les valises »": "95efdf36bd10"
  },
  "revision/pj/voronin": {
-  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`10-personnages` › « Les cinq personnages joueurs »": "9717b7c905c9",
   "`30-scenes-introduction` › « C — La porte coulisse : un uniforme »": "6a9909498ce7"
  },
  "revision/pj/gusev": {
-  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888",
+  "`10-personnages` › « Les cinq personnages joueurs »": "9717b7c905c9",
   "`30-scenes-introduction` › « 3. Guseff — le bureau 320 » › « E — L'aparté »": "560819db1bbe",
   "`105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »": "5904f3004a28"
  },
  "revision/pj/volkov": {
-  "`10-personnages` › « Les cinq personnages joueurs »": "251213979888"
+  "`10-personnages` › « Les cinq personnages joueurs »": "9717b7c905c9"
  },
  "revision/comptes/creneaux": {
-  "`90-creneaux` › « Les dix dossiers, branchés sur les créneaux »": "43df640ffb42",
+  "`90-creneaux` › « Les dix dossiers, branchés sur les créneaux »": "e391c2142f2a",
   "`50-temporalite` › « L'unité : la demi-journée »": "190b89f81148",
   "`50-temporalite` › « Mener la mécanique — la fiche d'arbitrage »": "074063a3d6e6"
  },
@@ -435,7 +435,7 @@
   "`105-epilogue-rapport` › « L'étau »": "b73a4df827b4",
   "`105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »": "48461f330728",
   "`104-acte3-fuite` › « Troisième strate — la Grande Galerie en alerte »": "265896991b90",
-  "`90-creneaux` › « Les trois indispensables — 5 créneaux »": "554ce4348346"
+  "`90-creneaux` › « Les trois indispensables — 5 créneaux »": "526aeb15c209"
  },
  "revision/table/depart": {
   "`30-scenes-introduction` › « Le déroulé, pas à pas »": "810490d87b76",
@@ -458,7 +458,7 @@
   "`105-epilogue-rapport` › « Le second formulaire — celui de Guseff »": "f38fa687c64d"
  },
  "revision/schemas/gens": {
-  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "53925c9c0fce",
+  "`80-sabotages` › « Étape 4 — la feuille du 27 avril »": "3d7c174ab839",
   "`85-secteur-transport` › « Ce que chacun répond »": "553f82e081b5",
   "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff"
  },

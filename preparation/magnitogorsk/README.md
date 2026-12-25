@@ -47,6 +47,5 @@ liste aucune option écartée : **il dit ce qui est joué.**
 | `sources/magnitogorsk/` | **le scénario**, mot pour mot. Git l'ignore |
 | `sources/magnitogorsk-aides-auteur/` | les aides de l'auteur |
 | `sources/magnitogorsk-aides-ia/` | des aides non officielles — **générateurs de PNJ, paliers d'Orloff** |
-
-| `src/note-magnitogorsk/` · `src/aide-magnitogorsk-acte1/` | les documents déjà publiés |
+| `archives/magnitogorsk/` | l'ancienne note et l'ancienne aide : **plus à jour, on ne s'en sert plus** |
 | `scripts/` | les accessoires : chevalets, rapports, dossier de Guseff |

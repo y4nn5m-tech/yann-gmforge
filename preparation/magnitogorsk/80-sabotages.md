@@ -127,7 +127,7 @@ ce qu'ils n'ont pas lu.
 **Le prévisionnel n'existe pas sur papier**, et c'est volontaire : le service est écrit à la craie
 sur un tableau noir à l'entrée du dépôt, effacé et réécrit chaque semaine. Donner un planning
 écrit permettrait de poser prévu et effectif côte à côte, et **l'écart du 27 se lirait seul** —
-alors que la note veut qu'il passe par deux bouches.
+alors qu'il doit passer par deux bouches.
 
 **Ce que porte la feuille du 27**, et que voit celui qui compare les feuilles — test de Torche,
 Petrenko compris ; il le voit quel que soit le dé, et sur 1 ou 2 le dé baisse d'un cran : les neuf
@@ -434,7 +434,7 @@ convoi chargé, mais jamais au même endroit de la voie.**
 
 **Ce qui reste à la fin n'est pas une énigme résolue**, mais une question : *que font-ils d'une
 vérité dangereuse pour eux autant que pour elle ?* **Larissa livrée ferme un dossier sur cinq et
-achète la crédibilité du rapport** — arbitrage A6.
+achète la crédibilité du rapport.**
 
 ---
 

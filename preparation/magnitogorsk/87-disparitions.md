@@ -466,7 +466,7 @@ Les têtes restent.
    palier 3 d'Orloff, qui n'est pas un aveu mais qui se cite.
 
 > **Avec les sabotages, c'est la seconde monnaie de l'épilogue** — l'une permet de fermer un
-> dossier, l'autre de faire tomber un homme. **A6 dit que le rapport final sera incomplet ; ces
+> dossier, l'autre de faire tomber un homme. **Le rapport final sera incomplet ; ces
 > deux-là décident de ce qu'il contient.**
 
 ### Et si la table se décourage

@@ -3,6 +3,9 @@
 ## Le bureau d'Anna et Larissa
 
 ::: {.dire}
+::: {.son cle="couper" nom="Couper le son du secteur"}
+:::
+
 - Une pièce étroite. Deux tables face à face, une lampe à pétrole entre les deux.
 - Des casiers jusqu'au plafond. Ça sent le papier humide.
 - À gauche, une jeune femme recopie des colonnes. Elle a de l'encre sur les doigts.

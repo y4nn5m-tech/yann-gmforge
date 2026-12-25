@@ -2,25 +2,31 @@
 
 ## Le secteur transport
 
+::: {.mj}
+1. S'ils veulent d'abord voir les rails, va à [La voie](#la-voie).
+:::
+
 ::: {.dire}
 **Pour y aller**
 
-- « Les wagonnets ? C'est au secteur transport, camarades ! » Kassym part devant.
-- Vingt minutes de marche. Vous suivez une voie ferrée étroite. Kassym saute d'une traverse à l'autre.
-- Il s'écarte d'un coup : « Attention ! »
+- « Le secteur transport, camarades ? Allons-y ! » Kassym part devant.
+- Vingt minutes de marche, par un chemin de boue.
+- Au bord du chemin, à gauche, une écurie en planches. Ça sent le fumier et la paille mouillée.
+- Plus loin, à gauche, un dépôt. Contre le dépôt, une cabane en planches, les vitres noires de crasse.
+  Deux portes.
+- À droite, des piles de traverses. Derrière, un grand hangar en tôle.
 
 ::: {.son cle="secteur-transport" nom="Les chevaux et les wagonnets"}
 :::
 
-- Des chevaux passent, très maigres. Ils tirent une file de wagonnets, pleins de minerai rouge.
-- Au bord du chemin, une écurie en planches. Ça sent le fumier et la paille mouillée.
-- Plus loin, un dépôt et un quai.
+- Au fond, un quai et une voie ferrée étroite. Des chevaux très maigres tirent une file de wagonnets,
+  pleins de minerai rouge.
 
 **Si c'est le matin**
 
 - Les convois arrivent l'un derrière l'autre. Du bruit, des cris, de la poussière rouge partout.
-- Des hommes sautent des wagonnets avant l'arrêt. Il faut vous écarter des rails.
-- Devant une cabane, deux hommes attendent, des papiers à la main.
+- Des hommes sautent des wagonnets avant l'arrêt.
+- Devant la cabane, deux hommes attendent, des papiers à la main.
 
 **Si c'est l'après-midi**
 
@@ -30,15 +36,13 @@
 **Dans tous les cas**
 
 - Un homme large crie des ordres. On n'entend que lui.
-- Contre le dépôt, une cabane en planches, les vitres noires de crasse. Deux portes.
-- Tout au bout, derrière des piles de traverses, un grand hangar en tôle.
 - Kassym montre la première porte de la cabane : « L'ingénieur Nikitine, c'est là. »
 - Il s'assoit sur les traverses. « Je vous attends ici, camarades. »
 - Par où vous commencez ?
 :::
 
 ::: {.mj}
-1. Va à l'[accueil du dossier](#les-sabotages), puis au lieu qu'ils choisissent.
+2. Va à l'[accueil du dossier](#les-sabotages), puis au lieu qu'ils choisissent.
 :::
 
 :::

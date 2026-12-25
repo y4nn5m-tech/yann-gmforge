@@ -1410,6 +1410,9 @@ qui change tout, puisqu'on ne peut plus parler de l'une sans que l'autre entende
 
 ### Annexe — la visite au km 3,5
 
+*Reportée dans la préparation : `85-secteur-transport.md`, « Les voies, entre le mont Magnitnaïa et le
+complexe ». C'est elle qui fait foi.*
+
 **Scène non jouée en révision 1, et déjà survenue à une vraie table** : des joueurs débutants ont
 voulu aller voir la voie sur le chemin du Mont. Voilà de quoi la mener.
 

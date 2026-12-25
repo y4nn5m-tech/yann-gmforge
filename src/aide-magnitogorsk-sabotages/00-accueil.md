@@ -32,7 +32,7 @@ lang: fr
 
 **Les deux qui ne sont pas là**
 
-- Boris Shcherbakov est sur la voie : une demi-journée pour aller le chercher.
+- Boris Shcherbakov est sur [la voie](#la-voie) : une demi-journée pour aller le voir.
 - Timur Bakhytov conduit son convoi. Il repasse au quai vers onze heures et demie, pour trois quarts
   d'heure. Sinon, avant six heures du matin ou après cinq heures du soir.
 

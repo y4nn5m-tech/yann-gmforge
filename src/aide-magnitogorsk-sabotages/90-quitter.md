@@ -3,6 +3,9 @@
 ## Quitter le secteur
 
 ::: {.dire}
+::: {.son cle="couper" nom="Couper le son du secteur"}
+:::
+
 **S'ils repartent en pleine journée**
 
 - Kassym se lève et époussette son pantalon : « On va où, camarades ? »

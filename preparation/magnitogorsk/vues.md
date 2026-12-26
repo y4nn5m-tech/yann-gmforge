@@ -215,6 +215,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `40-igor-se-trahit` › « Les cinq répliques »
 - `40-igor-se-trahit` › « Le filet, si personne ne tilte »
 - `30-scenes-introduction` › « B — Comment il parle »
+- `30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »
 - `87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »
 
 ### revision/gens/yelena
@@ -237,6 +238,9 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `60-kassym` › « Ce qu'il ne sait pas »
 - `60-kassym` › « Ce qu'il ne dira pas »
 - `60-kassym` › « Il n'explique pas : il demande »
+- `30-scenes-introduction` › « G — Kassym »
+- `25-lieux-et-presences` › « La yourte de Kassym et la zone des tentes »
+- `100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »
 - `30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » » › « Le plan — il l'a annoté en les attendant, et il l'a donné à la gare »
 - `25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »
 - `50-temporalite` › « Les deux entrées du jour 2, et aucune n'est la bonne »
@@ -247,6 +251,9 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »
 - `85-secteur-transport` › « Larissa Kazakova — et sa version est solide »
 - `85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »
+- `80-sabotages` › « Ce qu'elle dit »
+- `80-sabotages` › « Le déroulé, et où le meneur rend la main »
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
 
 ### revision/gens/faddei
 
@@ -254,6 +261,8 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »
 - `80-sabotages` › « Étape 1 — les pièces, chez Faddei »
 - `86-carnet-faddei` › « 3. Le texte à recopier »
+- `70-rapports-imprimes` › « Les deux dépositions de Faddei — les seules pièces qui ne sortent pas d'une machine »
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
 
 ### revision/gens/grigori
 
@@ -298,6 +307,8 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
 - `87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »
 - `85-secteur-transport` › « Sacha Orloff — le dernier maillon »
+- `25-lieux-et-presences` › « Le réduit derrière la gare »
+- `30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »
 
 ### revision/gens/cheskov
 
@@ -309,6 +320,16 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `89-komsomol` › « Vinogradoff — faux et sincère »
 - `25-lieux-et-presences` › « Le bureau de police » › « Ce qu'ils disent des autres »
 
+### revision/gens/pavel-ilitch
+
+- `30-scenes-introduction` › « Les trois voyageurs » › « Pavel Ilitch — le volontaire »
+- `30-scenes-introduction` › « Les quatre moments, en détail »
+
+### revision/gens/zinaida-markovna
+
+- `30-scenes-introduction` › « Les trois voyageurs » › « Zinaïda Markovna — la revenante »
+- `30-scenes-introduction` › « Les quatre moments, en détail »
+
 ### revision/gens/moskalev
 
 - `85-secteur-transport` › « Grigori Moskalev — contremaître des convois »
@@ -317,6 +338,10 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/gens/udovenko
 
 - `85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »
+- `85-secteur-transport` › « Le matin et l'après-midi »
+- `85-secteur-transport` › « Les autres »
+- `85-secteur-transport` › « Les baraquements — un créneau »
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
 
 ### revision/gens/anna
 
@@ -324,6 +349,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
 - `80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »
 - `80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »
+- `85-secteur-transport` › « Les baraquements — un créneau »
 
 ### revision/gens/timur
 
@@ -402,6 +428,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/lieux/police
 
 - `25-lieux-et-presences` › « Le bureau de police »
+- `30-scenes-introduction` › « G — Le déroulé, et ce qui relie les moments »
 
 ### revision/lieux/entrepots
 
@@ -427,6 +454,38 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `25-lieux-et-presences` › « Berezki — le village des étrangers »
 - `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
+
+### revision/lieux/cabane-faddei
+
+- `85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »
+- `85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »
+
+### revision/lieux/hangar
+
+- `85-secteur-transport` › « L'entrepôt du matériel et le hangar aux wagonnets »
+- `85-secteur-transport` › « Les indices laissés sur place »
+- `85-secteur-transport` › « Deux points de terrain »
+- `80-sabotages` › « La géographie décide de la nuit »
+- `80-sabotages` › « Le déroulé, et où le meneur rend la main »
+
+### revision/lieux/bureau-convois
+
+- `85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »
+- `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
+- `85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »
+- `80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »
+
+### revision/lieux/ecurie
+
+- `85-secteur-transport` › « Le hangar des bêtes de somme »
+- `85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »
+- `85-secteur-transport` › « Les indices laissés sur place »
+- `80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »
+
+### revision/lieux/cafe-gare
+
+- `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
+- `30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »
 
 ### revision/lieux/fouiller
 

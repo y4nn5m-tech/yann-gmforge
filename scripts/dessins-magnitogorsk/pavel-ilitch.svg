@@ -1,0 +1,20 @@
+<svg width="100%" viewBox="0 0 680 380" role="img"><title>Pavel Ilitch, son dessin de mémoire</title><desc>À gauche, une affiche rouge avec une usine et une étoile. Au centre, un garçon ravi, bouche ouverte, une valise en carton à la main. À droite, un grand point d'interrogation au-dessus de quatre voyageurs.</desc>
+<rect x="20" y="20" width="640" height="340" rx="8" fill="#F3EBDC"/>
+<rect x="20" y="318" width="640" height="42" fill="#8C6A4B"/>
+<rect x="48" y="86" width="150" height="204" fill="#B5382C" stroke="#6E2119" stroke-width="4"/>
+<path d="M123 98L131 121H155L136 135L143 158L123 144L103 158L110 135L91 121H115Z" fill="#F2C84B"/>
+<path d="M62 276V214H82V178H96V214H112V168H126V214H142V188H156V226H184V276Z" fill="#2B2320"/>
+<path d="M89 172Q82 160 94 154M119 162Q112 152 124 146" stroke="#F3EBDC" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M298 268V310M330 268V310" stroke="#3F3A38" stroke-width="19" stroke-linecap="round"/>
+<path d="M272 274L280 180Q314 158 348 180L356 274Z" fill="#4F7BA6"/>
+<path d="M284 190L250 236" stroke="#4F7BA6" stroke-width="17" stroke-linecap="round"/><circle cx="248" cy="240" r="9" fill="#E8BE9A"/>
+<path d="M346 190L388 158" stroke="#4F7BA6" stroke-width="17" stroke-linecap="round"/><circle cx="392" cy="154" r="9" fill="#E8BE9A"/>
+<path d="M236 256V244H260V256" stroke="#7A5A30" stroke-width="5" fill="none"/><rect x="212" y="256" width="72" height="50" rx="3" fill="#D2AC74" stroke="#7A5A30" stroke-width="4"/><path d="M230 256V306M266 256V306" stroke="#7A5A30" stroke-width="3"/>
+<circle cx="314" cy="128" r="34" fill="#E8BE9A"/><path d="M280 126Q276 90 314 90T348 126Q334 108 310 112T280 126Z" fill="#C98B3C"/>
+<circle cx="303" cy="124" r="4" fill="#221A16"/><circle cx="327" cy="124" r="4" fill="#221A16"/><path d="M298 134Q315 164 332 134Z" fill="#7A2E22"/><path d="M301 136H329" stroke="#FFFFFF" stroke-width="4"/>
+<path d="M420 150Q408 84 492 80H562Q632 84 624 144Q618 204 560 202H480Q462 202 452 194L404 186L428 172Q422 162 420 150Z" fill="#FFFFFF" stroke="#2B2320" stroke-width="4"/>
+<path d="M498 122Q500 96 524 96T548 120Q548 136 526 146V160" stroke="#B5382C" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="526" cy="182" r="8" fill="#B5382C"/>
+<circle cx="450" cy="240.72" r="14.7" fill="#6B5A4C"/><path d="M431.6 318V279.4Q450 238.9 468.4 279.4V318Z" fill="#6B5A4C"/><circle cx="502" cy="240.72" r="14.7" fill="#6B5A4C"/><path d="M483.6 318V279.4Q502 238.9 520.4 279.4V318Z" fill="#6B5A4C"/><circle cx="554" cy="240.72" r="14.7" fill="#6B5A4C"/><path d="M535.6 318V279.4Q554 238.9 572.4 279.4V318Z" fill="#6B5A4C"/><circle cx="606" cy="240.72" r="14.7" fill="#6B5A4C"/><path d="M587.6 318V279.4Q606 238.9 624.4 279.4V318Z" fill="#6B5A4C"/>
+<text x="40" y="56" class="th" style="font-size:24px;fill:#2B2320">Pavel Ilitch</text>
+<text x="640" y="56" text-anchor="end" class="t" style="font-size:18px;fill:#6B5A4C">Le train</text>
+</svg>

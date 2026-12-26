@@ -1,0 +1,22 @@
+<svg width="100%" viewBox="0 0 680 360" role="img"><title>Kassym Volkoff, son dessin de mémoire, deuxième version</title><desc>À gauche, une montagne avec une entrée de mine, une yourte et six personnes. Au centre, un garçon souriant chargé de trois valises, un plan à la main. À droite, il rêve d'un tramway. Un contour rouge entoure ce qui est caché.</desc>
+<rect x="20" y="20" width="640" height="300" rx="8" fill="#F3EBDC"/>
+<path d="M20 290V170L100 88L170 150L232 290Z" fill="#A9796A"/>
+<path d="M82 200V160Q104 138 126 160V200Z" fill="#1E1B1A"/><path d="M80 202V158H128V202" stroke="#6A4B34" stroke-width="6" fill="none"/>
+<text x="250" y="56" class="th" style="font-size:24px;fill:#2B2320">Kassym Volkoff</text>
+<text x="640" y="56" text-anchor="end" class="t" style="font-size:18px;fill:#6B5A4C">Guide</text>
+<rect x="20" y="284" width="640" height="36" fill="#7A5A3E"/>
+<path d="M34 284V240Q36 214 78 206Q120 214 122 240V284Z" fill="#EFE3C8" stroke="#6A4B34" stroke-width="3"/><path d="M34 242H122" stroke="#B5493A" stroke-width="6"/><rect x="66" y="250" width="24" height="34" fill="#B5493A"/>
+<g fill="#4A3A30"><circle cx="138" cy="244" r="7"/><path d="M130 284V260Q138 246 146 260V284Z"/><circle cx="156" cy="246" r="7"/><path d="M148 284V262Q156 248 164 262V284Z"/><circle cx="174" cy="244" r="7"/><path d="M166 284V260Q174 246 182 260V284Z"/><circle cx="191" cy="250" r="6"/><path d="M184 284V265Q191 252 198 265V284Z"/><circle cx="207" cy="250" r="6"/><path d="M200 284V265Q207 252 214 265V284Z"/><circle cx="223" cy="252" r="6"/><path d="M216 284V267Q223 254 230 267V284Z"/></g>
+<path d="M322 226V280M354 226V280" stroke="#4B4238" stroke-width="16" stroke-linecap="round"/><path d="M313 282H331M345 282H363" stroke="#5E3F28" stroke-width="12" stroke-linecap="round"/>
+<path d="M306 236L312 156Q338 142 364 156L370 236Z" fill="#FFFFFF" stroke="#8A7A66" stroke-width="2"/>
+<path d="M314 164L286 208M362 164L392 192" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/><path d="M314 164L286 208M362 164L392 192" stroke="#8A7A66" stroke-width="1.5" fill="none"/>
+<circle cx="285" cy="211" r="8" fill="#C99468"/><circle cx="394" cy="194" r="8" fill="#C99468"/>
+<circle cx="338" cy="118" r="29" fill="#C99468"/><path d="M308 116Q306 84 338 84T368 116Q352 100 338 102T308 116Z" fill="#1E1714"/>
+<circle cx="328" cy="118" r="3.5" fill="#1E1714"/><circle cx="349" cy="118" r="3.5" fill="#1E1714"/><path d="M323 128Q338 146 353 128Z" fill="#FFFFFF" stroke="#7A3F2C" stroke-width="2"/>
+<g stroke="#4E2F1C" stroke-width="3"><rect x="250" y="222" width="54" height="40" rx="3" fill="#8C5A33"/><path d="M269 222V213H286V222" fill="none"/><rect x="238" y="250" width="54" height="36" rx="3" fill="#A8713F"/><rect x="284" y="158" width="32" height="44" rx="3" fill="#74482A"/></g>
+<path d="M390 176L446 162V220L390 234Z" fill="#FFF8EA" stroke="#6A4B34" stroke-width="2"/><path d="M418 169V227M390 205L446 191" stroke="#B9A88C" stroke-width="1.5"/><path d="M398 220L410 200L426 206L438 176" stroke="#C0392B" stroke-width="4" fill="none"/>
+<circle cx="388" cy="118" r="5" fill="#FFFFFF" stroke="#8FA6BA" stroke-width="2"/><circle cx="408" cy="110" r="8" fill="#FFFFFF" stroke="#8FA6BA" stroke-width="2"/>
+<path d="M452 146Q424 140 430 114Q436 90 466 94Q484 70 520 82Q552 66 580 84Q622 78 632 108Q650 130 620 146Q600 164 560 154Q500 168 452 146Z" fill="#FFFFFF" stroke="#8FA6BA" stroke-width="3"/>
+<rect x="476" y="102" width="116" height="34" rx="5" fill="#C0392B"/><g fill="#F6E7A6"><rect x="484" y="108" width="18" height="13"/><rect x="508" y="108" width="18" height="13"/><rect x="532" y="108" width="18" height="13"/><rect x="556" y="108" width="18" height="13"/></g><circle cx="500" cy="139" r="6" fill="#262626"/><circle cx="568" cy="139" r="6" fill="#262626"/><path d="M524 102L536 90L548 102M490 90H582" stroke="#262626" stroke-width="2.5" fill="none"/>
+<path d="M512 284V228Q550 200 588 228V284Z" fill="#59684F"/><circle cx="550" cy="202" r="19" fill="#DD8468"/><path d="M526 194Q528 176 550 176T574 194Z" fill="#2B2F2A"/><path d="M526 194H574" stroke="#2B2F2A" stroke-width="5"/><path d="M539 200L547 204M561 200L553 204M542 213H558" stroke="#3A2A20" stroke-width="3" stroke-linecap="round"/><g class="cache" fill="none" stroke="#E3001B" stroke-width="3.5"><rect x="500" y="170" width="100" height="118" rx="12"/></g>
+</svg>

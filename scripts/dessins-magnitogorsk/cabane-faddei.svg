@@ -1,0 +1,16 @@
+<svg width="100%" viewBox="0 0 680 380" role="img"><title>La cabane de Faddei, son dessin de mémoire</title><desc>Une cabane de planches vue en coupe. À gauche, la porte ouverte et le poêle. Au centre, une table couverte de papiers, des plans au mur, et dessous une caisse à cadenas. À droite, une cloison mince ; derrière, une oreille. Un contour rouge entoure ce qui est caché.</desc>
+<rect x="20" y="20" width="640" height="340" rx="8" fill="#F3EBDC"/>
+<rect x="20" y="318" width="640" height="42" fill="#8C6A4B"/>
+<path d="M30 98L340 72L650 98" stroke="#4A2F1E" stroke-width="10" fill="none"/><path d="M40 100V318M640 100V318" stroke="#7A4E2C" stroke-width="10"/>
+<path d="M46 150H104V318H46Z" fill="#CFE3EA"/><path d="M104 150L136 168V332L104 318Z" fill="#B58252" stroke="#4A2F1E" stroke-width="3"/><circle cx="130" cy="246" r="3.5" fill="#2B2320"/>
+<path d="M180 216V92" stroke="#3B3836" stroke-width="13"/><rect x="154" y="216" width="54" height="86" rx="6" fill="#3B3836"/><rect x="164" y="238" width="34" height="28" rx="3" fill="#E07B2E"/><path d="M160 302V318M202 302V318" stroke="#3B3836" stroke-width="7"/>
+<g fill="#FFF8EA" stroke="#8A7A66" stroke-width="2.5"><path d="M244 108H330V168H244Z"/><path d="M348 114H426V166H348Z"/></g><path d="M252 156Q278 114 296 140T322 120M356 154L384 128L418 146" stroke="#C0392B" stroke-width="4" fill="none"/><path d="M262 120V132M356 126H372" stroke="#6B5A4C" stroke-width="3"/>
+<rect x="230" y="222" width="216" height="12" fill="#7A4E2C"/><path d="M244 234V318M432 234V318" stroke="#7A4E2C" stroke-width="10"/>
+<g fill="#FFFFFF" stroke="#8A7A66" stroke-width="2"><path d="M262 222L272 206H312L304 222Z"/><path d="M316 222L320 208H358L360 222Z"/></g><g stroke="#4A2F1E" stroke-width="2"><rect x="376" y="208" width="56" height="14" fill="#A5472F"/><rect x="380" y="194" width="52" height="14" fill="#46604F"/><rect x="374" y="180" width="56" height="14" fill="#5E6B7A"/></g>
+<rect x="282" y="258" width="112" height="60" fill="#B07A48" stroke="#5E3F28" stroke-width="4"/><path d="M282 288H394" stroke="#5E3F28" stroke-width="3"/><path d="M328 278V269Q328 258 338 258T348 269V278" stroke="#C9C4BA" stroke-width="5" fill="none"/><rect x="321" y="278" width="34" height="27" rx="3" fill="#E3B341"/><circle cx="338" cy="290" r="4" fill="#3B2B18"/><rect x="482" y="92" width="16" height="226" fill="#C79A64" stroke="#5E3F28" stroke-width="3"/>
+<path d="M526 210Q520 150 568 146Q618 148 612 200Q608 228 588 240Q580 248 578 264Q572 288 550 282Q536 276 538 258" fill="#E0B795" stroke="#9A6B4B" stroke-width="5"/><path d="M546 206Q544 170 570 168Q594 170 590 198Q586 216 570 222M560 208Q572 200 568 190" stroke="#9A6B4B" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M472 178Q462 200 472 222M460 168Q444 200 460 232" stroke="#C0392B" stroke-width="5" fill="none" stroke-linecap="round"/>
+<text x="40" y="56" class="th" style="font-size:24px;fill:#2B2320">La cabane de Faddei</text>
+<text x="640" y="56" text-anchor="end" class="t" style="font-size:18px;fill:#6B5A4C">Transport, première porte</text>
+<g class="cache" fill="none" stroke="#E3001B" stroke-width="3.5"><rect x="276" y="248" width="124" height="74" rx="12"/><rect x="512" y="136" width="112" height="158" rx="12"/></g>
+</svg>

@@ -58,6 +58,11 @@ RACINE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RACINE / "scripts"))
 from revision_donnees import MODULES, SCHEMAS, TITRE, CHAPEAU  # noqa: E402
 
+# Le dessin de mémoire d'un PNJ ou d'un lieu : un SVG au nom de l'identifiant de sa fiche.
+# Ce qui est caché y est entouré de rouge (groupe `cache`).
+DESSINS = {f.stem: f.read_text(encoding="utf-8")
+           for f in sorted((Path(__file__).resolve().parent / "dessins-magnitogorsk").glob("*.svg"))}
+
 OUT = RACINE / "out"
 
 # ══════════════════════════════════════════════════════════════════
@@ -125,6 +130,17 @@ details.fiche > summary .role { font-size: .82rem; color: var(--tres-sourd); }
 .corps dd { margin: .2rem 0 0; }
 .corps ul { margin: .2rem 0 0; padding-left: 1.1rem; }
 .corps li { margin-bottom: .25rem; }
+.corps dd p { margin: 0 0 .7rem; }
+.dessin { display: block; position: relative; width: 100%; padding: 0; border: 0;
+          background: none; color: inherit; font: inherit; cursor: pointer; overflow: hidden;
+          border-radius: 8px; }
+.dessin svg { display: block; width: 100%; height: auto; }
+.dessin[aria-pressed="true"] svg { filter: blur(28px) grayscale(1); opacity: .45; }
+.dessin[aria-pressed="true"]::after { content: "Dessin caché. Touche pour le revoir.";
+          position: absolute; inset: 0; display: flex; align-items: center;
+          justify-content: center; color: var(--encre); font-size: .95rem; }
+.dessin-aide { font-size: .8rem; color: var(--tres-sourd); margin-top: .35rem; }
+.dessin text { font-family: var(--display); }
 .corps .dit b { color: var(--encre); }
 .replique { font-style: italic; color: var(--dire-t); background: var(--dire-f);
             border-left: 3px solid var(--dire-b); padding: .5rem .7rem; border-radius: 0 5px 5px 0;
@@ -221,6 +237,24 @@ const garder = () => {
   try { localStorage.setItem(CLE, JSON.stringify(acquis)); } catch (e) {}
 };
 
+/* Un clic sur un dessin le cache, pour le refaire de tête sans le voir ; un
+   autre clic le montre. Le choix se retient, dessin par dessin. */
+let caches = {};
+try { caches = JSON.parse(localStorage.getItem(CLE + "-dessins") || "{}"); }
+catch (e) { caches = {}; }
+document.addEventListener("click", e => {
+  const d = e.target.closest(".dessin");
+  if (!d) return;
+  const cache = !caches[d.dataset.dessin];
+  if (cache) caches[d.dataset.dessin] = 1; else delete caches[d.dataset.dessin];
+  d.setAttribute("aria-pressed", cache);
+  try { localStorage.setItem(CLE + "-dessins", JSON.stringify(caches)); } catch (err) {}
+});
+const dessin = f => DESSINS[f.id] ? `<button type="button" class="dessin" data-dessin="${f.id}"
+    aria-label="Dessin de mémoire : ${f.nom}. Cacher ou montrer."
+    aria-pressed="${!!caches[f.id]}">${DESSINS[f.id]}</button>
+    <div class="dessin-aide">Touche le dessin pour le cacher ou le revoir.</div>` : "";
+
 /* Les PNJ ont deux familles de questions : les noms, portés par les zones, et
    ce que chacun sait, porté par les fiches. Sans famille, on prend tout. */
 const questions = (m, famille) => [
@@ -307,9 +341,15 @@ function fichesDe(fiches) {
     return `<details class="fiche"><summary>
         <span class="nom">${f.nom}</span><span class="role">${f.role || ""}</span></summary>
       <div class="corps"><dl>
+        ${f.histoire ? bloc(`Son histoire, racontée par ${f.elle ? "elle" : "lui"}`,
+            f.histoire.map(p => `<p>${p}</p>`).join("")) : ""}
+        ${f.histoire ? bloc(`${f.elle ? "Elle" : "Il"} ne dira pas`, liste(f.cache)) : ""}
+        ${f.voit ? bloc("Ce qu'on voit", f.voit.map(p => `<p>${p}</p>`).join("")) : ""}
+        ${f.voit ? bloc("Ce que le lieu cache", liste(f.cache)) : ""}
+        ${bloc("Son dessin", dessin(f))}
         ${bloc(f.lieuLabel || "Où", f.lieu)}
         ${bloc("Ce qu'il faut savoir", liste(f.sait))}
-        ${bloc("Ce qu'il tait", liste(f.cache))}
+        ${f.histoire || f.voit ? "" : bloc("Ce qu'il tait", liste(f.cache))}
         ${dits ? `<dt>Ce qu'il dit des autres</dt><dd><ul>${dits}</ul></dd>` : ""}
         ${f.replique ? `<dt>Sa phrase</dt><dd class="replique">${f.replique}</dd>` : ""}
         ${f.piege ? `<dt>À ne pas faire</dt><dd class="piege">${f.piege}</dd>` : ""}
@@ -487,6 +527,7 @@ const TITRE = {json.dumps(TITRE)};
 const CHAPEAU = {json.dumps(CHAPEAU)};
 const DONNEES = {json.dumps(MODULES, ensure_ascii=False)};
 const SCHEMAS = {json.dumps(SCHEMAS, ensure_ascii=False)};
+const DESSINS = {json.dumps(DESSINS, ensure_ascii=False)};
 {JS}
 </script>
 </body>

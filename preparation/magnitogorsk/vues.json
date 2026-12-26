@@ -155,6 +155,7 @@
   "`40-igor-se-trahit` › « Les cinq répliques »": "c3b9712b3443",
   "`40-igor-se-trahit` › « Le filet, si personne ne tilte »": "5b07d5b75b1b",
   "`30-scenes-introduction` › « B — Comment il parle »": "e3796e4a6e2e",
+  "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »": "78f4a72ccd76"
  },
  "revision/gens/yelena": {
@@ -174,6 +175,9 @@
   "`60-kassym` › « Ce qu'il ne sait pas »": "93751fde7ecb",
   "`60-kassym` › « Ce qu'il ne dira pas »": "2a0bcc1dc41e",
   "`60-kassym` › « Il n'explique pas : il demande »": "178d0b6b358c",
+  "`30-scenes-introduction` › « G — Kassym »": "ac59f2b671c2",
+  "`25-lieux-et-presences` › « La yourte de Kassym et la zone des tentes »": "36f5a6e09210",
+  "`100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »": "f152a9f24202",
   "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » » › « Le plan — il l'a annoté en les attendant, et il l'a donné à la gare »": "635e573dbabb",
   "`25-lieux-et-presences` › « Le hangar zéro — *le culte secret* »": "558809415f6c",
   "`50-temporalite` › « Les deux entrées du jour 2, et aucune n'est la bonne »": "de160fae3c6e"
@@ -182,13 +186,18 @@
   "`80-sabotages` › « Larissa Kazakova »": "e68581584e64",
   "`85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »": "f8634e18c934",
   "`85-secteur-transport` › « Larissa Kazakova — et sa version est solide »": "0dd9b578a98f",
-  "`85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »": "348c1aaeca01"
+  "`85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »": "348c1aaeca01",
+  "`80-sabotages` › « Ce qu'elle dit »": "ea8544275ae7",
+  "`80-sabotages` › « Le déroulé, et où le meneur rend la main »": "3ee8a819060b",
+  "`85-secteur-transport` › « Le service du personnel, au palais administratif »": "a66ea74c6a9e"
  },
  "revision/gens/faddei": {
   "`85-secteur-transport` › « Faddei Nikitine — ingénieur, responsable du transport »": "0b814a61badf",
   "`85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »": "91da22aa5e6a",
   "`80-sabotages` › « Étape 1 — les pièces, chez Faddei »": "b3f140a2f449",
-  "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4"
+  "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4",
+  "`70-rapports-imprimes` › « Les deux dépositions de Faddei — les seules pièces qui ne sortent pas d'une machine »": "075efe079293",
+  "`85-secteur-transport` › « Le service du personnel, au palais administratif »": "a66ea74c6a9e"
  },
  "revision/gens/grigori": {
   "`89-komsomol` › « Les trois excès de Grigori — et ils sont gratuits »": "7f63156a24c9",
@@ -224,7 +233,9 @@
  "revision/gens/orloff": {
   "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "854db16aafe2",
   "`87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »": "890c3d184ee1",
-  "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff"
+  "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff",
+  "`25-lieux-et-presences` › « Le réduit derrière la gare »": "f5264a7f7c4d",
+  "`30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »": "0a5b65533ce3"
  },
  "revision/gens/cheskov": {
   "`87-disparitions` › « Viktor Cheskov — le maillon que personne n'a interrogé »": "cfe4fcda9aca",
@@ -234,18 +245,31 @@
   "`89-komsomol` › « Vinogradoff — faux et sincère »": "ec8f600dadb7",
   "`25-lieux-et-presences` › « Le bureau de police » › « Ce qu'ils disent des autres »": "63009368503c"
  },
+ "revision/gens/pavel-ilitch": {
+  "`30-scenes-introduction` › « Les trois voyageurs » › « Pavel Ilitch — le volontaire »": "d21bb69f782c",
+  "`30-scenes-introduction` › « Les quatre moments, en détail »": "d15c7d94f4f3"
+ },
+ "revision/gens/zinaida-markovna": {
+  "`30-scenes-introduction` › « Les trois voyageurs » › « Zinaïda Markovna — la revenante »": "951b3fb8a61f",
+  "`30-scenes-introduction` › « Les quatre moments, en détail »": "d15c7d94f4f3"
+ },
  "revision/gens/moskalev": {
   "`85-secteur-transport` › « Grigori Moskalev — contremaître des convois »": "b318d4463dee",
   "`85-secteur-transport` › « Grigori Moskalev — sans lever les yeux de son registre »": "cbda34a7b243"
  },
  "revision/gens/udovenko": {
-  "`85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »": "335a9f03ed9c"
+  "`85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »": "335a9f03ed9c",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`85-secteur-transport` › « Les autres »": "262959a28ce2",
+  "`85-secteur-transport` › « Les baraquements — un créneau »": "ee7a2e250b3f",
+  "`85-secteur-transport` › « Le service du personnel, au palais administratif »": "a66ea74c6a9e"
  },
  "revision/gens/anna": {
   "`85-secteur-transport` › « Anna Vasyukova — ouvrière administrative »": "cf15061992d4",
   "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
   "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "feb2eadf6596",
-  "`80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »": "2246389f4d14"
+  "`80-sabotages` › « La chronologie du 27 au matin — à tenir à la minute »": "2246389f4d14",
+  "`85-secteur-transport` › « Les baraquements — un créneau »": "ee7a2e250b3f"
  },
  "revision/gens/timur": {
   "`85-secteur-transport` › « Timur Bakhytov — conducteur de convoi »": "a1fd9505729e",
@@ -305,7 +329,8 @@
   "`90-creneaux` › « Le dispensaire — quatre dossiers »": "9f797afb1c41"
  },
  "revision/lieux/police": {
-  "`25-lieux-et-presences` › « Le bureau de police »": "6858804d33c2"
+  "`25-lieux-et-presences` › « Le bureau de police »": "6858804d33c2",
+  "`30-scenes-introduction` › « G — Le déroulé, et ce qui relie les moments »": "356566037883"
  },
  "revision/lieux/entrepots": {
   "`25-lieux-et-presences` › « La zone de déchargement ouest »": "4974c154b633",
@@ -326,6 +351,33 @@
  "revision/lieux/berezki": {
   "`25-lieux-et-presences` › « Berezki — le village des étrangers »": "8a54245ae4cb",
   "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d"
+ },
+ "revision/lieux/cabane-faddei": {
+  "`85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »": "581eaf7e21c7",
+  "`85-secteur-transport` › « Ce que chacun répond » › « Faddei Nikitine »": "91da22aa5e6a"
+ },
+ "revision/lieux/hangar": {
+  "`85-secteur-transport` › « L'entrepôt du matériel et le hangar aux wagonnets »": "ef572f41e589",
+  "`85-secteur-transport` › « Les indices laissés sur place »": "1c5b264fb007",
+  "`85-secteur-transport` › « Deux points de terrain »": "1ecb85ed5eb0",
+  "`80-sabotages` › « La géographie décide de la nuit »": "cff84ab3a170",
+  "`80-sabotages` › « Le déroulé, et où le meneur rend la main »": "3ee8a819060b"
+ },
+ "revision/lieux/bureau-convois": {
+  "`85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »": "581eaf7e21c7",
+  "`85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »": "f7f83d7aa2fc",
+  "`85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »": "7324fc88c2ce",
+  "`80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »": "feb2eadf6596"
+ },
+ "revision/lieux/ecurie": {
+  "`85-secteur-transport` › « Le hangar des bêtes de somme »": "e2977e692ed4",
+  "`85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »": "9a8d0b887b20",
+  "`85-secteur-transport` › « Les indices laissés sur place »": "1c5b264fb007",
+  "`80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »": "a62ca58dcfe4"
+ },
+ "revision/lieux/cafe-gare": {
+  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "854db16aafe2",
+  "`30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »": "0a5b65533ce3"
  },
  "revision/lieux/fouiller": {
   "`25-lieux-et-presences` › « Les lieux à fouiller »": "f2e1058a4b94",

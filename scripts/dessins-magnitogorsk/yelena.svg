@@ -1,0 +1,18 @@
+<svg width="100%" viewBox="0 0 680 380" role="img"><title>Yelena Nikitina, son dessin de mémoire</title><desc>À gauche, un grand fauteuil rouge vide sous une étoile : la place d'Igor. Au centre, une femme très droite derrière une petite table, une feuille blanche et un stylo posé. À droite, son agent s'en va vers la mine, une valise à la main. Un contour rouge entoure ce qui est caché.</desc>
+<rect x="20" y="20" width="640" height="340" rx="8" fill="#F3EBDC"/>
+<rect x="20" y="318" width="640" height="42" fill="#8C6A4B"/>
+<path d="M118 78L126 101H150L131 115L138 138L118 124L98 138L105 115L86 101H110Z" fill="#D3A33F"/>
+<path d="M66 300V176Q66 150 118 150T170 176V300Z" fill="#A5372B" stroke="#5E2417" stroke-width="4"/><path d="M84 244V184Q84 168 118 168T152 184V244Z" fill="#BF4A3C"/><rect x="46" y="226" width="34" height="74" rx="10" fill="#8C2C22"/><rect x="156" y="226" width="34" height="74" rx="10" fill="#8C2C22"/><rect x="78" y="242" width="80" height="24" rx="6" fill="#C75A4B"/><path d="M62 300V318M174 300V318" stroke="#2B2320" stroke-width="10"/>
+<path d="M276 262L290 176Q330 154 370 176L384 262Z" fill="#46604F"/><path d="M314 164L330 188L346 164Z" fill="#FFFFFF"/><path d="M330 188V258" stroke="#2F4437" stroke-width="3"/>
+<circle cx="330" cy="122" r="33" fill="#E6C0A0"/><path d="M297 134Q290 86 330 86T363 134Q360 106 334 104Q306 106 303 128L304 146Q298 144 297 134ZM363 134Q362 146 356 146L356 126Z" fill="#8A4B2A"/>
+<circle cx="319" cy="124" r="3.5" fill="#221A16"/><circle cx="342" cy="124" r="3.5" fill="#221A16"/><path d="M312 114H326M335 114H349M321 141H340" stroke="#5E3018" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M294 186L276 232L306 250M366 186L386 232L358 250" stroke="#3A5143" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="246" y="254" width="170" height="13" fill="#7A4E2C"/><path d="M260 267V318M402 267V318" stroke="#7A4E2C" stroke-width="10"/>
+<circle cx="308" cy="250" r="8" fill="#E6C0A0"/><circle cx="354" cy="250" r="8" fill="#E6C0A0"/><path d="M314 254L320 240H346L342 254Z" fill="#FFFFFF" stroke="#8A7A66" stroke-width="2"/><path d="M372 251H408" stroke="#1F3A6E" stroke-width="6" stroke-linecap="round"/>
+<path d="M500 318L576 150L660 262V318Z" fill="#A9796A"/><path d="M566 318V274Q588 252 610 274V318Z" fill="#1E1B1A"/><path d="M563 318V272H613V318" stroke="#6A4B34" stroke-width="6" fill="none"/>
+<g class="cache" fill="none" stroke="#E3001B" stroke-width="3.5"><rect x="432" y="172" width="88" height="148" rx="12"/></g>
+<path d="M484 288L474 314M494 288L508 312" stroke="#2B2320" stroke-width="12" stroke-linecap="round"/><path d="M468 292L476 226Q490 212 506 226L510 292Z" fill="#5E6B7A"/><circle cx="492" cy="198" r="19" fill="#D8AE88"/><path d="M472 194Q472 176 492 176T512 192Z" fill="#46525F"/><path d="M508 192H520" stroke="#46525F" stroke-width="5"/>
+<path d="M480 234L458 262" stroke="#4E5A68" stroke-width="11" stroke-linecap="round"/><rect x="438" y="266" width="38" height="28" rx="3" fill="#8C5A33" stroke="#4E2F1C" stroke-width="3"/>
+<text x="40" y="56" class="th" style="font-size:24px;fill:#2B2320">Yelena Nikitina</text>
+<text x="640" y="56" text-anchor="end" class="t" style="font-size:18px;fill:#6B5A4C">Police</text>
+</svg>

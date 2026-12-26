@@ -1,0 +1,24 @@
+<svg width="100%" viewBox="0 0 680 380" role="img"><title>Sacha Orloff, son dessin de mémoire</title><desc>À gauche, une bâche entre deux wagons, avec des bottes et un samovar à vendre. Au centre, un petit homme sec qui sourit, un verre de thé tendu, et qui montre son oreille ; derrière lui, l'ombre d'un policier. À droite, la nuit : un vieux wagon fermé par un cadenas neuf, plein de caisses. Un contour rouge entoure ce qui est caché.</desc>
+<rect x="20" y="20" width="640" height="340" rx="8" fill="#F3EBDC"/>
+<rect x="20" y="318" width="640" height="42" fill="#8C6A4B"/>
+<rect x="440" y="76" width="220" height="284" fill="#232B42"/>
+<rect x="20" y="142" width="34" height="164" fill="#8A4A35"/><rect x="214" y="142" width="34" height="164" fill="#8A4A35"/><path d="M20 172H54M20 206H54M20 240H54M214 172H248M214 206H248M214 240H248" stroke="#5E2F20" stroke-width="3"/>
+<path d="M40 142Q84 176 134 150T228 142L222 124Q134 134 46 124Z" fill="#7D8A6A" stroke="#4E5842" stroke-width="3"/>
+<rect x="66" y="248" width="138" height="10" fill="#7A4E2C"/><rect x="76" y="258" width="26" height="60" fill="#77716A"/><rect x="168" y="258" width="26" height="60" fill="#77716A"/>
+<path d="M74 206V247H108Q108 236 92 232V206Z" fill="#3A2A22"/><rect x="116" y="222" width="20" height="25" fill="#A8B0B8" stroke="#6A727A" stroke-width="2"/>
+<path d="M152 246V240H188V246M154 238Q146 212 158 204H182Q194 212 186 238Z" fill="#C98B3C" stroke="#7A4E20" stroke-width="3"/><path d="M164 200Q158 190 166 182T166 168" stroke="#8FA6BA" stroke-width="4" fill="none"/>
+<path d="M352 318V210Q388 186 424 210V318Z" fill="#8F8676"/><circle cx="388" cy="162" r="25" fill="#8F8676"/><path d="M358 150Q360 130 388 130T418 150Z" fill="#6E6557"/><path d="M356 152H420" stroke="#6E6557" stroke-width="7"/><path d="M388 133L391 140H398L392 144L394 151L388 147L382 151L384 144L378 140H385Z" fill="#B5382C"/>
+<g class="cache" fill="none" stroke="#E3001B" stroke-width="3.5"><rect x="350" y="122" width="78" height="200" rx="12"/></g>
+<path d="M304 292V312M328 292V312" stroke="#2B2320" stroke-width="13" stroke-linecap="round"/><path d="M286 296L294 222Q316 206 338 222L346 296Z" fill="#6B4A2E"/><path d="M304 214L316 236L328 214Z" fill="#E8DCC2"/>
+<circle cx="316" cy="180" r="29" fill="#CF9F78"/><path d="M288 174Q288 148 316 148T344 174Z" fill="#4A4541"/><path d="M284 175H348" stroke="#4A4541" stroke-width="6" stroke-linecap="round"/>
+<path d="M302 185Q307 180 312 185M321 185Q326 180 331 185" stroke="#221A16" stroke-width="3" fill="none"/><path d="M300 193Q316 212 332 193Z" fill="#FFFFFF" stroke="#7A3F2C" stroke-width="2.5"/>
+<path d="M298 230L266 240" stroke="#5A3D25" stroke-width="13" stroke-linecap="round"/><path d="M248 222H266L263 250H251Z" fill="#C97F3A" stroke="#7A4E20" stroke-width="2.5"/><circle cx="267" cy="242" r="7" fill="#CF9F78"/>
+<path d="M334 230L364 214L350 190" stroke="#5A3D25" stroke-width="13" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="348" cy="186" r="8" fill="#CF9F78"/>
+<path d="M480 92A20 20 0 1 0 500 122A17 17 0 0 1 480 92Z" fill="#F2E3A0"/>
+<rect x="462" y="152" width="180" height="142" fill="#6E4A38" stroke="#3E261A" stroke-width="4"/><path d="M462 152Q552 128 642 152" fill="#4A3024" stroke="#3E261A" stroke-width="4"/>
+<rect x="474" y="166" width="82" height="118" fill="#1A1412"/><rect x="480" y="244" width="36" height="38" fill="#B07A48" stroke="#5E3F28" stroke-width="3"/><path d="M480 263.0H516" stroke="#5E3F28" stroke-width="2.5"/><rect x="518" y="244" width="34" height="38" fill="#B07A48" stroke="#5E3F28" stroke-width="3"/><path d="M518 263.0H552" stroke="#5E3F28" stroke-width="2.5"/><rect x="480" y="204" width="36" height="38" fill="#B07A48" stroke="#5E3F28" stroke-width="3"/><path d="M480 223.0H516" stroke="#5E3F28" stroke-width="2.5"/><rect x="518" y="204" width="34" height="38" fill="#B07A48" stroke="#5E3F28" stroke-width="3"/><path d="M518 223.0H552" stroke="#5E3F28" stroke-width="2.5"/><g fill="#FFFFFF"><rect x="488" y="210" width="14" height="9"/><rect x="526" y="210" width="14" height="9"/><rect x="488" y="250" width="14" height="9"/><rect x="526" y="250" width="14" height="9"/></g>
+<rect x="558" y="166" width="72" height="118" fill="#8A6048" stroke="#3E261A" stroke-width="3"/><path d="M584 222V213Q584 202 594 202T604 213V222" stroke="#C9C4BA" stroke-width="5" fill="none"/><rect x="577" y="222" width="34" height="27" rx="3" fill="#E3B341"/><circle cx="594" cy="234" r="4" fill="#3B2B18"/><rect x="474" y="296" width="36" height="22" fill="#5A4636"/><rect x="594" y="296" width="36" height="22" fill="#5A4636"/>
+<text x="40" y="56" class="th" style="font-size:24px;fill:#2B2320">Sacha Orloff</text>
+<text x="640" y="56" text-anchor="end" class="t" style="font-size:18px;fill:#6B5A4C">Gare</text>
+<g class="cache" fill="none" stroke="#E3001B" stroke-width="3.5"><rect x="454" y="132" width="196" height="190" rx="12"/></g>
+</svg>

@@ -20,6 +20,12 @@
   .dire a, .jeu a, .mj a, .obj a, .warn a { color:#9fd4f5; }
 }
 
+/* --- dessin de mémoire (site seul) : petit, en tête de la scène --- */
+.dessin { max-width: 26rem; margin: 0.6rem 0; }
+.dessin svg { display: block; width: 100%; height: auto; }
+.dessin a { display: block; border: 0; }
+.dessin[data-cle^="plan-"] { max-width: 44rem; }
+
 /* --- boutons de son (site seul) : posés là où le son commence, assez gros pour le pouce --- */
 .son { margin: 0.6rem 0; }
 .son button { width: 100%; min-height: 3rem; padding: 0.6rem 1rem; cursor: pointer;

@@ -7,15 +7,9 @@ revision.py — les pages de révision, à lire sur un téléphone.
 Ce n'est pas un document de table : c'est un outil pour **apprendre avant**
 la séance. Il se consulte dans les transports, debout, une main.
 
-Huit modules, et le découpage vient de ce qu'un MJ doit avoir en tête
-parce que ça ne se cherche pas en pleine scène. **L'ordre est celui de
-l'apprentissage**, pas celui du scénario : sans la structure, les dix
-pistes sont dix choses à mémoriser au lieu d'une arborescence.
+Six modules, et le découpage vient de ce qu'un MJ doit avoir en tête
+parce que ça ne se cherche pas en pleine scène.
 
-    le socle      la mission à trois niveaux, le dispositif de l'acte 1,
-                  la vérité du phénomène. **Se lit une fois**
-    les actes     les quatre régimes de jeu, leurs durées, et ce qui
-                  fait basculer de l'un à l'autre
     les PNJ       une trentaine, rangés par zone — poste, ce qu'ils savent, ce
                   qu'ils cachent, et surtout **ce qu'ils disent des
                   autres**, qui est ce qui se perd le plus vite
@@ -61,7 +55,8 @@ from revision_donnees import MODULES, SCHEMAS, TITRE, CHAPEAU  # noqa: E402
 # Le dessin de mémoire d'un PNJ ou d'un lieu : un SVG au nom de l'identifiant de sa fiche.
 # Ce qui est caché y est entouré de rouge (groupe `cache`).
 DESSINS = {f.stem: f.read_text(encoding="utf-8")
-           for f in sorted((Path(__file__).resolve().parent / "dessins-magnitogorsk").glob("*.svg"))}
+           for f in sorted((Path(__file__).resolve().parent / "dessins-magnitogorsk").glob("*.svg"))
+           if not f.stem.startswith("plan-")}
 
 OUT = RACINE / "out"
 
@@ -135,8 +130,8 @@ details.fiche > summary .role { font-size: .82rem; color: var(--tres-sourd); }
           background: none; color: inherit; font: inherit; cursor: pointer; overflow: hidden;
           border-radius: 8px; }
 .dessin svg { display: block; width: 100%; height: auto; }
-.dessin[aria-pressed="true"] svg { filter: blur(28px) grayscale(1); opacity: .45; }
-.dessin[aria-pressed="true"]::after { content: "Dessin caché. Touche pour le revoir.";
+.dessin[aria-pressed="false"] svg { filter: blur(28px) grayscale(1); opacity: .45; }
+.dessin[aria-pressed="false"]::after { content: "Dessin caché. Touche pour le voir.";
           position: absolute; inset: 0; display: flex; align-items: center;
           justify-content: center; color: var(--encre); font-size: .95rem; }
 .dessin-aide { font-size: .8rem; color: var(--tres-sourd); margin-top: .35rem; }
@@ -151,6 +146,7 @@ details.fiche > summary .role { font-size: .82rem; color: var(--tres-sourd); }
 .zone { font-family: var(--display); font-size: 1.15rem; color: var(--encre);
         margin: 1.8rem 0 .5rem; }
 .zone:first-child { margin-top: 0; }
+.zone, details.fiche { scroll-margin-top: 4rem; }
 .confondre { font-size: .85rem; color: var(--sourd); margin: 0 0 .7rem; line-height: 1.45; }
 
 /* ── réviser : le quiz ──────────────────────────────────────── */
@@ -237,23 +233,16 @@ const garder = () => {
   try { localStorage.setItem(CLE, JSON.stringify(acquis)); } catch (e) {}
 };
 
-/* Un clic sur un dessin le cache, pour le refaire de tête sans le voir ; un
-   autre clic le montre. Le choix se retient, dessin par dessin. */
-let caches = {};
-try { caches = JSON.parse(localStorage.getItem(CLE + "-dessins") || "{}"); }
-catch (e) { caches = {}; }
+/* Un dessin arrive toujours caché, pour le refaire de tête avant de comparer.
+   Un clic le montre, un autre le cache ; rien ne se retient. */
 document.addEventListener("click", e => {
   const d = e.target.closest(".dessin");
-  if (!d) return;
-  const cache = !caches[d.dataset.dessin];
-  if (cache) caches[d.dataset.dessin] = 1; else delete caches[d.dataset.dessin];
-  d.setAttribute("aria-pressed", cache);
-  try { localStorage.setItem(CLE + "-dessins", JSON.stringify(caches)); } catch (err) {}
+  if (d) d.setAttribute("aria-pressed", d.getAttribute("aria-pressed") !== "true");
 });
-const dessin = f => DESSINS[f.id] ? `<button type="button" class="dessin" data-dessin="${f.id}"
-    aria-label="Dessin de mémoire : ${f.nom}. Cacher ou montrer."
-    aria-pressed="${!!caches[f.id]}">${DESSINS[f.id]}</button>
-    <div class="dessin-aide">Touche le dessin pour le cacher ou le revoir.</div>` : "";
+const dessin = f => DESSINS[f.dessin || f.id] ? `<button type="button" class="dessin"
+    aria-label="Dessin de mémoire : ${f.nom}. Montrer ou cacher."
+    aria-pressed="false">${DESSINS[f.dessin || f.id]}</button>
+    <div class="dessin-aide">Touche le dessin pour le voir ou le cacher.</div>` : "";
 
 /* Les PNJ ont deux familles de questions : les noms, portés par les zones, et
    ce que chacun sait, porté par les fiches. Sans famille, on prend tout. */
@@ -327,8 +316,9 @@ function module_() {
 function parcourir(m) {
   const par = Object.fromEntries(m.fiches.map(f => [f.id, f]));
   $("#zone").innerHTML = m.zones
-    ? m.zones.map(z => `<h2 class="zone">${z.nom}</h2>
+    ? m.zones.map(z => `<h2 class="zone" id="${z.id}">${z.nom}</h2>
         ${z.piege ? `<p class="confondre">${z.piege}</p>` : ""}
+        ${dessin(z)}
         ${fichesDe(z.fiches.map(i => par[i]))}`).join("")
     : fichesDe(m.fiches);
 }
@@ -338,7 +328,7 @@ function fichesDe(fiches) {
     const bloc = (titre, html) => html ? `<dt>${titre}</dt><dd>${html}</dd>` : "";
     const liste = t => Array.isArray(t) ? `<ul>${t.map(x => `<li>${x}</li>`).join("")}</ul>` : t;
     const dits = (f.dit || []).map(d => `<li class="dit"><b>${d.qui}</b> — ${d.quoi}</li>`).join("");
-    return `<details class="fiche"><summary>
+    return `<details class="fiche" id="${f.id}"><summary>
         <span class="nom">${f.nom}</span><span class="role">${f.role || ""}</span></summary>
       <div class="corps"><dl>
         ${f.histoire ? bloc(`Son histoire, racontée par ${f.elle ? "elle" : "lui"}`,
@@ -346,10 +336,15 @@ function fichesDe(fiches) {
         ${f.histoire ? bloc(`${f.elle ? "Elle" : "Il"} ne dira pas`, liste(f.cache)) : ""}
         ${f.voit ? bloc("Ce qu'on voit", f.voit.map(p => `<p>${p}</p>`).join("")) : ""}
         ${f.voit ? bloc("Ce que le lieu cache", liste(f.cache)) : ""}
+        ${f.recit ? bloc("L'histoire", f.recit.map(p => `<p>${p}</p>`).join("")) : ""}
+        ${f.recit ? bloc(f.lieuLabel, f.lieu) : ""}
         ${bloc("Son dessin", dessin(f))}
-        ${bloc(f.lieuLabel || "Où", f.lieu)}
+        ${f.recit ? "" : bloc(f.lieuLabel || "Où", f.lieu)}
         ${bloc("Ce qu'il faut savoir", liste(f.sait))}
         ${f.histoire || f.voit ? "" : bloc("Ce qu'il tait", liste(f.cache))}
+        ${f.discussion ? bloc("Discussion",
+            f.entretien.map(e => `<p><b>${e.q}</b></p>${liste(e.r)}`).join("")
+            + `<p><b>À retenir</b></p>${liste(f.discussion)}`) : ""}
         ${dits ? `<dt>Ce qu'il dit des autres</dt><dd><ul>${dits}</ul></dd>` : ""}
         ${f.replique ? `<dt>Sa phrase</dt><dd class="replique">${f.replique}</dd>` : ""}
         ${f.piege ? `<dt>À ne pas faire</dt><dd class="piege">${f.piege}</dd>` : ""}
@@ -500,7 +495,21 @@ function rendre() {
 }
 $("#barre-retour").onclick = () => { vue = { ecran: "accueil", module: null, mode: "parcourir" };
                                      rendre(); };
-rendre();
+
+/* L'aide ouvre une fiche ou une zone par son adresse : revision-….html#nesteroff. */
+function ouvrir(id) {
+  const trouve = Object.entries(DONNEES).find(([, m]) =>
+    [...m.fiches, ...(m.zones || [])].some(f => f.id === id));
+  if (!trouve) return rendre();
+  vue = { ecran: "module", module: trouve[0], mode: "parcourir" };
+  rendre();
+  const cible = document.getElementById(id);
+  if (cible.tagName === "DETAILS") cible.open = true;
+  cible.scrollIntoView();
+}
+const adresse = () => ouvrir(decodeURIComponent(location.hash.slice(1)));
+window.addEventListener("hashchange", adresse);
+adresse();
 """
 
 

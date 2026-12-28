@@ -170,10 +170,35 @@ def debordements(corps_html):
 SON = re.compile(r'<div\s+class="son"\s+data-cle="([^"]+)"\s+data-nom="([^"]+)">\s*</div>\n*')
 
 
+DESSIN = re.compile(r'<div\s+class="dessin"\s+data-cle="([^"]+)">\s*</div>\n*')
+
+
 def html_fragment(fs):
     corps = subprocess.run(PANDOC_COMMUN + [*map(str, fs), "--to", "html5"],
                            capture_output=True, text=True, check=True).stdout
-    return SON.sub("", corps)
+    return DESSIN.sub("", SON.sub("", corps))
+
+
+def dessins(html, m):
+    """`::: {.dessin cle="…"}` devient le dessin de mémoire, sur le site seulement.
+
+    Le SVG est celui des révisions, `scripts/dessins-<livret>/<cle>.svg` : une seule source. Le PDF
+    n'en porte pas, comme pour les boutons de son : sa pagination ne bouge pas.
+
+    Un clic ouvre la fiche du même nom dans les révisions. Un plan n'a pas de fiche : pas de lien.
+    """
+    livret = m.get("livret", "")
+
+    def svg(cle):
+        f = RACINE / "scripts" / f"dessins-{livret}" / f"{cle}.svg"
+        if not f.is_file():
+            sys.exit(f"dessin introuvable : {f}")
+        image = f.read_text(encoding="utf-8")
+        if not cle.startswith("plan-"):
+            image = f'<a href="revision-{livret}.html#{cle}">{image}</a>'
+        return f'<div class="dessin" data-cle="{cle}">{image}</div>\n'
+
+    return DESSIN.sub(lambda x: svg(x.group(1)), html)
 
 
 def boutons_de_son(html, partout=False):
@@ -244,6 +269,7 @@ def site(doc, fs, m):
     sonore = livret_sonore(m)
     parties = parties_du_livret(doc, m)
     page = boutons_de_son(tableaux_defilants(cible.read_text(encoding="utf-8")), sonore)
+    page = dessins(page, m)
     if sonore and (not parties or parties[0][0] == doc):
         seance = page_de_seance(m, [f"{p[0]}.html" for p in parties] or [cible.name])
         page = re.sub(r"(<body[^>]*>)", rf'\1\n<p class="seance"><a href="{seance}">Ouvrir avec les sons</a></p>',

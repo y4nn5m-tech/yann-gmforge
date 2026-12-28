@@ -12,6 +12,8 @@
 ::: {.mj}
 - **S'ils le font fermer** : un ordre suffit, personne ne discute · Vassili le démonte
 - **S'ils demandent à ouvrir le tuyau** : pareil
+- **Si un PJ y boit** : rien aujourd'hui, note-le · **demain matin \[Constitution\]**, réussi : une gêne
+  dans la matinée · raté : mal au ventre toute la journée, il ne garde rien, 1 Point de Vie en moins
 :::
 
 ::: {.dire}

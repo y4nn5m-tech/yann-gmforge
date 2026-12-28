@@ -918,6 +918,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Les quatre lieux »
 - `85-secteur-transport` › « Où est qui, et ce qu'il fait »
 - `80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »
+- `88-empoisonnement` › « Le plan du secteur 4 — pour le MJ seul »
 
 ### revision/schemas/comptes
 

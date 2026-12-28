@@ -266,17 +266,16 @@ Il propose de vérifier sur ses listes de cartes, ce qui prendra encore un quart
 
 **Le robinet ne se désigne pas : il se montre par un geste, et jamais par une réponse.**
 
-**À chaque fois que quelqu'un du secteur 4 parle aux joueurs, il boit.** Sans commentaire, sans
-temps d'arrêt, au milieu d'autre chose :
+**Au secteur 4, un seul signe avant le couloir : la tasse en fer-blanc de Rybakov.** Il la tient en
+arrivant, avec sa planchette. Personne ne s'interrompt pour boire, personne ne s'essuie la bouche : des
+ouvriers qui boivent à chaque réponse, c'est la solution donnée. Dans le couloir seulement, on voit un homme
+boire au robinet, et un autre qui attend son tour.
 
-- le contremaître s'interrompt en pleine phrase — *« Attendez. »* — va au robinet, boit à la main,
-  revient et reprend où il en était ;
-- un ouvrier interrogé a une tasse de fer-blanc posée sur une caisse à côté de lui ;
-- un autre répond en s'essuyant la bouche du revers de la manche ;
-- deux hommes se croisent dans le couloir et l'un attend que l'autre ait fini.
-
-**Trois ou quatre fois dans l'après-midi, sans jamais appuyer.** Quelqu'un à la table finira par le
-dire. C'est ce que veut la ligne : *« ils montrent le robinet sans y penser »*.
+**Le geste est déjà banal quand ils arrivent au secteur 4.** Ils l'ont vu deux fois avant, au milieu d'autres
+détails : une petite fille au robinet de la ville, le premier matin, et un ouvrier contre le dépôt, au secteur
+transport. Pas davantage : à chaque scène, ça deviendrait un motif. **Ces deux robinets-là sont sains**, et
+personne n'est malade d'y avoir bu. Les deux gestes sont inventés. Ne jamais proposer un verre d'eau aux
+PJ au secteur 4 : en pleine enquête sur un empoisonnement, c'est la réponse.
 
 **Deux filets, si ça ne prend pas** : le poste de mesure, dont le métier est de relever des
 chiffres et qui a noté la baisse de débit le 26 mars · le convalescent, qui a eu une semaine couché pour y
@@ -304,7 +303,7 @@ mesure · chaufferie · chargement · bureau de contrôle · **le couloir de lia
 | Posture | Ce que ça donne |
 |---|---|
 | **Les contremaîtres** | ils savent qui est tombé malade et quand. **Ils tiennent des listes de présence** |
-| **Les ouvriers, au travail** | réponses courtes. Mais **ils montrent le robinet sans y penser** |
+| **Les ouvriers, au travail** | réponses courtes, sans s'arrêter |
 | **Le poste de mesure** | des gens habitués à relever des chiffres : **ils ont remarqué les absences**, et **la baisse de débit sur l'antenne du couloir**, le 26 mars |
 | **Un convalescent** | revenu du dispensaire, pâle, après une semaine couché. **Il a bu au robinet, et il s'en souvient** |
 | **Les koulaks de l'entretien** | malades aussi, **et jamais comptés** |
@@ -317,6 +316,18 @@ criant. Dans la seconde, plus calme, des hommes travaillent sur des moules en sa
 bâtiments plus bas : un local plein de tuyaux, une chaufferie dont la porte reste ouverte, un quai où
 l'on charge, un bureau vitré où trois personnes écrivent. Entre cent cinquante et deux cents personnes
 au travail. Le poste se termine à six heures.
+
+### Le plan du secteur 4 — pour le MJ seul
+
+**Vu de la cour.** À gauche la fonderie, à droite le moulage. Le couloir les relie, au fond : on y entre aussi
+par la cour, entre le quai et le bureau vitré. Devant, côté cour : la chaufferie, le quai, le bureau vitré.
+Derrière le couloir : le local des tuyaux, et le poste de mesure contre lui. Le laboratoire est à soixante
+mètres, de l'autre côté du moulage.
+
+> **Ne pas le montrer aux joueurs** : un seul passage commun, avec un robinet dessus, c'est la réponse.
+>
+> **Ce qui est inventé** : la place des quatre petits bâtiments, et l'entrée par la cour. Le reste vient de la
+> répétition.
 
 ### Arseni Rybakov — contremaître de la halle de moulage
 
@@ -333,7 +344,7 @@ cache pas : il parle vite, comme quelqu'un qui a préparé ça depuis longtemps.
 - *« Les miens travaillent à la chaleur et dans la poussière, d'accord. Mais ceux du bureau ? Ils sont
   assis toute la journée. Qu'est-ce qu'un homme de la halle et une comptable peuvent bien avoir en
   commun ? »*
-- **Il s'interrompt pour boire**, au milieu d'une phrase, et il reprend où il en était.
+- **Une tasse en fer-blanc dans l'autre main.** Il ne boit pas devant eux, et ça ne se souligne pas.
 
 > **Rybakov s'appelait Zykov en répétition.** C'est le nom du chef d'équipe des entrepôts, dans les
 > disparitions : deux hommes différents ne peuvent pas porter le même.
@@ -359,6 +370,18 @@ Un passage couvert d'une quarantaine de mètres, sol de béton, murs de brique, 
 **C'est le seul passage entre les deux halles** : tout le monde y passe, y compris les gens du bureau. À
 mi-chemin, un tuyau descend du plafond jusqu'à un robinet de laiton, au-dessus d'une petite vasque de
 ciment. Deux personnes y boivent ; la deuxième attend que la première ait fini.
+
+**Si un PJ boit à ce robinet.** Sur le moment, rien : l'eau est fraîche, sans goût. Le lendemain, une
+Sauvegarde de Constitution.
+
+| | |
+|---|---|
+| **réussie** | une gêne au ventre dans la matinée, puis plus rien |
+| **ratée** | des douleurs au ventre toute la journée, ni soupe ni pain ne passent, et il perd 1 Point de Vie. Le jour d'après, ça va mieux |
+| **s'il y boit tous les jours** | une nouvelle Sauvegarde chaque lendemain, et ça s'aggrave comme pour les autres malades |
+
+> **Inventé** : la source ne chiffre rien. Une gorgée ne tue pas, et le malade tient un indice : il sait ce
+> qu'il a bu la veille. **Ne pas le lui rappeler.**
 
 > **Le générateur de PNJ de `sources/magnitogorsk-aides-ia/` sert ici**, exactement comme aux entrepôts : **les
 > noms du rapport font foi**, le dé fabrique les figurants.

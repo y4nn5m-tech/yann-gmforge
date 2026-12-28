@@ -35,6 +35,7 @@
 
 **Dans tous les cas**
 
+- Contre le dépôt, un ouvrier boit à un robinet, dans sa main. Il retourne à ses caisses.
 - Un homme large crie des ordres. On n'entend que lui.
 - Kassym montre la première porte de la cabane : « L'ingénieur Nikitine, c'est là. »
 - Il s'assoit sur les traverses. « Je vous attends ici, camarades. »

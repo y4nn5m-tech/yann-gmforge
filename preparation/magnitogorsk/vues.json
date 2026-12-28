@@ -40,7 +40,7 @@
   "`60-kassym` › « Comment il parle »": "ed2ad9861834"
  },
  "aide-magnitogorsk/11-ville": {
-  "`30-scenes-introduction` › « H — Le trajet, quelle que soit la destination »": "cb8262fa3b7d",
+  "`30-scenes-introduction` › « H — Le trajet, quelle que soit la destination »": "34b84e218ea4",
   "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »": "0f0e20875084"
  },
  "aide-magnitogorsk/12-baraquement": {
@@ -66,13 +66,13 @@
  },
  "aide-magnitogorsk-sabotages/00-accueil": {
   "`85-secteur-transport` › « Les quatre lieux »": "0e18de282b14",
-  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "cb2d9146ef34",
   "`80-sabotages` › « Ce qui ouvre l'enquête »": "e15c33f9a5c7",
   "`80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »": "cff84ab3a170"
  },
  "aide-magnitogorsk-sabotages/10-arrivee": {
   "`85-secteur-transport` › « Les quatre lieux »": "0e18de282b14",
-  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20"
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "cb2d9146ef34"
  },
  "aide-magnitogorsk-sabotages/20-faddei": {
   "`85-secteur-transport` › « Le bureau du suivi des convois — chez Faddei »": "581eaf7e21c7",
@@ -133,13 +133,13 @@
   "`85-secteur-transport` › « Les baraquements — un créneau »": "5f0a3cb3f5d2"
  },
  "aide-magnitogorsk-sabotages/90-quitter": {
-  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "cb2d9146ef34",
   "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
  },
  "aide-magnitogorsk-empoisonnement/00-accueil": {
   "`88-empoisonnement` › « Ce que ça coûte en créneaux »": "1dbf1c9a0883",
   "`88-empoisonnement` › « Les deux chemins vers les victimes »": "01c6820339b0",
-  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "f06095daaa5a"
+  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "c9e2391ba469"
  },
  "aide-magnitogorsk-empoisonnement/10-dispensaire": {
   "`25-lieux-et-presences` › « Le dispensaire principal »": "92fd5158c20e",
@@ -159,15 +159,15 @@
   "`88-empoisonnement` › « Les réfectoires — ils n'apprennent rien, et c'est déjà sur leur papier »": "eaf4efb1ea3a"
  },
  "aide-magnitogorsk-empoisonnement/50-secteur-4": {
-  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "f06095daaa5a",
-  "`88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »": "dce626177144"
+  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "c9e2391ba469",
+  "`88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »": "c4541f1b4dc2"
  },
  "aide-magnitogorsk-empoisonnement/60-mesure": {
   "`88-empoisonnement` › « Le poste de mesure »": "53f7b06d512f",
   "`88-empoisonnement` › « Comment on arrive au dépôt »": "17efcb488f72"
  },
  "aide-magnitogorsk-empoisonnement/70-robinet": {
-  "`88-empoisonnement` › « Le couloir de liaison »": "7bd212cc2a25",
+  "`88-empoisonnement` › « Le couloir de liaison »": "cede1d7b2230",
   "`88-empoisonnement` › « Comment on arrive au dépôt »": "17efcb488f72",
   "`88-empoisonnement` › « L'action qui sauve des vies, et elle ne demande pas de comprendre »": "3252ed98e49d"
  },
@@ -290,8 +290,8 @@
   "`89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »": "b511ffab64e5"
  },
  "revision/gens/rybakov": {
-  "`88-empoisonnement` › « Arseni Rybakov — contremaître de la halle de moulage »": "5e206122ddf7",
-  "`88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »": "dce626177144"
+  "`88-empoisonnement` › « Arseni Rybakov — contremaître de la halle de moulage »": "62d18a24a934",
+  "`88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »": "c4541f1b4dc2"
  },
  "revision/gens/mesure": {
   "`88-empoisonnement` › « Le poste de mesure »": "53f7b06d512f",
@@ -400,7 +400,7 @@
  },
  "revision/gens/udovenko": {
   "`85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »": "3c5bd542dfed",
-  "`85-secteur-transport` › « Le matin et l'après-midi »": "5acf0731fa20",
+  "`85-secteur-transport` › « Le matin et l'après-midi »": "cb2d9146ef34",
   "`85-secteur-transport` › « Les autres »": "aec9dec6ba48",
   "`85-secteur-transport` › « Les baraquements — un créneau »": "5f0a3cb3f5d2",
   "`85-secteur-transport` › « Le service du personnel, au palais administratif »": "a66ea74c6a9e"
@@ -491,7 +491,7 @@
   "`90-creneaux` › « Le dispensaire — quatre dossiers »": "9f797afb1c41"
  },
  "revision/lieux/secteur-4": {
-  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "f06095daaa5a"
+  "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "c9e2391ba469"
  },
  "revision/lieux/robinet": {
   "`88-empoisonnement` › « Comment on arrive au dépôt »": "17efcb488f72",
@@ -597,7 +597,7 @@
  "revision/pistes/empoisonnement": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-08/EMP — l'empoisonnement · *pas de tampon* »": "4904a0737a53",
-  "`88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »": "a10f2f9fadc1"
+  "`88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »": "ae7af360a1fd"
  },
  "revision/pistes/sabotages": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
@@ -712,7 +712,8 @@
  "revision/schemas/lieux": {
   "`85-secteur-transport` › « Les quatre lieux »": "0e18de282b14",
   "`85-secteur-transport` › « Où est qui, et ce qu'il fait »": "76a5d3db6bbb",
-  "`80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »": "cff84ab3a170"
+  "`80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »": "cff84ab3a170",
+  "`88-empoisonnement` › « Le plan du secteur 4 — pour le MJ seul »": "9f885c963919"
  },
  "revision/schemas/comptes": {
   "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca"

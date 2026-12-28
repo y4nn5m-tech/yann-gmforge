@@ -1872,6 +1872,7 @@ Puis, sur l'autre rive :
 - Des baraquements en bois brut, tous pareils, à perte de vue.
 - La boue passe par-dessus la cheville, même avec les planches.
 - Des femmes font la queue devant un robinet, un seau à la main. La file ne bouge pas.
+- Au bout de la file, une petite fille boit au robinet, dans ses mains.
 - Un haut-parleur crie des chiffres de production.
 
 > **Vingt minutes de marche, trois minutes de table.** C'est le trajet qui leur montre Magnitogorsk

@@ -90,6 +90,9 @@ y aller, autant pour revenir. Vous y passerez la demi-journée. Vous y allez ? �
 | **l'après-midi** | on décharge à la chaîne, les gestes sont lents |
 | **vers six heures du soir** | on rentre les wagonnets à la main, Udovenko met la barre, et tout le monde s'en va |
 
+**Matin ou après-midi, en arrivant** : contre le dépôt, un ouvrier boit à un robinet, dans sa main, et il
+retourne à ses caisses. Un détail parmi d'autres : voir `88-empoisonnement.md`, *« Comment on amène l'eau »*.
+
 ---
 
 ## Où est qui, et ce qu'il fait

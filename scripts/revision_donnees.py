@@ -1300,20 +1300,18 @@ GENS += [
         "Il envoie au poste de mesure, et il laisse parler ses hommes."],
        phrase="« Qu'est-ce qu'un homme de la halle et une comptable peuvent bien avoir en "
               "commun ? »",
-       piege="<b>Il boit en parlant, et tu ne le soulignes pas.</b> Dans ce secteur, tout le "
-             "monde boit : une tasse sur une caisse, une manche sur la bouche. Trois ou quatre "
-             "fois. Quelqu'un à la table finira par le dire.",
+       piege="<b>Il a une tasse à la main, et tu ne la soulignes pas.</b> Il ne boit pas devant "
+             "eux. C'est le seul signe avant le couloir.",
        histoire=[
         "Je suis contremaître au moulage. J'ai la cinquantaine, une veste de cuir, et le visage "
-        "rouge : c'est la chaleur de la halle. J'ai toujours ma planchette à la main.",
+        "rouge : c'est la chaleur de la halle. J'ai toujours ma planchette dans une main, et ma "
+        "tasse en fer-blanc dans l'autre. Je la remplis au robinet du couloir, comme tout le monde.",
         "Mes hommes tombent malades. J'ai fait trois rapports. Trois ! On m'a répondu que "
         "c'étaient des intoxications, et que je devais surveiller ce qu'ils achètent au marché. "
         "Alors quand je vois quatre personnes de Moscou, je vais droit vers elles. Enfin.",
         "Rjevski est à moi : il ne se réveille plus. Blokhin, de la fonderie, il est mort. Et il "
         "y en a au bureau. Une comptable ! Les miens travaillent dans la chaleur et la "
-        "poussière, je peux comprendre. Mais elle, elle est assise toute la journée.",
-        "Attendez, j'ai soif. Je vais boire au robinet, dans le couloir, et je reprends où j'en "
-        "étais."],
+        "poussière, je peux comprendre. Mais elle, elle est assise toute la journée."],
        cache=["Rien. <b>Il a la réponse à la main</b>, dans sa tasse, et il ne le sait pas."]),
 
     _c("mesure", "Le vieux du poste de mesure", "il relève l'eau et la vapeur du secteur 4",
@@ -2914,7 +2912,7 @@ LIEUX = [
         "où trois personnes écrivent.",
         "<b>Un seul couloir relie les deux halles.</b> Tout le monde y passe, les ouvriers et "
         "les gens du bureau. À mi-chemin, un robinet de laiton. On y fait la queue pour boire."],
-     "cache": ["<b>Le robinet.</b> Personne ne le montre du doigt. On les voit boire, c'est tout."],
+     "cache": ["<b>Le robinet.</b> Personne ne le montre du doigt. On y voit un homme boire, c'est tout."],
      "sait": ["Les sept malades y travaillent. C'est leur seul point commun.",
               "<b>Rybakov</b>, dans la cour. <b>Le vieux du poste de mesure</b>, dans son "
               "appentis. <b>Le chimiste</b>, au bureau de contrôle.",
@@ -3398,6 +3396,10 @@ SCHEMAS = {
          "leg": "Le croquis à refaire de tête, en trente secondes, devant les joueurs.",
          "svg": (_Path(__file__).resolve().parent / "dessins-magnitogorsk"
                  / "plan-transport.svg").read_text(encoding="utf-8")},
+        {"titre": "Le plan du secteur 4",
+         "leg": "Pour toi seul : ne le montre pas aux joueurs, le robinet se voit tout de suite.",
+         "svg": (_Path(__file__).resolve().parent / "dessins-magnitogorsk"
+                 / "plan-secteur-4.svg").read_text(encoding="utf-8")},
     ],
     "gens": [
         {"titre": "La feuille du 27 avril",

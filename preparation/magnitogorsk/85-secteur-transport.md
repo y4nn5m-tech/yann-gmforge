@@ -70,8 +70,9 @@ rester.
 **S'ils veulent aller voir les rails**, on ne refuse pas, on annonce le prix : *« Une heure de marche pour
 y aller, autant pour revenir. Vous y passerez la demi-journée. Vous y allez ? »* **Un créneau.**
 
-- **Au virage du km 3,5** : une dizaine de traverses neuves, plus claires, et du minerai renversé en
-  contrebas. La voie est réparée, les convois roulent. Le bout de rail abîmé est chez Faddei.
+- **Au virage du km 3,5** : une dizaine de traverses neuves, plus claires. À côté, **un petit
+  ravin**, deux ou trois mètres : les wagonnets y sont tombés, et il reste du minerai au fond.
+  La voie est réparée, les convois roulent. Le bout de rail abîmé est chez Faddei.
 - **Aucune trace, aucun objet** : l'équipe a tout piétiné en dégageant. Ne rien y mettre qui désigne.
 - **Shcherbakov est là**, et il montre le joint : une grande clé, dix minutes, seul, sans force
   particulière, mais il faut savoir où desserrer. **Ça ferme la piste du costaud et rouvre le cercle
@@ -95,6 +96,9 @@ y aller, autant pour revenir. Vous y passerez la demi-journée. Vous y allez ? �
 
 ### Faddei Nikitine — ingénieur, responsable du transport
 
+**Physique** : la quarantaine, une moustache, des mains d'ouvrier, un crayon de charpentier derrière
+l'oreille.
+
 **Au bureau, toute la journée.** Debout devant ses plans le matin, assis devant ses registres
 l'après-midi. Il ne s'arrête jamais complètement de travailler en parlant : il range, il classe, il
 vérifie une colonne.
@@ -103,6 +107,8 @@ vérifie une colonne.
 et il s'excuse de ne pas savoir.
 
 ### Grigori Moskalev — contremaître des convois
+
+**Physique** : la cinquantaine, large, une voix trop forte pour la pièce.
 
 **Dans la zone de stockage, un registre à la main, et il ne lève pas les yeux.** Il continue de
 compter pendant qu'on lui parle, et il perd le fil, et il recommence.
@@ -113,6 +119,8 @@ février.
 
 ### Stepan Udovenko — responsable du hangar aux wagonnets
 
+**Physique** : la quarantaine, sec. Il essuie ses mains noires sur un chiffon, elles restent noires.
+
 **Sous un wagonnet, ou accroupi devant une roue.** Il sort de dessous pour répondre, les mains
 noires, puis il y retourne.
 
@@ -120,6 +128,8 @@ noires, puis il y retourne.
 **Il tient à la réputation de l'équipe** — donc il minimise, par loyauté et non par calcul.
 
 ### Anna Vasyukova — ouvrière administrative
+
+**Physique** : un gilet trop grand, les cheveux attachés, de l'encre plein les doigts.
 
 **Assise, dans le bureau, à côté de Larissa.** Elle écrit, elle recopie des colonnes, elle a de
 l'encre sur les doigts.
@@ -131,6 +141,9 @@ qui remplit les feuilles de pointage**, et celles du mercredi sont fausses.
 
 ### Timur Bakhytov — conducteur de convoi
 
+**Physique** : la trentaine, kazakh. Le visage noir de poussière, sauf autour des yeux. Des chiffons
+autour des mains, à la place de gants.
+
 **Introuvable entre 6 h et 17 h** : il est sur la route avec son convoi. On ne l'attrape qu'au
 petit matin pendant l'attelage, **vers onze heures et demie au quai, pour trois quarts d'heure**, ou
 le soir au retour, épuisé.
@@ -140,14 +153,18 @@ le soir au retour, épuisé.
 
 ### Zinaida Plotnikova — entretien des bêtes de somme
 
+**Physique** : un chignon gris, les manches retroussées sur des bras très musclés.
+
 **Au hangar, en train de panser un cheval ou de curer une stalle.** Elle parle en travaillant, sans
 se retourner.
 
 **Posture** : directe, concrète, pas impressionnée par des gens de Moscou. **C'est elle qui a vu
-Larissa aux écuries, les mains noires**, et elle le dira en racontant son matin — simplement, sans y
-attacher d'importance.
+Larissa aux écuries, les mains noires**, et elle ne le dit que si on lui demande qui est passé —
+simplement, sans y attacher d'importance.
 
 ### Boris Shcherbakov — entretien des voies
+
+**Physique** : roux. Il enlève sa casquette pour parler et il la garde à la main.
 
 **Dehors, sur les voies, à plusieurs kilomètres.** Le plus difficile à trouver : **il faut une
 demi-journée pour aller le chercher**, ou l'attendre le soir.
@@ -157,6 +174,8 @@ qu'on dégage**, et il sait qu'il n'était pas tordu.
 
 ### Yuri Bondarenko — chargement et déchargement
 
+**Physique** : un grand blond. Il sourit tout le temps, et il lui manque une dent.
+
 **En train de porter quelque chose, toujours.** Il ne peut pas s'arrêter sans que la chaîne
 s'arrête. Il répond entre deux charges, essoufflé.
 
@@ -165,6 +184,9 @@ on le retient trop longtemps. **Il a vu une femme près du hangar, un soir**, et
 poussé.
 
 ### Larissa Kazakova — suivi administratif des convois
+
+**Physique** : vingt-six ans, un chignon noir, très serré. Quand on entre, elle lisse sa jupe des deux
+mains.
 
 **Au bureau avec Anna, derrière la cloison de Faddei.** Elle passe au hangar vérifier un chargement et
 elle revient. Elle va partout, et personne ne s'en étonne : c'est son travail.
@@ -275,7 +297,8 @@ précise.** Elle ne s'énerve pas, elle ne s'indigne pas.
 ### Faddei Nikitine
 
 **Ce qu'il raconte de lui-même** : quatre accidents en un mois. Au premier, il a pensé à la voie. Au
-deuxième, il l'a fait vérifier, et elle était bonne. Il a gardé les quatre pièces, et il a écrit au
+deuxième, il l'a fait vérifier, et elle était bonne. Au troisième, il y est allé seul, avant qu'on
+dégage. Il a gardé les quatre pièces, et il a écrit au
 palais.
 
 > *« Moi, je ne sais pas ce que ça veut dire. Je constate. »*
@@ -283,6 +306,25 @@ palais.
 **S'ils demandent qui** : il ne soupçonne personne, *« mais si c'est volontaire, c'est quelqu'un
 d'ici »*. **S'ils demandent à voir l'équipe chez lui** : il accepte, ça arrête le travail, et Anna ne
 dira rien devant lui.
+
+**S'ils lui demandent de présenter l'équipe** : le métier d'abord, le nom ensuite, et ce à quoi on
+reconnaît chacun. Puis la page 2 du carnet.
+
+> *« Neuf, avec moi. Le contremaître, c'est Moskalev. Toujours le nez dans son registre. »*
+>
+> *« Les wagonnets, Udovenko. Cherchez dessous, il y est. »*
+>
+> *« Les convois, c'est Bakhytov qui les conduit. Il se plaint, mais il roule. »*
+>
+> *« Les chevaux, Plotnikova. Elle vous répondra le dos tourné. »*
+>
+> *« Les voies, Shcherbakov. Il est dehors, et il ne parle pas beaucoup. »*
+>
+> *« Le chargement, Bondarenko. Il a toujours quelque chose sur le dos. »*
+>
+> *« Les écritures, Vasyukova, à côté. De l'encre plein les doigts. »*
+>
+> *« Et Kazakova, dans le même bureau. Elle suit les convois. »*
 
 **Sur le 27** :
 
@@ -305,12 +347,20 @@ Il n'en tire rien, et il ne nomme personne. C'est une ligne de son carnet parmi 
 
 ### Zinaida Plotnikova — en pansant un cheval, sans se retourner
 
-> *« La petite de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit que
-> je n'en savais rien. Elle s'est lavé les mains à l'abreuvoir, je lui ai donné un chiffon. Elle les
-> avait noires. »*
+**Elle ne parle de la visite que si on demande qui est passé**, et elle ne sait plus quel jour
+c'était.
 
-Elle le dit **au milieu du récit de son matin, sans y attacher d'importance**. Le récit entier est
-dans `80-sabotages.md`, *Plotnikova — le témoin qui ne sait pas qu'il témoigne*.
+> **« Le 27 ? »** — *« Mon matin, c'est toujours pareil. Le 27, ils m'ont pris quatre bêtes pour
+> remonter les wagonnets du ravin. Ça, je m'en souviens. La boiteuse, c'est de ce jour-là. »*
+>
+> **« Quelqu'un est passé ? »** — *« La petite de l'administration, un matin, tôt. Le 27, la
+> veille... je ne sais plus. Elle voulait savoir si le convoi était parti. »*
+>
+> **« Vous avez remarqué quelque chose ? »** — *« Elle s'est lavé les mains à l'abreuvoir. Elle les
+> avait noires. Je lui ai donné un chiffon. »*
+
+Le jour se retrouve avec Anna et son pain du mercredi. Le détail est dans `80-sabotages.md`,
+*Plotnikova — le témoin qui ne sait pas qu'il témoigne*.
 
 ### Boris Shcherbakov — qu'il faut aller chercher sur les voies
 
@@ -319,6 +369,9 @@ dans `80-sabotages.md`, *Plotnikova — le témoin qui ne sait pas qu'il témoig
 > poussé de côté, de la largeur d'une main. »*
 >
 > *« Il faut une clé pour faire ça. Une grande. Et il faut savoir sur quel joint. »*
+>
+> *« J'ai regardé le rail avant qu'on dégage. Après, avec les quatre chevaux et tout le monde autour,
+> il n'y avait plus rien à voir. »*
 
 ### Anna Vasyukova — quand on remonte à elle
 
@@ -354,6 +407,16 @@ ne soupçonne pas Larissa.
 
 **N'importe lequel des neuf a donc eu l'outil sous la main.**
 
+Sur les pièces cassées :
+
+> *« Quand un convoi sort de la voie, on dégage, et vite. Derrière, il y a le suivant. Ce qui est
+> cassé, les gars le jettent au tas. Personne ne m'a dit de le garder. »*
+
+Sur le matin du 27 :
+
+> *« Le 27, il me fallait deux bêtes tout de suite. Plotnikova n'en avait qu'une de ferrée. On s'est
+> accrochés. »*
+
 ### Yuri Bondarenko — entre deux charges, essoufflé
 
 Il dit d'abord qu'il ne sait rien, puis il commence une phrase et s'arrête. **Il faut insister.**
@@ -362,21 +425,40 @@ Il dit d'abord qu'il ne sait rien, puis il commence une phrase et s'arrête. **I
 > hangar. J'ai dit bonsoir, j'ai cru que c'était le camarade Udovenko. On ne m'a pas répondu, et la
 > personne est partie vers les bureaux. »*
 >
-> *« Ce n'était pas lui. C'était une femme. Je ne sais pas laquelle, il faisait noir. Je ne veux
-> accuser personne. »*
+> *« Ce n'était pas lui. C'était une femme. Je l'ai vue trois secondes, de dos, il faisait noir. Il y a
+> trois femmes dans ce secteur. Je ne veux accuser personne. »*
 
 **La date** : une semaine ou deux avant le rail. Il ne peut pas dire le jour.
+
+Sur le 27, il répond sans qu'on insiste :
+
+> *« Le 27, le minerai, on l'a rechargé à la pelle. Toute la journée. Ce qui est resté au fond du
+> ravin, on l'a laissé. Zinaida râlait pour ses chevaux. »*
 
 ### Timur Bakhytov — au petit matin pendant l'attelage, ou le soir
 
 > *« Vous voulez savoir ce qui déraille ? Les cadences. On charge trop, on part trop tôt, on
 > vérifie rien. Demandez à Nikitine combien de convois il doit sortir par jour. »*
 
-Il se plaint fort et il n'a rien fait.
+Il se plaint fort et il n'a rien fait. **C'est lui qui conduisait le convoi du 27** :
+
+> *« Le 27, à la descente, la voie a lâché au virage. Les wagonnets dans le ravin, le minerai avec.
+> Et on m'a demandé pourquoi j'étais en retard ! »*
 
 ### Les autres
 
 **Stepan Udovenko** minimise par loyauté : *« Du matériel vieux, mal entretenu. »*
+
+**Si on lui montre le moyeu**, il le reconnaît à sa marque, trois coups de pointeau en triangle :
+
+> *« Le dix-sept. Je les numérote à la main. Entré chez moi le 26 mars, ressorti le 27 au soir. »*
+>
+> *« Alors ou on l'a limé chez moi, ou on l'a limé dehors. Je préfère que ce soit moi qui le dise. »*
+
+**Si on demande qui entre au hangar** :
+
+> *« La nuit, c'est fermé. Il y a une barre. Pas de cadenas. N'importe lequel des neuf peut la lever.
+> Moi le premier. »*
 
 ---
 
@@ -425,7 +507,8 @@ et Timur est en cellule.
 # Fouiller les neuf — quatre sources, et ce qu'elles coûtent
 
 **Les joueurs voudront regarder ailleurs que dans les entretiens.** Quatre endroits existent, deux
-sont gratuits, deux se paient. **Aucun ne désigne Larissa** : chacune de ses anomalies est partagée
+sont gratuits, deux se paient. **Aucun ne désigne Larissa**, sauf la lime et la scie, qui sont au
+premier endroit fouillé, casier ou chambre : chacune de ses anomalies est partagée
 par deux autres membres de l'équipe, et **ce qui la distingue est le cumul**, jamais une pièce
 isolée. C'est au joueur de faire la somme.
 
@@ -452,6 +535,9 @@ craie réécrit par-dessus l'ancien. Faddei autorise sans discuter.
 
 > **Des prénoms, jamais le nom de famille** : trois fois « Kazakov » entrerait en collision avec
 > Maxim Kazakoff. Le nom de famille n'apparaît qu'au carré des tombes, où la bascule doit se faire.
+
+> **La lime et la scie de Larissa** sont au premier endroit qu'ils fouillent, ici ou dans sa
+> chambre : voir `80-sabotages.md`, *Étape 5*.
 
 > **Ne jamais appuyer sur les planches.** Pas de pause, pas de « vous remarquez que ». On le dit au
 > même rythme que les chaussures de Bondarenko. Le prénom se retiendra tout seul, ou pas — et il
@@ -511,7 +597,8 @@ nuit, parce que la moitié du bâtiment travaille la nuit.
 
 > **Ce créneau est cher pour ce qu'il rend, et il faut l'assumer.** Neuf chambres, une demi-journée,
 > et au bout : une femme qui a perdu trois personnes, un homme qui boit, un couple qui se cache.
-> **Rien ne désigne.** Le dire franchement après coup vaut mieux que d'y glisser une preuve.
+> **Rien ne désigne**, sauf la lime et la scie de Larissa si c'est le premier endroit qu'ils
+> fouillent : voir `80-sabotages.md`, *Étape 5*.
 
 ## Le service du personnel, au palais administratif
 

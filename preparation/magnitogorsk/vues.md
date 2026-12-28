@@ -105,6 +105,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Les quatre lieux »
 - `85-secteur-transport` › « Le matin et l'après-midi »
 - `80-sabotages` › « Ce qui ouvre l'enquête »
+- `80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »
 
 ### aide-magnitogorsk-sabotages/10-arrivee
 
@@ -136,11 +137,48 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Anna Vasyukova — quand on remonte à elle »
 - `80-sabotages` › « Le mercredi d'Anna — comment la feuille se lit »
 
+### aide-magnitogorsk-sabotages/40-hangar
+
+- `85-secteur-transport` › « L'entrepôt du matériel et le hangar aux wagonnets »
+- `85-secteur-transport` › « Stepan Udovenko — responsable du hangar aux wagonnets »
+- `85-secteur-transport` › « Les indices laissés sur place »
+- `85-secteur-transport` › « Les autres »
+
+### aide-magnitogorsk-sabotages/45-ecurie
+
+- `85-secteur-transport` › « Le hangar des bêtes de somme »
+- `85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »
+- `80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »
+
+### aide-magnitogorsk-sabotages/50-quai
+
+- `85-secteur-transport` › « Grigori Moskalev — contremaître des convois »
+- `85-secteur-transport` › « Yuri Bondarenko — chargement et déchargement »
+- `85-secteur-transport` › « Timur Bakhytov — conducteur de convoi »
+- `85-secteur-transport` › « Si les joueurs accusent Timur Bakhytov »
+
+### aide-magnitogorsk-sabotages/55-casiers
+
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `80-sabotages` › « Étape 5 — la flagrance, ou la confrontation »
+
 ### aide-magnitogorsk-sabotages/70-voie
 
 - `85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »
 - `85-secteur-transport` › « Boris Shcherbakov — entretien des voies »
 - `85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »
+
+### aide-magnitogorsk-sabotages/80-nuit
+
+- `80-sabotages` › « La nuit de veille »
+- `86-carnet-faddei` › « 2. Quand Larissa frappe »
+
+### aide-magnitogorsk-sabotages/85-larissa
+
+- `80-sabotages` › « Étape 5 — la flagrance, ou la confrontation »
+- `80-sabotages` › « Ce qu'elle dit »
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `85-secteur-transport` › « Les baraquements — un créneau »
 
 ### aide-magnitogorsk-sabotages/90-quitter
 
@@ -148,61 +186,59 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
 
 
-## revision/socle
+## aide-magnitogorsk-empoisonnement
 
-### revision/socle/mission
+### aide-magnitogorsk-empoisonnement/00-accueil
 
-- `105-epilogue-rapport` › « Ce qu'on leur a commandé — et ce n'est pas une liste »
-- `30-scenes-introduction` › « C — L'aparté »
-- `30-scenes-introduction` › « Les quatre apartés »
+- `88-empoisonnement` › « Ce que ça coûte en créneaux »
+- `88-empoisonnement` › « Les deux chemins vers les victimes »
+- `88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »
 
-### revision/socle/dispositif
+### aide-magnitogorsk-empoisonnement/10-dispensaire
 
-- `40-igor-se-trahit` › « Les cinq répliques »
-- `40-igor-se-trahit` › « La question qu'il finit par poser »
-- `91-dossier-igor` › « Les six sources, par ordre d'accessibilité »
+- `25-lieux-et-presences` › « Le dispensaire principal »
+- `88-empoisonnement` › « Nesteroff — les trois paliers »
+- `88-empoisonnement` › « Le registre des entrées — ce que la feuille de carnet appelle »
 
-### revision/socle/verite
+### aide-magnitogorsk-empoisonnement/20-dispensaire-matin
 
-- `88-empoisonnement` › « La vérité »
-- `25-lieux-et-presences` › « Ce que l'autopsie donne — et c'est le pont vers tout le reste »
-- `103-acte2-strate3` › « La rencontre — la première larve »
-- `105-epilogue-rapport` › « 1. Révéler la vérité — une des pires solutions »
+- `25-lieux-et-presences` › « Le dispensaire au petit matin — le deuxième passage »
+- `88-empoisonnement` › « Le bout de papier de Nesteroff — ce qu'il remet le lendemain »
+- `88-empoisonnement` › « Nesteroff — les trois paliers »
 
+### aide-magnitogorsk-empoisonnement/30-palais
 
-## revision/actes
+- `88-empoisonnement` › « Le palais administratif — gratuit, une question »
 
-### revision/actes/acte1
+### aide-magnitogorsk-empoisonnement/40-familles
 
-- `50-temporalite` › « Le calendrier »
-- `50-temporalite` › « Le compte, et c'est tout le dispositif »
-- `50-temporalite` › « Pourquoi le lieu, et pas le dossier »
-- `90-creneaux` › « Le constat, et il est plus dur que prévu »
-- `90-creneaux` › « Ce qui se groupe — et c'est là que se gagnent les créneaux »
-- `100-acte2-cadrage` › « Le raccord — comment ils descendent »
+- `88-empoisonnement` › « Les familles — un créneau, et elles ferment une porte »
+- `88-empoisonnement` › « Les réfectoires — ils n'apprennent rien, et c'est déjà sur leur papier »
 
-### revision/actes/acte2
+### aide-magnitogorsk-empoisonnement/50-secteur-4
 
-- `100-acte2-cadrage` › « Les onze disparus — et quatre d'entre eux sont la famille de Kassym »
-- `100-acte2-cadrage` › « Les trois strates, et ce qu'elles font »
-- `100-acte2-cadrage` › « La lumière à la table — le dispositif »
-- `101-acte2-strate1` › « La structure — deux branches, et une seule mène plus bas »
-- `102-acte2-strate2` › « La règle de dosage — intercaler, jamais enchaîner »
-- `102-acte2-strate2` › « Les tubes — en trois phases »
+- `88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »
+- `88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »
 
-### revision/actes/acte3
+### aide-magnitogorsk-empoisonnement/60-mesure
 
-- `104-acte3-fuite` › « Le principe de jeu — cinématique et QTE »
-- `104-acte3-fuite` › « L'écart »
-- `104-acte3-fuite` › « La vision — le dernier jet d'horreur »
-- `103-acte2-strate3` › « Le point de non-retour »
+- `88-empoisonnement` › « Le poste de mesure »
+- `88-empoisonnement` › « Comment on arrive au dépôt »
 
-### revision/actes/epilogue
+### aide-magnitogorsk-empoisonnement/70-robinet
 
-- `105-epilogue-rapport` › « L'étau »
-- `105-epilogue-rapport` › « Les trois stratégies »
-- `105-epilogue-rapport` › « Le rapport d'Alekseï Guseff — l'aparté qui décide de tout »
-- `105-epilogue-rapport` › « À la table, pendant l'heure finale »
+- `88-empoisonnement` › « Le couloir de liaison »
+- `88-empoisonnement` › « Comment on arrive au dépôt »
+- `88-empoisonnement` › « L'action qui sauve des vies, et elle ne demande pas de comprendre »
+
+### aide-magnitogorsk-empoisonnement/80-laboratoire
+
+- `88-empoisonnement` › « Faire analyser la substance — et le résultat négatif qui informe »
+
+### aide-magnitogorsk-empoisonnement/90-quitter
+
+- `88-empoisonnement` › « L'horloge »
+- `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
 
 
 ## revision/gens
@@ -224,6 +260,19 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `87-disparitions` › « Yelena Nikitina — au bureau de la police, et c'est le morceau délicat »
 - `25-lieux-et-presences` › « Le bureau de police » › « Qui est là »
 
+### revision/gens/praskovia
+
+- `25-lieux-et-presences` › « Praskovia Loutchko — infirmière, la plus ancienne »
+- `25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »
+- `25-lieux-et-presences` › « Ce qu'on voit sans demander »
+
+### revision/gens/nadia
+
+- `25-lieux-et-presences` › « Nadia Tcherkassova — jeune infirmière »
+- `25-lieux-et-presences` › « Les horaires »
+- `25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »
+- `25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »
+
 ### revision/gens/nesteroff
 
 - `25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »
@@ -231,6 +280,25 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »
 - `88-empoisonnement` › « Nesteroff — les trois paliers »
 - `89-komsomol` › « Comment le dossier vient à eux — Nesteroff râle »
+- `89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »
+
+### revision/gens/rybakov
+
+- `88-empoisonnement` › « Arseni Rybakov — contremaître de la halle de moulage »
+- `88-empoisonnement` › « Comment on amène l'eau — on ne dirige pas, on met dans le champ »
+
+### revision/gens/mesure
+
+- `88-empoisonnement` › « Le poste de mesure »
+- `88-empoisonnement` › « Comment on arrive au dépôt »
+
+### revision/gens/chimiste
+
+- `88-empoisonnement` › « Faire analyser la substance — et le résultat négatif qui informe »
+
+### revision/gens/veuve
+
+- `88-empoisonnement` › « Les familles — un créneau, et elles ferment une porte »
 
 ### revision/gens/kassym
 
@@ -248,6 +316,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/gens/larissa
 
 - `80-sabotages` › « Larissa Kazakova »
+- `80-sabotages` › « Étape 5 — la flagrance, ou la confrontation »
 - `85-secteur-transport` › « Larissa Kazakova — suivi administratif des convois »
 - `85-secteur-transport` › « Larissa Kazakova — et sa version est solide »
 - `85-secteur-transport` › « Ce qui s'est réellement passé, et que personne ne sait »
@@ -300,6 +369,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/gens/oleg
 
 - `87-disparitions` › « Oleg Belousoff — aux mines, à 5 km »
+- `71-rapports-textes` › « 1932-03/ENT — les disparitions de matériel · **CLASSÉ — 28 mars** · *deux pages* »
 - `87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »
 
 ### revision/gens/orloff
@@ -318,6 +388,9 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/gens/vinogradoff
 
 - `89-komsomol` › « Vinogradoff — faux et sincère »
+- `89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »
+- `71-rapports-textes` › « 1932-06/MRT — le meurtre au Komsomol · **CLASSÉ — 28 avril** »
+- `71-rapports-textes` › « 1932-05/DEC — le noyé · **CLASSÉ — 1er mai** · *une demi-page* »
 - `25-lieux-et-presences` › « Le bureau de police » › « Ce qu'ils disent des autres »
 
 ### revision/gens/pavel-ilitch
@@ -334,6 +407,9 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `85-secteur-transport` › « Grigori Moskalev — contremaître des convois »
 - `85-secteur-transport` › « Grigori Moskalev — sans lever les yeux de son registre »
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `85-secteur-transport` › « Les baraquements — un créneau »
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
 
 ### revision/gens/udovenko
 
@@ -356,23 +432,30 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Timur Bakhytov — conducteur de convoi »
 - `85-secteur-transport` › « Timur Bakhytov — au petit matin pendant l'attelage, ou le soir »
 - `85-secteur-transport` › « Si les joueurs accusent Timur Bakhytov »
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »
 
 ### revision/gens/zinaida
 
 - `85-secteur-transport` › « Zinaida Plotnikova — entretien des bêtes de somme »
 - `85-secteur-transport` › « Zinaida Plotnikova — en pansant un cheval, sans se retourner »
 - `80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `85-secteur-transport` › « Les baraquements — un créneau »
 
 ### revision/gens/boris
 
 - `85-secteur-transport` › « Boris Shcherbakov — entretien des voies »
 - `85-secteur-transport` › « Boris Shcherbakov — qu'il faut aller chercher sur les voies »
 - `85-secteur-transport` › « Les voies, entre le mont Magnitnaïa et le complexe »
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
 
 ### revision/gens/bondarenko
 
 - `85-secteur-transport` › « Yuri Bondarenko — chargement et déchargement »
 - `85-secteur-transport` › « Yuri Bondarenko — entre deux charges, essoufflé »
+- `85-secteur-transport` › « Le classeur du service — gratuit, et c'est elle qui le sort »
+- `85-secteur-transport` › « Les baraquements — un créneau »
 
 ### revision/gens/avdotya
 
@@ -424,6 +507,15 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `25-lieux-et-presences` › « Le dispensaire principal »
 - `90-creneaux` › « Le dispensaire — quatre dossiers »
+
+### revision/lieux/secteur-4
+
+- `88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »
+
+### revision/lieux/robinet
+
+- `88-empoisonnement` › « Comment on arrive au dépôt »
+- `88-empoisonnement` › « L'action qui sauve des vies, et elle ne demande pas de comprendre »
 
 ### revision/lieux/police
 
@@ -482,6 +574,21 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Les indices laissés sur place »
 - `80-sabotages` › « Plotnikova — le témoin qui ne sait pas qu'il témoigne »
 
+### revision/lieux/casiers
+
+- `85-secteur-transport` › « Les casiers, au dépôt — gratuit »
+- `80-sabotages` › « Étape 5 — la flagrance, ou la confrontation »
+
+### revision/lieux/chambres-transport
+
+- `85-secteur-transport` › « Les baraquements — un créneau »
+- `80-sabotages` › « Étape 5 — la flagrance, ou la confrontation »
+
+### revision/lieux/personnel
+
+- `85-secteur-transport` › « Le service du personnel, au palais administratif »
+- `88-empoisonnement` › « Le palais administratif — gratuit, une question »
+
 ### revision/lieux/cafe-gare
 
 - `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
@@ -528,6 +635,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `80-sabotages` › « Les sabotages »
 - `85-secteur-transport` › « Ce que chacun répond »
 - `86-carnet-faddei` › « 2. Quand Larissa frappe »
+- `86-carnet-faddei` › « 1. La chronologie des sabotages »
 
 ### revision/pistes/pecheur
 
@@ -663,6 +771,12 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `80-sabotages` › « Étape 4 — la feuille du 27 avril »
 - `85-secteur-transport` › « Ce que chacun répond »
 - `85-secteur-transport` › « Sacha Orloff — le dernier maillon »
+
+### revision/schemas/lieux
+
+- `85-secteur-transport` › « Les quatre lieux »
+- `85-secteur-transport` › « Où est qui, et ce qu'il fait »
+- `80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »
 
 ### revision/schemas/comptes
 

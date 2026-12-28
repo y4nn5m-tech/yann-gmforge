@@ -110,7 +110,7 @@ de pas, un harnachement sorti puis remis en place.
 jour-là**, et Zinaida Plotnikova a vu Larissa ailleurs, les mains noires.
 
 Trois personnes, dans cet ordre : **Anna Vasyukova** reconnaît qu'elle n'a pas fait le tour — elle
-était partie chercher du pain · **Zinaida Plotnikova** raconte son matin · **Larissa** explique son
+était partie chercher du pain · **Zinaida Plotnikova** se souvient d'une visite, si on lui demande qui est passé · **Larissa** explique son
 passage aux écuries, et son explication tient.
 
 #### Le mercredi d'Anna — comment la feuille se lit
@@ -216,30 +216,41 @@ le sabotage venait d'être commis, et pas à son poste.
 
 #### Plotnikova — le témoin qui ne sait pas qu'il témoigne
 
-**Elle ne se souvient pas de Larissa comme d'un événement, et c'est la règle de la scène.** Un
-témoin qui annonce son information fait le travail à la place des joueurs ; noyée dans le déroulé,
-elle n'existe que si quelqu'un l'attrape au passage.
+**Elle ne se souvient pas de Larissa comme d'un événement, et c'est la règle de la scène.** Six jours
+ont passé : elle ne sort pas la visite d'elle-même, et elle ne sait plus quel jour c'était. **Il faut
+demander si quelqu'un est passé.** Elle répond en travaillant, sans lever les yeux.
 
-**Elle raconte son matin dans l'ordre des gestes, en travaillant, sans lever les yeux.** Six
-éléments, et l'information est le troisième — ni en tête, ni en chute :
+**1. « Que s'est-il passé le 27 ? »** Son matin, sans la visite :
 
-> *« J'arrive, j'allume la lanterne, je sors le fumier des six premiers box. Après je monte le
-> fourrage du fond. Je remplis l'abreuvoir, et là je commence à regarder les pieds.*
+> *« Mon matin, c'est toujours pareil. J'allume la lanterne, je sors le fumier, je monte le
+> fourrage, je remplis l'abreuvoir. Et là je commence à regarder les pieds.*
 >
-> *La petite de l'administration est passée. Elle m'a demandé si le convoi était parti, j'ai dit
-> que je n'en savais rien. Elle s'est lavé les mains à l'abreuvoir, je lui ai donné un chiffon.
-> **Elle les avait noires.***
->
-> *Ensuite Moskalev est venu gueuler qu'il lui fallait deux bêtes tout de suite et moi je n'en
-> avais qu'une de ferrée. Et vers le milieu de la matinée ils sont revenus m'en prendre quatre pour
-> relever les wagonnets. »*
+> *Le 27, Moskalev est venu gueuler qu'il lui fallait deux bêtes tout de suite, et moi je n'en avais
+> qu'une de ferrée. Et dans la matinée ils m'en ont pris quatre pour remonter les wagonnets
+> du ravin. Ça, je m'en souviens. La boiteuse, c'est de ce jour-là. »*
 
-**Aucune pause avant, aucune pause après. Si personne ne relève, elle ne le redira pas.**
+**2. « Quelqu'un est passé à l'écurie ? »** La visite, sans jour précis :
 
-> **Elle n'a pas de montre, mais son matin est une horloge.** Elle ne donnera jamais d'heure : elle
-> donne des gestes. C'est aux joueurs de les convertir — *« à quelle heure sortez-vous le fumier ? »*
-> — et c'est du vrai travail d'enquête. Arrivée à cinq heures, fumier, fourrage, abreuvoir : le
-> passage se situe **avant six heures**, donc avant que le convoi ne parte.
+> *« La petite de l'administration, un matin, tôt. Le 27, la veille... je ne sais plus. Elle voulait
+> savoir si le convoi était parti. J'en savais rien. »*
+
+**3. « Vous avez remarqué quelque chose ? »** Le détail, en dernier :
+
+> *« Elle s'est lavé les mains à l'abreuvoir. **Elle les avait noires.** Je lui ai donné un
+> chiffon. »*
+
+**Si on lui nomme Kazakova d'emblée**, elle répond pareil : on commence au 2.
+
+> **Le jour, ce sont les joueurs qui le retrouvent.** Anna est passée devant l'écurie en allant au
+> pain, donc un mercredi, le 27, et elle a entendu Plotnikova parler à quelqu'un. Larissa elle-même
+> reconnaît être passée ce matin-là, si on lui pose la question.
+
+> **S'ils ne demandent pas qui est passé, elle ne le dit pas**, et on ne le souffle pas. C'est la
+> phrase d'Anna, *« Plotnikova parlait à quelqu'un »*, qui amène la bonne question.
+
+> **L'heure se retrouve par ses gestes** : elle n'a pas de montre. *« C'était avant ou après le
+> fumier ? »* : *« Je remplissais l'abreuvoir. »* Arrivée à cinq heures, fumier, fourrage,
+> abreuvoir : le passage se situe **avant six heures**, donc avant que le convoi ne parte.
 
 > **« La petite de l'administration » n'est pas un nom** — il y a deux femmes dans ce bureau. Il
 > faut une question de plus.
@@ -260,7 +271,13 @@ elle n'existe que si quelqu'un l'attrape au passage.
 ### Étape 5 — la flagrance, ou la confrontation
 
 - **La flagrance** : trois postes, une ou plusieurs nuits. Tout le détail ci-dessous.
-- **Ou la confrontation**, maintenant possible sans l'avoir surprise.
+- **Ou la confrontation**, maintenant possible sans l'avoir surprise. **Sans preuve, elle n'avoue
+  pas** : elle reste calme, elle redit la même version, et elle ne vient plus la nuit au hangar.
+- **Ce qui la fait avouer alors, c'est la fouille** : la lime fine et la scie à métaux, enveloppées
+  dans un chiffon. **Elles sont au premier endroit que les joueurs fouillent** : son casier, au dépôt,
+  ou sa chambre, au baraquement 5, chambre 12, dans son manteau de travail. Une fois trouvées, ils ont
+  ce qu'ils cherchaient, et ils n'iront pas voir à l'autre endroit. **Elles y sont dès la première
+  visite**, même s'ils ne soupçonnent encore personne : l'enquête peut donc finir là, et c'est accepté.
 
 ---
 
@@ -364,6 +381,17 @@ Quatre incidents, et **elle a fait attention à ne blesser personne**. Le lendem
 rendez-vous pour acheter autre chose que des limes, et le bâtiment qu'elle visait est **le palais
 administratif**. Elle ne donnera pas le nom du vendeur.
 
+> *« Il me fallait encore une nuit. »*
+
+**Si Faddei est là**, il sort le wagonnet du service, une croix à la craie sur le flanc, et il garde
+la scie. Puis :
+
+> *« Tu as travaillé pour moi pendant un an. — Oui. — Pourquoi mes wagonnets ? — Parce que je sais où
+> ils vont. »*
+
+**Au poste**, un agent de permanence très jeune la met dans une pièce, au fond : *« Le camarade
+Pavlenko arrive à huit heures. »*
+
 ---
 
 ## Les trois témoignages qui font basculer
@@ -371,7 +399,7 @@ administratif**. Elle ne donnera pas le nom du vendeur.
 | Qui | Ce qu'il dit |
 |---|---|
 | **Anna Vasyukova** | *« Le mercredi, je n'ai pas fait le tour. Je mets tout le monde présent parce que tout le monde est toujours présent. »* |
-| **Zinaida Plotnikova** | *« La petite de l'administration est passée. Elle s'est lavé les mains à l'abreuvoir. Elle les avait noires. »* |
+| **Zinaida Plotnikova**, si on demande qui est passé | *« La petite de l'administration, un matin, tôt. Elle s'est lavé les mains à l'abreuvoir. Elle les avait noires. »* |
 | **Yuri Bondarenko** | *« Un soir, il y avait quelqu'un debout à côté de la porte du hangar. Ce n'était pas Udovenko. C'était une femme. »* |
 
 **Ce que les joueurs en tirent** : une femme, au hangar, la nuit — donc trois sur neuf. Plotnikova

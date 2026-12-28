@@ -166,6 +166,10 @@ trouve par Kelley ou par les étrangers du bureau d'études — voir `25-lieux-e
 
 ## Yelena Nikitina — le portrait complet
 
+**Physique** : la trentaine, l'uniforme impeccable, ce qui n'est pas le cas des agents autour d'elle.
+Sa table est au fond de la salle, près de la fenêtre. Elle donne les dates sans en chercher une, puis
+elle attend : elle ne remplit pas le silence.
+
 **Elle sort du lot parce qu'elle est compétente et intègre.** C'est ce qui lui attire toutes les
 jalousies.
 

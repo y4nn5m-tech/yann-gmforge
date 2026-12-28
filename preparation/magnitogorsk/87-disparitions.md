@@ -201,7 +201,7 @@ document. **Il faut avoir entendu les deux, et avoir pensé à les comparer.**
 
 ### Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison
 
-**La seule qui parle volontiers**, et la plus utile. Femme d'âge mûr, autoritaire, carnet sous le
+**La seule qui parle volontiers**, et la plus utile. La cinquantaine, autoritaire, carnet sous le
 bras. Elle a porté plainte deux fois, on a classé deux fois, **elle a arrêté**.
 
 - *« J'ai écrit deux fois. On m'a répondu que mes hommes comptaient mal. Maintenant je note, et je
@@ -217,6 +217,8 @@ bras. Elle a porté plainte deux fois, on a classé deux fois, **elle a arrêté
 
 ### Kirill Zykov — chef d'équipe, sur le quai, jamais assis
 
+**Physique** : massif, debout, les mains dans le dos. La nuit, une lanterne qu'il ne pose jamais.
+
 Massif, sur la défensive avant même qu'on parle. Il répond vite et bien.
 
 - Sur les écarts : *« Les inventaires sont faits par des gamins qui ne savent pas compter. »*
@@ -228,6 +230,8 @@ Massif, sur la défensive avant même qu'on parle. Il répond vite et bien.
 
 ### Anton Nikiforov — ouvrier, trouvé au déchargement ou au baraquement
 
+**Physique** : grand, voûté. Il porte les caisses seul, sur l'épaule.
+
 Il ne soutient pas le regard. **Il n'est pas malin et il le sait**, ce qui le rend prudent au point
 d'être transparent.
 
@@ -237,6 +241,7 @@ d'être transparent.
   c'est énorme et il ne s'en rend pas compte.
 - **Il ne sait pas où va la marchandise.** Il sort des caisses et les pose à un endroit convenu.
   C'est tout ce qu'il sait, et c'est sincère.
+- En dernier, s'il a parlé : *« Vous lui direz pas que c'est moi. »* Il ne dit pas à qui.
 
 > **Nikiforov est le maillon qui se casse**, et il faut qu'on le sente dès la première rencontre
 > sans que ce soit comique. Il a peur de tout le monde : de Zykov, de la police, des PJ.
@@ -261,8 +266,13 @@ d'un bon agent, elle s'est fait humilier pour ça, et elle n'a rien dit.
 
 ### Oleg Belousoff — aux mines, à 5 km
 
+**Physique** : vingt-cinq ans. Une capote brossée le matin même, des bottes déjà rouges de poussière.
+Il compte chaque colonne qui passe et trace ses traits sur une planchette avant de répondre. Il
+regarde derrière les PJ, pour voir qui les suit.
+
 Jeune, fier, intransigeant. **Il croit d'abord à un test d'Igor** et il répond par la version
 officielle, mot pour mot — ce qui est en soi une information si quelqu'un le remarque.
+*« Vous direz au camarade Pavlenko que je suis à mon poste. »*
 
 **Ce qui le fait basculer** : qu'on lui dise qu'on soupçonne le chef de la police, et qu'on ait
 l'air sincère. *Pas un jet de Bagou — une prise de risque.* Un PJ doit dire quelque chose qui le

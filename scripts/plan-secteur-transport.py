@@ -217,3 +217,104 @@ h1 {{ font-size: 10pt; letter-spacing: .22em; margin: 0 0 1mm; }}
 cible = RACINE / "out" / "plan-secteur-transport.pdf"
 rendu.pdf(HTML, cible, RACINE)
 print(f"· {cible.relative_to(RACINE)}")
+
+
+# ── la version d'écran, pour l'aide en ligne et les révisions ─────────
+# Les mêmes emplacements, en millimètres du plan ci-dessus ; seul le style est celui des dessins.
+ENCRE, SOURD, ROUGE, BLEU = "#2B2320", "#6B5A4C", "#B3271E", "#2C3E70"
+
+
+def px(mm):
+    return round(5 + mm * 3.53, 1)
+
+
+def py(mm):
+    return round(62 + mm * 3.53, 1)
+
+
+def txt(x, y, s, c=ENCRE, taille=19, ancre="start"):
+    return (f'<text x="{px(x)}" y="{py(y)}" text-anchor="{ancre}" class="t" '
+            f'style="font-size:{taille}px;fill:{c}">{s}</text>')
+
+
+def bat(x, y, w, h, fond):
+    return (f'<rect x="{px(x)}" y="{py(y)}" width="{w * 3.53:.1f}" height="{h * 3.53:.1f}" rx="3" '
+            f'fill="{fond}" stroke="{ENCRE}" stroke-width="2.5"/>')
+
+
+def ligne(points, c, e, plus=""):
+    d = "L".join(f"{px(x)} {py(y)}" for x, y in points)
+    return f'<path d="M{d}" stroke="{c}" stroke-width="{e}" fill="none" {plus}/>'
+
+
+def poste(x, y, n):
+    return (f'<circle cx="{px(x)}" cy="{py(y)}" r="14" fill="#FFFFFF" stroke="{BLEU}" stroke-width="3.5"/>'
+            f'<text x="{px(x)}" y="{py(y) + 7}" text-anchor="middle" class="th" '
+            f'style="font-size:20px;fill:{BLEU}">{n}</text>')
+
+
+POINTS = 'stroke-dasharray="2 6" stroke-linecap="round"'
+CHEMIN = [(74, 106), (74, 58), (112, 41)]
+ECRAN = "".join([
+    # le chemin de la ville, et la voie du mont
+    ligne([(74, 118), *CHEMIN[1:]], "#DCCDB2", 17, 'stroke-linejoin="round"'),
+    "".join(ligne([(x, 2.6), (x, 6.8)], "#7A4E2C", 4) for x in range(3, 190, 6)),
+    ligne([(0, 4), (190, 4)], ENCRE, 2.5), ligne([(0, 5.4), (190, 5.4)], ENCRE, 2.5),
+    txt(188, 0.4, "→ la mine, 5 km", ENCRE, 19, "end"),
+    ligne([(20, 11), (190, 11)], SOURD, 2, 'stroke-dasharray="8 5"'),
+    txt(148, 16.6, "voie de garage", SOURD, 17),
+    ligne([(102, 11), (102, 40), (112, 40)], ENCRE, 2.5),
+    ligne([(103.4, 11), (103.4, 38.6), (112, 38.6)], ENCRE, 2.5),
+    txt(100, 20, "embranchement", SOURD, 17, "end"),
+    # le quai, le dépôt
+    bat(8, 15, 40, 10, "#E3D8C3"), txt(28, 21.8, "le quai", ancre="middle"),
+    txt(8, 30.6, "le dépôt"), bat(8, 32, 58, 26, "#E3D8C3"),
+    bat(10, 35, 24, 20, "#FFFFFF"), txt(22, 43.4, "cabane", SOURD, 17, "middle"),
+    txt(22, 50, "Faddei", ancre="middle"),
+    bat(38, 35, 26, 20, "#FFFFFF"), txt(51, 40.8, "bureau", SOURD, 17, "middle"),
+    txt(51, 46.6, "Larissa", ancre="middle"), txt(51, 52.4, "Anna", ancre="middle"),
+    txt(8, 63.4, "tableau de service", SOURD, 17),
+    # le hangar, un wagonnet juste derrière la porte
+    bat(112, 24, 38, 28, "#FFFFFF"), txt(131, 31, "le hangar", SOURD, 17, "middle"),
+    txt(131, 37, "Stepan", ancre="middle"),
+    f'<path d="M{px(135)} {py(41)}h40l-7 15h-26Z" fill="#8F3F2B"/>'
+    f'<circle cx="{px(135) + 13}" cy="{py(46.2)}" r="4.5" fill="{ENCRE}"/>'
+    f'<circle cx="{px(135) + 27}" cy="{py(46.2)}" r="4.5" fill="{ENCRE}"/>',
+    txt(115, 49, "une barre", ROUGE, 17),
+    # les traverses
+    "".join(f'<rect x="{px(80)}" y="{py(56 + i * 3)}" width="63.5" height="10.6" fill="#B98350" '
+            f'stroke="#5E3F28" stroke-width="2"/>' for i in range(3)),
+    txt(80, 70, "les traverses"),
+    # l'écurie
+    bat(36, 86, 36, 16, "#F1DDBE"), txt(54, 92.6, "l'écurie", SOURD, 17, "middle"),
+    txt(54, 98.8, "Zinaida", ancre="middle"),
+    txt(33, 92.6, "porte arrière,", ROUGE, 17, "end"), txt(33, 97.6, "forcée", ROUGE, 17, "end"),
+    # les portes
+    *(ligne([(x, y), (x, y + 8)], ROUGE, 7) for x, y in ((111.8, 36), (71.8, 90), (35.8, 90))),
+    # les distances
+    ligne([(66, 30), (112, 30)], SOURD, 2, POINTS), txt(80, 28.4, "40 m", SOURD, 17),
+    ligne([(98, 58), (112, 42)], SOURD, 2, POINTS), txt(107, 57.6, "25 m", SOURD, 17),
+    txt(71, 74, "60 m", SOURD, 17, "end"), txt(80, 47.4, "100 m", SOURD, 17),
+    # elle monte par là
+    ligne([(74, 116), (74, 58), (109, 42.4)], ROUGE, 3, 'stroke-dasharray="10 7"'),
+    ligne([(105.4, 41.6), (109.4, 42.2), (107, 45.6)], ROUGE, 3),
+    txt(71, 109, "↓ la ville, vingt minutes", ENCRE, 17, "end"),
+    txt(71, 115, "Larissa monte vers trois heures", ROUGE, 17, "end"),
+    # les postes
+    poste(88.5, 60.5, 1), poste(130.5, 57.5, 2), poste(80.5, 91.5, 3),
+    txt(100, 84, "1", BLEU), txt(105, 84, "voit la porte de face, à 25 m", taille=17),
+    txt(100, 90.5, "2", BLEU), txt(105, 90.5, "entend la barre, ne voit rien", taille=17),
+    txt(100, 97, "3", BLEU), txt(105, 97, "la reconnaît, à 100 m de la porte", taille=17),
+    txt(100, 107, "ni clôture ni gardien", SOURD, 17),
+    txt(100, 113, "lumière : l'usine, au sud-ouest", SOURD, 17),
+])
+ecran = RACINE / "scripts" / "dessins-magnitogorsk" / "plan-transport.svg"
+ecran.write_text(
+    '<svg width="100%" viewBox="0 0 680 490" role="img">'
+    "<title>Le plan du secteur transport</title>"
+    "<desc>Vu de dessus, le nord en haut : le quai et le dépôt à gauche, le hangar à droite, les "
+    "traverses au milieu, l'écurie en bas, sur le chemin de la ville.</desc>\n"
+    '<rect x="2" y="2" width="676" height="486" rx="8" fill="#F3EBDC"/>'
+    f'<text x="16" y="34" class="th" style="font-size:24px;fill:{ENCRE}">Le secteur transport</text>\n'
+    f"{ECRAN}\n</svg>\n", encoding="utf-8")
+print(f"· {ecran.relative_to(RACINE)}")

@@ -135,7 +135,7 @@ plutôt à ranger du côté des Amis de la Révolution ».
 |---|---|
 | **Le noyé** | décès le **29 avril** |
 | **La machine** | explosion le **16 avril** |
-| **L'empoisonnement** | depuis **le 12 avril** · dossier ouvert le 18 avril · état au **2 mai** |
+| **L'empoisonnement** | depuis **le 29 mars** *(« fin mars » dans le rapport)* · dossier ouvert le 18 avril · état au **2 mai** |
 | **Le déserteur** | absent depuis le **mardi 26 avril** |
 | **Les sabotages** | dépositions au palais les **10** et **28 avril**, parvenues à la police le **29** |
 | **Les disparitions** | ouvert le **14 mars**, classé le **28 mars** |

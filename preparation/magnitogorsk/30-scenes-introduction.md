@@ -1183,6 +1183,8 @@ d'un bloc ; trois choses doivent alors arriver autrement.
 
 ### Pavel Ilitch — le volontaire
 
+**Physique** : une casquette, un grand sourire.
+
 Vingt-deux ans, une valise en carton, un contrat signé. Il part de son plein gré : il a répondu à
 une affiche. Ouvrier non qualifié, il sera manœuvre. Il y croit, complètement, sans ironie.
 
@@ -2254,6 +2256,8 @@ par le baraquement.**
 
 ## B — Comment il parle
 
+**Physique** : petit, le ton assuré. Il parle assez fort pour que toute la salle commune l'entende.
+
 > **Le piège de conduite, tombé en répétition : le jouer aimable.** La note dit que les cinq
 > dossiers sont donnés quoi qu'il arrive, et la conduite en a conclu qu'il les donnait **de bonne
 > grâce** — un bureaucrate onctueux qui sert ses chemises comme des plats. C'est l'inverse du
@@ -2271,6 +2275,10 @@ par le baraquement.**
 C'est un lâche devant sa hiérarchie : avec eux, il est correct, et il se recompose dès qu'on
 prononce Moscou. **Son mépris se déverse sur tous les autres** — et c'est ce qui le rend odieux
 sans qu'il entrave rien.
+
+**Ses gestes.** Pendant qu'ils parlent, il continue à signer et à griffonner. Il soupire avant de
+répondre, et il pousse les dossiers vers eux au lieu de les tendre. Il crie sur ses agents :
+[« Toi, le café ! Et des chaises ! »] Puis il se retourne vers les PJ, tout sourire.
 
 | Sur qui | Ce qu'il en dit |
 |---|---|
@@ -2448,8 +2456,8 @@ marche devant. Un quart d'heure de marche. À la grille, dans les deux cas :
 - Au bout du couloir, une grande salle, six tables, trois occupées. Deux agents écrivent. **Une femme en uniforme lève la
   tête et les suit des yeux** : c'est Yelena Nikitina. Personne ne la présente, Igor non plus.
 - Dans un coin, une porte fermée par un cadenas, avec une plaque : « Archives ».
-- Igor les reçoit porte ouverte et parle fort. Il leur montre quatre chaises, plus basses que la
-  sienne.
+- Igor les reçoit porte ouverte et parle fort. Il crie qu'on apporte du café et des chaises. Un agent
+  apporte quatre chaises, plus basses que la sienne. Igor les leur montre, tout sourire.
 - [« Igor Pavlenko, chef de la section. Et vous êtes ? »] **Chacun se présente.**
 
 **Avant les dossiers, la conversation.** Sept sujets, un mot chacun dans l'aide :

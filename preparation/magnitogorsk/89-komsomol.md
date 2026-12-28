@@ -76,6 +76,8 @@ Le rapport `1932-06/MRT` existe et il est solide. Il porte :
 
 ## Vinogradoff — faux et sincère
 
+**Physique** : bien peigné, souriant, derrière un bureau bien rangé.
+
 **Il n'est pas corrompu. Il est satisfait.** Il a mené une enquête, suivi deux pistes, trouvé des
 preuves matérielles, obtenu un jugement. **Pour lui, le travail est bien fait.**
 

@@ -35,10 +35,16 @@ réfectoire habituel**.
 | **Lebedev, K.** — ingénieur en chef fonderie | **décédé J+3** · réfectoire B |
 | **Ignatieva, N.** — comptable principale | **décédée J+4** · réfectoire B |
 | Blokhin, F. — contremaître fonderie | **décédé J+5** · réfectoire C |
-| Grachev, S. — ingénieur adjoint tuyauterie | **coma, pronostic engagé** · réfectoire B |
+| **Gratchev, S.** — ingénieur adjoint tuyauterie | **coma, pronostic engagé** · réfectoire B |
 | Maltseva, I. — technicienne contrôle qualité | **coma, pronostic engagé** · réfectoire C |
 | **Rjevski, R.** — ouvrier moulage | inconscient, stable · réfectoire D |
-| Kulikova, A. — ouvrière entretien machines | inconsciente, stable · réfectoire C |
+| Koulikova, A. — ouvrière entretien machines | inconsciente, stable · réfectoire C |
+
+> **Le rapport compte trois morts, Nesteroff en compte quatre.** Gratchev est mort le 2 mai, le jour
+> où le rapport a été arrêté. Le relevé du médecin est plus juste que le dossier de police.
+>
+> **Le premier malade remonte au 29 mars**, d'après ce même relevé. Igor dit « depuis trois
+> semaines » : il compte à partir de l'ouverture du dossier, à peu près.
 
 > **Le biais du document est lui-même une information, et il est écrit noir sur blanc.** Le rapport
 > mentionne les autres cas sans les compter : *« des cas similaires ont été signalés parmi les
@@ -168,15 +174,18 @@ même chose.
 
 ##### Le palais administratif — gratuit, une question
 
-Au bureau du personnel, premier étage. L'accréditation d'Igor suffit, et l'employé sort les fiches
-une par une.
+Au bureau du personnel, premier étage. L'accréditation d'Igor suffit, et l'employée, une femme à lunettes,
+sort les fiches une par une et les lit à voix haute.
 
 > *« Lebedev, Konstantin Pavlovitch. Ingénieur en chef, fonderie. **Affecté secteur 4** depuis le
 > 2 mars. »* · *« Ignatieva, Nina. Comptable principale. **Bureau de contrôle, secteur 4.** »* ·
-> *« Blokhin. Contremaître fonderie. **Secteur 4.** »* …
+> *« Blokhin, Fiodor. Contremaître
+> fonderie. **Secteur 4.** »* · *« Gratchev. Ingénieur adjoint, tuyauterie. **Secteur 4.** »* ·
+> *« Maltseva, contrôle qualité, **secteur 4**. »* · *« Rjevski, ouvrier moulage, **secteur 4**. »* ·
+> *« Koulikova, entretien machines, **secteur 4**. »* · *« Voilà. Autre chose ? »*
 
-**Il dit « secteur 4 » sept fois en moins d'une minute et il n'a aucune idée de ce qu'il donne.**
-Il ne relève rien, il ne commente rien : pour lui, c'est une suite de fiches.
+**Elle dit « secteur 4 » sept fois en moins d'une minute et elle n'a aucune idée de ce qu'elle
+donne.** Elle ne relève rien, elle ne commente rien : pour elle, c'est une suite de fiches.
 
 > **Pas d'accessoire pour ça, et c'est un cas où il faut résister.** Une liste écrite
 > *« nom → bureau »* donnerait le point commun **d'un bloc**, en silence : c'est la colonne de trop
@@ -267,7 +276,7 @@ temps d'arrêt, au milieu d'autre chose :
 dire. C'est ce que veut la ligne : *« ils montrent le robinet sans y penser »*.
 
 **Deux filets, si ça ne prend pas** : le poste de mesure, dont le métier est de relever des
-chiffres et qui a noté la baisse de débit · le convalescent, qui a eu une semaine couché pour y
+chiffres et qui a noté la baisse de débit le 26 mars · le convalescent, qui a eu une semaine couché pour y
 penser et qui se souvient d'avoir bu.
 
 En secteur 4, en interrogeant largement ouvriers et contremaîtres :
@@ -293,9 +302,60 @@ mesure · chaufferie · chargement · bureau de contrôle · **le couloir de lia
 |---|---|
 | **Les contremaîtres** | ils savent qui est tombé malade et quand. **Ils tiennent des listes de présence** |
 | **Les ouvriers, au travail** | réponses courtes. Mais **ils montrent le robinet sans y penser** |
-| **Le poste de mesure** | des gens habitués à relever des chiffres : **ils ont remarqué les absences**, et **la baisse de débit sur l'antenne du couloir** depuis le début d'avril |
-| **Un convalescent** | revenu du dispensaire, pâle. **Il a bu, et il s'en souvient** |
+| **Le poste de mesure** | des gens habitués à relever des chiffres : **ils ont remarqué les absences**, et **la baisse de débit sur l'antenne du couloir**, le 26 mars |
+| **Un convalescent** | revenu du dispensaire, pâle, après une semaine couché. **Il a bu au robinet, et il s'en souvient** |
 | **Les koulaks de l'entretien** | malades aussi, **et jamais comptés** |
+
+### Ce qu'on voit en arrivant — répété en séance
+
+Un bloc de bâtiments neufs, accolés : la brique est encore claire. Deux grandes halles. Dans la
+première, on coule : une chaleur qu'on sent de la porte, une lumière orange, un bruit à parler en
+criant. Dans la seconde, plus calme, des hommes travaillent sur des moules en sable. Entre les deux, des
+bâtiments plus bas : un local plein de tuyaux, une chaufferie dont la porte reste ouverte, un quai où
+l'on charge, un bureau vitré où trois personnes écrivent. Entre cent cinquante et deux cents personnes
+au travail. Le poste se termine à six heures.
+
+### Arseni Rybakov — contremaître de la halle de moulage
+
+**Physique** : la cinquantaine, une veste de cuir, le visage rouge de la chaleur de la halle, une
+planchette à la main.
+
+Il les voit et change de direction pour venir vers eux. **Soulagé qu'on vienne enfin**, et il ne le
+cache pas : il parle vite, comme quelqu'un qui a préparé ça depuis longtemps.
+
+- *« J'ai fait trois rapports, camarades. Trois. On m'a répondu que c'étaient des intoxications, et que
+  je devais surveiller ce que mes hommes achètent au marché. »*
+- Il a perdu Rjevski, de son équipe : au dispensaire, il ne se réveille plus. Blokhin, de la fonderie,
+  est mort. Et des gens du bureau : une comptable, un ingénieur.
+- *« Les miens travaillent à la chaleur et dans la poussière, d'accord. Mais ceux du bureau ? Ils sont
+  assis toute la journée. Qu'est-ce qu'un homme de la halle et une comptable peuvent bien avoir en
+  commun ? »*
+- **Il s'interrompt pour boire**, au milieu d'une phrase, et il reprend où il en était.
+
+> **Rybakov s'appelait Zykov en répétition.** C'est le nom du chef d'équipe des entrepôts, dans les
+> disparitions : deux hommes différents ne peuvent pas porter le même.
+
+### Le poste de mesure
+
+Un appentis contre le local des tuyaux. Deux tables sous une fenêtre, un panneau de cadrans, et sur le
+mur une feuille punaisée par jour. Il y fait frais : c'est le seul endroit du secteur où l'on n'entend
+pas la halle. Deux hommes ; **le plus âgé** répond, avec le sérieux d'un homme qu'on interroge rarement
+sur son travail.
+
+- L'eau et la vapeur : quatre relevés par jour, deux la nuit. Chaque colonne est une antenne, une
+  branche du réseau.
+- **Une colonne a baissé, celle du couloir.** Jusqu'au 25 mars, elle est à son chiffre normal. **Le 26,
+  elle perd presque un cinquième**, et elle n'est jamais remontée.
+- Il a signalé. On lui a répondu : pas de fuite, donc pas de problème.
+- *« Ce n'est pas une fuite. Une fuite, ça s'aggrave ou ça se répare. Quelque chose freine dans le
+  tuyau. »*
+
+### Le couloir de liaison
+
+Un passage couvert d'une quarantaine de mètres, sol de béton, murs de brique, des tuyaux au plafond.
+**C'est le seul passage entre les deux halles** : tout le monde y passe, y compris les gens du bureau. À
+mi-chemin, un tuyau descend du plafond jusqu'à un robinet de laiton, au-dessus d'une petite vasque de
+ciment. Deux personnes y boivent ; la deuxième attend que la première ait fini.
 
 > **Le générateur de PNJ de `sources/magnitogorsk-aides-ia/` sert ici**, exactement comme aux entrepôts : **les
 > noms du rapport font foi**, le dé fabrique les figurants.
@@ -329,7 +389,27 @@ centaine de pages.**
 | **demande son avis** | contamination alimentaire. Symptômes complets : douleurs intestinales → extension du système digestif → incapacité de se nourrir → coma → mort |
 | **demande s'il y a d'autres cas** | oui, chez des ouvriers. **Moins étudiés, donc pas rattachés.** Il ne peut pas affirmer que c'est le même mal |
 | **insiste pour qu'il vérifie** | **quelques heures**, et il confirme : c'est le même empoisonnement |
-| **le convainc d'autopsier un mort** | **tout le système digestif est noir, comme nécrosé.** Et **aucune trace de la substance** — elle a agi puis disparu |
+| **lui donne une raison écrite d'ouvrir un mort** | **tout le système digestif est noir, comme nécrosé.** Et **aucune trace de la substance** — elle a agi puis disparu |
+
+**L'autopsie demande un papier.** La police a classé les quatre en mort par maladie, et une mort par
+maladie ne s'ouvre pas. Il a demandé une fois, pour Blokhin : refusé. **Le corps de Gratchev est encore
+là**, sa famille est à Sverdlovsk. Il le dit comme un fait qu'il met devant eux : *« Si quelqu'un me donne
+une raison écrite, je peux l'ouvrir ce soir. »* Une demande signée d'eux suffit.
+
+| Ils demandent… | Résultat |
+|---|---|
+| **le 3 mai** | le 5 au matin : la nuit du 3, il est à la mine avec les blessés |
+| **un autre jour** | le lendemain matin |
+
+Les cinq noms du registre suivent le même délai.
+
+**Son relevé** — la feuille de carnet — se donne quand on demande un écrit sur les sept, ou quand
+quelqu'un lui a tenu la cuvette.
+
+> **Il ne sait pas où ils travaillaient, et il ne doit pas le laisser entendre.** *« Je ne l'ai pas
+> noté. Le service du personnel, au palais, a leurs fiches. »* Seulement si on lui pose la question. En
+> répétition, il disait que les sept mangeaient et travaillaient au même endroit : le premier est faux,
+> le second donne la réponse.
 
 > **L'autopsie est le résultat le plus dérangeant du dossier** : un poison qui nécrose un corps
 > entier et qui ne laisse rien derrière lui. **Nesteroff ne cache pas qu'il ne comprend pas.**
@@ -410,6 +490,14 @@ l'entretien monte avec une clé, dévisse — et **le filetage et l'intérieur d
 d'un dépôt gélatineux**, le même qu'à la machine et sur le corps du pêcheur. Personne n'a demandé de
 démonter une tuyauterie. On a demandé de fermer un robinet, et c'est ainsi qu'on le ferme.
 
+**Ce qu'on voit, sans jet** : une couche grise, très pâle, molle, épaisse. Elle cède sous l'ongle et
+elle revient. Elle colle au laiton comme à l'acier. Elle a la même épaisseur sur tout le tour, comme une
+peau, et elle continue dans le tuyau aussi loin que la lampe porte. Aucune odeur. Le passage est réduit
+d'un cinquième : c'est exactement le chiffre du poste de mesure.
+
+**Pour la faire analyser**, on racle le robinet au couteau et on remplit le fond d'un bocal à graisse,
+trouvé à la chaufferie. Vassili garde le robinet dans sa caisse à outils.
+
 > **C'est la bonne forme parce qu'elle récompense la décision morale par l'indice.** Les joueurs ne
 > doivent pas avoir une intuition de plombier : ils décident de protéger des gens, et le réel leur
 > répond.
@@ -425,8 +513,8 @@ Si l'empoisonnement vient en premier, trois appuis — **et aucun ne dit d'ouvri
 | | |
 |---|---|
 | **Nesteroff** | il a fait analyser l'eau : **elle est propre.** Il ferme une porte au lieu d'en ouvrir une — si l'eau est pure et que ceux qui la boivent meurent, ce n'est pas l'eau, c'est ce qu'elle traverse |
-| **Le poste de mesure** | des gens dont le métier est de relever des chiffres. **Le débit de cette antenne a baissé depuis le début d'avril** — avant les premiers cas du 12. Matériel, vérifiable, et ça ne nomme jamais le tuyau |
-| **Les koulaks de l'entretien** | ce sont eux qui ouvrent. L'un a curé une conduite pleine de dépôt ailleurs sur le site le mois dernier : **il offre le geste sans qu'on le lui réclame** |
+| **Le poste de mesure** | des gens dont le métier est de relever des chiffres. **Le débit de cette antenne a baissé d'un cinquième le 26 mars**, trois jours avant le premier malade. Matériel, vérifiable, et il ne propose rien. S'ils demandent comment savoir ce qui freine, il répond : ouvrir la conduite |
+| **L'entretien** | c'est Vassili qui ouvre. Il a curé une conduite pleine de dépôt ailleurs sur le site le mois dernier : **il offre le geste sans qu'on le lui réclame** |
 
 > **Ne pas pousser, et ne pas s'inquiéter si ça ne vient pas.** Les résidus ne servent qu'au
 > troisième point du recoupement. **L'action qui sauve n'en a pas besoin** : un groupe qui n'ouvre
@@ -439,7 +527,8 @@ Si l'empoisonnement vient en premier, trois appuis — **et aucun ne dit d'ouvri
 
 | | |
 |---|---|
-| **Grachev et Maltseva** sont en coma avec pronostic engagé | **ils meurent pendant le séjour**, et il n'y a rien à faire |
+| **Gratchev** | **déjà mort**, le 2 mai. Le rapport de police le donne encore dans le coma |
+| **Maltseva** est en coma avec pronostic engagé | **elle meurt pendant le séjour**, et il n'y a rien à faire |
 | **Chaque jour où le robinet coule** | **un nouveau cas léger**, qu'on apprend au dispensaire |
 | **Si le robinet est condamné** | **plus rien de nouveau.** Et c'est mesurable |
 

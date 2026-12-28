@@ -247,7 +247,7 @@ autre chose.
 
 ### Isidor Nesteroff — médecin-chef
 
-La quarantaine bien tassée, mal rasé, **n'a visiblement pas dormi depuis trop longtemps**. Il n'est
+La quarantaine bien tassée, mal rasé, une blouse tachée aux manches, **n'a visiblement pas dormi depuis trop longtemps**. Il n'est
 pas cordial et il ne le sera pas.
 
 > **Il ne s'arrête jamais.** Il répond en marchant, en se lavant les mains, en remplissant une
@@ -291,6 +291,8 @@ l'odeur du désinfectant repassé partout. **C'est le seul moment où Nesteroff 
 > premiers.
 
 ### Praskovia Loutchko — infirmière, la plus ancienne
+
+**Physique** : âgée, une cuvette à la main, d'un malade à l'autre.
 
 Elle a tout vu. Elle parle **volontiers et franchement** d'Igor, parce qu'elle n'a plus peur de
 grand-chose — mais **elle ne signera rien**, et le dire clairement si on le lui demande.
@@ -1058,6 +1060,8 @@ ce qu'il a.
   coûte.
 - **Sa femme sert et ne s'assoit pas.** Il ne la présente pas. Ni la source ni la préparation ne lui
   donnaient de famille : c'est elle qui rend l'épilogue coûteux.
+- **Il parle de son père**, une fois, tard : *« Cheminot, à Samara. Il a eu l'électricité la dernière
+  année de sa vie. Moi, j'ai travaillé pour l'avoir. »*
 - **Ils sont chez lui.** Un PJ qui demande où se laver les mains voit le reste de la maison : un
   cellier plein jusqu'au plafond (conserves, bouteilles, sucre, café) et deux colis en toile de jute,
   ficelés, pas ouverts. Les faits, sans explication.
@@ -1425,10 +1429,8 @@ sur un dé.**
 
 ## Le tuyau source — *l'empoisonnement*
 
-**À 600-700 m, huit minutes.**
-
-> *« Un robinet au bout d'une conduite, dans la boue, à l'écart des bâtiments. Des hommes y
-> remplissent leur gamelle en passant. »*
+**À 600-700 m, huit minutes. C'est le robinet du couloir de liaison, dans le secteur 4** : voir
+`88-empoisonnement`, « Le secteur 4 ».
 
 | Ce qu'on y trouve | |
 |---|---|
@@ -1437,7 +1439,7 @@ sur un dé.**
 | Les buveurs | **les symptômes mettent environ une journée** à apparaître. Personne ne fait le lien avec le robinet |
 
 > **Nesteroff penche pour une contamination alimentaire, et c'est un raisonnement juste**
-> — les victimes mangent au même réfectoire, et le délai d'un jour brouille tout.
+> — des troubles digestifs, groupés, et le délai d'un jour brouille tout.
 >
 > **Le tableau des réfectoires du rapport imprimé sert à ça** : il montre que les victimes sont
 > réparties sur plusieurs réfectoires. **La piste alimentaire ne tient pas, et c'est un document qui

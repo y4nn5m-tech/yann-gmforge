@@ -142,7 +142,7 @@
   "`88-empoisonnement` › « Le secteur 4 — où chercher, et dans quel état on trouve les gens »": "f06095daaa5a"
  },
  "aide-magnitogorsk-empoisonnement/10-dispensaire": {
-  "`25-lieux-et-presences` › « Le dispensaire principal »": "dc4209930b99",
+  "`25-lieux-et-presences` › « Le dispensaire principal »": "92fd5158c20e",
   "`88-empoisonnement` › « Nesteroff — les trois paliers »": "2c4487339f20",
   "`88-empoisonnement` › « Le registre des entrées — ce que la feuille de carnet appelle »": "59383ea5511a"
  },
@@ -178,6 +178,82 @@
   "`88-empoisonnement` › « L'horloge »": "813d5b00f0c7",
   "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
  },
+ "aide-magnitogorsk-machine/00-accueil": {
+  "`90-creneaux` › « Le coût par dossier »": "851bbf98bd25",
+  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "0149fef9abc7",
+  "`25-lieux-et-presences` › « Le bloc 27 — la prison »": "b8d2e697c661"
+ },
+ "aide-magnitogorsk-machine/10-halle": {
+  "`25-lieux-et-presences` › « La halle, en arrivant »": "dcb6c336123a",
+  "`25-lieux-et-presences` › « Semion Goloubev — il était dans la halle »": "6f5c86c7c7ad",
+  "`25-lieux-et-presences` › « Ce que la halle donne vraiment — répété en séance »": "4df630dba383"
+ },
+ "aide-magnitogorsk-machine/20-haut": {
+  "`25-lieux-et-presences` › « Le haut de la halle — ce que personne n'a nettoyé »": "9ab89fae2a1b",
+  "`25-lieux-et-presences` › « Les ouvriers ont vu la substance — et c'est leur réponse qui compte »": "2fc3dcd9ea62"
+ },
+ "aide-magnitogorsk-machine/30-bloc27": {
+  "`25-lieux-et-presences` › « Le bloc 27 — la prison »": "b8d2e697c661"
+ },
+ "aide-magnitogorsk-machine/40-ingenieurs": {
+  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "f698f5e2653b"
+ },
+ "aide-magnitogorsk-machine/50-couloir": {
+  "`25-lieux-et-presences` › « Le couloir, en sortant — l'ardoise »": "47412120d94e",
+  "`25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »": "c3bf957db725"
+ },
+ "aide-magnitogorsk-machine/90-quitter": {
+  "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
+ },
+ "aide-magnitogorsk-noye/00-accueil": {
+  "`90-creneaux` › « Le coût par dossier »": "851bbf98bd25",
+  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "33b3a07706d3",
+  "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d"
+ },
+ "aide-magnitogorsk-noye/10-lac": {
+  "`25-lieux-et-presences` › « Le lac, en arrivant »": "3321a416987f",
+  "`25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »": "de4173132d06",
+  "`20-descriptions` › « Les lacs artificiels »": "31cadbafbfb2"
+ },
+ "aide-magnitogorsk-noye/20-endroit": {
+  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "33b3a07706d3",
+  "`25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »": "de4173132d06"
+ },
+ "aide-magnitogorsk-noye/30-rapport": {
+  "`25-lieux-et-presences` › « Le rapport de Nesteroff, sur le noyé »": "a5e12214fd35"
+ },
+ "aide-magnitogorsk-noye/90-quitter": {
+  "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
+ },
+ "aide-magnitogorsk-deserteur/00-accueil": {
+  "`90-creneaux` › « Le coût par dossier »": "851bbf98bd25",
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+ },
+ "aide-magnitogorsk-deserteur/10-chambre": {
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+ },
+ "aide-magnitogorsk-deserteur/20-voisine": {
+  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "7893e8af1724"
+ },
+ "aide-magnitogorsk-deserteur/30-gare": {
+  "`25-lieux-et-presences` › « La gare, sur les traces de Pavel »": "f8c8f8669e76"
+ },
+ "aide-magnitogorsk-deserteur/40-bureau": {
+  "`25-lieux-et-presences` › « À l'entrée — trois lignes »": "366773824960",
+  "`25-lieux-et-presences` › « Ernst May, le portrait »": "439bb81aae59",
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod » › « Ce qu'ils disent les uns des autres »": "b7ca110d1190"
+ },
+ "aide-magnitogorsk-deserteur/50-tables": {
+  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "3de913c759c6",
+  "`25-lieux-et-presences` › « Les dessinateurs de Pavel »": "60b64d32cd95"
+ },
+ "aide-magnitogorsk-deserteur/60-telephone": {
+  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "145dc79e6c23",
+  "`25-lieux-et-presences` › « Le dilemme du déserteur »": "ae2b22f4f0f6"
+ },
+ "aide-magnitogorsk-deserteur/90-quitter": {
+  "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
+ },
  "revision/gens/igor": {
   "`91-dossier-igor` › « La mécanique centrale — et elle n'était écrite nulle part »": "166bd5074f2b",
   "`91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »": "aa6fdde01cd6",
@@ -205,6 +281,7 @@
   "`25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »": "10c93982069c"
  },
  "revision/gens/nesteroff": {
+  "`25-lieux-et-presences` › « Le rapport de Nesteroff, sur le noyé »": "a5e12214fd35",
   "`25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »": "aa1322e3a041",
   "`25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »": "10c93982069c",
   "`25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »": "0ba1677d6251",
@@ -370,14 +447,28 @@
   "`25-lieux-et-presences` › « Le quartier du Komsomol » › « Qui est là »": "f837a12b8887"
  },
  "revision/gens/maxim": {
-  "`25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »": "560ebfd9fcad",
+  "`25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »": "c3bf957db725",
+  "`25-lieux-et-presences` › « Le couloir, en sortant — l'ardoise »": "47412120d94e",
   "`89-komsomol` › « L'horloge »": "c42a9ea3e553"
  },
  "revision/gens/ingenieurs": {
-  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "60d64acaabbf"
+  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "f698f5e2653b"
+ },
+ "revision/gens/loukine": {
+  "`25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »": "de4173132d06"
+ },
+ "revision/gens/goloubev": {
+  "`25-lieux-et-presences` › « Semion Goloubev — il était dans la halle »": "6f5c86c7c7ad",
+  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "0149fef9abc7"
+ },
+ "revision/gens/fiokla": {
+  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "7893e8af1724"
+ },
+ "revision/gens/brandt": {
+  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "3de913c759c6"
  },
  "revision/gens/may": {
-  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "0e262a1ef49e"
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "6954feb2872a"
  },
  "revision/gens/kelley": {
   "`25-lieux-et-presences` › « Matthew Kelley — un témoignage vrai que personne ne peut croire »": "8257f3266d12"
@@ -396,7 +487,7 @@
   "`50-temporalite` › « La soirée »": "e40f8884b26a"
  },
  "revision/lieux/dispensaire": {
-  "`25-lieux-et-presences` › « Le dispensaire principal »": "dc4209930b99",
+  "`25-lieux-et-presences` › « Le dispensaire principal »": "92fd5158c20e",
   "`90-creneaux` › « Le dispensaire — quatre dossiers »": "9f797afb1c41"
  },
  "revision/lieux/secteur-4": {
@@ -415,8 +506,20 @@
   "`87-disparitions` › « Margarita Gordeeva — entrepôt n°7, dans son bureau à cloison »": "f7cce811378d"
  },
  "revision/lieux/bloc27": {
-  "`25-lieux-et-presences` › « Le bloc 27 — la prison »": "0b18c93c3941",
+  "`25-lieux-et-presences` › « Le bloc 27 — la prison »": "b8d2e697c661",
   "`90-creneaux` › « Le bloc 27 — deux dossiers »": "e802cba56e74"
+ },
+ "revision/lieux/chambre-pavel": {
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+ },
+ "revision/lieux/bureau-etudes": {
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "6954feb2872a"
+ },
+ "revision/lieux/lac": {
+  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "33b3a07706d3"
+ },
+ "revision/lieux/halle": {
+  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "0149fef9abc7"
  },
  "revision/lieux/komsomol": {
   "`25-lieux-et-presences` › « Le quartier du Komsomol »": "71c445a3f4b3",
@@ -470,38 +573,39 @@
   "`30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »": "0a5b65533ce3"
  },
  "revision/lieux/fouiller": {
-  "`25-lieux-et-presences` › « Les lieux à fouiller »": "14e8655afc12",
+  "`25-lieux-et-presences` › « Les lieux à fouiller »": "568978136ff0",
   "`50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »": "9ba922a39a45"
  },
  "revision/pistes/deserteur": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »": "92f320723947",
-  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2080fd96a5e6",
-  "`25-lieux-et-presences` › « Ce que le lieu donne vraiment »": "5063ce2ade76"
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d",
+  "`25-lieux-et-presences` › « Ce que le lieu donne vraiment »": "5063ce2ade76",
+  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "145dc79e6c23"
  },
  "revision/pistes/noye": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-05/DEC — le noyé · **CLASSÉ — 1er mai** · *une demi-page* »": "baa2d938bb9e",
-  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "f227c8273f98"
+  "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "33b3a07706d3"
  },
  "revision/pistes/machine": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-04/SAB — la machine · **CLASSÉ — 22 avril** »": "d6f0299328a6",
-  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "1dedab3dfdf0",
-  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "60d64acaabbf"
+  "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "0149fef9abc7",
+  "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "f698f5e2653b"
  },
  "revision/pistes/empoisonnement": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-08/EMP — l'empoisonnement · *pas de tampon* »": "4904a0737a53",
-  "`88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »": "498ea92951a9"
+  "`88-empoisonnement` › « L'empoisonnement — la fausse piste qui tient toute seule »": "a10f2f9fadc1"
  },
  "revision/pistes/sabotages": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
-  "`71-rapports-textes` › « 1932-09/SAB — les sabotages · *pas de tampon* »": "bd2ace3519a2",
+  "`71-rapports-textes` › « 1932-09/SAB — les sabotages · *pas de tampon* »": "d1bc181b6f8a",
   "`80-sabotages` › « Les sabotages »": "5d30dc9ec92e",
   "`85-secteur-transport` › « Ce que chacun répond »": "88bcf681beed",
   "`86-carnet-faddei` › « 2. Quand Larissa frappe »": "83efa5dea375",
-  "`86-carnet-faddei` › « 1. La chronologie des sabotages »": "a04d6f671984"
+  "`86-carnet-faddei` › « 1. La chronologie des sabotages »": "8c3f26d12555"
  },
  "revision/pistes/pecheur": {
   "`25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »": "10c93982069c",
@@ -589,7 +693,7 @@
   "`30-scenes-introduction` › « G — Kassym »": "ac59f2b671c2",
   "`30-scenes-introduction` › « I — Le premier choix : « Qu'est-ce que vous voulez faire ? » »": "0f0e20875084",
   "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9",
-  "`70-rapports-imprimes` › « Les rapports de police »": "c3ae64b5d3df"
+  "`70-rapports-imprimes` › « Les rapports de police »": "4cbe45487144"
  },
  "revision/table/demande": {
   "`86-carnet-faddei` › « 3. Le texte à recopier »": "bee92148c6b4",

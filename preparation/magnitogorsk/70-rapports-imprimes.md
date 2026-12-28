@@ -25,6 +25,25 @@ trahissent seules : les quatre clos sont signés à leur clôture, **les trois o
 
 ---
 
+## Ce qui est imprimé ne bouge plus
+
+**Les papiers sont tirés. Quand la préparation et un papier se contredisent, c'est la préparation qui
+s'adapte.** Voici ce qu'un joueur attentif peut relever, et la réponse.
+
+| Ce qu'il relève | La réponse |
+|---|---|
+| **Le rapport est signé d'un agent, la fiche d'instruction dit « Pavlenko »** *(la machine, le noyé, le meurtre)* | le rapport raconte ce que l'agent a fait. **La fiche dit ce qu'Igor a fait, lui** : pour la machine, aucun témoin et aucun déplacement ; pour le meurtre, une journée et un témoin, trois semaines après les faits |
+| **Faddei écrit « à la sortie du hangar » et « au départ du hangar »**, et il raconte que ça casse à la descente | *« Le convoi part du hangar, alors j'ai écrit le hangar. Mais ça a cassé à la descente, chargé. »* Et tout ce qui a cassé avait passé la nuit au hangar |
+| **Trois morts au rapport, quatre chez Nesteroff** | Gratchev est mort le 2 mai, le jour où le rapport s'arrête |
+| **Koulikova est au rapport du 2 mai**, et Nesteroff la note entrée le 3 | *« Je me suis trompé d'un jour. Je ne dors plus. »* Elle est tombée malade le 2 |
+| **Kurbanoff est mort « en soirée »** au rapport, mais la station l'attendait à deux heures de l'après-midi | la police a noté l'heure où on a trouvé le corps. Personne n'a cherché l'heure de la mort |
+| **L'équipe de la station est « interrogée le 30 avril »**, la fiche dit « deux témoins », et la convocation du 2 mai n'est jamais partie | trois questions au bord de l'eau, à deux hommes. La vraie audition n'a jamais eu lieu |
+| **Igor a commencé à chercher Tkachenko le 28 avril** *(fiche d'instruction)*, mais le signalement est arrivé le 29 | le palais l'a prévenu par téléphone la veille. Le papier a suivi le lendemain |
+| **Le rapport sur Tkachenko est d'un agent Stepanoff**, et signé Pavlenko | l'agent a posé les questions, Igor a écrit l'hypothèse |
+| **« Jugement sous quinzaine »**, écrit par Igor le 22 avril sur la machine | les ingénieurs passent donc en jugement vers le 6 mai. Après cette date, ils attendent encore : personne ne leur dit rien |
+
+---
+
 ## Le principe
 
 **Du réalisme, pas une aide qui oriente.** Ce sont des pièces d'archives, pas des fiches d'indices.

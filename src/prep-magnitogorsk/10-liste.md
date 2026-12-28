@@ -320,9 +320,8 @@ les lui font donner comme suspects au palier 2\
 ☐ **L'organigramme du secteur transport** — il porte encore l'ancienne chaîne (Anna couvre Larissa, les
 tombes en alibi) : à refaire d'après `86`, puis à réimprimer\
 ☑ **Les fiches de révision** (`revision_donnees.py`) — toutes comparées à la préparation et corrigées le 25 décembre\
-☐ **Réimprimer le dossier des sabotages et les deux dépositions de Faddei** — le harnais du 8 et l'axe
-du 19 avril cassent à la descente, plus au hangar : `rapport-sab9.pdf`, `rapport-dep-faddei.pdf`. **Avant de réimprimer** : la dernière lettre des lignes
-pleines est rognée au bord droit, à corriger dans `rapports-police.py`\
+☑ ~~Réimprimer le dossier des sabotages et les deux dépositions de Faddei~~ — **non : on garde les papiers
+imprimés** (28 décembre). Ils disent « hangar » pour le 8 et le 19 avril ; la réponse de Faddei est dans `70`\
 ☐ **« Arrivées du mois »** dans les lieux, contre cinq semaines au tableau\
 ☐ **La poussière** dans les lieux\
 ☐ **Le camion des mines** — 8 km ou 5 km\

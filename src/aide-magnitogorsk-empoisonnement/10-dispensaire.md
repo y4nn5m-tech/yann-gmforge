@@ -30,6 +30,7 @@
 - **Où travaillaient les malades** : il ne l'a pas noté · au palais, ils ont les fiches
 - **Une demande écrite, signée d'eux** : il ouvre Gratchev, et il relit son registre
 - **S'ils relisent le registre eux-mêmes** : une demi-journée, les mêmes cinq noms
+- **S'ils demandent le rapport du noyé** : va au [rapport du médecin](aide-magnitogorsk-noye.html#le-rapport-du-médecin)
 :::
 
 ::: {.dire}

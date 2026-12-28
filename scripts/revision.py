@@ -331,9 +331,9 @@ function fichesDe(fiches) {
     return `<details class="fiche" id="${f.id}"><summary>
         <span class="nom">${f.nom}</span><span class="role">${f.role || ""}</span></summary>
       <div class="corps"><dl>
-        ${f.histoire ? bloc(`Son histoire, racontée par ${f.elle ? "elle" : "lui"}`,
+        ${f.histoire ? bloc(`Son histoire, racontée par ${f.eux ? "eux" : f.elle ? "elle" : "lui"}`,
             f.histoire.map(p => `<p>${p}</p>`).join("")) : ""}
-        ${f.histoire ? bloc(`${f.elle ? "Elle" : "Il"} ne dira pas`, liste(f.cache)) : ""}
+        ${f.histoire ? bloc(f.eux ? "Ils ne diront pas" : `${f.elle ? "Elle" : "Il"} ne dira pas`, liste(f.cache)) : ""}
         ${f.voit ? bloc("Ce qu'on voit", f.voit.map(p => `<p>${p}</p>`).join("")) : ""}
         ${f.voit ? bloc("Ce que le lieu cache", liste(f.cache)) : ""}
         ${f.recit ? bloc("L'histoire", f.recit.map(p => `<p>${p}</p>`).join("")) : ""}

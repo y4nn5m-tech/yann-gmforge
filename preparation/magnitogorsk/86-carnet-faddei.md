@@ -7,9 +7,12 @@ objet que Faddei tient pour lui depuis des semaines.
 
 # 1. La chronologie des sabotages
 
-**La déposition de Faddei date du 10 avril.** Il n'a donc signalé que les deux premiers incidents —
-**les deux suivants sont survenus après, sans que personne ne vienne.** C'est ce qui explique sa
-frustration.
+**Faddei a écrit deux fois au palais.** Le 10 avril, pour les deux premiers incidents. Personne n'est
+venu. Le 28 avril, pour les deux suivants. C'est ce qui explique sa frustration.
+
+> **Ses deux lettres sont imprimées, et elles disent « à la sortie du hangar » pour le 8, « au départ du
+> hangar » pour le 19.** Si on lui en parle : *« Le convoi part du hangar, alors j'ai écrit le hangar.
+> Mais ça a cassé à la descente, chargé. »*
 
 ```
 MARS   AVRIL                                              MAI
@@ -23,8 +26,8 @@ MARS   AVRIL                                              MAI
        |           │      au PALAIS        │       enfin à la POLICE
        |           │      ADMINISTRATIF    │       (19 jours plus tard)
        |           │                       │
-       |           └─ 2 incidents signalés └─ 2 incidents survenus depuis,
-       |                                      jamais signalés nulle part
+       |           └─ 2 incidents signalés └─ 2 autres, signalés le 28
+       |                                      par une seconde lettre
 ```
 
 | Date | Incident | Pièce conservée | Conséquence |

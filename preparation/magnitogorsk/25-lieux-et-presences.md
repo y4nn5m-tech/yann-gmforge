@@ -353,7 +353,7 @@ Elle se tait net si Praskovia est dans la pièce.
 | **les victimes de la série de malaises** | la description complète du mal : douleurs intestinales, extension au système digestif, impossibilité de se nourrir, coma, mort. **Un jour entre l'ingestion et les premiers signes** | l'empoisonnement |
 | **ce qu'en pense Nesteroff** | il penche pour une contamination alimentaire — **et il a tort, mais c'est un raisonnement juste sur des données incomplètes** | l'empoisonnement |
 | **s'il y a eu d'autres cas** | oui, chez des ouvriers. **Moins étudiés, donc pas rattachés à la série** | l'empoisonnement |
-| **le rapport du noyé** | noyade franche, poumons pleins, asphyxie. **Lésions à la jambe droite, comme une très grosse corde enroulée autour du mollet.** Mains et visage écorchés, vêtements lacérés, **aucun coup à la tête** | le noyé |
+| **le rapport du noyé** | noyade franche, poumons pleins, asphyxie. **Lésions à la jambe droite, comme une très grosse corde enroulée autour du mollet.** Mains et visage écorchés, vêtements lacérés. **Rien sur la tête : il ne le dit que si on le lui demande** | le noyé |
 | **l'autopsie de Zina Krylova** | la copie du dispensaire — **celle qui manque au dossier d'archives** | le meurtre au Komsomol |
 | **ce que la police vient y faire** | les irruptions d'Igor, par Praskovia | enquêter sur Igor |
 
@@ -623,17 +623,30 @@ Komsomol **(Maxim Kazakoff)**.*
 > *On vous fait attendre debout dans un couloir, sans raison apparente, pendant un quart d'heure. »*
 
 **L'attente est la règle ici, et elle n'est jamais expliquée.** Pour chaque détenu, quelques étapes
-administratives.
+administratives. Leurs papiers de Moscou suffisent : personne ne demande l'accord d'Igor.
+
+**Kassym s'arrête à cent mètres** : *« Je vous attends ici, camarades. Moi je n'entre pas là-dedans. »*
+Il ne dit pas pourquoi.
 
 ## Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine
 
 Aux arrêts, en attente d'être jugés **pour négligence**. Ils partagent la même version, et ils la
 donnent calmement : **ce sont des techniciens, et ils raisonnent comme tels.**
 
+**On les amène ensemble**, dans une pièce avec une table et trois chaises. Ils ne sont pas marqués, mais
+ils ne se sont pas rasés depuis plus de deux semaines.
+
+| | |
+|---|---|
+| **Dmitri Sorokin**, la quarantaine, le responsable | il pose les mains à plat sur la table, et il n'élève jamais la voix |
+| **Ivan Malysheff**, la cinquantaine, l'adjoint | il se penche en avant quand ça l'intéresse, et il parle vite |
+
 - Quelque chose est entré dans le réseau de canalisations, emporté par le flux jusqu'à la machine.
 - Une inflexion des tuyaux a créé **un bouchon**, d'où la montée en pression et en température.
 - Sur la nature du bouchon : du limon aggloméré autour d'une branche, ou d'un déchet — *« le fleuve
-  sert de décharge en amont »*. **Mais les grilles sont en place**, et une vérification le confirme.
+  sert de décharge en amont »*. **Mais les grilles sont en place** : ils sont allés les voir le
+  lendemain, le 17 avril, avec Semion Goloubev, juste avant d'être arrêtés. *« C'est le seul point de
+  notre explication qui ne tient pas. Nous le savons. »*
 - Sur les bruits suraigus décrits par les ouvriers : **du métal sous pression**, et de la
   paréidolie. *Ils n'étaient pas présents et ne les ont pas entendus.*
 
@@ -674,7 +687,7 @@ faire, et parce qu'ils savent que leur sort tient à un rapport.
 |---|---|
 | **l'argument** | **si la cause est entrée par l'eau, ce n'est pas une faute d'exploitation.** On ne surveille pas ce qu'on ne peut pas voir, et les grilles étaient en place |
 | **la demande** | être conduits sur place sous escorte pour vérifier le réseau. **Refusée en pratique** — mais elle montre ce qu'ils valent |
-| **ce qu'ils risquent** | la négligence ayant entraîné un arrêt de production : quelques années. Ils le savent et ils le disent sans dramatiser |
+| **ce qu'ils risquent** | la négligence ayant entraîné un arrêt de production : quelques années. Ils le savent et ils le disent sans dramatiser. On leur a dit le 22 avril qu'ils seraient jugés **sous quinzaine**, comme Igor l'a écrit sur le rapport |
 
 > **Une seule fois, et on n'y revient pas.** Un ingénieur qui redemande à chaque réplique devient
 > pénible ; un homme qui le dit une fois, posément, et qui se tait ensuite, reste dans la tête des
@@ -694,6 +707,24 @@ Il réfute sa culpabilité. **Il est incapable de formuler une défense ou de do
 
 **Il part au goulag le 9 mai.** Ils l'auront lu dans le dossier, et c'est à eux de décider s'ils ont
 un créneau à dépenser pour ça.
+
+### Le couloir, en sortant — l'ardoise
+
+**Un garde met fin à l'entretien**, et personne n'avait dit qu'il était limité. En sortant, ils passent
+devant une porte ouverte : un homme jeune, assis par terre contre le mur, les genoux remontés. Deux gardes
+rient à trois pas de lui. Sur la porte, une ardoise, un nom à la craie : **KAZAKOFF, M.**
+
+**S'ils demandent à le voir**, le garde hausse les épaules : *« Celui-là ? Il est à vous. »*
+
+| On lui demande | Il répond |
+|---|---|
+| s'il a tué Zina | *« Non. »* Tout de suite, sans s'énerver |
+| pourquoi il a signé | *« L'homme a dit que je signe et après je rentre. J'ai signé. Je suis pas rentré. »* |
+| où il était ce soir-là | sa chambre, puis dehors, puis il ne sait plus. **Il ne ment pas : il ne sait pas dater** |
+| la photo et la mèche | *« Elle m'a donné la photo. Les autres ils rigolaient, et elle, elle rigolait pas. »* |
+
+Vingt-cinq ans, une croûte à l'arcade, le poignet gauche serré dans l'autre main. **Il ne demande qu'une
+chose** : *« Vous pouvez dire qu'on me rende ma veste ? »* Un ordre suffit, le garde la rapporte.
 
 ## Ce qu'ils disent des autres
 
@@ -981,6 +1012,32 @@ sur Igor.*
 > **Ernst May livre une pièce à charge contre Pavel en croyant faire son éloge.** Avoir travaillé
 > pour le gouvernement tsariste, en 1932, c'est un dossier. **Un étranger ne mesure pas ce que ça
 > pèse** — et c'est aux joueurs de décider ce qu'ils en font.
+
+### Ernst May, le portrait
+
+**La quarantaine, le front haut, de l'encre jusque sur les manchettes.** Passionné, chaleureux, naïf. Il montre
+la maquette avant qu'on lui pose une question. Il ne sait presque rien de la vie en ville. Il répète ce qu'il a
+dit à la police : il n'a reçu aucun avertissement, et il ne soupçonne personne.
+
+### Walter Brandt — celui qui signe
+
+**Architecte à Berlin, grand, blond, son passeport pendu au cou par une ficelle.** Il l'a oublié une fois : il
+a passé la nuit au poste. Il ne baisse pas la voix.
+
+- **Sur Igor** : les contrôles, la nuit au poste, les fouilles à Berezki, Messelier rudoyé. Igor habite
+  Berezki lui aussi.
+- **S'ils lui demandent de l'écrire** : il l'écrit tout de suite, en russe, et il signe. Deux collègues
+  signent avec lui.
+- **Sur l'Américain** : *« Peterson. Le barrage. Il est à Moscou, à l'hôtel Métropole. »*
+- **Pourquoi lui** : son contrat finit en juin, il rentre à Berlin.
+
+### Les dessinateurs de Pavel
+
+**Quatre Russes, à sa table, qui ne lèvent pas les yeux.** L'un d'eux parle, tout bas : *« Il nous parlait comme
+à des chiens. Et il ne respectait pas les institutions soviétiques. »* C'est lui qui l'a vu brûler des papiers,
+dans le poêle du baraquement. **Sur Igor, ils se taisent**, et leurs crayons s'arrêtent.
+
+> **Ce qui est inventé** : le physique d'Ernst May, Walter Brandt, son passeport, et le nombre des dessinateurs.
 
 ## Les deux portraits de Pavel, et ils sont tous les deux vrais
 
@@ -1338,6 +1395,55 @@ qu'on y trouve, et surtout **ce qu'on n'y trouve pas**.
 > **Igor a conclu à une chute suite à un éboulement.** Il suffit de regarder la rive pour voir
 > qu'elle n'a pas bougé — **et que Venyamin Kurbanoff s'est noyé là où il avait pied.**
 
+### Le lac, en arrivant
+
+**Le lac artificiel n°2, au pied de la station de pompage ouest.** La station est un bâtiment bas, en béton
+fissuré. On entend les pompes, et on les sent dans le sol. Deux gros tuyaux descendent dans l'eau.
+
+**Au milieu du lac, deux barques et six policiers, avec des perches.** Ils cherchent le corps de Pavel
+Tkachenko. Ils n'ont rien trouvé. *(C'est ce que disent les pièces du dossier du déserteur : deux barques,
+six hommes, résultat « néant ».)*
+
+### Prokhor Loukine — il a trouvé le corps
+
+**Un petit homme large, la cinquantaine, en bottes de caoutchouc jusqu'aux cuisses.** Il tord sa casquette
+dans ses mains. Il est ouvrier à la station de pompage, et il a trouvé Kurbanoff avec un camarade.
+
+- **La découverte** : le 29 avril au soir, l'équipe rentrait aux baraquements. Le corps était couché sur la
+  berge, en bas, les pieds dans l'eau.
+- **L'endroit** : il y mène sans qu'on insiste. S'ils doutent de la profondeur, il descend dans l'eau.
+  Elle lui arrive à la ceinture.
+- **La tournée** : on attendait Kurbanoff à la station à deux heures de l'après-midi. Il n'est jamais
+  arrivé. **Personne n'est allé le chercher** : *« Un chef qui ne vient pas, camarade, on ne va pas le
+  chercher. »* C'est ce qui donne l'heure de la mort, et ce que les gens pensaient de lui.
+- **Ce qu'il a remarqué** : rien, ni sur la rive ni dans l'eau, et c'est vrai.
+- **La police** : trois questions, le lendemain matin, debout au bord de l'eau, à lui et à son camarade. On
+  devait les convoquer. *« On attend toujours. »*
+
+> **Ce qui est inventé** : son nom, son physique, l'heure du rendez-vous. La source dit seulement que les
+> ouvriers de la station ont trouvé le corps, qu'ils n'ont rien vu, et que Kurbanoff marchait vers la
+> station en début d'après-midi.
+
+### Le rapport de Nesteroff, sur le noyé
+
+**Il le tend dès qu'on le demande.** Noyé, les poumons pleins d'eau. À la jambe droite, une marque, comme si
+une très grosse corde avait entouré le mollet. Les mains et le visage écorchés, les vêtements lacérés. Un
+homme athlétique, sans doute bon nageur.
+
+**Le choc à la tête : Igor en parle, le rapport du médecin n'en parle pas, et c'est l'indice.** Igor dit au
+briefing « un choc à la tête » : c'est ce qui explique qu'on se noie là où on a pied. Son rapport écrit « un
+choc », sans dire où. **La feuille de Nesteroff ne dit rien de la tête, et lui non plus.** Aux joueurs de
+remarquer que ça manque.
+
+- **S'ils demandent s'il y avait un choc à la tête**, et seulement là : *« À la tête ? Non. Il n'y avait
+  rien. »*
+- **S'ils demandent ce qu'est la marque** : *« Je l'ai notée. Je ne l'explique pas. »*
+- **S'ils veulent faire déterrer le corps** : *« Vous ne trouverez rien de plus que ce qui est écrit. »*
+  C'est vrai, et ça leur évite deux demi-journées.
+
+> **La répétition disait l'inverse** (un choc à la tête, pas de marque). C'était une erreur, relevée dans le
+> carnet : c'est cette version-ci qui se joue.
+
 ---
 
 ## La berge de l'Oural — *le pêcheur*
@@ -1375,6 +1481,27 @@ a tout remué.
 > Et si on montre la substance aux ouvriers, ils répondent **que l'eau du fleuve n'est pas toujours
 > bien propre**. C'est tout ce qu'ils ont.
 
+### La halle, en arrivant
+
+**Une halle ouverte sur un côté, à la fonderie n°1.** La chaîne est à l'arrêt et il n'y a presque
+personne : deux hommes, qui démontent une bride. Un gros tuyau, d'un bon mètre de large, court le long du
+mur à hauteur d'épaule. Sur deux mètres, il est ouvert, les bords retournés vers l'extérieur. Autour, tout
+est propre : supports neufs, peinture fraîche.
+
+### Semion Goloubev — il était dans la halle
+
+**Il vient vers eux en s'essuyant les mains** : *« Vous voulez voir ? Tout le monde veut voir. »* Un grand
+maigre, un chiffon à la ceinture, du coton dans une oreille : elle siffle depuis l'explosion. Il était un
+des quatre présents, et il a nettoyé après.
+
+- **La chaîne** : tout remis en état en six jours. Depuis, on attend des pièces de Leningrad.
+- **Les grilles** : trente mètres en amont, là où le tuyau sort du sol. Le lendemain, il les a sorties avec
+  les deux ingénieurs. **De la police, personne n'est venu voir.** *(C'est ce que dit la fiche
+  d'instruction : aucun témoin entendu, aucun transport sur les lieux.)*
+- **Les ingénieurs** : *« Des gens sérieux. Ils sont venus le lendemain, ils ont regardé, et le soir on
+  les a emmenés. »*
+- **Le nettoyage** : deux jours. *« J'ai eu les mains rouges toute une semaine. »*
+
 ### Ce que la halle donne vraiment — répété en séance
 
 **Le métal est déchiré de l'intérieur vers l'extérieur** : pas d'entaille, pas d'amorce, la paroi a
@@ -1400,13 +1527,16 @@ croient pas sans avoir mieux à proposer.
 >
 > *« Du limon. De la crasse de tuyau. L'eau du fleuve n'est pas toujours bien propre, camarade. »*
 
-**Et ils l'ont jetée** : des seaux, vidés dans la fosse, il y a dix-sept jours. **Il n'y a plus
+**Et ils l'ont jetée** : des seaux, vidés dans la fosse, à la mi-avril. **Il n'y a plus
 d'échantillon au sol.**
 
 #### Le haut de la halle — ce que personne n'a nettoyé
 
 Le sol, les machines et les supports ont été remis en état. **Les poutres, les conduites du
 plafond et les dessus de coffrets, non** — personne n'est monté.
+
+**Semion y vient tout seul** si on parle du nettoyage : *« On a nettoyé ce qu'on voyait. Personne n'est
+monté en haut. »* Il va chercher une échelle, et il la tient.
 
 **Pas de jet pour qui a l'idée de monter.** Un test de Torche sert à chercher sans savoir où ; un
 joueur qui dit *« j'inspecte les poutres »* sait où. **Ce qui se gagne par une idée ne se perd pas
@@ -1415,12 +1545,12 @@ sur un dé.**
 | Ce qu'on y trouve | |
 |---|---|
 | des éclaboussures **sur la face supérieure** des poutres, côté tuyau | invisibles d'en bas |
-| **grises, mates, craquelées**, elles s'effritent en poudre quand on gratte | dix-sept jours de séchage |
+| **grises, mates, craquelées**, elles s'effritent en poudre quand on gratte | plus de deux semaines de séchage |
 | la **forme** des traînées, projetées en étoile depuis le point de rupture | **ce qui est sorti du tuyau était liquide ou gélatineux, pas solide** |
 
 > **Et ce que ça confirme sans qu'on le dise** : la substance sèche et se réduit en poudre avec le
-> temps. C'est exactement ce que le chimiste trouvera au fond de son bocal après deux jours — les
-> deux observations se répondent, à huit jours d'écart.
+> temps. C'est exactement ce que le chimiste trouvera au fond de son bocal après deux jours : les
+> deux observations se répondent.
 >
 > **Il n'y a plus de substance fraîche ici.** La seule qui reste est dans la conduite du secteur 4,
 > en amont de la coupure. **Ne jamais le leur dire** : qu'ils y reviennent d'eux-mêmes, ou pas.
@@ -1449,7 +1579,8 @@ sur un dé.**
 
 ## Le logement de Pavel Tkachenko — *le déserteur*
 
-**Dans un baraquement proche du bureau d'études.**
+**Baraquement n°3, chambre 4 : trois minutes.** *(L'adresse est sur le rapport de police. Le plan la met à
+200-250 m de chez eux.)*
 
 > *« Une chambre comme la leur, en plus nue. Le lit est fait. »*
 
@@ -1464,6 +1595,44 @@ sur un dé.**
 
 **Une enquête de voisinage** donne des gens qui l'ont vu partir avec des bagages, tôt le matin, et
 permet de reconstituer son trajet **jusqu'à la gare**.
+
+> **La police n'est jamais venue ici.** Son dossier compte quatre témoins : Ernst May et trois collègues. Ses
+> « transports sur les lieux », ce sont les lacs.
+
+### Fiokla Zimina — la voisine de Pavel
+
+**Une petite vieille en foulard, un seau dans chaque main.** Elle va à l'eau à cinq heures, avant la file.
+Elle habite la chambre d'à côté.
+
+- **Ce qu'elle a vu**, le 26 avril : Pavel dans le couloir, deux valises, **deux manteaux l'un sur l'autre**.
+  Il partait vers la gare.
+- **Ce qui l'a étonnée** : *« Il m'a dit bonjour. D'habitude, il ne dit pas bonjour. »*
+- **Ce qu'elle cache** : il lui a donné sa carte de repas. Elle s'en sert, et c'est interdit. S'ils la
+  rassurent, elle la montre. **Un homme qui compte revenir ne donne pas sa carte.**
+
+### La gare, sur les traces de Pavel
+
+**Dans la même demi-journée que la chambre.** L'employé de la gare, celui qui dort sur place, se souvient des
+deux manteaux. Un billet pour **Tcheliabinsk**, le 26 au matin. Et un Américain, qui lui a porté une valise.
+
+> **L'Américain est une coïncidence.** Philip T. Peterson, ingénieur hydrologue, allait à Moscou pour une
+> réunion sur le barrage. Il connaît à peine Pavel. **Ne pas en faire un complice.**
+
+### Les coups de téléphone, sur Pavel
+
+**Gratuits.** On téléphone du bureau de police ou du palais administratif.
+
+- **Peterson, à son hôtel de Moscou**, l'hôtel Métropole. Ses collègues du bureau d'études donnent
+  l'adresse. Il parle anglais : Krasnoff l'appelle. *« Il est descendu à Tcheliabinsk. Il allait enterrer
+  sa tante. »*
+- **La Guépéou de Moscou** : Pavel est surveillé. Il a été interrogé en juillet, durement, juste avant de
+  venir ici. Sa famille est déportée. **Sa seule tante aussi, il y a des mois.** Il a donc menti à Peterson.
+- **Et l'homme de Moscou demande** : *« Magnitogorsk nous a écrit, pour lui. On répond quoi ? »* C'est là que
+  le dilemme leur tombe dessus.
+
+> **Ce qui est inventé** : Fiokla, les deux manteaux, la carte de repas, l'hôtel, et la question de Moscou. La
+> source donne des voisins qui l'ont vu partir tôt avec des bagages, le trajet jusqu'à la gare, Peterson, le
+> mensonge sur la tante et la surveillance.
 
 ---
 

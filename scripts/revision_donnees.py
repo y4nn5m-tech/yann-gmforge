@@ -180,6 +180,7 @@ GENS = [
         "assis, pour une fois. Tout le tube digestif est noir, et il n'y a rien dedans. Et "
         "j'ai cinq ouvriers de plus : ça fait douze, pas sept. Je ne comprends pas.",
         "Le noyé, c'est une noyade. J'ai noté une marque au mollet, comme une grosse corde. "
+        ""
         "Personne ne m'a posé de question.",
         "Et la gymnaste ! Quelqu'un lui tenait les poignets pendant qu'on l'étranglait. Je "
         "l'ai écrit. J'ai prévenu la section. Personne n'est venu chercher mon rapport.",
@@ -196,6 +197,8 @@ GENS = [
               "identifier</b>."],
      "cache": ["Il ne cache rien, mais il ne propose pas : <b>l'autopsie du pêcheur, il faut "
                "insister</b>.",
+               "<b>Le noyé n'a pas de coup à la tête.</b> Son rapport n'en parle pas. Il ne le dit "
+               "que si on le lui demande : « À la tête ? Non. Il n'y avait rien. »",
                "Il croit à la contamination alimentaire — "
                "<b>raisonnement juste sur des données incomplètes</b>."],
      "dit": [{"qui": "Igor", "quoi": "« Un rustre sans éducation et gonflé d'orgueil. Il arrive "
@@ -447,6 +450,10 @@ GENS = [
                "« Je note tout, le soir. Pas pour la police. Pour moi. »",
                "<i>Donner la page 1 du carnet.</i>"],
          "mots": "2, 8, 19, 27 avril · matin, premier convoi chargé · carnet, page 1"},
+        {"q": "Dans vos lettres, vous écrivez « au départ du hangar ».",
+         "r": ["« Le convoi part du hangar, alors j'ai écrit le hangar. Mais ça a cassé à la "
+               "descente, chargé. »"],
+         "mots": "parti du hangar · cassé à la descente, chargé"},
         {"q": "Présentez-nous votre équipe.",
          "r": ["« Neuf, avec moi. Le contremaître, c'est Moskalev. Toujours le nez dans son registre. »",
                "« Les wagonnets, Udovenko. Cherchez dessous, il y est. »",
@@ -860,7 +867,7 @@ GENS = [
 
 
 def _c(id, nom, role, lieu, donne, phrase=None, piege=None, q=None, voix=None,
-       histoire=None, cache=None, elle=False):
+       histoire=None, cache=None, elle=False, eux=False):
     f = {"id": id, "nom": nom, "role": role, "lieuLabel": "Où on le trouve", "lieu": lieu,
          "sait": donne}
     if phrase:
@@ -877,6 +884,8 @@ def _c(id, nom, role, lieu, donne, phrase=None, piege=None, q=None, voix=None,
         f["cache"] = cache
     if elle:
         f["elle"] = True
+    if eux:
+        f["eux"] = True
     return f
 
 
@@ -1397,23 +1406,151 @@ GENS += [
            "bonne": 0,
            "pourquoi": "Il ne comprend pas ce qu'on lui reproche, et il a signé. "
                        "<b>C'est à eux de décider s'ils ont un créneau à dépenser pour ça.</b>",
-           "ou": "25-lieux-et-presences.md"}]),
+           "ou": "25-lieux-et-presences.md"}],
+       histoire=[
+        "J'ai vingt-cinq ans. J'ai une croûte à l'arcade, et je tiens mon poignet gauche dans "
+        "l'autre main. Quand vous entrez, je me lève. Je reste contre le mur, et je regarde la "
+        "porte.",
+        "Non, je l'ai pas tuée. L'homme a dit que je signe, et après je rentre. J'ai signé. Je suis "
+        "pas rentré.",
+        "Ce soir-là ? J'étais dans ma chambre. Ou dehors. Je sais pas.",
+        "La photo, c'est à moi. C'est elle qui me l'a donnée. Les autres ils rigolaient, et elle, "
+        "elle rigolait pas. Elle était gentille avec moi.",
+        "Vous pouvez dire qu'on me rende ma veste ?"],
+       cache=["Rien. <b>Il ne ment pas : il ne sait pas dater.</b>",
+              "Un ordre de leur part suffit pour la veste : le garde la rapporte."]),
 
     _c("ingenieurs", "Sorokin et Malysheff", "les deux ingénieurs de la machine",
-       "le bloc 27, inculpés de négligence, en attente de jugement",
-       ["Leur explication : quelque chose est entré dans les canalisations, un bouchon, "
-        "montée en pression. <b>Du limon autour d'une branche</b> — le fleuve sert de "
-        "décharge en amont.",
-        "<b>Mais les grilles sont en place</b>, et une vérification le confirme.",
-        "Sur les bruits suraigus : du métal sous pression, de la paréidolie — "
-        "<b>ils n'étaient pas présents et ne les ont pas entendus</b>."],
-       piege="<b>Ne pas les jouer en imbéciles.</b> Deux hommes compétents et honnêtes qui "
-             "construisent la meilleure explication possible à partir de données incomplètes — "
-             "exactement comme Nesteroff. Montrez-leur les résidus : ils regardent, ils "
-             "réfléchissent, et ils disent qu'ils ne savent pas. <b>C'est la réponse d'un bon "
-             "ingénieur.</b>"),
+       "le bloc 27. On les amène ensemble, dans une pièce avec une table et trois chaises.",
+       ["<b>Dmitri Sorokin</b>, la quarantaine, le responsable : les mains à plat sur la table, la "
+        "voix toujours basse.",
+        "<b>Ivan Malysheff</b>, la cinquantaine, l'adjoint : il se penche en avant, et il parle "
+        "vite.",
+        "<b>Les bruits</b> : ils n'étaient pas là. Pour eux, c'est le métal sous la pression.",
+        "<b>Si on leur décrit la matière grise</b>, Malysheff demande : « Sur quelle longueur ? » "
+        "Puis il comprend : en suspension dans l'eau, ça passe les grilles, ça se dépose partout, "
+        "et plus vite dans un coude. Sorokin finit : « Jusqu'à fermer le passage. »"],
+       phrase="« On ne surveille pas ce qu'on ne peut pas voir. »",
+       piege="<b>Ne pas les jouer en imbéciles.</b> Ils ont tort parce qu'il leur manque une "
+             "donnée. Et ils se défendent <b>une seule fois</b>, sans supplier.",
+       eux=True,
+       histoire=[
+        "On n'est pas rasés depuis plus de deux semaines. À part ça, on ne nous a pas touchés : on "
+        "est des cadres. Moi, Sorokin, je pose les mains à plat sur la table. Moi, Malysheff, je me "
+        "penche, et je parle vite.",
+        "Quelque chose est entré dans les tuyaux. Le courant l'a emporté. À un coude, ça s'est "
+        "arrêté, et ça a fait un bouchon. Derrière, la pression monte, la température avec. Et ça "
+        "lâche.",
+        "Quoi ? Du limon, autour d'une branche. On jette de tout dans ce fleuve. Sauf que les "
+        "grilles sont en place. On est allés les voir le lendemain, avec Goloubev. Le soir, on nous "
+        "arrêtait. C'est le seul point qui ne tient pas, et nous le savons.",
+        "Personne n'est venu nous écouter. On a demandé à retourner là-bas, même menottés. On nous "
+        "a dit que l'affaire était instruite.",
+        "Pour une négligence, avec la production arrêtée, c'est quelques années. Le 22 avril, on nous a "
+        "dit : jugés sous quinzaine. Nous attendons."],
+       cache=["Rien. <b>Ils disent eux-mêmes où est le trou</b> dans leur explication."],
+       q=[{"q": "Que comprennent les ingénieurs quand on leur décrit la matière grise ?",
+           "choix": ["En suspension dans l'eau, elle passe les grilles et se dépose dans le coude",
+                     "Quelqu'un l'a versée dans la conduite",
+                     "C'est de la graisse de machine",
+                     "Les grilles ont été changées après coup"],
+           "bonne": 0,
+           "pourquoi": "C'est le trou de leur explication qui se ferme. <b>Et s'ils n'ont rien pu "
+                       "voir, il n'y a pas de négligence.</b>",
+           "ou": "25-lieux-et-presences.md"}]),
+
+    _c("loukine", "Prokhor Loukine", "ouvrier à la station de pompage, il a trouvé le noyé",
+       "au bord du lac, devant la station. Il tord sa casquette dans ses mains.",
+       ["<b>L'endroit exact</b>, au pied de la rive. Il y mène tout de suite.",
+        "<b>L'eau lui arrive à la ceinture.</b> S'ils en doutent, il descend dedans.",
+        "<b>L'heure</b> : on attendait Kurbanoff à deux heures. On l'a trouvé le soir.",
+        "<b>La police</b> : trois questions, debout, le lendemain. La convocation n'est jamais "
+        "venue."],
+       phrase="« Un chef qui ne vient pas, camarade, on ne va pas le chercher. »",
+       piege="<b>Il n'a rien vu, et c'est vrai.</b> Il a peur qu'on lui reproche de ne pas avoir "
+             "cherché plus tôt. Ce n'est pas un indice.",
+       histoire=[
+        "Je suis petit et large, j'ai la cinquantaine. J'ai toujours mes bottes en caoutchouc, "
+        "jusqu'aux cuisses. Devant un chef, je tords ma casquette.",
+        "Ce jour-là, le camarade Kurbanoff devait venir à la station, à deux heures. Il faisait "
+        "sa tournée, à pied, tout seul. On avait balayé. Il n'est pas venu. On n'a rien dit. Un "
+        "chef qui ne vient pas, on ne va pas le chercher.",
+        "Le soir, on rentrait aux baraquements, par la rive. On l'a vu en bas, couché, les pieds "
+        "dans l'eau. Ses habits étaient en morceaux.",
+        "Il est tombé, on nous a dit. Moi, à cet endroit, j'ai de l'eau à la ceinture. Et la "
+        "rive, c'est nous qui l'entretenons : elle n'a pas bougé.",
+        "La police est venue le lendemain. Trois questions, debout, au bord. On devait nous "
+        "convoquer. On attend toujours."],
+       cache=["Que personne ne l'aimait. Il le dit à demi-mot, si on lui parle doucement : <b>on "
+              "le craignait, on ne le respectait pas</b>."]),
+
+    _c("goloubev", "Semion Goloubev", "ouvrier à la fonderie n° 1, il était là à l'explosion",
+       "la halle de l'explosion. Il vient vers eux en s'essuyant les mains.",
+       ["Il montre tout sans qu'on insiste : <b>le tuyau, puis les grilles</b>, trente mètres plus "
+        "haut.",
+        "<b>Le cri vient tout seul.</b> C'est ce qui l'a marqué.",
+        "<b>Les ingénieurs</b> : « Des gens sérieux. Ils sont venus le lendemain, ils ont regardé, "
+        "et le soir on les a emmenés. »"],
+       phrase="« Comme une bête qui crie. Un cochon qu'on tue, mais en plus haut. »",
+       piege="<b>Il a vu la matière grise, et il a les mains dedans depuis.</b> Ne le joue pas "
+             "surpris : pour lui, c'est de la crasse de tuyau.",
+       histoire=[
+        "Je suis grand et maigre. J'ai un chiffon à la ceinture, et du coton dans une oreille : "
+        "elle siffle depuis ce jour-là.",
+        "On était quatre dans la halle. D'abord, il y a eu un bruit. Pas de la vapeur, la vapeur on "
+        "connaît. Très aigu, ça montait, ça descendait. Comme une bête qui crie. Et puis ça a pété. "
+        "Un bout de tôle s'est planté dans le mur du fond. Personne n'a rien eu.",
+        "On m'a dit que c'était le métal qui travaillait. Si on veut.",
+        "Le lendemain, j'ai sorti les grilles avec les deux ingénieurs. Propres, entières. Il n'y "
+        "passe pas un doigt. De la police, personne n'est venu.",
+        "Après, on a nettoyé. Une saleté grise, molle, qui collait partout. Deux jours, à la "
+        "brosse et au pétrole. J'ai eu les mains rouges toute une semaine. On a tout jeté dans la "
+        "fosse.",
+        "En haut ? Non. On a nettoyé ce qu'on voyait."],
+       cache=["Rien. <b>Il dit lui-même que personne n'est monté en haut</b>, et il ne voit pas ce "
+              "que ça change."]),
 
     # ── les étrangers, le culte, l'acte 2 ─────────────────────────
+    _c("fiokla", "Fiokla Zimina", "la voisine de Pavel Tkachenko", "baraquement n° 3, le couloir. "
+       "Un seau dans chaque main.",
+       ["<b>Le 26 avril, avant six heures</b> : Pavel, deux valises, deux manteaux l'un sur l'autre.",
+        "<b>Il partait vers la gare.</b> Et il lui a dit bonjour."],
+       phrase="« Il m'a dit bonjour. D'habitude, il ne dit pas bonjour. »",
+       piege="<b>Personne ne lui a rien demandé avant eux.</b> La police n'est jamais venue au "
+             "baraquement.",
+       histoire=[
+        "Je suis vieille, je suis petite, j'ai mon foulard et mes deux seaux. Je vais à l'eau à "
+        "cinq heures, avant la file.",
+        "Ce matin-là, le monsieur d'à côté était dans le couloir. Deux valises. Et deux manteaux, "
+        "l'un sur l'autre ! Il transpirait déjà. Il m'a dit bonjour. D'habitude, il ne dit pas "
+        "bonjour.",
+        "Il est parti du côté de la gare. Je n'ai rien dit à personne. Personne ne m'a rien "
+        "demandé."],
+       cache=["<b>Il lui a donné sa carte de repas.</b> Elle s'en sert, et c'est interdit. S'ils la "
+              "rassurent, elle la montre. <b>Un homme qui compte revenir ne donne pas sa carte.</b>"],
+       elle=True),
+
+    _c("brandt", "Walter Brandt", "architecte, il vient de Berlin",
+       "le bureau d'études, à sa table. Il ne baisse pas la voix.",
+       ["<b>Contre Igor</b> : les contrôles, la nuit au poste, les fouilles à Berezki, Messelier "
+        "rudoyé.",
+        "<b>S'ils lui demandent de l'écrire</b>, il l'écrit et il signe. Deux collègues aussi.",
+        "<b>L'Américain</b> : Peterson, le barrage. Il est à Moscou, à l'hôtel Métropole."],
+       phrase="« Vous voulez que je l'écrive ? Donnez-moi une feuille. »",
+       piege="<b>C'est une des rares personnes qui signent contre Igor.</b> S'ils ne lui parlent que "
+             "de Pavel, il en vient tout seul aux contrôles, une fois.",
+       histoire=[
+        "Je suis grand, je suis blond, et mon passeport est pendu à mon cou, avec une ficelle. Ça "
+        "vous fait rire ? Un soir, je l'avais oublié. J'ai passé la nuit au poste.",
+        "Votre camarade Pavlenko voit des espions partout. Il nous contrôle dans la rue. À Berezki, "
+        "il fouille les maisons, il interroge les femmes. Et il y habite, en plus ! Messelier, le "
+        "Français, il l'a tellement bousculé qu'il est rentré à Paris.",
+        "Pavel ? Un bon urbaniste. Réservé. Anxieux. Ces dernières semaines, il sursautait quand la "
+        "porte s'ouvrait.",
+        "Vous voulez que je l'écrive ? Donnez-moi une feuille. Mon contrat finit en juin, je rentre "
+        "à Berlin. Eux, là, ils restent. Alors ils se taisent."],
+       cache=["Rien. <b>Il peut partir, et c'est pour ça qu'il parle.</b>"]),
+
     _c("may", "Ernst May", "l'architecte du bureau d'études",
        "son bureau, des plans partout — <b>il reçoit volontiers</b>",
        ["Le portrait de Pavel Tkachenko : intelligent, compétent, réservé et anxieux.",
@@ -1422,6 +1559,16 @@ GENS += [
        piege="<b>Il livre une pièce à charge en croyant faire un éloge.</b> Avoir travaillé "
              "pour le gouvernement tsariste, en 1932, c'est un dossier — et un étranger ne "
              "mesure pas ce que ça pèse.",
+       histoire=[
+        "J'ai la quarantaine, le front haut, et de l'encre jusque sur les manchettes. Venez, venez "
+        "voir la maquette ! Ici, les écoles. Là, le parc. Tout le monde aura le soleil dans sa "
+        "chambre.",
+        "La boue ? Oui, dehors, il y a de la boue. C'est provisoire.",
+        "Pavel... Un homme intelligent, très compétent. Réservé, anxieux. Je l'ai engagé moi-même, "
+        "pour ses travaux à Petrograd, pour le gouvernement du tsar. De très beaux travaux !",
+        "Le 26, sa table était vide. J'ai prévenu l'administration le soir même. Il ne m'avait rien "
+        "dit. Je suis inquiet. Qui va finir ses plans ?"],
+       cache=["Rien, et c'est le danger. <b>Il ne voit pas qu'il vient d'accuser Pavel.</b>"],
        q=[{"q": "Qu'est-ce qu'Ernst May livre sans s'en rendre compte ?",
            "choix": ["Que Pavel a travaillé pour le gouvernement tsariste",
                      "Que Pavel préparait sa fuite",
@@ -1491,13 +1638,15 @@ PISTES = [
     _p("deserteur", "Le déserteur", "1932-07/DIS — Pavel Tkachenko",
        "Espionnage au profit d'une puissance étrangère. Il travaillait sous les ordres d'un "
        "Allemand, il a été éliminé ou contraint de fuir. Ses hommes sondent les lacs.",
-       "Pavel est <b>en fuite, et encore sur le territoire</b>. Parti tôt le matin avec ses "
-       "bagages.",
+       "Pavel est <b>en fuite, et encore sur le territoire</b>. Il veut passer en Turquie, par la "
+       "mer Caspienne. Première étape : Tcheliabinsk, en train.",
        "La fouille de sa chambre : <b>tous ses vêtements manquent, le matériel de dessinateur "
        "est resté</b>. Un homme enlevé ne fait pas sa valise. Et le rapport le disait déjà — "
        "il a brûlé des papiers trois jours avant.",
        "Personne. Il n'y a pas de coupable, il y a un dilemme : le dénoncer ou noyer le poisson.",
        ["Le cadavre à retrouver : théorie qu'Igor a inventée seul.",
+        "<b>Peterson, l'Américain du train</b> : une coïncidence. Il allait à Moscou pour le "
+        "barrage.",
         "Les deux portraits contradictoires de Pavel — <b>ce n'est pas une contradiction à "
         "résoudre, personne ne ment</b>.",
         "Le dossier est sacrifiable. <b>Le lieu ne l'est pas</b> : au bureau d'études, "
@@ -1525,24 +1674,33 @@ PISTES = [
         "Allemand.",
         "En avril, il devient nerveux. Trois jours avant de partir, il brûle des papiers dans "
         "le poêle de la salle commune. Un collègue le voit, et trouve ça anodin.",
-        "Le 26 avril, tôt le matin, il fait son lit, il prend tous ses vêtements et il part "
-        "vers la gare avec ses bagages. Des voisins le voient. Il laisse son matériel de "
-        "dessin et ses plans.",
+        "Le 26 avril, avant six heures, il fait son lit, il met deux manteaux l'un sur l'autre, et "
+        "il part vers la gare avec deux valises. Fiokla, sa voisine, le voit. Il laisse son matériel "
+        "de dessin et ses plans.",
+        "Dans le train, un Américain, Peterson, lui porte une valise. Pavel lui dit qu'il va "
+        "enterrer sa tante. Il descend à Tcheliabinsk. <b>Sa tante est déportée depuis des mois.</b>",
         "May signale son absence le soir même. La police ne l'apprend que le 29. Igor imagine "
         "un espion éliminé : ses hommes sondent les lacs. <b>Il cherche un cadavre. Pavel est "
-        "vivant, en fuite, encore sur le territoire.</b>"]),
+        "vivant, en fuite, encore sur le territoire.</b>",
+        "S'ils le disent, il est arrêté et condamné. S'ils se taisent, il gagne du temps, et on "
+        "pourra le leur reprocher."]),
 
     _p("noye", "Le noyé", "1932-05/DEC — Venyamin Kurbanoff · CLASSÉ",
        "Accident : chute le long d'une berge escarpée, effondrement de la rive, choc et noyade. "
        "Classé en deux jours, sur une demi-page.",
-       "Ni chute, ni berge effondrée. <b>Il s'est noyé là où il avait pied.</b> La cause réelle "
-       "n'est écrite nulle part — mais ce qui tue dans cette ville vit dans l'eau.",
-       "Deux faits qui s'annulent. Au lac : <b>aucune trace d'effondrement</b>, la berge est "
-       "stabilisée, pierre et remblai tassé. Au dispensaire : <b>une marque au mollet droit, "
-       "« comme une très grosse corde enroulée »</b> — et personne ne la commente.",
-       "Non nommé. Acquis : ni accident de berge, ni noyade par profondeur.",
+       "<b>Une larve l'a pris par la jambe</b>, par curiosité, et l'a traîné dans l'eau. Ni chute, "
+       "ni berge effondrée : il s'est noyé là où il avait pied. Les PJ ne le comprendront que "
+       "plus tard.",
+       "<b>La police et le médecin se contredisent.</b> Igor dit : la rive est tombée, et un choc à "
+       "la tête. Au lac, <b>la rive n'a pas bougé</b>. Au dispensaire, <b>le rapport ne "
+       "parle pas de la tête</b> ; si on le lui demande, le médecin répond qu'il n'y avait rien. Et il a noté <b>une marque au "
+       "mollet, comme une très grosse corde</b>, que personne ne commente.",
+       "Aucun coupable humain. Acquis sur place : la rive n'est pas tombée, et l'eau n'est pas "
+       "profonde.",
        ["La strangulation : <b>interdite</b>. C'est la mort de Zina Krylova, dans un autre "
         "dossier. Un joueur qui la lit ici part dans une direction que rien ne soutient.",
+        "Le choc à la tête : Igor en parle, <b>le rapport du médecin n'en parle pas</b>.",
+        "L'assassinat politique : la police a interrogé des suspects, et il n'y a rien à en tirer.",
         "Les ouvriers de la station n'ont rien vu, et c'est vrai."],
        [{"q": "Qu'est-ce qui fait tomber l'explication d'Igor, sur place ?",
          "choix": ["La berge n'a aucune trace d'effondrement récent",
@@ -1565,17 +1723,19 @@ PISTES = [
          "ou": "25-lieux-et-presences.md"}],
        recit=[
         "Venyamin Kurbanoff est un cadre du Parti. Il habite Berezki et travaille pour le "
-        "Directeur.",
-        "Le 29 avril au soir, il est au bord du lac artificiel, près de la station de "
-        "pompage. L'eau n'est pas profonde : un homme adulte y a pied. La rive est en pierre, "
-        "et elle n'a pas bougé.",
-        "Pourtant, il se noie. Il a les mains et le visage écorchés, les vêtements lacérés. "
-        "Et sur son mollet droit, une marque, comme une très grosse corde enroulée. "
-        "<b>Quelque chose l'a pris par la jambe : la marque le laisse penser, mais ce n'est "
-        "écrit nulle part.</b>",
-        "Des ouvriers trouvent le corps. Vinogradoff les interroge le lendemain : ils n'ont "
-        "rien vu, et c'est vrai. Le 1er mai, c'est classé : la rive s'est effondrée. Une "
-        "demi-page."]),
+        "Directeur. On le craint plus qu'on ne le respecte.",
+        "Le 29 avril, en début d'après-midi, il fait sa tournée, seul, au bord du lac "
+        "artificiel. On l'attend à deux heures à la station de pompage. Dans l'eau, il voit une "
+        "forme qui bouge. Il descend la rive pour regarder.",
+        "<b>C'est une larve. Elle le prend par la jambe et elle l'emporte.</b> Elle le traîne sur "
+        "les cailloux du fond : les mains et le visage écorchés, les vêtements lacérés, une "
+        "marque au mollet droit, comme une très grosse corde. Il se débat, il se noie. Elle le "
+        "laisse.",
+        "À la station, personne ne va le chercher. Le soir, Loukine et un camarade rentrent par "
+        "la rive, et ils trouvent le corps. L'eau, là, arrive à la ceinture.",
+        "Le lendemain, la police leur pose trois questions. Le médecin note la marque au "
+        "mollet. Il n'écrit rien sur la tête : il n'y a pas de coup. Le 1er mai, Igor classe quand même : la rive s'est effondrée, un choc, une noyade. "
+        "<b>La rive n'a pas bougé.</b>"]),
 
     _p("machine", "La machine", "1932-04/SAB — explosion du 16 avril · CLASSÉ",
        "Accident technique : du limon venu du fleuve dans les conduites de refroidissement. "
@@ -1615,7 +1775,8 @@ PISTES = [
         "Les ouvriers entendent des bruits suraigus, comme une bête qui souffre. Quelques "
         "secondes après, le tuyau éclate, <b>de l'intérieur</b>. Des restes gris et collants "
         "partent partout, jusque sur le dessus des poutres. Personne n'est blessé.",
-        "On pense à un sabotage. On arrête les deux ingénieurs, Sorokin et Malysheff. Puis on "
+        "Le lendemain, les deux ingénieurs, Sorokin et Malysheff, vont voir les grilles. Le soir, on "
+        "les arrête : on pense à un sabotage. La police ne va jamais sur place. Puis on "
         "trouve plus simple : du limon a bouché le tuyau, ils ont mal entretenu les filtres.",
         "Or les grilles sont intactes, et leurs mailles font un centimètre. Aucune branche "
         "n'a pu passer. <b>Les deux hommes attendent leur jugement au bloc 27 pour une faute "
@@ -2288,14 +2449,21 @@ GROUPES = [
     ("Le secteur 4", "rybakov mesure chimiste veuve",
      "<b>Arseni Rybakov</b> est le contremaître du secteur 4. <b>Grigori Moskalev</b> est celui "
      "des convois. Et <b>Kirill Zykov</b> est chef d'équipe aux entrepôts."),
+    ("Le lac", "loukine", "Il est seul au lac. Le médecin, lui, est au dispensaire."),
+    ("La machine et le bloc 27", "goloubev ingenieurs maxim",
+     "<b>Goloubev</b> est à la halle, les trois autres sont en prison. Ils y sont tous les trois à "
+     "tort."),
     ("Les entrepôts de l'ouest", "zykov nikiforov gordeeva",
      "<b>Zykov et Nikiforov sont les deux qui n'ont jamais changé de poste</b>. Au tableau des "
      "affectations, un seul nom ne bouge pas : Nikiforov. Gordeeva tient l'entrepôt n°7 et son "
      "carnet d'écarts."),
-    ("Le Komsomol", "kassym grigori tolia macha avdotya sofia maxim",
+    ("Le Komsomol", "kassym grigori tolia macha avdotya sofia",
      "<b>Maxim Kazakoff</b> est le condamné innocent. <b>Larissa Kazakova</b>, au transport, "
      "est la vraie coupable des sabotages — <b>aucun lien entre eux</b>."),
-    ("Les autres", "orloff cheskov may kelley akmaral ingenieurs survivants", ""),
+    ("Autour du déserteur", "fiokla may brandt",
+     "<b>May</b> montre la maquette, <b>Brandt</b> signe contre Igor. La voisine est au "
+     "baraquement, les deux autres au bureau d'études."),
+    ("Les autres", "orloff cheskov kelley akmaral survivants", ""),
 ]
 
 
@@ -2469,13 +2637,20 @@ LIEUX = [
 
     {"id": "bloc27", "nom": "Le bloc 27 — la prison", "role": "650 m, huit minutes",
      "lieuLabel": "Le coût",
-     "lieu": "Un créneau, <b>deux dossiers</b> : les deux ingénieurs de la machine, et "
+     "lieu": "Une demi-journée, <b>deux dossiers</b> : les deux ingénieurs de la machine, et "
              "Maxim Kazakoff, le condamné du meurtre.",
-     "sait": ["<b>Sorokin et Malysheff</b> partagent la même version : quelque chose s'est "
-              "retrouvé dans le réseau de canalisations et a été emporté par le flux. "
-              "<b>C'est l'aiguillage vers la conduite</b>.",
-              "<b>On les fait attendre debout dans un couloir</b>, un quart d'heure, sans "
-              "explication. Puis quelques démarches pour chaque détenu."],
+     "voit": [
+        "Un bâtiment bas, en brique. Des fenêtres trop petites, et trop hautes. Kassym s'arrête à "
+        "cent mètres. Il n'entre pas.",
+        "Un garde lit vos papiers trois fois. Dedans, ça sent l'urine froide et le désinfectant. On "
+        "vous laisse debout dans un couloir, un quart d'heure, sans rien vous dire.",
+        "Puis une pièce, une table, trois chaises. On amène les deux ingénieurs ensemble. Un garde "
+        "ouvre la porte quand il a décidé que c'est fini.",
+        "En sortant, une autre porte ouverte. Un homme jeune, assis par terre. Deux gardes rient à "
+        "côté. Sur la porte, une ardoise : KAZAKOFF, M."],
+     "cache": ["<b>Trois hommes, et les trois sont innocents</b> de ce qu'on leur reproche."],
+     "sait": ["Leurs papiers suffisent. Personne ne demande l'accord d'Igor.",
+              "<b>S'ils ne remarquent pas l'ardoise</b>, n'insiste pas."],
      "questions": [
         {"q": "Qui est enfermé au bloc 27 ?",
          "choix": ["Les deux ingénieurs de la machine, et Maxim Kazakoff",
@@ -2485,6 +2660,81 @@ LIEUX = [
          "pourquoi": "Deux dossiers pour un créneau. Et les ingénieurs donnent la phrase qui "
                      "mène à la conduite d'eau.",
          "ou": "25-lieux-et-presences.md"}]},
+
+    {"id": "chambre-pavel", "nom": "La chambre de Tkachenko", "role": "baraquement n° 3, trois minutes",
+     "lieuLabel": "Le coût", "lieu": "Une demi-journée, la voisine et la gare comprises.",
+     "voit": [
+        "Une chambre comme la leur, en plus nue. Le lit est fait, au carré.",
+        "Sur la table, des plans annotés, des règles, un compas, des crayons bien rangés.",
+        "Contre le mur, une armoire. Elle est vide : plus un vêtement, plus une chaussette.",
+        "Dans la salle commune, le poêle. C'est là qu'il a brûlé des papiers, trois jours avant."],
+     "cache": ["<b>Un homme enlevé ne fait pas sa valise.</b> Il est parti tout seul.",
+               "La police n'est jamais venue ici."],
+     "sait": ["Les plans n'ont rien de secret. C'est son travail, et il l'a laissé.",
+              "La suite est dans le couloir : Fiokla, la voisine."]},
+
+    {"id": "bureau-etudes", "nom": "Le bureau d'études", "role": "en ville, quinze minutes",
+     "lieuLabel": "Le coût", "lieu": "Une demi-journée, <b>pour deux dossiers</b> : le déserteur, et Igor.",
+     "voit": [
+        "Un bâtiment de béton, propre, au milieu de la boue. De grandes fenêtres. Pas de barbelés, "
+        "pas de garde.",
+        "Dedans, il fait chaud. Du parquet ciré, une odeur de crayon et d'encre. Des voix calmes, en "
+        "trois langues.",
+        "Des dizaines de tables à dessin. Au milieu, une maquette en bois clair : la ville qui "
+        "n'existe pas.",
+        "Au fond, une table sans personne. Autour, quatre Russes qui ne lèvent pas les yeux."],
+     "cache": ["<b>Ici, on témoigne par écrit contre Igor.</b> Ne le dis jamais aux joueurs."],
+     "sait": ["Il n'y a aucun portrait de Staline. Ne le fais pas remarquer.",
+              "Les étrangers parlent, parce qu'ils peuvent partir. Les Russes se taisent."]},
+
+    {"id": "lac", "nom": "Le lac artificiel", "role": "870 m, onze minutes",
+     "lieuLabel": "Le coût", "lieu": "Une demi-journée, pour le dossier du noyé.",
+     "voit": [
+        "Une eau noire, sans un pli. Une rive droite, haute, en pierre et en remblai tassé, tout "
+        "autour. Au bord, la station de pompage : un bâtiment bas, en béton fissuré, et deux gros "
+        "tuyaux qui descendent dans l'eau.",
+        "Au milieu du lac, deux barques. Six policiers plantent des perches dans l'eau. Ils "
+        "cherchent Tkachenko, et ils ne trouvent rien.",
+        "Loukine montre l'endroit : au pied de la rive. Il descend, et il a de l'eau à la "
+        "ceinture. Au-dessus de lui, pas une pierre ne manque."],
+     "cache": ["<b>Une larve est passée là.</b> Rien ne le montre. Il ne reste aucune matière "
+               "grise à trouver."],
+     "sait": ["<b>Deux faits, sans jet</b> : la rive n'a pas bougé, et un homme a pied.",
+              "Donne-les platement, et passe à la suite. La marque au mollet, c'est au "
+              "dispensaire."],
+     "questions": [
+        {"q": "Que voit-on au milieu du lac, et pourquoi ?",
+         "choix": ["Deux barques et des perches : la police cherche Tkachenko",
+                   "Des pêcheurs, comme tous les jours",
+                   "Des ouvriers qui réparent un tuyau",
+                   "La police, qui enquête sur Kurbanoff"],
+         "bonne": 0,
+         "pourquoi": "Pour Kurbanoff, l'affaire est classée. <b>Six hommes sondent l'eau pour un "
+                     "homme qui n'y est pas.</b>",
+         "ou": "25-lieux-et-presences.md"}]},
+
+    {"id": "halle", "nom": "La halle de l'explosion", "role": "fonderie n° 1, à dix minutes",
+     "lieuLabel": "Le coût",
+     "lieu": "Une demi-journée, les grilles et les poutres comprises.",
+     "voit": [
+        "Une halle ouverte sur un côté. La chaîne est arrêtée, il n'y a presque personne : deux "
+        "hommes démontent une pièce.",
+        "Le long du mur, un gros tuyau, d'un bon mètre de large. Sur deux mètres, il est ouvert "
+        "comme une boîte de conserve. Le métal est retourné vers l'extérieur.",
+        "Trente mètres plus haut, là où le tuyau sort du sol, deux grilles. Elles sont en place, "
+        "propres, entières. Des trous d'un centimètre.",
+        "Tout a été nettoyé, le sol, les machines. Pas le haut."],
+     "cache": ["<b>Le dessus des poutres.</b> Des traînées grises, sèches, en étoile autour du "
+               "tuyau. Elles tombent en poussière quand on gratte. Ce qui est sorti était mou, ou "
+               "liquide.",
+               "<b>Ce n'est ni du limon ni une branche.</b> C'était une larve, ébouillantée et "
+               "coincée dans le coude."],
+     "sait": ["<b>Pas de jet pour qui pense à monter.</b> <b>[Torche]</b> pour qui fouille sans "
+              "savoir où.",
+              "<b>Il n'y a plus de matière fraîche ici.</b> La seule qui reste est dans le tuyau du "
+              "secteur 4."],
+     "piege": "<b>Ne souligne jamais que les grilles et la branche ne vont pas ensemble.</b> Montre "
+              "les grilles, et passe à la suite."},
 
     {"id": "komsomol", "nom": "Le quartier du Komsomol", "role": "600-700 m, huit minutes",
      "lieuLabel": "Le coût",

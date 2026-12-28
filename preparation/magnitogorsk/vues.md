@@ -241,6 +241,111 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
 
 
+## aide-magnitogorsk-machine
+
+### aide-magnitogorsk-machine/00-accueil
+
+- `90-creneaux` › « Le coût par dossier »
+- `25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »
+- `25-lieux-et-presences` › « Le bloc 27 — la prison »
+
+### aide-magnitogorsk-machine/10-halle
+
+- `25-lieux-et-presences` › « La halle, en arrivant »
+- `25-lieux-et-presences` › « Semion Goloubev — il était dans la halle »
+- `25-lieux-et-presences` › « Ce que la halle donne vraiment — répété en séance »
+
+### aide-magnitogorsk-machine/20-haut
+
+- `25-lieux-et-presences` › « Le haut de la halle — ce que personne n'a nettoyé »
+- `25-lieux-et-presences` › « Les ouvriers ont vu la substance — et c'est leur réponse qui compte »
+
+### aide-magnitogorsk-machine/30-bloc27
+
+- `25-lieux-et-presences` › « Le bloc 27 — la prison »
+
+### aide-magnitogorsk-machine/40-ingenieurs
+
+- `25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »
+
+### aide-magnitogorsk-machine/50-couloir
+
+- `25-lieux-et-presences` › « Le couloir, en sortant — l'ardoise »
+- `25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »
+
+### aide-magnitogorsk-machine/90-quitter
+
+- `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
+
+
+## aide-magnitogorsk-noye
+
+### aide-magnitogorsk-noye/00-accueil
+
+- `90-creneaux` › « Le coût par dossier »
+- `25-lieux-et-presences` › « Le lac artificiel — *le noyé* »
+- `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
+
+### aide-magnitogorsk-noye/10-lac
+
+- `25-lieux-et-presences` › « Le lac, en arrivant »
+- `25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »
+- `20-descriptions` › « Les lacs artificiels »
+
+### aide-magnitogorsk-noye/20-endroit
+
+- `25-lieux-et-presences` › « Le lac artificiel — *le noyé* »
+- `25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »
+
+### aide-magnitogorsk-noye/30-rapport
+
+- `25-lieux-et-presences` › « Le rapport de Nesteroff, sur le noyé »
+
+### aide-magnitogorsk-noye/90-quitter
+
+- `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
+
+
+## aide-magnitogorsk-deserteur
+
+### aide-magnitogorsk-deserteur/00-accueil
+
+- `90-creneaux` › « Le coût par dossier »
+- `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
+
+### aide-magnitogorsk-deserteur/10-chambre
+
+- `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
+
+### aide-magnitogorsk-deserteur/20-voisine
+
+- `25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »
+
+### aide-magnitogorsk-deserteur/30-gare
+
+- `25-lieux-et-presences` › « La gare, sur les traces de Pavel »
+
+### aide-magnitogorsk-deserteur/40-bureau
+
+- `25-lieux-et-presences` › « À l'entrée — trois lignes »
+- `25-lieux-et-presences` › « Ernst May, le portrait »
+- `25-lieux-et-presences` › « Le bureau d'études de Sotsgorod » › « Ce qu'ils disent les uns des autres »
+
+### aide-magnitogorsk-deserteur/50-tables
+
+- `25-lieux-et-presences` › « Walter Brandt — celui qui signe »
+- `25-lieux-et-presences` › « Les dessinateurs de Pavel »
+
+### aide-magnitogorsk-deserteur/60-telephone
+
+- `25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »
+- `25-lieux-et-presences` › « Le dilemme du déserteur »
+
+### aide-magnitogorsk-deserteur/90-quitter
+
+- `50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »
+
+
 ## revision/gens
 
 ### revision/gens/igor
@@ -275,6 +380,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 ### revision/gens/nesteroff
 
+- `25-lieux-et-presences` › « Le rapport de Nesteroff, sur le noyé »
 - `25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »
 - `25-lieux-et-presences` › « Le corps du pêcheur — le déclencheur à poser soi-même »
 - `25-lieux-et-presences` › « Le dispensaire principal » › « Ce qu'ils disent les uns des autres »
@@ -470,11 +576,29 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### revision/gens/maxim
 
 - `25-lieux-et-presences` › « Maxim Kazakoff — le condamné du meurtre au Komsomol »
+- `25-lieux-et-presences` › « Le couloir, en sortant — l'ardoise »
 - `89-komsomol` › « L'horloge »
 
 ### revision/gens/ingenieurs
 
 - `25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »
+
+### revision/gens/loukine
+
+- `25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »
+
+### revision/gens/goloubev
+
+- `25-lieux-et-presences` › « Semion Goloubev — il était dans la halle »
+- `25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »
+
+### revision/gens/fiokla
+
+- `25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »
+
+### revision/gens/brandt
+
+- `25-lieux-et-presences` › « Walter Brandt — celui qui signe »
 
 ### revision/gens/may
 
@@ -531,6 +655,22 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `25-lieux-et-presences` › « Le bloc 27 — la prison »
 - `90-creneaux` › « Le bloc 27 — deux dossiers »
+
+### revision/lieux/chambre-pavel
+
+- `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
+
+### revision/lieux/bureau-etudes
+
+- `25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »
+
+### revision/lieux/lac
+
+- `25-lieux-et-presences` › « Le lac artificiel — *le noyé* »
+
+### revision/lieux/halle
+
+- `25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »
 
 ### revision/lieux/komsomol
 
@@ -608,6 +748,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »
 - `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
 - `25-lieux-et-presences` › « Ce que le lieu donne vraiment »
+- `25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »
 
 ### revision/pistes/noye
 

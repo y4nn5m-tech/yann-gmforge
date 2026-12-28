@@ -43,6 +43,9 @@ réfectoire habituel**.
 > **Le rapport compte trois morts, Nesteroff en compte quatre.** Gratchev est mort le 2 mai, le jour
 > où le rapport a été arrêté. Le relevé du médecin est plus juste que le dossier de police.
 >
+> **Sauf d'un jour, pour Koulikova.** Il la note entrée le 3 mai, et elle est déjà au rapport du 2. Si on
+> le lui montre : *« Je me suis trompé d'un jour. Je ne dors plus. »*
+>
 > **Le premier malade remonte au 29 mars**, d'après ce même relevé. Igor dit « depuis trois
 > semaines » : il compte à partir de l'ouverture du dossier, à peu près.
 

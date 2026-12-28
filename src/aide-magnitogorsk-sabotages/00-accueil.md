@@ -14,6 +14,9 @@ lang: fr
 
 # Les sabotages
 
+::: {.dessin cle="plan-transport"}
+:::
+
 ::: {.mj}
 **Ils arrivent**
 
@@ -26,15 +29,21 @@ lang: fr
 
 **Autour**
 
-- Le hangar : Stepan Udovenko, sous un wagonnet.
-- L'écurie : Zinaida Plotnikova, avec ses chevaux.
-- Le quai : Grigori Moskalev, l'homme qui crie. Yuri Bondarenko, qui porte des caisses.
+- [Le hangar](#le-hangar) : Stepan Udovenko, sous un wagonnet.
+- [L'écurie](#ecurie) : Zinaida Plotnikova, avec ses chevaux.
+- [Le quai](#le-quai) : Grigori Moskalev, l'homme qui crie. Yuri Bondarenko, qui porte des caisses.
+- [Les casiers](#les-casiers) de l'équipe, au dépôt.
 
 **Les deux qui ne sont pas là**
 
 - Boris Shcherbakov est sur [la voie](#la-voie) : une demi-journée pour aller le voir.
 - Timur Bakhytov conduit son convoi. Il repasse au quai vers onze heures et demie, pour trois quarts
   d'heure. Sinon, avant six heures du matin ou après cinq heures du soir.
+
+**Ils surveillent la nuit, ou ils accusent Larissa**
+
+- [La nuit de veille](#la-nuit-de-veille)
+- [Larissa, sans preuve](#larissa-sans-preuve)
 
 **Ils s'en vont, ou il est six heures du soir**
 

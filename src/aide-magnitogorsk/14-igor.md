@@ -41,6 +41,9 @@
 
 **Le bureau**
 
+::: {.dessin cle="igor"}
+:::
+
 - Une petite pièce, un énorme bureau. Derrière, le plus grand portrait de Staline.
 - Ça sent la sueur et l'eau de Cologne.
 - Un homme se lève. Il retourne un dossier, face contre la table.
@@ -185,7 +188,8 @@
 ::: {.mj}
 3. **S'il est midi**, l'après-midi est à eux :
     - Va au dossier qu'ils choisissent :
-      [les sabotages](aide-magnitogorsk-sabotages.html#le-secteur-transport). Le soir, va au
+      [les sabotages](aide-magnitogorsk-sabotages.html#le-secteur-transport),
+      [l'empoisonnement](aide-magnitogorsk-empoisonnement.html#empoisonnement). Le soir, va au
       [premier soir, dans les chambres](aide-magnitogorsk-premier-soir.html#les-chambres-le-soir).
     - Si la séance se termine pendant l'enquête, coupe sur une découverte ou une menace. La séance 2
       reprend à la même seconde.

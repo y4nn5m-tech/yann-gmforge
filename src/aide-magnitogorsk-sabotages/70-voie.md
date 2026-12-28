@@ -23,7 +23,7 @@
 - Un convoi descend, chargé. Kassym vous fait signe de vous écarter.
 - Après une heure de marche, la voie tourne.
 - Dans le virage, une dizaine de traverses neuves, plus claires que les autres.
-- En contrebas, un gros tas de minerai rouge, renversé dans la boue.
+- À côté du virage, un petit ravin. Au fond, un gros tas de minerai rouge, dans la boue.
 - Un homme est à genoux sur la voie. Il tape sur un rail et il écoute.
 - Il vous voit. Il se relève et enlève sa casquette : « Shcherbakov. Entretien des voies. »
 - « La voie est bonne. Tout le monde dit que c'est la voie. Elle est bonne. »

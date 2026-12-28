@@ -6,6 +6,7 @@ type: aide
 livret: "magnitogorsk"
 menu: "Le premier soir"
 lineaire: oui
+rang: 1
 jeu: "Cthulhu Hack — Tales of C., 2024"
 pied: "MAGNITOGORSK — le premier soir"
 lang: fr

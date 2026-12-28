@@ -363,6 +363,7 @@ def parties_du_livret(doc, m):
     partie repliable par page, nommée par `menu:`, celle qu'on lit étant ouverte.
     Une page qui se lit d'affilée déclare `lineaire: oui` : le menu n'y met qu'un
     lien, sans détailler ses unités. Sans `livret:`, la liste est vide et le menu reste celui du document seul.
+    L'ordre est celui des répertoires ; une page qui déclare `rang:` se place juste après la première.
     """
     livret = m.get("livret")
     if not livret:
@@ -374,8 +375,9 @@ def parties_du_livret(doc, m):
         if md.get("livret") == livret:
             lineaire = md.get("lineaire") == "oui"
             corps = None if lineaire or d.name == doc else html_fragment(fs)
-            parties.append((d.name, md.get("menu") or md.get("title", d.name), corps, lineaire))
-    return parties if len(parties) > 1 else []
+            place = (d.name != f"aide-{livret}", int(md.get("rang", 99)), d.name)
+            parties.append((place, (d.name, md.get("menu") or md.get("title", d.name), corps, lineaire)))
+    return [p for _, p in sorted(parties, key=lambda x: x[0])] if len(parties) > 1 else []
 
 
 def entrees_livret(html, page=""):

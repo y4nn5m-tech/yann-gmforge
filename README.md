@@ -50,6 +50,7 @@ type: note                   # note | aide | annote | feuille | prep — décide
 livret: "bun-and-run"        # facultatif : les documents de même livret partagent un menu repliable
 menu: "Séance 1"             # avec `livret`, le nom de cette page dans le menu
 lineaire: oui                # avec `livret`, un seul lien dans le menu, sans le détail des unités
+rang: 1                      # avec `livret`, place la page juste après la première dans le menu
 jeu: "Fevertown — kit de découverte v1.2"
 pied: "BUN & RUN — note d'arbitrage"
 lang: fr

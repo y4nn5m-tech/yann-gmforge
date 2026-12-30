@@ -78,7 +78,7 @@ header { position: sticky; top: 0; z-index: 10; background: var(--ground);
 header .marque { font-family: var(--display); font-size: 1.05rem; color: var(--encre);
                  font-weight: 600; }
 header .ou { font-size: .8rem; color: var(--tres-sourd); margin-left: auto; }
-header button.retour { font: inherit; font-size: .85rem; background: none; border: none;
+header .retour { font: inherit; font-size: .85rem; background: none; border: none;
                        color: var(--lien); padding: 0; cursor: pointer; }
 
 h1 { font-family: var(--display); font-size: 1.6rem; color: var(--encre);
@@ -496,6 +496,13 @@ function rendre() {
 $("#barre-retour").onclick = () => { vue = { ecran: "accueil", module: null, mode: "parcourir" };
                                      rendre(); };
 
+/* Arrivé d'un dessin de l'aide, l'adresse dit d'où : #fiokla~aide-magnitogorsk-deserteur. Le retour
+   est un vrai lien vers ce dessin : l'historique ne répond pas partout. */
+const [venuFiche, venuPage] = decodeURIComponent(location.hash.slice(1)).split("~");
+if (/^[\w-]+$/.test(venuPage || ""))
+  $("#barre-retour").outerHTML = `<a class="retour" id="barre-retour"
+    href="${venuPage}.html#dessin-${encodeURIComponent(venuFiche)}">‹ Retour à l’aide</a>`;
+
 /* L'aide ouvre une fiche ou une zone par son adresse : revision-….html#nesteroff. */
 function ouvrir(id) {
   const trouve = Object.entries(DONNEES).find(([, m]) =>
@@ -507,7 +514,7 @@ function ouvrir(id) {
   if (cible.tagName === "DETAILS") cible.open = true;
   cible.scrollIntoView();
 }
-const adresse = () => ouvrir(decodeURIComponent(location.hash.slice(1)));
+const adresse = () => ouvrir(decodeURIComponent(location.hash.slice(1)).split("~")[0]);
 window.addEventListener("hashchange", adresse);
 adresse();
 """

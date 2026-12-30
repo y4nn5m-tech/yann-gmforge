@@ -3,7 +3,8 @@
 ## Le dispensaire
 
 ::: {.dire}
-- Trois minutes de marche. Un long baraquement, le seul du quartier qui ait l'électricité.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Un long baraquement, le seul du quartier qui ait l'électricité.
 - Ça sent le désinfectant et le linge sale. Quelqu'un tousse, sans s'arrêter.
 - Deux rangées de lits jusqu'au fond, et des gens par terre, entre les lits.
 - Une infirmière passe devant vous, deux fois. Elle ne vous regarde pas.

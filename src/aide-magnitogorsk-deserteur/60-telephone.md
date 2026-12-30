@@ -11,21 +11,26 @@
 **La Guépéou de Moscou**
 
 - Une voix sèche. Des pages qu'on tourne.
-- « Tkachenko, Pavel. Surveillé. Interrogé en juillet, avant son départ. »
+- « Tkachenko, Pavel. Surveillé. Interrogé en juillet, avant son départ pour Magnitogorsk. »
 - « Toute la famille est déportée. »
 
 **S'ils parlent de la tante**
 
 - « La tante aussi. L'automne dernier. »
 
+**S'ils demandent si elle est vivante**
+
+- « Oui, elle est toujours vivante. »
+
 **Avant de raccrocher**
 
-- « Magnitogorsk nous a écrit, pour lui. On répond quoi ? »
+- « La police de Magnitogorsk nous a écrit à son sujet. »
 :::
 
 ::: {.mj}
-- **Pour parler à Peterson** : il faut l'anglais, et Krasnoff le parle
-- **Ne réponds pas à leur place** : laisse le silence, puis va à [et maintenant](#et-maintenant)
+- **Peterson** : c'est Brandt qui donne son nom et son hôtel, au [bureau d'études](#les-tables-à-dessin)
+- **Pour lui parler** : il faut l'anglais, et Krasnoff le parle
+- **Ils raccrochent, et ils en parlent entre eux** : va à [et maintenant](#et-maintenant)
 :::
 
 :::

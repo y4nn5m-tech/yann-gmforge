@@ -3,7 +3,8 @@
 ## Le lac
 
 ::: {.dire}
-- Onze minutes de marche. Une eau noire, calme, sans un pli.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Une eau noire, calme, sans un pli.
 - Tout autour, une rive droite et haute, en pierre. Ça sent la vase.
 - Au bord, un bâtiment bas, en béton fissuré. Les pompes font vibrer le sol sous vos pieds.
 - Au milieu du lac, deux barques. Des policiers plantent des perches dans l'eau.

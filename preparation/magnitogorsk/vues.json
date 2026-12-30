@@ -288,29 +288,40 @@
  },
  "aide-magnitogorsk-deserteur/00-accueil": {
   "`90-creneaux` › « Le coût par dossier »": "851bbf98bd25",
-  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2dcf920db3d4"
+ },
+ "aide-magnitogorsk-deserteur/05-baraquement": {
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2dcf920db3d4",
+  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "85f049758958"
  },
  "aide-magnitogorsk-deserteur/10-chambre": {
-  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2dcf920db3d4"
  },
  "aide-magnitogorsk-deserteur/20-voisine": {
-  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "7893e8af1724"
+  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "85f049758958"
  },
  "aide-magnitogorsk-deserteur/30-gare": {
-  "`25-lieux-et-presences` › « La gare, sur les traces de Pavel »": "f8c8f8669e76"
+  "`25-lieux-et-presences` › « La gare, sur les traces de Pavel »": "ee2d7e809df1",
+  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "35cf68d59932",
+  "`25-lieux-et-presences` › « La gare, selon l'heure »": "14306eb1058e"
  },
  "aide-magnitogorsk-deserteur/40-bureau": {
   "`25-lieux-et-presences` › « À l'entrée — trois lignes »": "366773824960",
   "`25-lieux-et-presences` › « Ernst May, le portrait »": "439bb81aae59",
-  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod » › « Ce qu'ils disent les uns des autres »": "b7ca110d1190"
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod » › « Ce qu'ils disent les uns des autres »": "6923eebadccc"
  },
  "aide-magnitogorsk-deserteur/50-tables": {
-  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "3de913c759c6",
+  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "d38f3590370b",
   "`25-lieux-et-presences` › « Les dessinateurs de Pavel »": "60b64d32cd95"
  },
  "aide-magnitogorsk-deserteur/60-telephone": {
-  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "145dc79e6c23",
-  "`25-lieux-et-presences` › « Le dilemme du déserteur »": "ae2b22f4f0f6"
+  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "826045b28f23",
+  "`25-lieux-et-presences` › « Le dilemme du déserteur »": "0bfba9290569"
+ },
+ "aide-magnitogorsk-deserteur/80-igor": {
+  "`25-lieux-et-presences` › « Le dilemme du déserteur » › « S'ils vont le dire à Igor »": "4e5aac2e688f",
+  "`91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »": "aa6fdde01cd6",
+  "`71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »": "92f320723947"
  },
  "aide-magnitogorsk-deserteur/90-quitter": {
   "`50-temporalite` › « Le rituel de fin de créneau — trois phrases, pas plus »": "47b086213b8f"
@@ -427,7 +438,8 @@
   "`87-disparitions` › « La page manquante — et ce qu'Oleg se rappelle »": "78f4a72ccd76"
  },
  "revision/gens/orloff": {
-  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "854db16aafe2",
+  "`25-lieux-et-presences` › « La gare, sur les traces de Pavel »": "ee2d7e809df1",
+  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "35cf68d59932",
   "`87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »": "890c3d184ee1",
   "`85-secteur-transport` › « Sacha Orloff — le dernier maillon »": "1a0c845416ff",
   "`25-lieux-et-presences` › « Le réduit derrière la gare »": "f5264a7f7c4d",
@@ -538,13 +550,13 @@
   "`25-lieux-et-presences` › « Le lieu de l'explosion — *la machine* »": "0149fef9abc7"
  },
  "revision/gens/fiokla": {
-  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "7893e8af1724"
+  "`25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »": "85f049758958"
  },
  "revision/gens/brandt": {
-  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "3de913c759c6"
+  "`25-lieux-et-presences` › « Walter Brandt — celui qui signe »": "d38f3590370b"
  },
  "revision/gens/may": {
-  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "6954feb2872a"
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "2047d822f91f"
  },
  "revision/gens/kelley": {
   "`25-lieux-et-presences` › « Matthew Kelley — un témoignage vrai que personne ne peut croire »": "8257f3266d12"
@@ -586,10 +598,10 @@
   "`90-creneaux` › « Le bloc 27 — deux dossiers »": "e802cba56e74"
  },
  "revision/lieux/chambre-pavel": {
-  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d"
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2dcf920db3d4"
  },
  "revision/lieux/bureau-etudes": {
-  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "6954feb2872a"
+  "`25-lieux-et-presences` › « Le bureau d'études de Sotsgorod »": "2047d822f91f"
  },
  "revision/lieux/lac": {
   "`25-lieux-et-presences` › « Le lac artificiel — *le noyé* »": "33b3a07706d3"
@@ -645,20 +657,24 @@
   "`85-secteur-transport` › « Le service du personnel, au palais administratif »": "a66ea74c6a9e",
   "`88-empoisonnement` › « Le palais administratif — gratuit, une question »": "ff8589b309bf"
  },
+ "revision/lieux/gare": {
+  "`25-lieux-et-presences` › « La gare, selon l'heure »": "14306eb1058e"
+ },
  "revision/lieux/cafe-gare": {
-  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "854db16aafe2",
+  "`25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »": "35cf68d59932",
   "`30-scenes-introduction` › « F — Le café bâché, et Sacha Orloff »": "0a5b65533ce3"
  },
  "revision/lieux/fouiller": {
-  "`25-lieux-et-presences` › « Les lieux à fouiller »": "568978136ff0",
+  "`25-lieux-et-presences` › « Les lieux à fouiller »": "fe649e9eaecf",
   "`50-temporalite` › « Ce qui est gratuit : les trajets dans la ville »": "9ba922a39a45"
  },
  "revision/pistes/deserteur": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",
   "`71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »": "92f320723947",
-  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "ee252a5f8b7d",
+  "`25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »": "2dcf920db3d4",
   "`25-lieux-et-presences` › « Ce que le lieu donne vraiment »": "5063ce2ade76",
-  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "145dc79e6c23"
+  "`25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »": "826045b28f23",
+  "`25-lieux-et-presences` › « Le dilemme du déserteur » › « S'ils vont le dire à Igor »": "4e5aac2e688f"
  },
  "revision/pistes/noye": {
   "`30-scenes-introduction` › « D — Les cinq dossiers, et sa version de chacun »": "9c702aac3050",

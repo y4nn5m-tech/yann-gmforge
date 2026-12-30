@@ -767,6 +767,9 @@ GENS = [
         "c'est pour ça qu'on me garde.",
         "Un soir d'avril, une femme du transport est venue. Elle voulait des explosifs. J'ai "
         "dit que je verrais. On a rendez-vous.",
+        "Et le 26 au matin, un homme à deux manteaux. J'ai voulu lui en acheter un, il n'a pas "
+        "voulu. Il était tout seul, il regardait derrière lui. Je n'ai rien dit : on ne m'a rien "
+        "demandé.",
         "La première fois, je viens à vous. Quand vous revenez, je sais qui vous êtes : je "
         "finis de servir mon client, et j'attends que vous traversiez. Je sers du thé, "
         "camarades. J'entends des choses, mais je n'écris pas. Je donne un peu, jamais tout. "
@@ -1650,17 +1653,19 @@ GENS += [
        cache=["Rien. <b>Chacun a peur d'être celui qui a décidé.</b>"]),
 
     # ── les étrangers, le culte, l'acte 2 ─────────────────────────
-    _c("fiokla", "Fiokla Zimina", "la voisine de Pavel Tkachenko", "baraquement n° 3, le couloir. "
-       "Un seau dans chaque main.",
+    _c("fiokla", "Fiokla Zimina", "la voisine de Pavel Tkachenko", "devant le baraquement n° 3. "
+       "Elle fait sa lessive : deux seaux, une corde.",
        ["<b>Le 26 avril, avant six heures</b> : Pavel, deux valises, deux manteaux l'un sur l'autre.",
         "<b>Il partait vers la gare.</b> Et il lui a dit bonjour."],
        phrase="« Il m'a dit bonjour. D'habitude, il ne dit pas bonjour. »",
        piege="<b>Personne ne lui a rien demandé avant eux.</b> La police n'est jamais venue au "
              "baraquement.",
        histoire=[
-        "Je suis vieille, je suis petite, j'ai mon foulard et mes deux seaux. Je vais à l'eau à "
-        "cinq heures, avant la file.",
-        "Ce matin-là, le monsieur d'à côté était dans le couloir. Deux valises. Et deux manteaux, "
+        "Je suis vieille, je suis petite, j'ai mon foulard. Je fais ma lessive devant l'entrée, un "
+        "seau pour le savon, un seau pour rincer. J'en ai pour une bonne heure : je suis là quand "
+        "vous arrivez, et encore là quand vous ressortez.",
+        "L'eau, je vais la chercher à cinq heures, avant la file.",
+        "Il y a une semaine, un mardi, le monsieur d'à côté était dans le couloir. Deux valises. Et deux manteaux, "
         "l'un sur l'autre ! Il transpirait déjà. Il m'a dit bonjour. D'habitude, il ne dit pas "
         "bonjour.",
         "Il est parti du côté de la gare. Je n'ai rien dit à personne. Personne ne m'a rien "
@@ -1674,7 +1679,8 @@ GENS += [
        ["<b>Contre Igor</b> : les contrôles, la nuit au poste, les fouilles à Berezki, Messelier "
         "rudoyé.",
         "<b>S'ils lui demandent de l'écrire</b>, il l'écrit et il signe. Deux collègues aussi.",
-        "<b>L'Américain</b> : Peterson, le barrage. Il est à Moscou, à l'hôtel Métropole."],
+        "<b>L'Américain</b> : Peterson, il travaille sur le barrage de l'Oural. Il est à Moscou, à "
+        "l'hôtel Métropole."],
        phrase="« Vous voulez que je l'écrive ? Donnez-moi une feuille. »",
        piege="<b>C'est une des rares personnes qui signent contre Igor.</b> S'ils ne lui parlent que "
              "de Pavel, il en vient tout seul aux contrôles, une fois.",
@@ -1821,8 +1827,10 @@ PISTES = [
         "May signale son absence le soir même. La police ne l'apprend que le 29. Igor imagine "
         "un espion éliminé : ses hommes sondent les lacs. <b>Il cherche un cadavre. Pavel est "
         "vivant, en fuite, encore sur le territoire.</b>",
-        "S'ils le disent, il est arrêté et condamné. S'ils se taisent, il gagne du temps, et on "
-        "pourra le leur reprocher."]),
+        "S'ils le disent à Igor, il s'attribue tout : « Contraint de fuir. Je l'avais écrit, "
+        "camarades. » Il fait arrêter les sondages, et il téléphone à Tcheliabinsk. Pavel "
+        "est arrêté et condamné. S'ils se taisent, il gagne du temps, et on pourra le leur "
+        "reprocher."]),
 
     _p("noye", "Le noyé", "1932-05/DEC — Venyamin Kurbanoff · CLASSÉ",
        "Accident : chute le long d'une berge escarpée, effondrement de la rive, choc et noyade. "
@@ -2814,7 +2822,8 @@ LIEUX = [
      "cache": ["<b>Un homme enlevé ne fait pas sa valise.</b> Il est parti tout seul.",
                "La police n'est jamais venue ici."],
      "sait": ["Les plans n'ont rien de secret. C'est son travail, et il l'a laissé.",
-              "La suite est dans le couloir : Fiokla, la voisine."]},
+              "La chambre 4 : c'est écrit dans leur dossier, et Fiokla la leur dit.",
+              "Fiokla, la voisine, fait sa lessive devant l'entrée."]},
 
     {"id": "bureau-etudes", "nom": "Le bureau d'études", "role": "en ville, quinze minutes",
      "lieuLabel": "Le coût", "lieu": "Une demi-journée, <b>pour deux dossiers</b> : le déserteur, et Igor.",
@@ -3112,6 +3121,26 @@ LIEUX = [
                "écrit « rejeté » deux fois, pendant qu'elle enterrait les siens.",
                "Piotr, son mari : mort le 14 septembre 1931, tombé du haut fourneau n° 2. Une "
                "indemnité de quatre-vingts roubles."]},
+
+    {"id": "gare", "nom": "La gare", "role": "le quai, selon l'heure",
+     "lieuLabel": "Où",
+     "lieu": "Un quai au milieu des voies de triage. Pas de hall, pas de guichet.",
+     "voit": [
+        "<b>Quand un train arrive.</b> La foule vous pousse. Des ballots à bout de bras, des cris en "
+        "russe, en kazakh, en allemand. La boue monte sur les bottes.",
+        "<b>En journée, entre deux trains.</b> Des ouvriers vident un wagon à la chaîne. Des familles "
+        "attendent, assises sur leurs ballots. Des hommes abordent les gens : « Des bottes, "
+        "camarade ? »",
+        "<b>Le soir.</b> Les lampes s'allument, une sur deux. On décharge encore. Il y a plus de "
+        "monde sous la bâche. Ça sent l'alcool et le charbon.",
+        "<b>La nuit.</b> Le quai se vide. Des gens dorment contre les entrepôts. Un garde tape des "
+        "pieds pour se réchauffer. Une charrette passe, sans lanterne."],
+     "cache": ["<b>La charrette, la nuit, c'est Cheskov.</b> Il porte les caisses volées derrière la "
+               "gare."],
+     "sait": ["À toute heure : <b>Sacha</b> sous sa bâche, et <b>l'employé qui vend les billets</b>, "
+              "endormi sur son banc.",
+              "<b>Le déserteur</b> : l'employé a vendu à Pavel un billet pour Tcheliabinsk. Sacha l'a "
+              "vu seul, et il regardait derrière lui."]},
 
     {"id": "cafe-gare", "nom": "Le café de la gare", "role": "chez Sacha Orloff",
      "lieuLabel": "Où",

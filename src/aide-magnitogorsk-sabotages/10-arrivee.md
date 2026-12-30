@@ -10,7 +10,8 @@
 **Pour y aller**
 
 - « Le secteur transport, camarades ? Allons-y ! » Kassym part devant.
-- Vingt minutes de marche, par un chemin de boue.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Vous marchez sur un chemin de boue.
 - Au bord du chemin, à gauche, une écurie en planches. Ça sent le fumier et la paille mouillée.
 - Plus loin, à gauche, un dépôt. Contre le dépôt, une cabane en planches, les vitres noires de crasse.
   Deux portes.

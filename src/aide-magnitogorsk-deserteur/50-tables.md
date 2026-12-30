@@ -40,7 +40,7 @@
 
 **S'ils parlent de l'Américain**
 
-- « Peterson. Le barrage. Il est à Moscou, à l'hôtel Métropole. »
+- « Peterson. Il travaille sur le barrage de l'Oural. Il est à Moscou, à l'hôtel Métropole. »
 :::
 
 ::: {.mj}

@@ -392,6 +392,11 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `90-creneaux` › « Le coût par dossier »
 - `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
 
+### aide-magnitogorsk-deserteur/05-baraquement
+
+- `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
+- `25-lieux-et-presences` › « Fiokla Zimina — la voisine de Pavel »
+
 ### aide-magnitogorsk-deserteur/10-chambre
 
 - `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
@@ -403,6 +408,8 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 ### aide-magnitogorsk-deserteur/30-gare
 
 - `25-lieux-et-presences` › « La gare, sur les traces de Pavel »
+- `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
+- `25-lieux-et-presences` › « La gare, selon l'heure »
 
 ### aide-magnitogorsk-deserteur/40-bureau
 
@@ -419,6 +426,12 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »
 - `25-lieux-et-presences` › « Le dilemme du déserteur »
+
+### aide-magnitogorsk-deserteur/80-igor
+
+- `25-lieux-et-presences` › « Le dilemme du déserteur » › « S'ils vont le dire à Igor »
+- `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
+- `71-rapports-textes` › « 1932-07/DIS — le déserteur · *pas de tampon* »
 
 ### aide-magnitogorsk-deserteur/90-quitter
 
@@ -559,6 +572,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 ### revision/gens/orloff
 
+- `25-lieux-et-presences` › « La gare, sur les traces de Pavel »
 - `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
 - `87-disparitions` › « Sacha Orloff — les paliers, et ils sont déjà écrits »
 - `85-secteur-transport` › « Sacha Orloff — le dernier maillon »
@@ -829,6 +843,10 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Le service du personnel, au palais administratif »
 - `88-empoisonnement` › « Le palais administratif — gratuit, une question »
 
+### revision/lieux/gare
+
+- `25-lieux-et-presences` › « La gare, selon l'heure »
+
 ### revision/lieux/cafe-gare
 
 - `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
@@ -849,6 +867,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `25-lieux-et-presences` › « Le logement de Pavel Tkachenko — *le déserteur* »
 - `25-lieux-et-presences` › « Ce que le lieu donne vraiment »
 - `25-lieux-et-presences` › « Les coups de téléphone, sur Pavel »
+- `25-lieux-et-presences` › « Le dilemme du déserteur » › « S'ils vont le dire à Igor »
 
 ### revision/pistes/noye
 

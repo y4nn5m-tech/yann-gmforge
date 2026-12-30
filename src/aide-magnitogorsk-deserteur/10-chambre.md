@@ -3,7 +3,7 @@
 ## La chambre
 
 ::: {.dire}
-- Trois minutes de marche. Un baraquement comme le vôtre. Chambre 4, la porte n'est pas fermée.
+- La chambre 4. La porte n'est pas fermée.
 - Un lit fait, au carré. Une table, une armoire, une fenêtre.
 - Sur la table, des plans annotés, des règles, un compas. Tout est bien rangé.
 
@@ -25,8 +25,8 @@
 ::: {.dire}
 **Quand ils ressortent**
 
-- Dans le couloir, une petite vieille en foulard est arrêtée, un seau dans chaque main.
-- Elle regarde la porte ouverte, derrière vous.
+- La petite vieille est toujours devant l'entrée, à sa lessive. La corde est à moitié pleine.
+- Elle vous regarde sortir.
 :::
 
 ::: {.mj}

@@ -3,7 +3,8 @@
 ## La halle
 
 ::: {.dire}
-- Dix minutes de marche. Une halle, ouverte sur un côté. On n'entend presque rien.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Une halle, ouverte sur un côté. On n'entend presque rien.
 - La chaîne est arrêtée. Deux hommes démontent une pièce, et c'est tout.
 - Le long du mur, un gros tuyau, d'un bon mètre de large.
 - Sur deux mètres, il est ouvert comme une boîte de conserve. Le métal est retourné vers l'extérieur.

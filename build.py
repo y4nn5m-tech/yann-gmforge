@@ -179,13 +179,14 @@ def html_fragment(fs):
     return DESSIN.sub("", SON.sub("", corps))
 
 
-def dessins(html, m):
+def dessins(html, m, doc):
     """`::: {.dessin cle="…"}` devient le dessin de mémoire, sur le site seulement.
 
     Le SVG est celui des révisions, `scripts/dessins-<livret>/<cle>.svg` : une seule source. Le PDF
     n'en porte pas, comme pour les boutons de son : sa pagination ne bouge pas.
 
-    Un clic ouvre la fiche du même nom dans les révisions. Un plan n'a pas de fiche : pas de lien.
+    Un clic ouvre la fiche du même nom dans les révisions, et l'adresse dit de quelle page on vient,
+    `#<cle>~<page>`, pour que la fiche sache y ramener. Un plan n'a pas de fiche : pas de lien.
     """
     livret = m.get("livret", "")
 
@@ -195,8 +196,8 @@ def dessins(html, m):
             sys.exit(f"dessin introuvable : {f}")
         image = f.read_text(encoding="utf-8")
         if not cle.startswith("plan-"):
-            image = f'<a href="revision-{livret}.html#{cle}">{image}</a>'
-        return f'<div class="dessin" data-cle="{cle}">{image}</div>\n'
+            image = f'<a href="revision-{livret}.html#{cle}~{doc}">{image}</a>'
+        return f'<div class="dessin" id="dessin-{cle}" data-cle="{cle}">{image}</div>\n'
 
     return DESSIN.sub(lambda x: svg(x.group(1)), html)
 
@@ -269,7 +270,7 @@ def site(doc, fs, m):
     sonore = livret_sonore(m)
     parties = parties_du_livret(doc, m)
     page = boutons_de_son(tableaux_defilants(cible.read_text(encoding="utf-8")), sonore)
-    page = dessins(page, m)
+    page = dessins(page, m, doc)
     if sonore and (not parties or parties[0][0] == doc):
         seance = page_de_seance(m, [f"{p[0]}.html" for p in parties] or [cible.name])
         page = re.sub(r"(<body[^>]*>)", rf'\1\n<p class="seance"><a href="{seance}">Ouvrir avec les sons</a></p>',

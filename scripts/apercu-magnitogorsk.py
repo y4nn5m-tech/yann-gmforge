@@ -17,6 +17,7 @@ for f in sorted(OUT.glob("aide-magnitogorsk*.html")):
     h = f.read_text(encoding="utf-8")
     h = re.sub(r'<a class="toc-home".*?</a>', "<span></span>", h, flags=re.S)
     h = h.replace('href="aide-magnitogorsk.html', 'href="index.html')
+    h = h.replace('~aide-magnitogorsk"', '~index"')
     h = h.replace("</title>", NOINDEX, 1)
     h = h.replace("</nav>", '<a class="toc-page" href="revision-magnitogorsk.html">Révisions</a></nav>', 1)
     nom = "index.html" if f.stem == "aide-magnitogorsk" else f.name

@@ -471,6 +471,21 @@ change pas parce qu'ils l'ont compris.
 | **Orloff → les PJ** | *« Vous êtes les premiers depuis longtemps à poser les bonnes questions. »* — **flatterie, et avertissement** |
 | **Les habitués → Orloff** | on ne dit rien sur lui. **Personne ne le trahit, personne ne l'aime** |
 
+## La gare, selon l'heure
+
+**On ne sait pas à quelle heure ils viendront.** L'aide ne décrit donc pas le quai : elle dit seulement qui est là. La
+description se prend ici.
+
+- **Quand un train arrive** : la foule de leur arrivée. Des ballots, des cris, la boue. Personne ne s'entend.
+- **En journée, entre deux trains** : des ouvriers vident un wagon à la chaîne. Des familles attendent, assises sur leurs
+  ballots.
+- **Le soir** : les lampes s'allument, une sur deux. On décharge encore. Sous la bâche, il y a plus de monde.
+- **La nuit** : le quai se vide. Des gens dorment contre les entrepôts. Un garde tape des pieds. Une charrette passe,
+  sans lanterne : c'est Cheskov.
+
+> **Inventé** : ces quatre moments, sauf la foule de l'arrivée, les gens sur leurs ballots, le wagon qu'on vide et la
+> charrette de Cheskov.
+
 ## Le réduit derrière la gare
 
 **Introuvable sans Cheskov ou sans Sacha.** Une planque nocturne peut le révéler — en suivant la
@@ -1028,7 +1043,7 @@ a passé la nuit au poste. Il ne baisse pas la voix.
   Berezki lui aussi.
 - **S'ils lui demandent de l'écrire** : il l'écrit tout de suite, en russe, et il signe. Deux collègues
   signent avec lui.
-- **Sur l'Américain** : *« Peterson. Le barrage. Il est à Moscou, à l'hôtel Métropole. »*
+- **Sur l'Américain** : *« Peterson. Il travaille sur le barrage de l'Oural. Il est à Moscou, à l'hôtel Métropole. »*
 - **Pourquoi lui** : son contrat finit en juin, il rentre à Berlin.
 
 ### Les dessinateurs de Pavel
@@ -1059,6 +1074,27 @@ S'ils comprennent que Pavel est en fuite — **et il est encore sur le territoir
 
 **Rien ne les oblige à trancher tout de suite**, et rien ne les y pousse. C'est le seul dossier de
 l'acte 1 qui ne demande aucun créneau supplémentaire une fois compris.
+
+### S'ils vont le dire à Igor
+
+**Le plus probable : ils retournent le voir, et sèchement.** Ils ont trouvé en une journée, pendant que ses hommes
+sondent les lacs.
+
+- **Il ne reconnaît rien, il s'attribue tout.** Il ouvre le dossier et montre sa propre phrase : *« "Contraint de fuir."
+  Je l'avais écrit, camarades. »* Elle y est, dans l'hypothèse de `71-rapports-textes.md`.
+- **Il les félicite, et ça pique** : *« Bravo, camarades. Vous avez confirmé mon rapport. »*
+- **S'ils ont parlé à Sacha un jour d'avant**, il le sait, et il le leur montre à la porte : *« Le thé de la gare était
+  bon ? »* Le jour même, il ne sait encore rien.
+- **S'ils se moquent des lacs** : *« Il fallait écarter toutes les pistes. »* Il crie sur ses agents, puis il demande,
+  plus bas : *« Vous écrirez que la section a collaboré, n'est-ce pas ? »*
+- **Puis il téléphone à la police de Tcheliabinsk.** À partir de là, c'est fini pour Pavel : arrêté, condamné.
+- **Il est *tenu*** : ils viennent de lui montrer ce qu'un rapport pourrait dire de lui.
+- **Ses hommes rentrent.** Dès le lendemain, on ne croise plus personne en train de sonder l'eau.
+- **Yelena a tout entendu**, de sa table. Elle ne dit rien.
+
+> **Le ridicule se montre, il ne se dit pas** : deux agents traversent la cour, trempés, une perche sur l'épaule.
+
+> **Inventé** : toute la scène. La source donne seulement la théorie d'Igor, les sondages, et l'arrestation certaine.
 
 ## Ce que le lieu donne vraiment
 
@@ -1582,6 +1618,9 @@ sur un dé.**
 **Baraquement n°3, chambre 4 : trois minutes.** *(L'adresse est sur le rapport de police. Le plan la met à
 200-250 m de chez eux.)*
 
+**Kassym les mène devant le baraquement, et il ne sait pas quelle chambre.** À eux de la trouver : dans leur dossier,
+ou auprès de la voisine, qui fait sa lessive devant l'entrée. **Ne pas la leur donner.**
+
 > *« Une chambre comme la leur, en plus nue. Le lit est fait. »*
 
 | Ce qu'on y trouve | |
@@ -1601,19 +1640,32 @@ permet de reconstituer son trajet **jusqu'à la gare**.
 
 ### Fiokla Zimina — la voisine de Pavel
 
-**Une petite vieille en foulard, un seau dans chaque main.** Elle va à l'eau à cinq heures, avant la file.
-Elle habite la chambre d'à côté.
+**Une petite vieille en foulard, qui fait sa lessive devant l'entrée**, sous l'avancée du toit : un seau d'eau
+savonneuse, un seau d'eau claire, une corde. **Elle est là quand ils arrivent, et encore là quand ils ressortent de la
+chambre** : ils peuvent lui parler avant, après, ou les deux. Elle va à l'eau à cinq heures, avant la file. Elle habite
+la chambre d'à côté.
 
 - **Ce qu'elle a vu**, le 26 avril : Pavel dans le couloir, deux valises, **deux manteaux l'un sur l'autre**.
   Il partait vers la gare.
+- **Depuis combien de temps** : *« Ça fait une semaine, c'était un mardi. Depuis, je ne l'ai plus vu. »* Du mardi 26 avril
+  au 3 mai, sept jours.
 - **Ce qui l'a étonnée** : *« Il m'a dit bonjour. D'habitude, il ne dit pas bonjour. »*
 - **Ce qu'elle cache** : il lui a donné sa carte de repas. Elle s'en sert, et c'est interdit. S'ils la
   rassurent, elle la montre. **Un homme qui compte revenir ne donne pas sa carte.**
 
 ### La gare, sur les traces de Pavel
 
-**Dans la même demi-journée que la chambre.** L'employé de la gare, celui qui dort sur place, se souvient des
+**Dans la même demi-journée que la chambre.** L'employé de la gare, celui qui dort sur place, vend les billets. Il se souvient des
 deux manteaux. Un billet pour **Tcheliabinsk**, le 26 au matin. Et un Américain, qui lui a porté une valise.
+Il avait des plans sous le bras, *« comme ceux du bureau d'études »* : c'est ce qui y mène, et Brandt donne le nom et
+l'hôtel.
+
+**Sacha Orloff l'a vu aussi**, depuis sa bâche. Il lui a proposé d'acheter un des deux manteaux, et Pavel n'a pas voulu.
+*« Il était tout seul. Il regardait derrière lui, sans arrêt. »* **Personne ne l'a emmené.** Sacha ne sait pas où il
+allait : il montre l'employé, sur son banc : *« C'est lui qui vend les billets. »* S'ils demandent pourquoi il n'a rien dit : *« On ne m'a rien demandé. »*
+
+> **Ce qu'ils disent à Sacha, Igor le sait le soir même** : ils cherchent Pavel à la gare. Il ne l'apprend pas s'ils ne
+> parlent qu'à l'employé.
 
 > **L'Américain est une coïncidence.** Philip T. Peterson, ingénieur hydrologue, allait à Moscou pour une
 > réunion sur le barrage. Il connaît à peine Pavel. **Ne pas en faire un complice.**
@@ -1626,11 +1678,11 @@ deux manteaux. Un billet pour **Tcheliabinsk**, le 26 au matin. Et un Américain
   l'adresse. Il parle anglais : Krasnoff l'appelle. *« Il est descendu à Tcheliabinsk. Il allait enterrer
   sa tante. »*
 - **La Guépéou de Moscou** : Pavel est surveillé. Il a été interrogé en juillet, durement, juste avant de
-  venir ici. Sa famille est déportée. **Sa seule tante aussi, il y a des mois.** Il a donc menti à Peterson.
-- **Et l'homme de Moscou demande** : *« Magnitogorsk nous a écrit, pour lui. On répond quoi ? »* C'est là que
-  le dilemme leur tombe dessus.
+  venir ici. Sa famille est déportée. **Sa seule tante aussi, il y a des mois, et elle est toujours vivante.** Il a donc menti à Peterson.
+- **Et l'homme de Moscou ajoute** : *« La police de Magnitogorsk nous a écrit à son sujet. »* Il n'attend pas de
+  réponse : ils raccrochent, et ils décident entre eux ce qu'ils en font.
 
-> **Ce qui est inventé** : Fiokla, les deux manteaux, la carte de repas, l'hôtel, et la question de Moscou. La
+> **Ce qui est inventé** : Fiokla, sa lessive, les plans de Peterson, les deux manteaux, la carte de repas, ce que Sacha a vu, l'hôtel, et la lettre de la police à Moscou. La
 > source donne des voisins qui l'ont vu partir tôt avec des bagages, le trajet jusqu'à la gare, Peterson, le
 > mensonge sur la tante et la surveillance.
 

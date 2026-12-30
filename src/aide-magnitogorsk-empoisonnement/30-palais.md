@@ -3,7 +3,8 @@
 ## Le palais administratif
 
 ::: {.dire}
-- Un quart d'heure de marche. Un grand bâtiment en dur, un perron, une façade finie.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Un grand bâtiment en dur, un perron, une façade finie.
 - Au premier étage, le service du personnel. Une file. Une femme à lunettes lit vos papiers.
 - Elle rapporte un tiroir de fiches. Elle les lit à voix haute, une par une.
 - « Lebedev, Konstantin. Ingénieur en chef, fonderie. Secteur 4. »

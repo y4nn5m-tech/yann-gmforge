@@ -18,13 +18,14 @@ lang: fr
 :::
 
 ::: {.mj}
-**Sa chambre**, trois minutes, une demi-journée en tout
+**Sa chambre**, une demi-journée en tout
 
-- [La chambre](#la-chambre) : baraquement n°3, chambre 4. L'adresse est au dossier.
-- [La voisine](#la-voisine) : Fiokla Zimina, elle l'a vu partir.
-- [La gare](#la-gare) : le billet, et l'Américain.
+- [Le baraquement n°3](#baraquement) : Kassym les y mène. À eux de trouver la chambre.
+- [La chambre](#la-chambre) : la 4, c'est écrit dans leur dossier.
+- [La voisine](#la-voisine) : Fiokla Zimina, elle l'a vu partir. Elle fait sa lessive devant.
+- [La gare](#la-gare) : l'employé pour le billet et l'Américain, Sacha Orloff pour le reste.
 
-**Le bureau d'études**, quinze minutes, une demi-journée en tout
+**Le bureau d'études**, une demi-journée en tout
 
 - [Ernst May](#bureau) : son chef, et la maquette.
 - [Les tables à dessin](#les-tables-à-dessin) : Walter Brandt, et les quatre Russes.
@@ -32,6 +33,10 @@ lang: fr
 **Le téléphone**, gratuit, chez Igor ou au palais
 
 - [Les deux appels](#les-deux-appels) : Peterson, et la Guépéou de Moscou.
+
+**Ils ont compris que Pavel est en fuite**
+
+- [Le dire à Igor](#dire-igor) : il s'attribue tout, et il téléphone.
 
 **Ils s'en vont, ou il est six heures du soir**
 

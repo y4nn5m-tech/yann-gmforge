@@ -6,7 +6,8 @@
 :::
 
 ::: {.dire}
-- Huit minutes de marche. Des bâtiments neufs, collés les uns aux autres. La brique est encore claire.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Des bâtiments neufs, collés les uns aux autres. La brique est encore claire.
 - À gauche, une grande halle. La lumière est orange. On sent la chaleur depuis la porte.
 - À droite, une autre halle, plus calme. Des hommes travaillent sur des moules en sable.
 - Entre les deux, une chaufferie, un quai, un bureau vitré. Trois personnes y écrivent.

@@ -3,7 +3,8 @@
 ## Le bureau d'études {#bureau}
 
 ::: {.dire}
-- Un quart d'heure de marche. Un bâtiment de béton, propre, au milieu de la boue.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Un bâtiment de béton, propre, au milieu de la boue.
 - Kassym regarde ses bottes, puis la porte : « Je vous attends ici, camarades. »
 - Dedans, il fait chaud. Du parquet ciré. Ça sent le crayon et l'encre.
 - Des dizaines de tables à dessin. Des voix calmes, en trois langues.

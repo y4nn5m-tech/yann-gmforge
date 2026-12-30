@@ -18,12 +18,12 @@ lang: fr
 :::
 
 ::: {.mj}
-**La halle de l'explosion**, dix minutes, une demi-journée en tout
+**La halle de l'explosion**, une demi-journée en tout
 
 - [La halle](#la-halle) : Semion Goloubev, il était là. Les grilles.
 - [Le haut de la halle](#le-haut-de-la-halle) : s'ils montent, ou s'ils fouillent.
 
-**Le bloc 27, la prison**, huit minutes, une demi-journée en tout
+**Le bloc 27, la prison**, une demi-journée en tout
 
 - [L'entrée du bloc 27](#bloc-27) : un quart d'heure debout.
 - [Les deux ingénieurs](#les-deux-ingénieurs) : Sorokin et Malysheff.

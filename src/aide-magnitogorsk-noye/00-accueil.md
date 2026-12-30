@@ -18,12 +18,12 @@ lang: fr
 :::
 
 ::: {.mj}
-**Le lac artificiel**, onze minutes, une demi-journée en tout
+**Le lac artificiel**, une demi-journée en tout
 
 - [Le lac](#le-lac) : Prokhor Loukine, il a trouvé le corps.
 - [L'endroit exact](#endroit) : la rive, et la profondeur.
 
-**Le dispensaire**, trois minutes, gratuit s'ils y sont déjà
+**Le dispensaire**, gratuit s'ils y sont déjà
 
 - [Le rapport du médecin](#le-rapport-du-médecin) : la marque au mollet, et rien sur la tête.
 

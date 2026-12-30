@@ -33,6 +33,8 @@ titre existe encore : un titre renommé casse le contrôle, pas l'index en silen
 ### La gare — le café bâché de Sacha Orloff
 
 - `25-lieux-et-presences` › « La gare — le café bâché de Sacha Orloff »
+- la décrire : `25-lieux-et-presences` › « La gare, selon l'heure »
+- le déserteur : `25-lieux-et-presences` › « La gare, sur les traces de Pavel »
 - `20-descriptions` › « La gare de Magnitogorsk — arrivée en train »
 - `90-creneaux` › « Ce qui se groupe — et c'est là que se gagnent les créneaux » › « La gare — deux dossiers, et c'est le même homme »
 - à l'arrivée, le jour 1 : `30-scenes-introduction` › « 7. L'arrivée à Magnitogorsk » › « E — La gare, l'endroit le plus vivant de la ville »
@@ -168,6 +170,7 @@ circulent, ou dont la matière est répartie entre plusieurs fichiers.
 - `40-igor-se-trahit` › « Les cinq répliques »
 - `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer »
 - l'agent qui les suit : `91-dossier-igor` › « Igor pendant les sept jours — deux états, et ce qui fait basculer » › « L'homme qui les suit »
+- s'ils lui disent la fuite de Pavel : `25-lieux-et-presences` › « Le dilemme du déserteur » › « S'ils vont le dire à Igor »
 
 ### Yelena Nikitina
 

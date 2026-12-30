@@ -37,7 +37,8 @@ Ensuite, reviens à l'[accueil du dossier](#empoisonnement).
 ## Un réfectoire
 
 ::: {.dire}
-- Quarante minutes de marche. Un camion embourbé vous oblige à faire le tour.
+- *\[MJ : dis le temps de trajet, d'après le plan.\]*
+- Un camion embourbé vous oblige à faire le tour.
 - C'est l'heure creuse. Un homme passe la serpillière entre les tables.
 - Vingt minutes d'attente. Le responsable arrive, en tablier.
 - « Lebedev ? Tous les midis, à la même table. La camarade Ignatieva aussi. »

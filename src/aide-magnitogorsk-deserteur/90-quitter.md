@@ -5,7 +5,7 @@
 ::: {.mj}
 **Pavel est en fuite, encore dans le pays.** C'est à eux de choisir, et rien ne presse.
 
-- **Ils le disent** : il est arrêté et condamné
+- **Ils le disent** : va à [le dire à Igor](#dire-igor) · Pavel est arrêté et condamné
 - **Ils se taisent** : il gagne du temps, et on pourra le leur reprocher
 - **Dans les deux cas** : note leur choix, c'est une ligne du rapport
 :::

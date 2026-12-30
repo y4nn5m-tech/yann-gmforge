@@ -20,16 +20,16 @@ lang: fr
 ::: {.mj}
 **Les malades**
 
-- [Le dispensaire](#le-dispensaire) : Isidor Nesteroff, le médecin-chef. Trois minutes. Une demi-journée.
+- [Le dispensaire](#le-dispensaire) : Isidor Nesteroff, le médecin-chef. Une demi-journée.
 - [Le dispensaire, au matin](#dispensaire-matin) : l'autopsie, et les cinq noms du registre.
 
 **Où ils mangent, où ils travaillent**
 
-- [Le palais administratif](#le-palais-administratif) : leurs fiches. Un quart d'heure, gratuit.
+- [Le palais administratif](#le-palais-administratif) : leurs fiches. Gratuit.
 - [Les familles](#les-familles) : la veuve de Blokhin. Une demi-journée.
 - [Un réfectoire](#un-réfectoire) : une heure, pour rien.
 
-**Le secteur 4**, huit minutes, une demi-journée en tout
+**Le secteur 4**, une demi-journée en tout
 
 - [La cour et les halles](#secteur-4) : Arseni Rybakov, contremaître.
 - [Le poste de mesure](#le-poste-de-mesure) : le vieux qui relève les chiffres.

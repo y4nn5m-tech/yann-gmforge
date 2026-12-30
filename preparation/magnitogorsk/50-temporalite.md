@@ -80,7 +80,8 @@ a toujours des hommes qui descendent à la place d'un autre, en plus, ou pour fi
 Personne n'a quatre bras disponibles pour reprendre la liste.
 
 C'est la deuxième demande, et elle ne coûte pas de créneau — elle occupe la nuit, comme le bois,
-et les deux ne se cumulent pas.
+et la même personne ne fait pas les deux. **Le groupe peut se séparer** : les uns au bois, les autres au
+compte. Seuls ceux du bois perdent leur matin du jour 2 ; ils retrouvent les autres à midi.
 
 > **Ce qu'elle produit, et c'est beaucoup** : il faut prendre les contremaîtres un par un, **et les
 > familles une par une**. Les joueurs passent donc la nuit à remonter la foule en demandant des

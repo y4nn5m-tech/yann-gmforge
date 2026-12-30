@@ -194,7 +194,10 @@ GENS = [
               "<b>La copie de l'autopsie de Zina Krylova</b> — celle qui manque aux archives.",
               "L'autopsie du pêcheur, s'ils insistent. Et il reconnaît que les résidus sont les "
               "mêmes partout — <b>en disant sans détour qu'il est incapable de les "
-              "identifier</b>."],
+              "identifier</b>.",
+              "<b>La nuit du 3, à la mine</b> : onze ressortis, quatre morts. Aucune brûlure. Les "
+              "deux assis n'ont rien de cassé, ils ont été soufflés. Pour ses autres dossiers : "
+              "demain, au dispensaire."],
      "cache": ["Il ne cache rien, mais il ne propose pas : <b>l'autopsie du pêcheur, il faut "
                "insister</b>.",
                "<b>Le noyé n'a pas de coup à la tête.</b> Son rapport n'en parle pas. Il ne le dit "
@@ -253,6 +256,10 @@ GENS = [
         "une. S'ils ne répondent pas, je me tais et je marche devant."],
      "sait": ["Où dormir, où manger, l'eau, les horaires, le troc, qui commande. "
               "Les raccourcis — <b>sa seule vraie compétence de guide</b>.",
+              "<b>La nuit du 3, à la mine</b>, il est au premier rang de la foule. Il ne parle des "
+              "siens que si on lui demande. Son père <b>Baris</b>, son oncle <b>Andreï</b>, sa mère "
+              "<b>Saule</b>, sa sœur <b>Aksinia</b>, ses frères <b>Dmitri</b> et <b>Timour</b>, "
+              "quatorze ans.",
               "<b>Trois lieux où il n'est jamais allé</b> — le palais, Berezki, le bureau "
               "d'études."],
      "cache": ["Qu'il a peur d'Igor Pavlenko.",
@@ -1508,6 +1515,140 @@ GENS += [
        cache=["Rien. <b>Il dit lui-même que personne n'est monté en haut</b>, et il ne voit pas ce "
               "que ça change."]),
 
+    # ── la nuit du 3 mai, à la mine ───────────────────────────────
+    _c("garde-mine", "Le garde et le sergent", "ils barrent la route, au pied du mont",
+       "en bas de la route, la nuit du 3 mai. Le garde est dans la ligne. Le sergent vient si on "
+       "demande un responsable.",
+       ["<b>Vers dix heures, un tunnel est tombé.</b> Trente hommes dedans, ou quarante : personne "
+        "n'a le compte.",
+        "<b>Onze ressortis, sept vivants.</b>",
+        "<b>Pas d'explosion</b> : on fait sauter la roche le jour, jamais la nuit.",
+        "Le sergent envoie vers les autres : <b>le médecin</b> sur l'esplanade, <b>Doroshenko</b> "
+        "dans la baraque, <b>Tarasov</b>, le casque de cuir."],
+       phrase="« Ça va être long, camarade. »",
+       piege="<b>Ils n'arrêtent personne pour de bon.</b> Voronin l'ordonne, et ils passent. Un jet "
+             "raté, et le sergent monte avec eux.",
+       eux=True,
+       histoire=[
+        "<b>Le garde.</b> J'ai vingt ans, et on m'a donné un manteau trop grand. Je suis ici depuis "
+        "l'automne. Si je vois un uniforme, je me redresse.",
+        "Des petits éboulements, il y en a un par mois. Un homme sous une plaque, on le sort. Comme "
+        "celui-là, jamais. On m'a dit que le toit est descendu d'un coup.",
+        "Derrière vous, ils sont trois cents. Des bras, on en a. Mais si j'en laisse monter un, ils "
+        "montent tous, et le tunnel fait deux mètres de large.",
+        "<b>Le sergent.</b> Je suis plus vieux, j'ai ma sacoche et ma lampe. Je n'étais pas en haut, "
+        "je vous dis ce qui se raconte. Les uns : les bois étaient vieux. Les autres : le sol a bougé "
+        "juste avant. Moi, je n'ai rien senti."],
+       cache=["Rien. <b>Ils ne savent pas ce qui est vrai</b>, et le sergent le dit."]),
+
+    _c("rescape", "Le rescapé", "il était à l'entrée du tunnel quand le plafond est tombé",
+       "l'esplanade, la nuit du 3 mai. Assis sous une couverture, à côté des brancards.",
+       ["<b>Un bruit d'abord</b>, grave et long. Il venait du fond.",
+        "<b>Une secousse</b>, une seule. Puis le plafond, du fond vers l'entrée.",
+        "<b>Et l'air est sorti</b>, le temps de compter jusqu'à dix. Or derrière, c'est de la roche "
+        "pleine."],
+       phrase="« Alors je ne sais pas d'où il venait, cet air. »",
+       piege="<b>Il parle trop fort, il entend mal</b> : il faut lui répéter la question. Et "
+             "n'explique pas l'air à sa place.",
+       histoire=[
+        "Quoi ? Ça va. Ça va, oui.",
+        "Je suis gris de poussière, des cheveux aux bottes. Je regarde mes mains. J'étais à l'entrée "
+        "du tunnel. Ceux qui étaient au fond…",
+        "D'abord, il y a eu un bruit. Grave, long. Ça ne faisait pas le bruit de la pierre qui casse. "
+        "Après, le sol a bougé, une fois. Et le plafond est tombé, du fond jusqu'à nous.",
+        "Quand ça s'est arrêté, l'air est sorti, et il m'a mis par terre. D'habitude, ça fait un coup, "
+        "et c'est fini. Là, ça a soufflé. Pour ça, il faut un grand vide derrière. Mais ce tunnel, on "
+        "est en train de le creuser : il s'arrête.",
+        "Le médecin dit que je n'ai rien de cassé."],
+       cache=["Rien. <b>Il attend qu'on lui dise qu'il se trompe.</b>"],
+       q=[{"q": "Dans quel ordre le rescapé raconte-t-il l'effondrement ?",
+           "choix": ["Un bruit, une secousse, le plafond, puis l'air",
+                     "Une explosion, puis le plafond",
+                     "Les bois qui craquent, puis le plafond",
+                     "L'air, une secousse, puis le bruit"],
+           "bonne": 0,
+           "pourquoi": "Et <b>le plafond tombe du fond vers l'entrée</b> : tout vient de derrière.",
+           "ou": "52-nuit-mine.md"}]),
+
+    _c("tarasov", "Tarasov", "l'ingénieur qui dirige les secours, à la mine",
+       "entre la route et la baraque, la nuit du 3 mai. Il monte, il redescend, on s'écarte.",
+       ["<b>Trente ou quarante mètres bouchés.</b> Trois jours, quatre si la roche est mauvaise.",
+        "<b>Première demande, le bois</b> : deux wagons de rondins, à obtenir au palais cette nuit. "
+        "Il gagne une journée.",
+        "<b>Deuxième demande, le compte</b> : la liste des disparus, avec Doroshenko, famille par "
+        "famille.",
+        "<b>L'air, il ne se l'explique pas</b> : sur ses plans, derrière, c'est de la roche."],
+       phrase="« Un vieux bois, ça craque, ça prévient. Celui-là n'a pas prévenu. »",
+       piege="<b>Ils peuvent refuser les deux demandes, ou se séparer.</b> Ce sont eux qui "
+             "l'arrêtent, et qui posent les questions. Ses demandes viennent après.",
+       histoire=[
+        "J'ai la cinquantaine, un casque de cuir, une règle pliante dans la poche. Oui ? Faites "
+        "vite.",
+        "On ne peut pas creuser vite. À chaque mètre, il faut poser du bois. Sinon, j'enterre les "
+        "secours avec les autres.",
+        "Deux wagons de rondins, j'en ai demandé. On me répond qu'ils sont pour la cokerie. Vous êtes "
+        "de Moscou ? Allez les chercher.",
+        "Et combien ils sont là-dedans ? Les feuilles disent trente et un, les contremaîtres plus de "
+        "quarante. Tant que je ne sais pas, je ne sais pas quand m'arrêter de creuser.",
+        "Pour l'air, je n'ai pas d'explication. Je n'en aurai pas avant d'avoir percé."],
+       cache=["Rien. <b>Il dit lui-même que ses plans ne collent pas.</b>"],
+       q=[{"q": "Quelles sont les deux demandes de Tarasov ?",
+           "choix": ["Obtenir deux wagons de rondins, et faire la liste des disparus",
+                     "Déblayer le tunnel, et éloigner la foule",
+                     "Obtenir des camions, et interroger le rescapé",
+                     "Trouver des mineurs, et prévenir Igor"],
+           "bonne": 0,
+           "pourquoi": "<b>Le bois</b> au palais, <b>le compte</b> à la baraque. Ils peuvent se "
+                       "partager les deux.",
+           "ou": "52-nuit-mine.md"}]),
+
+    _c("doroshenko", "Doroshenko", "il tient les feuilles de descente, au bureau de la mine",
+       "la baraque de l'esplanade, la nuit du 3 mai. Il ne se lève pas.",
+       ["<b>Trente et un noms</b> sur ses feuilles. <b>Au matin : quarante-trois</b>, peut-être "
+        "quarante-quatre.",
+        "Des hommes descendent sans être inscrits. D'autres sont inscrits, et ne sont pas descendus.",
+        "<b>Rechetnikoff, Iegor</b> n'est sur aucune feuille. <b>Lobanoff, Kirill</b> y est, et les "
+        "six de Kassym aussi."],
+       phrase="« Vous savez écrire ? »",
+       piege="<b>La collecte se dit en deux phrases.</b> Ce qui se joue, ce sont trois moments : la "
+             "femme et sa gamelle, Kassym, le total.",
+       histoire=[
+        "Je suis épais, ma table est trop petite. J'ai trois piles de feuilles et une lampe.",
+        "La première, c'est ce qui est écrit : trente et un. La deuxième, les équipes prévues. La "
+        "troisième, ce que les contremaîtres me disent depuis deux heures. Ça ne tombe jamais pareil.",
+        "Dehors, ils sont trois cents à attendre. Prenez un crayon, et demandez à chacun qui il "
+        "attend. Moi, je reste ici, et je compare.",
+        "Vers quatre heures, j'ai fini. Quarante-trois. Peut-être quarante-quatre : il y a un nom "
+        "qu'on m'a donné deux fois. J'en avais trente et un."],
+       cache=["Rien. <b>Il est de mauvaise humeur parce que son compte est faux</b>, et il le sait."],
+       q=[{"q": "Combien d'hommes sur les feuilles, et combien au matin ?",
+           "choix": ["31 sur les feuilles, 43 ou 44 au matin",
+                     "43 sur les feuilles, 31 au matin",
+                     "31 sur les feuilles, 40 au matin",
+                     "11 sur les feuilles, 31 au matin"],
+           "bonne": 0,
+           "pourquoi": "Onze, c'est le nombre d'hommes ressortis, dont sept vivants.",
+           "ou": "52-nuit-mine.md"}]),
+
+    _c("palais-nuit", "L'officier de service et le cadre", "ils décident du bois, au palais, la nuit",
+       "le palais administratif, la nuit du 3 mai. Une seule fenêtre allumée.",
+       ["<b>L'officier</b> tient le registre, et ne signe rien. S'ils insistent, il téléphone.",
+        "<b>Le cadre des approvisionnements</b> arrive une demi-heure plus tard, et il signe.",
+        "Le bois prend <b>la nuit et le matin du 4</b> à ceux qui l'ont fait. La galerie rouvrira le "
+        "6 au soir, au lieu du 7."],
+       phrase="« Votre nom, camarade ? Je le note. »",
+       piege="<b>Pas de jet.</b> S'ils insistent, ils ont le bois. Et ne dis jamais que ça n'a servi "
+             "à rien.",
+       eux=True,
+       histoire=[
+        "<b>L'officier.</b> J'ai un registre, un téléphone, et une tasse froide. Deux wagons, à cette "
+        "heure-ci ? Je note, je ne signe pas. Il faudrait réveiller quelqu'un. Je regarde le "
+        "téléphone, et je n'ose pas.",
+        "<b>Le cadre.</b> On m'a sorti du lit : j'ai mis mon manteau sur ma chemise de nuit. Ce bois, "
+        "il est pour la cokerie. Si elle s'arrête, tout s'arrête. Je vous regarde, et je signe. Mais "
+        "je note votre nom."],
+       cache=["Rien. <b>Chacun a peur d'être celui qui a décidé.</b>"]),
+
     # ── les étrangers, le culte, l'acte 2 ─────────────────────────
     _c("fiokla", "Fiokla Zimina", "la voisine de Pavel Tkachenko", "baraquement n° 3, le couloir. "
        "Un seau dans chaque main.",
@@ -2435,6 +2576,10 @@ GROUPES = [
      "<b>Zinaïda Markovna</b> compte les approvisionnements. <b>Zinaida Plotnikova</b>, au "
      "transport, s'occupe des chevaux. Et <b>Pavel Ilitch</b> n'est pas <b>Pavel Tkachenko</b>, "
      "le déserteur."),
+    ("La nuit à la mine", "garde-mine rescape tarasov doroshenko palais-nuit",
+     "<b>Tarasov</b> dirige, <b>Doroshenko</b> compte. Le médecin de l'esplanade, c'est "
+     "<b>Nesteroff</b> : sa fiche est au dispensaire. <b>Kassym</b> est dans la foule : sa fiche "
+     "est au Komsomol."),
     ("La police", "igor yelena oleg vinogradoff",
      "<b>Yelena Nikitina</b> n'a rien à voir avec <b>Faddei Nikitine</b>, du transport."),
     ("Le dispensaire", "nesteroff praskovia nadia",
@@ -2756,7 +2901,17 @@ LIEUX = [
     {"id": "mines", "nom": "Le mont Magnitnaïa — les mines", "role": "5 km à l'est",
      "lieuLabel": "Le coût",
      "lieu": "<b>Un créneau entier, aller-retour compris, et rien d'autre dans la "
-             "demi-journée.</b> L'un des deux seuls trajets qui se paient.",
+             "demi-journée.</b> L'un des deux seuls trajets qui se paient. La nuit du 3, le camion "
+             "les emmène.",
+     "voit": [
+        "<b>La nuit du 3 mai.</b> Une montagne taillée en marches géantes. Une route monte en "
+        "zigzag vers des trous noirs, tout en haut. De deux d'entre eux, il sort de la poussière.",
+        "En bas de la route, une ligne de gardes. Derrière vous, trois cents personnes, les yeux "
+        "levés. Elles s'écartent quand un brancard passe.",
+        "À droite, une esplanade : des projecteurs, un camion, des brancards par terre. Un homme "
+        "en blouse, c'est Nesteroff. À côté, une baraque éclairée : Doroshenko et ses feuilles."],
+     "cache": ["<b>Kassym est au premier rang</b>, en chemise. Toute sa famille est en bas : six "
+               "personnes. Il ne le dit que si on lui demande."],
      "sait": ["<b>Dossiers : les disparitions de matériel</b> — c'est là qu'Oleg Belousoff a "
               "été muté après avoir voulu insister."],
      "questions": [
@@ -3400,6 +3555,10 @@ SCHEMAS = {
          "leg": "Pour toi seul : ne le montre pas aux joueurs, le robinet se voit tout de suite.",
          "svg": (_Path(__file__).resolve().parent / "dessins-magnitogorsk"
                  / "plan-secteur-4.svg").read_text(encoding="utf-8")},
+        {"titre": "Le plan du pied du mont",
+         "leg": "Pour toi seul, à cause de Kassym. Sans lui, il se refait de tête devant les joueurs.",
+         "svg": (_Path(__file__).resolve().parent / "dessins-magnitogorsk"
+                 / "plan-mine.svg").read_text(encoding="utf-8")},
     ],
     "gens": [
         {"titre": "La feuille du 27 avril",

@@ -72,6 +72,7 @@
 ::: {.mj}
 5. **Si c'est la séance 1, elle s'arrête ici.** Tais-toi quelques secondes, puis ferme ton cahier.
 6. S'ils demandent ce qui se passe, garde la réponse pour la suite. Ne prononce pas le mot mine.
+7. La suite, ou la séance 2 : [la nuit à la mine](aide-magnitogorsk-mine.html#sirene-dehors).
 :::
 
 :::

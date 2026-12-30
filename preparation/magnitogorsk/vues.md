@@ -98,6 +98,85 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `25-lieux-et-presences` › « La salle commune, le soir — et c'est le cœur »
 
 
+## aide-magnitogorsk-mine
+
+### aide-magnitogorsk-mine/00-sirene
+
+- `52-nuit-mine` › « La sirène, et le camion »
+
+### aide-magnitogorsk-mine/10-camion
+
+- `52-nuit-mine` › « La sirène, et le camion »
+
+### aide-magnitogorsk-mine/20-pied-du-mont
+
+- `52-nuit-mine` › « Le pied du mont »
+
+### aide-magnitogorsk-mine/30-cordon
+
+- `52-nuit-mine` › « Le cordon »
+
+### aide-magnitogorsk-mine/35-tunnel
+
+- `52-nuit-mine` › « Le tunnel, là-haut »
+- `25-lieux-et-presences` › « Ce qui s'est passé — et ce que personne ne sait »
+
+### aide-magnitogorsk-mine/40-rescape
+
+- `52-nuit-mine` › « L'esplanade — le rescapé »
+
+### aide-magnitogorsk-mine/45-medecin
+
+- `52-nuit-mine` › « L'esplanade — le médecin »
+- `25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »
+
+### aide-magnitogorsk-mine/50-tarasov
+
+- `52-nuit-mine` › « Tarasov, l'ingénieur »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/60-palais
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le bois — le palais, la nuit »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/62-foule
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le compte — la baraque, et la foule »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/64-signature
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le bois — le palais, la nuit »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/66-kassym
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le compte — la baraque, et la foule »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/68-total
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le compte — la baraque, et la foule »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/70-rondins
+
+- `52-nuit-mine` › « Le bois et le compte — de petites scènes »
+- `52-nuit-mine` › « Le bois — le palais, la nuit »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+### aide-magnitogorsk-mine/80-retour
+
+- `52-nuit-mine` › « Le retour, et le matin du 4 »
+- `50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »
+
+
 ## aide-magnitogorsk-sabotages
 
 ### aide-magnitogorsk-sabotages/00-accueil
@@ -583,6 +662,26 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 - `25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »
 
+### revision/gens/garde-mine
+
+- `52-nuit-mine` › « Le cordon »
+
+### revision/gens/rescape
+
+- `52-nuit-mine` › « L'esplanade — le rescapé »
+
+### revision/gens/tarasov
+
+- `52-nuit-mine` › « Tarasov, l'ingénieur »
+
+### revision/gens/doroshenko
+
+- `52-nuit-mine` › « Le compte — la baraque, et la foule »
+
+### revision/gens/palais-nuit
+
+- `52-nuit-mine` › « Le bois — le palais, la nuit »
+
 ### revision/gens/loukine
 
 - `25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »
@@ -679,6 +778,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 
 ### revision/lieux/mines
 
+- `52-nuit-mine` › « Le pied du mont »
 - `50-temporalite` › « Ce qui coûte plus d'une demi-journée »
 - `25-lieux-et-presences` › « Le mont Magnitnaïa — les mines »
 
@@ -919,6 +1019,7 @@ magnitogorsk` dit quelles pages et quelles fiches relire. Une fois relue et corr
 - `85-secteur-transport` › « Où est qui, et ce qu'il fait »
 - `80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »
 - `88-empoisonnement` › « Le plan du secteur 4 — pour le MJ seul »
+- `52-nuit-mine` › « Le pied du mont »
 
 ### revision/schemas/comptes
 

@@ -16,7 +16,9 @@
     "« Wood Burning Stove », richwise, freesound.org/s/455132, CC0",
     "« background_chatter_tavern », dazzamoo, freesound.org/s/651364, CC0",
     "« Horse and Carriage », thefilmbakery, freesound.org/s/137843, CC0",
-    "« Air Raid Siren », cocaine, freesound.org/s/157463, CC0"
+    "« Air Raid Siren », cocaine, freesound.org/s/157463, CC0",
+  "« G15-03-Army Truck on Rough Road », craigsmith, freesound.org/s/438098, CC0",
+  "« Bystanders Watching Medical Emergency Russian Voices », tonu.muzic, freesound.org/s/877214, CC0"
   ],
   "scenes": {
     "train": {
@@ -51,7 +53,19 @@
       "fond": "wagonnets.wav",
       "volume": 1.0
     },
-    "ailleurs": {
+    "camion": {
+   "touche": "7",
+   "description": "La nuit, à l'arrière du camion qui roule vers la mine : les hommes debout, serrés, la piste défoncée, le vent, le moteur et la tôle.",
+   "fond": "camion.wav",
+   "volume": 1.0
+  },
+  "mine": {
+   "touche": "8",
+   "description": "La nuit, au pied du mont, après l'effondrement : la foule qui attend à voix basse, les brancards, les gardes en ligne, les projecteurs.",
+   "fond": "mine.wav",
+   "volume": 1.0
+  },
+  "ailleurs": {
       "touche": "4",
       "description": "Le meneur décrit un autre lieu où les personnages viennent d'arriver : le bureau d'Igor, la rue, la voie ferrée, l'écurie, la gare, la cabane de Faddei, le train."
     }

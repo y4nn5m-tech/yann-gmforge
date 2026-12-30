@@ -325,7 +325,7 @@ tombes en alibi) : à refaire d'après `86`, puis à réimprimer\
 imprimés** (28 décembre). Ils disent « hangar » pour le 8 et le 19 avril ; la réponse de Faddei est dans `70`\
 ☐ **« Arrivées du mois »** dans les lieux, contre cinq semaines au tableau\
 ☐ **La poussière** dans les lieux\
-☐ **Le camion des mines** — 8 km ou 5 km\
+☑ ~~Le camion des mines~~ — 5 km, comme sur le plan (`52`)\
 ☐ **Trois soirées dehors d'affilée** (la veille, le convoi, la mine le 7) : le Désavantage tombe sur
 le « créneau du lendemain matin », et le 8 n'en a pas — proposé : sur le Bagou du matériel. *Le dîner
 chez Igor n'en est pas une : dedans, et en voiture*\

@@ -27,6 +27,7 @@ liste aucune option écartée : **il dit ce qui est joué.**
 | `25-lieux-et-presences` | **dix-sept lieux** — qui s'y trouve, dans quelle posture, ce qu'il dit des autres |
 | `30-scenes-introduction` | les convocations, le train, l'arrivée, le briefing |
 | `40-igor-se-trahit` | comment le groupe apprend la deuxième mission |
+| `52-nuit-mine` | la nuit du 3 mai, de la sirène au matin du 4 |
 | `50-temporalite` | **huit créneaux**, la règle du lieu, les cinq jours volés |
 | `60-kassym` | le guide, et ce qu'il sait |
 | `70-rapports-imprimes` | **les sept dossiers de police** — facture, tampons, annotations |

@@ -64,6 +64,67 @@
   "`30-scenes-introduction` › « J — Le baraquement »": "17965506eaa9",
   "`25-lieux-et-presences` › « La salle commune, le soir — et c'est le cœur »": "dad89d80f309"
  },
+ "aide-magnitogorsk-mine/00-sirene": {
+  "`52-nuit-mine` › « La sirène, et le camion »": "8386aa25c7ca"
+ },
+ "aide-magnitogorsk-mine/10-camion": {
+  "`52-nuit-mine` › « La sirène, et le camion »": "8386aa25c7ca"
+ },
+ "aide-magnitogorsk-mine/20-pied-du-mont": {
+  "`52-nuit-mine` › « Le pied du mont »": "59125dfc0821"
+ },
+ "aide-magnitogorsk-mine/30-cordon": {
+  "`52-nuit-mine` › « Le cordon »": "7a60882a097e"
+ },
+ "aide-magnitogorsk-mine/35-tunnel": {
+  "`52-nuit-mine` › « Le tunnel, là-haut »": "406facc7b8be",
+  "`25-lieux-et-presences` › « Ce qui s'est passé — et ce que personne ne sait »": "a5bd5703b8b0"
+ },
+ "aide-magnitogorsk-mine/40-rescape": {
+  "`52-nuit-mine` › « L'esplanade — le rescapé »": "6aad5fe92e1e"
+ },
+ "aide-magnitogorsk-mine/45-medecin": {
+  "`52-nuit-mine` › « L'esplanade — le médecin »": "c202c4556c1a",
+  "`25-lieux-et-presences` › « Isidor Nesteroff — médecin-chef »": "aa1322e3a041"
+ },
+ "aide-magnitogorsk-mine/50-tarasov": {
+  "`52-nuit-mine` › « Tarasov, l'ingénieur »": "a58f0241c319",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/60-palais": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le bois — le palais, la nuit »": "e28de0e5edce",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/62-foule": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le compte — la baraque, et la foule »": "6d8a50d2f9b9",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/64-signature": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le bois — le palais, la nuit »": "e28de0e5edce",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/66-kassym": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le compte — la baraque, et la foule »": "6d8a50d2f9b9",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/68-total": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le compte — la baraque, et la foule »": "6d8a50d2f9b9",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/70-rondins": {
+  "`52-nuit-mine` › « Le bois et le compte — de petites scènes »": "dd384aa9911f",
+  "`52-nuit-mine` › « Le bois — le palais, la nuit »": "e28de0e5edce",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
+ "aide-magnitogorsk-mine/80-retour": {
+  "`52-nuit-mine` › « Le retour, et le matin du 4 »": "62a9b57c4893",
+  "`50-temporalite` › « La nuit du 3 — ce qu'on peut leur demander, et ce que ça change »": "d5ffb6b10720"
+ },
  "aide-magnitogorsk-sabotages/00-accueil": {
   "`85-secteur-transport` › « Les quatre lieux »": "0e18de282b14",
   "`85-secteur-transport` › « Le matin et l'après-midi »": "cb2d9146ef34",
@@ -454,6 +515,21 @@
  "revision/gens/ingenieurs": {
   "`25-lieux-et-presences` › « Dmitri Sorokin et Ivan Malysheff — les ingénieurs de la machine »": "f698f5e2653b"
  },
+ "revision/gens/garde-mine": {
+  "`52-nuit-mine` › « Le cordon »": "7a60882a097e"
+ },
+ "revision/gens/rescape": {
+  "`52-nuit-mine` › « L'esplanade — le rescapé »": "6aad5fe92e1e"
+ },
+ "revision/gens/tarasov": {
+  "`52-nuit-mine` › « Tarasov, l'ingénieur »": "a58f0241c319"
+ },
+ "revision/gens/doroshenko": {
+  "`52-nuit-mine` › « Le compte — la baraque, et la foule »": "6d8a50d2f9b9"
+ },
+ "revision/gens/palais-nuit": {
+  "`52-nuit-mine` › « Le bois — le palais, la nuit »": "e28de0e5edce"
+ },
  "revision/gens/loukine": {
   "`25-lieux-et-presences` › « Prokhor Loukine — il a trouvé le corps »": "de4173132d06"
  },
@@ -526,6 +602,7 @@
   "`89-komsomol` › « Ce que dit l'autopsie — la copie du dispensaire »": "b511ffab64e5"
  },
  "revision/lieux/mines": {
+  "`52-nuit-mine` › « Le pied du mont »": "59125dfc0821",
   "`50-temporalite` › « Ce qui coûte plus d'une demi-journée »": "e97313f1be6d",
   "`25-lieux-et-presences` › « Le mont Magnitnaïa — les mines »": "c5276b98e0d6"
  },
@@ -662,7 +739,7 @@
   "`50-temporalite` › « Mener la mécanique — la fiche d'arbitrage »": "074063a3d6e6"
  },
  "revision/comptes/calendrier": {
-  "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca",
+  "`50-temporalite` › « Le calendrier »": "1960f21089e1",
   "`50-temporalite` › « La feuille à la table »": "8f1c710bbf3d",
   "`50-temporalite` › « Les cinq jours volés »": "4bc9b6938e4f",
   "`30-scenes-introduction` › « Le calendrier, posé dans la foulée »": "5f44243722e8"
@@ -713,9 +790,10 @@
   "`85-secteur-transport` › « Les quatre lieux »": "0e18de282b14",
   "`85-secteur-transport` › « Où est qui, et ce qu'il fait »": "76a5d3db6bbb",
   "`80-sabotages` › « La nuit de veille » › « La géographie décide de la nuit »": "cff84ab3a170",
-  "`88-empoisonnement` › « Le plan du secteur 4 — pour le MJ seul »": "9f885c963919"
+  "`88-empoisonnement` › « Le plan du secteur 4 — pour le MJ seul »": "9f885c963919",
+  "`52-nuit-mine` › « Le pied du mont »": "59125dfc0821"
  },
  "revision/schemas/comptes": {
-  "`50-temporalite` › « Le calendrier »": "ed4d7a42c3ca"
+  "`50-temporalite` › « Le calendrier »": "1960f21089e1"
  }
 }
